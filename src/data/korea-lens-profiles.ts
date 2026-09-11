@@ -151,7 +151,7 @@ export const KOREA_LENS_PROFILES: KoreaLensProfile[] = [
   },
   {
     slug: "goblin",
-    imageSlug: "jumunjin-breakwater",
+    imageSlug: "woljeongsa-fir-forest",
     themes: ["romance", "heritage", "coast"],
     moods: ["romantic", "nostalgic"],
     pace: "balanced",

@@ -117,6 +117,8 @@
   font-size: clamp(46px, 4.1vw, 62px);
   font-weight: 800;
   line-height: .98;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
 }
 
 .originalTitle {
@@ -943,7 +945,7 @@
 .sources summary { display: flex; cursor: pointer; list-style: none; align-items: center; justify-content: center; gap: 8px; padding: 18px; color: var(--muted); font-size: 12px; font-weight: 600; }
 .sources ul { margin: 0; padding: 8px 24px 24px; list-style: none; }
 .sources li { padding: 10px 0; border-top: .5px solid var(--line); }
-.sources a { display: block; color: #49636b; font-size: 12px; line-height: 1.6; }
+.sources a { display: block; color: #49636b; font-size: 12px; line-height: 1.6; overflow-wrap: anywhere; }
 .sources a span { margin-right: 8px; color: var(--tangerine); font-weight: 800; }
 
 .landing [data-reveal] { opacity: 1; transform: none; }

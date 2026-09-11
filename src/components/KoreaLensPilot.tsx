@@ -19,6 +19,7 @@ import { AdSlot } from "@/components/AdSlot";
 import { LeafletMap, type MapMarker } from "@/components/LeafletMap";
 import { SourcedImage } from "@/components/SourcedImage";
 import { Icon } from "@/components/ui";
+import { imageOf } from "@/lib/data";
 import { getKoreaLensUi, type KoreaLensUiCopy } from "@/i18n/korea-lens";
 import styles from "./KoreaLensPilot.module.css";
 
@@ -120,7 +121,7 @@ function ChoiceCard({
 function ExperienceCard({ lens, experience, index, copy }: { lens: KoreaLensRecord; experience: LensExperience; index: number; copy: KoreaLensUiCopy }) {
   const place = placeForLens(lens, experience.placeSlug);
   const primarySource = evidenceForLens(lens, experience.evidenceIds[0]);
-  const hasImage = Boolean(experience.imageSlug);
+  const hasImage = Boolean(experience.imageSlug && imageOf(experience.imageSlug));
 
   return (
     <article

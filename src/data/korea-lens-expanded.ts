@@ -86,6 +86,20 @@ function placeFromSeed(seed: PlaceSeed): PlaceRecord {
   };
 }
 
+function heroMediaFor(frame: LensFrame) {
+  const region = frame.placeSeeds
+    .map((seed) => seed.override?.region ?? getSpot(seed.slug)?.region)
+    .find(Boolean);
+  const regionalFallback = region === "jeju" ? "seongsan-ilchulbong" : "coex-kpop-square";
+  const candidates = [
+    frame.heroMediaId,
+    frame.secondaryMediaId,
+    ...frame.placeSeeds.map((seed) => seed.slug),
+    regionalFallback,
+  ];
+  return candidates.find((slug): slug is string => Boolean(slug && imageOf(slug))) ?? regionalFallback;
+}
+
 function makeLens(frame: LensFrame): KoreaLensRecord {
   return {
     slug: frame.slug,
@@ -98,7 +112,7 @@ function makeLens(frame: LensFrame): KoreaLensRecord {
     moments: frame.moments,
     spoilerLevel: "light",
     durationLabel: frame.choices[0].durationLabel,
-    heroMediaId: imageOf(frame.heroMediaId) ? frame.heroMediaId : frame.placeSeeds[0].slug,
+    heroMediaId: heroMediaFor(frame),
     secondaryMediaId: frame.secondaryMediaId && imageOf(frame.secondaryMediaId) ? frame.secondaryMediaId : undefined,
     presentation: {
       mediaFocus: {
@@ -547,7 +561,7 @@ const ourBlues = makeLens({
   placeSeeds: [
     { slug: "goseong-five-day-market", sourceIds: ["blues-kto", "blues-market-source"], visitability: "dynamic", facts: [
       { kind: "hours", label: "Market dates", value: "4, 9, 14, 19, 24 and 29 of each month", sourceId: "blues-market-source", volatility: "medium" },
-      { kind: "hours", label: "Best visit window", value: "Morning to afternoon; individual stalls finish at different times", sourceId: "blues-market-source", volatility: "high" },
+      { kind: "hours", label: "Market hours", value: "08:00–14:00; individual stalls may finish earlier", sourceId: "blues-market-source", volatility: "high" },
       { kind: "transit", label: "Address", value: "93 Goseongojo-ro, Seongsan-eup, Seogwipo-si", sourceId: "blues-market-source", volatility: "low" },
     ] },
     { slug: "geumneung-beach", sourceIds: ["blues-kto"], facts: [
@@ -557,7 +571,7 @@ const ourBlues = makeLens({
   ],
   evidence: [
     { id: "blues-kto", publisher: "Korea Tourism Organization", title: "The Real Jeju Presented by Our Blues", url: "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=385577&menuSn=217", sourceTier: "A", sourceType: "filming", supports: ["Goseong Fifth-day Market", "Geumneung Beach", "screen context"], accessedAt: CHECKED_AT, language: "en" },
-    { id: "blues-market-source", publisher: "Korea Tourism Organization", title: "The Most Favored K-Mise en scène Locations: Traditional Markets", url: "https://english.visitkorea.or.kr/svc/sp/HallyuNew/contentsView.do?dataSetId=76&vcontsId=218435", sourceTier: "A", sourceType: "place-operations", supports: ["market role", "dates ending 4 and 9", "address"], accessedAt: CHECKED_AT, language: "en" },
+    { id: "blues-market-source", publisher: "Korea Tourism Organization", title: "The Most Favored K-Mise en scène Locations: Traditional Markets", url: "https://english.visitkorea.or.kr/svc/sp/HallyuNew/contentsView.do?dataSetId=76&vcontsId=218435", sourceTier: "A", sourceType: "place-operations", supports: ["market role", "dates ending 4 and 9", "08:00–14:00 hours", "address"], accessedAt: CHECKED_AT, language: "en" },
   ],
   tripCuts: {
     "market-day": [
@@ -593,7 +607,7 @@ const goblin = makeLens({
   editionLabel: "KOREA THROUGH THE SCREEN · WINTER 01",
   proposition: "Choose the landscape where the memory still feels possible.",
   heroIntro: "The drama’s romance survives in three very different public places: an exposed breakwater, a deep fir avenue and a palace wall folded into the city.",
-  heroMediaId: "jumunjin-breakwater",
+  heroMediaId: "woljeongsa-fir-forest",
   mediaFocus: { hero: "50% 55%" },
   fieldNoteTitle: "WEATHER MAKES\nTHE MEMORY",
   fieldNoteTags: "SEA · SNOW · STONE WALL",
@@ -622,14 +636,13 @@ const goblin = makeLens({
     { id: "winter-forest", number: "02", label: "Winter Forest", eyebrow: "KEEP THE SILENCE", feeling: "The path where time stretches", promise: "Walk the fir avenue and enter Woljeongsa with no demand that snow recreate the scene.", cue: "FIR TREES · TEMPLE · SLOW WALK", signals: ["forest", "heritage", "reflection"], experienceIds: ["goblin-woljeongsa"], durationLabel: "4–5 hours", choiceNote: "A Pyeongchang nature-and-temple route.", routeSummary: "Woljeongsa fir trail → Woljeongsa Temple", isPrimary: false },
   ],
   experiences: [
-    { id: "goblin-breakwater", placeSlug: "jumunjin-breakwater", connectionType: "exact", evidenceIds: ["goblin-breakwater-source"], badge: "Confirmed filming location", contextLabel: "SUMMONING SCENE · GANGNEUNG", whyHere: "The unadorned concrete structure proves how little a memorable frame can need.", screenContext: "KTO identifies the Yeongjin Beach breakwater at 1609 Haean-ro as the place where the Goblin gives flowers to his bride.", travelerDecision: "Go only when the surface and waves look safe; use the harbor as the day’s real continuation.", visitDecisions: ["Official listing: open 24 hours and free.", "Do not step onto the breakwater during wave overtopping or warnings.", "From Jumunjin Bus Terminal, walk about 20 minutes or take a short taxi."], isOptional: false, imageSlug: "jumunjin-breakwater" },
-    { id: "goblin-woljeongsa", placeSlug: "woljeongsa-fir-forest", connectionType: "exact", evidenceIds: ["goblin-woljeongsa-source"], badge: "Confirmed filming location", contextLabel: "LOVE SCENE · PYEONGCHANG", whyHere: "The long fir avenue makes duration, not spectacle, the emotional effect.", screenContext: "KTO confirms that the snowy forest scene where the couple affirm their love was filmed on this trail.", travelerDecision: "Walk the full avenue and visit the temple; treat snow as weather, not an operating promise.", visitDecisions: ["Official listing: trail open 24 hours, all year.", "Parking is available; public transport needs more planning.", "Winter footwear matters after snow or ice."], isOptional: false },
+    { id: "goblin-breakwater", placeSlug: "jumunjin-breakwater", connectionType: "exact", evidenceIds: ["goblin-breakwater-source"], badge: "Confirmed filming location", contextLabel: "SUMMONING SCENE · GANGNEUNG", whyHere: "The unadorned concrete structure proves how little a memorable frame can need.", screenContext: "KTO identifies the Yeongjin Beach breakwater at 1609 Haean-ro as the place where the Goblin gives flowers to his bride.", travelerDecision: "Go only when the surface and waves look safe; use the harbor as the day’s real continuation.", visitDecisions: ["Official listing: open 24 hours and free.", "Do not step onto the breakwater during wave overtopping or warnings.", "From Jumunjin Bus Terminal, walk about 20 minutes or take a short taxi."], isOptional: false },
+    { id: "goblin-woljeongsa", placeSlug: "woljeongsa-fir-forest", connectionType: "exact", evidenceIds: ["goblin-woljeongsa-source"], badge: "Confirmed filming location", contextLabel: "LOVE SCENE · PYEONGCHANG", whyHere: "The long fir avenue makes duration, not spectacle, the emotional effect.", screenContext: "KTO confirms that the snowy forest scene where the couple affirm their love was filmed on this trail.", travelerDecision: "Walk the full avenue and visit the temple; treat snow as weather, not an operating promise.", visitDecisions: ["Official listing: trail open 24 hours, all year.", "Parking is available; public transport needs more planning.", "Winter footwear matters after snow or ice."], isOptional: false, imageSlug: "woljeongsa-fir-forest" },
   ],
   placeSeeds: [
     { slug: "jumunjin-breakwater", sourceIds: ["goblin-breakwater-source"], visitability: "dynamic", facts: [
       { kind: "hours", label: "Access", value: "Open 24 hours, all year", sourceId: "goblin-breakwater-source", volatility: "medium" },
       { kind: "admission", label: "Admission", value: "Free", sourceId: "goblin-breakwater-source", volatility: "low" },
-      { kind: "closure", label: "Sea safety", value: "Wave overtopping risk; do not enter during unsafe conditions", sourceId: "goblin-breakwater-source", volatility: "high" },
     ] },
     { slug: "woljeongsa-fir-forest", sourceIds: ["goblin-woljeongsa-source"], facts: [
       { kind: "hours", label: "Trail access", value: "Open 24 hours, all year", sourceId: "goblin-woljeongsa-source", volatility: "medium" },
@@ -637,7 +650,7 @@ const goblin = makeLens({
     ] },
   ],
   evidence: [
-    { id: "goblin-breakwater-source", publisher: "Korea Tourism Organization", title: "Feel the Rhythm of KOREA: Yeongjin Beach", url: "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=225899", sourceTier: "A", sourceType: "filming", supports: ["Goblin flower scene", "address", "24-hour access", "wave warning"], accessedAt: CHECKED_AT, language: "en" },
+    { id: "goblin-breakwater-source", publisher: "Korea Tourism Organization", title: "Jumunjin Breakwater", url: "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=174269", sourceTier: "A", sourceType: "filming", supports: ["Guardian filming location", "address", "24-hour access", "year-round access", "parking"], accessedAt: CHECKED_AT, language: "en" },
     { id: "goblin-woljeongsa-source", publisher: "Korea Tourism Organization", title: "Odaesan Woljeongsa Needle Fir Forest Trail", url: "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=174088", sourceTier: "A", sourceType: "filming", supports: ["Goblin love scene", "24-hour access", "address", "parking"], accessedAt: CHECKED_AT, language: "en" },
   ],
   tripCuts: {

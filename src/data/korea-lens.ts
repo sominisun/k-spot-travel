@@ -159,7 +159,7 @@ export interface KoreaLensRecord {
   };
 }
 
-const CHECKED_AT = "2026-09-06";
+const CHECKED_AT = "2026-09-11";
 
 export const wlgYTJejuLens: KoreaLensRecord = {
   slug: "when-life-gives-you-tangerines",
