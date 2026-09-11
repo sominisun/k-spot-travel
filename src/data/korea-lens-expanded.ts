@@ -31,6 +31,11 @@ type LensFrame = {
   heroIntro: string;
   heroMediaId: string;
   secondaryMediaId?: string;
+  mediaFocus?: {
+    hero?: string;
+    secondary?: string;
+    experiences?: Record<string, string>;
+  };
   fieldNoteTitle: string;
   fieldNoteTags: string;
   collageNoteTitle: string;
@@ -96,6 +101,11 @@ function makeLens(frame: LensFrame): KoreaLensRecord {
     heroMediaId: imageOf(frame.heroMediaId) ? frame.heroMediaId : frame.placeSeeds[0].slug,
     secondaryMediaId: frame.secondaryMediaId && imageOf(frame.secondaryMediaId) ? frame.secondaryMediaId : undefined,
     presentation: {
+      mediaFocus: {
+        hero: frame.mediaFocus?.hero ?? "50% 50%",
+        secondary: frame.mediaFocus?.secondary ?? "50% 50%",
+        experiences: frame.mediaFocus?.experiences ?? {},
+      },
       editionLabel: frame.editionLabel,
       placeLabel: frame.placeLabel,
       proposition: frame.proposition,
@@ -154,6 +164,7 @@ const kpopDemonHunters = makeLens({
   heroIntro: "The animation stretches Seoul into a pop arena, then brings its characters back to towers, fortress walls and lived-in hanok streets.",
   heroMediaId: "coex-kpop-square",
   secondaryMediaId: "naksan-park",
+  mediaFocus: { hero: "50% 43%", secondary: "50% 50%" },
   fieldNoteTitle: "THE CITY\nBECOMES A STAGE",
   fieldNoteTags: "MUSIC · SYMBOLS · NIGHT CITY",
   collageNoteTitle: "Bright spectacle.\nQuiet old walls.",
@@ -248,6 +259,7 @@ const queenOfTears = makeLens({
   heroIntro: "The drama builds wealth through glass, stone and distance. Its strongest public locations let you compare spectacle with the quiet spaces where the family image begins to crack.",
   heroMediaId: "the-hyundai-seoul",
   secondaryMediaId: "korean-stone-art-museum",
+  mediaFocus: { hero: "50% 46%", secondary: "50% 48%" },
   fieldNoteTitle: "POLISH OUTSIDE\nPRESSURE WITHIN",
   fieldNoteTags: "MARRIAGE · FAMILY · SCALE",
   collageNoteTitle: "Glass kingdom.\nStone guardians.",
@@ -330,6 +342,7 @@ const lovelyRunner = makeLens({
   proposition: "Choose the memory you want Suwon to hold.",
   heroIntro: "The drama’s time slips feel believable because its romance lives in walkable streets, a working stream and fortress walls that already carry several eras at once.",
   heroMediaId: "hwahongmun-gate",
+  mediaFocus: { hero: "50% 48%" },
   fieldNoteTitle: "ONE WALK\nSEVERAL TIMES",
   fieldNoteTags: "YOUTH · MEMORY · FORTRESS",
   collageNoteTitle: "Run the scene.\nKeep the walk.",
@@ -411,6 +424,7 @@ const welcomeToSamdalri = makeLens({
   heroIntro: "This homecoming story moves between forest shade, temple stillness and a west-coast horizon. The choice is about pace and direction, not collecting all fifteen official locations.",
   heroMediaId: "andol-oreum-secret-forest",
   secondaryMediaId: "sinchang-windmill-coastal-road",
+  mediaFocus: { hero: "50% 56%", secondary: "50% 52%" },
   fieldNoteTitle: "RETURN SLOWLY\nLET JEJU ANSWER",
   fieldNoteTags: "HOMECOMING · WEATHER · FAMILY",
   collageNoteTitle: "Forest inward.\nSunset outward.",
@@ -499,6 +513,7 @@ const ourBlues = makeLens({
   heroIntro: "The series makes Jeju intimate through work: stalls opening on a five-day cycle, shallow water holding new affection, and neighbors who cannot edit one another out.",
   heroMediaId: "goseong-five-day-market",
   secondaryMediaId: "geumneung-beach",
+  mediaFocus: { hero: "50% 48%", secondary: "50% 56%" },
   fieldNoteTitle: "THE ISLAND\nWORKS TOGETHER",
   fieldNoteTags: "MARKET · HAENYEO · NEIGHBORS",
   collageNoteTitle: "Market voices.\nShallow sea.",
@@ -579,6 +594,7 @@ const goblin = makeLens({
   proposition: "Choose the landscape where the memory still feels possible.",
   heroIntro: "The drama’s romance survives in three very different public places: an exposed breakwater, a deep fir avenue and a palace wall folded into the city.",
   heroMediaId: "jumunjin-breakwater",
+  mediaFocus: { hero: "50% 55%" },
   fieldNoteTitle: "WEATHER MAKES\nTHE MEMORY",
   fieldNoteTags: "SEA · SNOW · STONE WALL",
   collageNoteTitle: "Summon the coast.\nKeep the quiet.",
@@ -660,6 +676,7 @@ const itaewonClass = makeLens({
   heroIntro: "The official Seoul route links nightlife businesses, a pedestrian overpass and Namsan’s height. The story feels earned because the city keeps making its characters climb.",
   heroMediaId: "itaewon-street",
   secondaryMediaId: "namsan-seoul-tower",
+  mediaFocus: { hero: "50% 52%", secondary: "50% 44%" },
   fieldNoteTitle: "AMBITION HAS\nA STEEP STREET",
   fieldNoteTags: "WORK · FOOD · UPHILL SEOUL",
   collageNoteTitle: "Build the room.\nEarn the view.",
@@ -739,6 +756,7 @@ const hometownChaChaCha = makeLens({
   proposition: "Choose the Gongjin rhythm you want to join for a day.",
   heroIntro: "Gongjin is fictional, but its everyday engine is not. Cheongha’s market and the hill above the coast turn errands, neighbors and a weathered boat into a believable community.",
   heroMediaId: "cheongha-market",
+  mediaFocus: { hero: "50% 48%" },
   fieldNoteTitle: "A TOWN IS\nREPEATED CARE",
   fieldNoteTags: "MARKET · NEIGHBORS · EAST SEA",
   collageNoteTitle: "Run an errand.\nClimb for the view.",
@@ -819,6 +837,7 @@ const twentyFiveTwentyOne = makeLens({
   proposition: "Choose the Jeonju memory you want to walk into.",
   heroIntro: "A short tunnel carries the drama’s emotional weight, while the surrounding hanok district lets youth, food and older city textures coexist without becoming a frozen set.",
   heroMediaId: "jeonju-hanok-village",
+  mediaFocus: { hero: "50% 52%" },
   fieldNoteTitle: "MEMORY MOVES\nTHROUGH THE CITY",
   fieldNoteTags: "YOUTH · TUNNEL · HANOK",
   collageNoteTitle: "Hold the scene.\nWalk beyond it.",

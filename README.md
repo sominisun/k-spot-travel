@@ -2,6 +2,7 @@
 
 > **당신이 본 K-콘텐츠가 곧 여행 지도가 된다** — 검증된 Korea Lens와 무료 My Korea Lens, 에디터가 완성한 유료 Trip Edition을 제공하는 세트제팅 매거진
 > 현재 상품·기능 계약: `docs/20-PRODUCT-FUNCTION-CONTRACT.md`
+> Korea Lens 공통 상세 계약: `docs/21-KOREA-LENS-TEMPLATE-CONTRACT.md`
 
 ## 실행
 

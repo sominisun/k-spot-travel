@@ -17,6 +17,7 @@ export function SourcedImage({
   fallbackTitle,
   fallbackNote,
   captionLink = true,
+  objectPosition,
 }: {
   slug: string;
   alt: string;
@@ -31,6 +32,8 @@ export function SourcedImage({
   fallbackNote?: string;
   /** Render the source credit as a link. Must be false inside an <a> parent. */
   captionLink?: boolean;
+  /** Per-record crop focus, e.g. "50% 35%". */
+  objectPosition?: string;
 }) {
   const img = imageOf(slug);
 
@@ -59,6 +62,7 @@ export function SourcedImage({
           priority={priority}
           unoptimized={unoptimized}
           fallbackLabel={fallbackTitle ?? alt}
+          objectPosition={objectPosition}
         />
       </div>
       <figcaption className="mt-1.5 text-[11px] leading-tight text-ink-faint">

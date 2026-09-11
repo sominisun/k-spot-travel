@@ -102,6 +102,11 @@ export interface KoreaLensRecord {
   heroMediaId: string;
   secondaryMediaId?: string;
   presentation: {
+    mediaFocus: {
+      hero: string;
+      secondary: string;
+      experiences: Record<string, string>;
+    };
     editionLabel: string;
     placeLabel: string;
     proposition: string;
@@ -188,6 +193,16 @@ export const wlgYTJejuLens: KoreaLensRecord = {
   heroMediaId: "seongsan-ilchulbong",
   secondaryMediaId: "seopjikoji",
   presentation: {
+    mediaFocus: {
+      hero: "50% 58%",
+      secondary: "50% 52%",
+      experiences: {
+        "haenyeo-museum": "50% 44%",
+        seongsan: "50% 58%",
+        seopjikoji: "50% 50%",
+        handam: "50% 54%",
+      },
+    },
     editionLabel: "KOREA THROUGH THE SCREEN · JEJU 01",
     placeLabel: "Jeju",
     proposition: "Choose the Jeju you want to carry home.",
@@ -580,6 +595,13 @@ export const culinaryClassWarsLens: KoreaLensRecord = {
   heroMediaId: "gwangjang-market",
   secondaryMediaId: "hero-food",
   presentation: {
+    mediaFocus: {
+      hero: "50% 48%",
+      secondary: "50% 50%",
+      experiences: {
+        "gwangjang-market": "50% 45%",
+      },
+    },
     editionLabel: "KOREA THROUGH THE SCREEN · SEOUL 02",
     placeLabel: "Seoul table",
     proposition: "Choose the table you can enter well.",
@@ -817,6 +839,14 @@ export const squidGameLens: KoreaLensRecord = {
   heroMediaId: "seoul-forest-station",
   secondaryMediaId: "namsan-seoul-tower",
   presentation: {
+    mediaFocus: {
+      hero: "50% 52%",
+      secondary: "50% 50%",
+      experiences: {
+        "seoul-forest-station": "50% 52%",
+        "namsan-optional": "50% 42%",
+      },
+    },
     editionLabel: "KOREA THROUGH THE SCREEN · SEOUL 03",
     placeLabel: "Seoul",
     proposition: "Stay with the city outside the game.",
@@ -1031,12 +1061,70 @@ export const squidGameLens: KoreaLensRecord = {
   },
 };
 
-export const KOREA_LENSES: KoreaLensRecord[] = [
+function assertUnique(values: string[], label: string) {
+  if (new Set(values).size !== values.length) {
+    throw new Error(`Duplicate ${label}: ${values.join(", ")}`);
+  }
+}
+
+function validateKoreaLensRecord(lens: KoreaLensRecord) {
+  if (lens.slug !== lens.workSlug) throw new Error(`Korea Lens workSlug mismatch: ${lens.slug}`);
+  if (lens.choices.length < 2) throw new Error(`Korea Lens needs at least two choices: ${lens.slug}`);
+  if (!lens.presentation.mediaFocus.hero || !lens.presentation.mediaFocus.secondary) {
+    throw new Error(`Korea Lens media focus is incomplete: ${lens.slug}`);
+  }
+
+  const choiceIds = lens.choices.map((choice) => choice.id);
+  const experienceIds = lens.experiences.map((experience) => experience.id);
+  const placeIds = lens.places.map((place) => place.slug);
+  const evidenceIds = lens.evidence.map((evidence) => evidence.id);
+  assertUnique(choiceIds, `${lens.slug} choice ids`);
+  assertUnique(experienceIds, `${lens.slug} experience ids`);
+  assertUnique(placeIds, `${lens.slug} place ids`);
+  assertUnique(evidenceIds, `${lens.slug} evidence ids`);
+
+  const experienceSet = new Set(experienceIds);
+  const placeSet = new Set(placeIds);
+  const evidenceSet = new Set(evidenceIds);
+
+  for (const choice of lens.choices) {
+    if (!lens.tripCuts[choice.id]?.length) throw new Error(`Missing ${lens.slug} trip cut: ${choice.id}`);
+    for (const id of choice.experienceIds) {
+      if (!experienceSet.has(id)) throw new Error(`Missing ${lens.slug} choice experience: ${id}`);
+    }
+  }
+  for (const experience of lens.experiences) {
+    if (!placeSet.has(experience.placeSlug)) throw new Error(`Missing ${lens.slug} place: ${experience.placeSlug}`);
+    for (const id of experience.evidenceIds) {
+      if (!evidenceSet.has(id)) throw new Error(`Missing ${lens.slug} experience evidence: ${id}`);
+    }
+  }
+  for (const place of lens.places) {
+    for (const id of [...place.officialSourceIds, ...place.operationalFacts.map((fact) => fact.sourceId)]) {
+      if (!evidenceSet.has(id)) throw new Error(`Missing ${lens.slug} place evidence: ${id}`);
+    }
+  }
+  for (const id of lens.sources) {
+    if (!evidenceSet.has(id)) throw new Error(`Missing ${lens.slug} source: ${id}`);
+  }
+  for (const id of Object.keys(lens.presentation.mediaFocus.experiences)) {
+    if (!experienceSet.has(id)) throw new Error(`Unknown ${lens.slug} crop-focus experience: ${id}`);
+  }
+}
+
+function validateKoreaLensCatalog(records: KoreaLensRecord[]): KoreaLensRecord[] {
+  if (records.length !== 12) throw new Error(`Expected 12 Korea Lens records, received ${records.length}`);
+  assertUnique(records.map((lens) => lens.slug), "Korea Lens slugs");
+  records.forEach(validateKoreaLensRecord);
+  return records;
+}
+
+export const KOREA_LENSES = validateKoreaLensCatalog([
   wlgYTJejuLens,
   culinaryClassWarsLens,
   squidGameLens,
   ...EXPANDED_KOREA_LENSES,
-];
+]);
 
 export function getKoreaLens(slug: string): KoreaLensRecord | undefined {
   return KOREA_LENSES.find((lens) => lens.slug === slug);

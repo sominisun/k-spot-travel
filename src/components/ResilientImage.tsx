@@ -10,6 +10,7 @@ export function ResilientImage({
   priority,
   unoptimized,
   fallbackLabel,
+  objectPosition,
 }: {
   src: string;
   alt: string;
@@ -17,6 +18,7 @@ export function ResilientImage({
   priority: boolean;
   unoptimized: boolean;
   fallbackLabel: string;
+  objectPosition?: string;
 }) {
   const [failed, setFailed] = useState(false);
 
@@ -45,6 +47,7 @@ export function ResilientImage({
       priority={priority}
       unoptimized={unoptimized}
       className="object-cover"
+      style={objectPosition ? { objectPosition } : undefined}
       onError={() => setFailed(true)}
     />
   );

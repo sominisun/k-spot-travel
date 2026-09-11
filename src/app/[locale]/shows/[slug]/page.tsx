@@ -22,14 +22,12 @@ import { JsonLd } from "@/components/JsonLd";
 import { AdSlot } from "@/components/AdSlot";
 import { ADSENSE } from "@/lib/site";
 import { KoreaLensPilot } from "@/components/KoreaLensPilot";
-import { KoreaLensDetailHero } from "@/components/KoreaLensDetailHero";
 import {
   EditorialDetailHeader,
   EditorialDetailShell,
   EditorialPolaroid,
 } from "@/components/EditorialDetail";
 import { getKoreaLens } from "@/data/korea-lens";
-import { KOREA_LENS_PROFILES } from "@/data/korea-lens-profiles";
 
 export function generateStaticParams() {
   return LOCALES.flatMap((locale) =>
@@ -47,13 +45,14 @@ export async function generateMetadata({
   const source = getShow(slug);
   if (!source) return {};
   const koreaLens = getKoreaLens(slug);
-  if (koreaLens && locale === "en") {
+  if (koreaLens) {
+    const show = lShow(source, locale);
     return {
-      title: koreaLens.seo.title,
+      title: `${show.title} — Korea Lens`,
       description: koreaLens.seo.description,
       keywords: koreaLens.seo.keywords,
       alternates: {
-        canonical: `/en/shows/${koreaLens.slug}`,
+        canonical: `/${locale}/shows/${koreaLens.slug}`,
       },
       robots: koreaLens.status === "draft" ? { index: false, follow: true } : undefined,
     };
@@ -76,28 +75,33 @@ export default async function ShowPage({
   if (!source) notFound();
 
   const koreaLens = getKoreaLens(slug);
-  if (koreaLens && locale === "en") {
+  const show = lShow(source, locale);
+  if (koreaLens) {
     return (
       <>
-        <KoreaLensPilot locale={locale} lens={koreaLens} />
+        <KoreaLensPilot
+          locale={locale}
+          lens={koreaLens}
+          displayTitle={show.title}
+          alternateTitle={show.koreanTitle}
+        />
         <JsonLd
           data={{
             "@context": "https://schema.org",
             "@type": "Article",
-            headline: koreaLens.title,
+            headline: show.title,
             description: koreaLens.seo.description,
             dateModified: koreaLens.lastEditorialReview,
             about: {
               "@type": "TVSeries",
-              name: koreaLens.title.split(" — ")[0],
-              alternateName: koreaLens.originalTitle,
+              name: show.title,
+              alternateName: show.koreanTitle,
             },
           }}
         />
       </>
     );
   }
-  const show = lShow(source, locale);
 
   const spots = lSpotsOfShow(source, locale);
   const routes = routesForShow(source.slug).map((r) => lRoute(r, locale));
@@ -129,77 +133,58 @@ export default async function ShowPage({
       ? [{ lat: g.lat, lng: g.lng, label: spot.name, sub: spot.area, href: l(locale, `/spots/${spot.slug}`), approx: g.approx }]
       : [];
   });
-  const lensProfile = KOREA_LENS_PROFILES.find((profile) => profile.slug === slug);
-  const secondaryImageSlug =
-    source.filmingSpots.find((spot) => spot.spotSlug !== lensProfile?.imageSlug)?.spotSlug ??
-    "hero-seoul";
-
   return (
     <EditorialDetailShell
       category="show"
-      width={lensProfile ? "full" : "wide"}
-      className={lensProfile ? "korea-lens-landing" : undefined}
+      width="wide"
     >
-      {lensProfile ? (
-        <KoreaLensDetailHero
-          locale={locale}
-          show={show}
-          profile={lensProfile}
-          secondaryImageSlug={secondaryImageSlug}
-          showsLabel={dict.nav.shows}
-          whyVisitLabel={dict.shows.whyVisit}
+      <nav className="text-xs font-semibold text-ink-faint">
+        <Link href={l(locale, "/shows")} className="hover:text-indigo">
+          {dict.nav.shows}
+        </Link>{" "}
+        / {show.title}
+      </nav>
+
+      <EditorialDetailHeader>
+        <div className="flex flex-wrap items-center gap-1.5">
+          {show.status === "trending" ? (
+            <Pill tone="red">{dict.common.trending}</Pill>
+          ) : (
+            <Pill tone="celadon">{dict.common.evergreen}</Pill>
+          )}
+          {show.ott.map((o) => (
+            <Pill key={o}>{OTT_LABELS[o]}</Pill>
+          ))}
+          {show.genres.map((g) => (
+            <Pill key={g}>{g}</Pill>
+          ))}
+          <Pill>{show.years}</Pill>
+        </div>
+        <h1 className="mt-3 font-display text-3xl leading-tight font-bold sm:text-4xl">
+          {show.title}{" "}
+          <span className="text-xl font-semibold text-ink-faint">{show.koreanTitle}</span>
+        </h1>
+        <p className="mt-4 text-lg leading-relaxed text-ink-soft">{show.synopsis}</p>
+      </EditorialDetailHeader>
+
+      <EditorialPolaroid className="mt-7">
+        <SourcedImage
+          slug={show.filmingSpots[0]?.spotSlug ?? show.slug}
+          alt={`${show.title} filming location`}
+          ratio="aspect-[2/1]"
+          priority
+          fallbackTitle={show.title}
         />
-      ) : (
-        <>
-          <nav className="text-xs font-semibold text-ink-faint">
-            <Link href={l(locale, "/shows")} className="hover:text-indigo">
-              {dict.nav.shows}
-            </Link>{" "}
-            / {show.title}
-          </nav>
+      </EditorialPolaroid>
 
-          <EditorialDetailHeader>
-            <div className="flex flex-wrap items-center gap-1.5">
-              {show.status === "trending" ? (
-                <Pill tone="red">{dict.common.trending}</Pill>
-              ) : (
-                <Pill tone="celadon">{dict.common.evergreen}</Pill>
-              )}
-              {show.ott.map((o) => (
-                <Pill key={o}>{OTT_LABELS[o]}</Pill>
-              ))}
-              {show.genres.map((g) => (
-                <Pill key={g}>{g}</Pill>
-              ))}
-              <Pill>{show.years}</Pill>
-            </div>
-            <h1 className="mt-3 font-display text-3xl leading-tight font-bold sm:text-4xl">
-              {show.title}{" "}
-              <span className="text-xl font-semibold text-ink-faint">{show.koreanTitle}</span>
-            </h1>
-            <p className="mt-4 text-lg leading-relaxed text-ink-soft">{show.synopsis}</p>
-          </EditorialDetailHeader>
+      <section className="mt-8 rounded-[4px] border-l-2 border-indigo bg-indigo-soft/40 px-5 py-4">
+        <p className="text-[11px] font-bold tracking-[0.18em] text-indigo uppercase">
+          {dict.shows.whyVisit}
+        </p>
+        <p className="mt-1.5 leading-relaxed text-ink-soft">{show.whyVisit}</p>
+      </section>
 
-          <EditorialPolaroid className="mt-7">
-            <SourcedImage
-              slug={show.filmingSpots[0]?.spotSlug ?? show.slug}
-              alt={`${show.title} filming location`}
-              ratio="aspect-[2/1]"
-              priority
-              fallbackTitle={show.title}
-            />
-          </EditorialPolaroid>
-
-          <section className="mt-8 rounded-[4px] border-l-2 border-indigo bg-indigo-soft/40 px-5 py-4">
-            <p className="text-[11px] font-bold tracking-[0.18em] text-indigo uppercase">
-              {dict.shows.whyVisit}
-            </p>
-            <p className="mt-1.5 leading-relaxed text-ink-soft">{show.whyVisit}</p>
-          </section>
-        </>
-      )}
-
-      <div className={lensProfile ? "korea-lens-detail-body" : undefined}>
+      <div>
 
       {/* Filming spots */}
       <section className="mt-10">

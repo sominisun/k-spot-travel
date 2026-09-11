@@ -320,35 +320,7 @@ h4 {
   border-radius: 8px !important;
 }
 
-/* The Korea Lens pilot is a self-contained landing experience. */
+/* Korea Lens keeps its editorial canvas inside the shared site shell. */
 body:has(.korea-lens-landing) {
   background: #fffaf3;
-}
-
-body:has(.korea-lens-landing) > header,
-body:has(.korea-lens-landing) > footer,
-body:has(.korea-lens-landing) > button {
-  display: none;
-}
-
-.korea-lens-detail-body {
-  width: min(960px, calc(100% - 40px));
-  margin: 0 auto;
-  padding: 8px 0 64px;
-  color: #17243d;
-  font-family: var(--fb);
-}
-
-.korea-lens-detail-body > section {
-  scroll-margin-top: 24px;
-}
-
-.korea-lens-detail-body > section > h2 {
-  font-family: var(--fd);
-  font-size: clamp(28px, 3.4vw, 38px);
-  line-height: 1.05;
-}
-
-@media (max-width: 640px) {
-  .korea-lens-detail-body { width: calc(100% - 32px); }
 }

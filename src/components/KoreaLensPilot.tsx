@@ -19,13 +19,12 @@ import { AdSlot } from "@/components/AdSlot";
 import { LeafletMap, type MapMarker } from "@/components/LeafletMap";
 import { SourcedImage } from "@/components/SourcedImage";
 import { Icon } from "@/components/ui";
+import { getKoreaLensUi, type KoreaLensUiCopy } from "@/i18n/korea-lens";
 import styles from "./KoreaLensPilot.module.css";
 
-const connectionLabel: Record<LensConnectionType, string> = {
-  exact: "Screen-confirmed place",
-  "cultural-context": "Understand the story here",
-  "editorial-pairing": "Chosen for your day",
-};
+function connectionLabel(copy: KoreaLensUiCopy, type: LensConnectionType) {
+  return type === "exact" ? copy.connection.exact : type === "cultural-context" ? copy.connection.context : copy.connection.editorial;
+}
 
 function emitLensEvent(lens: KoreaLensRecord, name: AnalyticsEventName, detail: Record<string, string>) {
   emitAnalyticsEvent(name, { lens_slug: lens.slug, ...detail });
@@ -35,7 +34,7 @@ function lensSaveId(lens: KoreaLensRecord, choiceId: LensChoice["id"]) {
   return `lens:${lens.slug}:${choiceId}`;
 }
 
-function LensSaveButton({ lens, choice, quiet = false }: { lens: KoreaLensRecord; choice: LensChoice; quiet?: boolean }) {
+function LensSaveButton({ lens, choice, copy, quiet = false }: { lens: KoreaLensRecord; choice: LensChoice; copy: KoreaLensUiCopy; quiet?: boolean }) {
   const id = lensSaveId(lens, choice.id);
   const [saved, setSaved] = useState(false);
 
@@ -58,23 +57,23 @@ function LensSaveButton({ lens, choice, quiet = false }: { lens: KoreaLensRecord
       className={`${styles.saveButton} ${quiet ? styles.saveButtonQuiet : ""} ${saved ? styles.saveButtonSaved : ""}`}
     >
       <Icon name="heart" size={17} />
-      <span>{saved ? "Saved to My Lens" : `Save ${choice.label}${choice.label.endsWith("Lens") ? "" : " Lens"}`}</span>
+      <span>{saved ? copy.saved : `${copy.save} ${choice.label}`}</span>
     </button>
   );
 }
 
-function TrustStrip({ lens }: { lens: KoreaLensRecord }) {
+function TrustStrip({ lens, locale, copy }: { lens: KoreaLensRecord; locale: Locale; copy: KoreaLensUiCopy }) {
   const isDraft = lens.status === "draft";
   const items = [
-    { label: "Story", value: "Light spoilers", tone: "orange" },
+    { label: copy.story, value: copy.lightSpoilers, tone: "orange" },
     {
-      label: isDraft ? "Status" : "Facts",
+      label: isDraft ? copy.status : copy.facts,
       value: isDraft
-        ? "Editorial draft"
-        : `Checked ${new Date(`${lens.lastEditorialReview}T00:00:00Z`).toLocaleDateString("en-GB", { day: "2-digit", month: "short", year: "numeric", timeZone: "UTC" })}`,
+        ? copy.editorialDraft
+        : `${copy.checked} ${new Date(`${lens.lastEditorialReview}T00:00:00Z`).toLocaleDateString(locale, { day: "2-digit", month: "short", year: "numeric", timeZone: "UTC" })}`,
       tone: "teal",
     },
-    { label: "Field visit", value: lens.fieldChecked ? "Completed" : "Not yet", tone: "cream" },
+    { label: copy.fieldVisit, value: lens.fieldChecked ? copy.completed : copy.notYet, tone: "cream" },
   ];
 
   return (
@@ -118,7 +117,7 @@ function ChoiceCard({
   );
 }
 
-function ExperienceCard({ lens, experience, index }: { lens: KoreaLensRecord; experience: LensExperience; index: number }) {
+function ExperienceCard({ lens, experience, index, copy }: { lens: KoreaLensRecord; experience: LensExperience; index: number; copy: KoreaLensUiCopy }) {
   const place = placeForLens(lens, experience.placeSlug);
   const primarySource = evidenceForLens(lens, experience.evidenceIds[0]);
   const hasImage = Boolean(experience.imageSlug);
@@ -131,7 +130,7 @@ function ExperienceCard({ lens, experience, index }: { lens: KoreaLensRecord; ex
       <div className={styles.experienceMain}>
         <div className={styles.experienceMeta}>
           <span className={`${styles.connectionBadge} ${styles[`connection_${experience.connectionType}`]}`}>
-            {connectionLabel[experience.connectionType]}
+            {connectionLabel(copy, experience.connectionType)}
           </span>
           <span>{experience.contextLabel}</span>
         </div>
@@ -148,11 +147,11 @@ function ExperienceCard({ lens, experience, index }: { lens: KoreaLensRecord; ex
 
         <div className={styles.decisionGrid}>
           <div>
-            <span className={styles.microLabel}>FROM THE SCREEN</span>
+            <span className={styles.microLabel}>{copy.fromScreen}</span>
             <p>{experience.screenContext}</p>
           </div>
           <div className={styles.decisionBox}>
-            <span className={styles.microLabel}>FOR YOUR DAY</span>
+            <span className={styles.microLabel}>{copy.forYourDay}</span>
             <p>{experience.travelerDecision}</p>
           </div>
         </div>
@@ -166,12 +165,12 @@ function ExperienceCard({ lens, experience, index }: { lens: KoreaLensRecord; ex
           }}
         >
           <summary>
-            <span>Open practical details</span>
+            <span>{copy.practical}</span>
             <Icon name="chevron" size={16} />
           </summary>
           <div className={styles.practicalBody}>
             <dl>
-              <div><dt>Address</dt><dd>{place.officialAddress}</dd></div>
+              <div><dt>{copy.address}</dt><dd>{place.officialAddress}</dd></div>
               {place.operationalFacts.map((fact) => (
                 <div key={`${place.slug}-${fact.kind}`}>
                   <dt>{fact.label}</dt><dd>{fact.value}</dd>
@@ -187,7 +186,7 @@ function ExperienceCard({ lens, experience, index }: { lens: KoreaLensRecord; ex
               rel="noopener noreferrer"
               onClick={() => emitLensEvent(lens, ANALYTICS_EVENTS.koreaLensSourceOpened, { experience: experience.id })}
             >
-              {primarySource.sourceTier === "C" ? "Open working place record" : "Check supporting source"} <Icon name="external" size={14} />
+              {primarySource.sourceTier === "C" ? copy.workingPlaceRecord : copy.supportingSource} <Icon name="external" size={14} />
             </a>
           </div>
         </details>
@@ -201,6 +200,7 @@ function ExperienceCard({ lens, experience, index }: { lens: KoreaLensRecord; ex
             ratio="aspect-[4/3] lg:aspect-[3/4]"
             sizes="(min-width: 1024px) 270px, 100vw"
             unoptimized
+            objectPosition={lens.presentation.mediaFocus.experiences[experience.id] ?? "50% 50%"}
           />
         </div>
       ) : null}
@@ -208,11 +208,11 @@ function ExperienceCard({ lens, experience, index }: { lens: KoreaLensRecord; ex
   );
 }
 
-function TripCut({ lens, choice }: { lens: KoreaLensRecord; choice: LensChoice }) {
+function TripCut({ lens, choice, copy }: { lens: KoreaLensRecord; choice: LensChoice; copy: KoreaLensUiCopy }) {
   return (
-    <section id="trip-cut" className={styles.tripCut} data-reveal>
+    <section id="trip-cut" className={styles.tripCut} data-lens-section="trip-cut" data-reveal>
       <div className={styles.tripCutIntro}>
-        <p className={styles.eyebrowLight}>YOUR FREE TRIP CUT</p>
+        <p className={styles.eyebrowLight}>{copy.freeTripCut}</p>
         <h2>{lens.presentation.tripCutTitle}</h2>
         <p>{lens.presentation.tripCutIntro}</p>
         <div className={styles.durationBadge}>{choice.durationLabel} · {choice.label}</div>
@@ -223,27 +223,27 @@ function TripCut({ lens, choice }: { lens: KoreaLensRecord; choice: LensChoice }
           <li key={`${choice.id}-${stop.title}`}>
             <span className={styles.timelineIndex}>{String(index + 1).padStart(2, "0")}</span>
             <div>
-              <p>{stop.timeLabel}{stop.optional ? " · Optional" : ""}</p>
+              <p>{stop.timeLabel}{stop.optional ? ` · ${copy.optional}` : ""}</p>
               <h3>{stop.title}</h3>
               <span>{stop.note}</span>
             </div>
           </li>
         ))}
       </ol>
-      <div className={styles.tripSave}><LensSaveButton lens={lens} choice={choice} quiet /></div>
+      <div className={styles.tripSave}><LensSaveButton lens={lens} choice={choice} copy={copy} quiet /></div>
     </section>
   );
 }
 
-function MomentsThatStay({ lens }: { lens: KoreaLensRecord }) {
+function MomentsThatStay({ lens, copy }: { lens: KoreaLensRecord; copy: KoreaLensUiCopy }) {
   return (
-    <section className={styles.momentsSection} aria-labelledby="moments-title">
+    <section className={styles.momentsSection} data-lens-section="moments" aria-labelledby="moments-title">
       <div className={styles.sectionHeading} data-reveal>
         <div>
-          <p className={styles.eyebrow}>MOMENTS THAT STAY WITH YOU</p>
-          <h2 id="moments-title">The screen memory behind the choice.</h2>
+          <p className={styles.eyebrow}>{copy.momentsEyebrow}</p>
+          <h2 id="moments-title">{copy.momentsTitle}</h2>
         </div>
-        <p>Each moment separates what the work makes you feel from what a traveler can responsibly experience.</p>
+        <p>{copy.momentsHelp}</p>
       </div>
       <div className={styles.momentGrid}>
         {lens.moments.map((moment, index) => (
@@ -260,12 +260,12 @@ function MomentsThatStay({ lens }: { lens: KoreaLensRecord }) {
   );
 }
 
-function KoreaBehindTheScene({ lens }: { lens: KoreaLensRecord }) {
+function KoreaBehindTheScene({ lens, copy }: { lens: KoreaLensRecord; copy: KoreaLensUiCopy }) {
   return (
-    <section className={styles.travelActions} aria-labelledby="behind-scene-title">
+    <section className={styles.travelActions} data-lens-section="actions" aria-labelledby="behind-scene-title">
       <div className={styles.sectionHeading} data-reveal>
         <div>
-          <p className={styles.eyebrow}>KOREA BEHIND THE SCENE</p>
+          <p className={styles.eyebrow}>{copy.behindEyebrow}</p>
           <h2 id="behind-scene-title">{lens.presentation.actionTitle}</h2>
         </div>
         <p>{lens.presentation.actionHelp}</p>
@@ -289,8 +289,19 @@ function AdPlacement() {
   return <AdSlot slot={ADSENSE.slotArticle} className={styles.liveAd} />;
 }
 
-export function KoreaLensPilot({ locale, lens }: { locale: Locale; lens: KoreaLensRecord }) {
+export function KoreaLensPilot({
+  locale,
+  lens,
+  displayTitle,
+  alternateTitle,
+}: {
+  locale: Locale;
+  lens: KoreaLensRecord;
+  displayTitle: string;
+  alternateTitle: string;
+}) {
   const landingRef = useRef<HTMLElement>(null);
+  const copy = getKoreaLensUi(locale);
   const analyticsEnabled = useSyncExternalStore(subscribeToConsent, consentAccepted, () => false);
   const [choiceId, setChoiceId] = useState<LensChoice["id"]>(lens.choices[0].id);
   const [mapOpen, setMapOpen] = useState(false);
@@ -396,31 +407,19 @@ export function KoreaLensPilot({ locale, lens }: { locale: Locale; lens: KoreaLe
   }, []);
 
   return (
-    <article ref={landingRef} className={`${styles.landing} korea-lens-landing`}>
-      <nav className={styles.lensNav} aria-label="Korea Lens navigation">
-        <Link href={l(locale, "/")} className={styles.wordmark}>
-          <span className={styles.logoK}>K</span><span className={styles.logoSpot}>SPOT</span>
-          <small>KOREA LENS</small>
-        </Link>
-        <div className={styles.navLinks}>
-          <a href="#choose-lens">Choose your Lens</a>
-          <a href="#reality-check">How we checked</a>
-          <Link href={l(locale, "/saved")}><Icon name="heart" size={16} /> Saved</Link>
-        </div>
-      </nav>
-
-      <main>
-        <section className={styles.hero}>
-          <header className={styles.heroCopy}>
+    <article ref={landingRef} className={`${styles.landing} korea-lens-landing`} data-korea-lens-template="v1" data-lens-slug={lens.slug}>
+      <section className={styles.hero} data-lens-section="hero">
+          <div className={styles.heroCopy}>
             <p className={styles.eyebrow}>{lens.presentation.editionLabel}</p>
-            <h1>{lens.title.split(" — ")[0]}</h1>
+            <h1>{displayTitle}</h1>
+            {alternateTitle !== displayTitle ? <p className={styles.originalTitle}>{alternateTitle}</p> : null}
             <h2>{lens.presentation.proposition}</h2>
             <p className={styles.heroDek}>{lens.presentation.heroIntro}</p>
             {lens.status === "draft" ? (
-              <p className={styles.draftNotice}>Editorial preview · filming sources and live access still require review</p>
+              <p className={styles.draftNotice}>{copy.draftNotice}</p>
             ) : null}
-            <TrustStrip lens={lens} />
-          </header>
+            <TrustStrip lens={lens} locale={locale} copy={copy} />
+          </div>
 
           <div className={styles.heroMedia}>
             <div className={styles.collagePaper} aria-hidden="true" />
@@ -440,6 +439,7 @@ export function KoreaLensPilot({ locale, lens }: { locale: Locale; lens: KoreaLe
                 sizes="(min-width: 1000px) 39vw, 82vw"
                 priority
                 unoptimized
+                objectPosition={lens.presentation.mediaFocus.hero}
               />
             </div>
             {lens.secondaryMediaId ? <div className={styles.heroPhotoSecondary}>
@@ -450,6 +450,7 @@ export function KoreaLensPilot({ locale, lens }: { locale: Locale; lens: KoreaLe
                 ratio="aspect-[4/3]"
                 sizes="(min-width: 1000px) 20vw, 45vw"
                 unoptimized
+                objectPosition={lens.presentation.mediaFocus.secondary}
               />
             </div> : null}
             <div className={styles.collageNote}>
@@ -487,30 +488,30 @@ export function KoreaLensPilot({ locale, lens }: { locale: Locale; lens: KoreaLe
             </div>
             <div className={styles.selectedBar} aria-live="polite">
               <div>
-                <span>YOUR LENS · {choice.durationLabel}</span>
+                <span>{copy.yourLens} · {choice.durationLabel}</span>
                 <strong>{choice.routeSummary}</strong>
               </div>
-              <LensSaveButton lens={lens} choice={choice} />
+              <LensSaveButton lens={lens} choice={choice} copy={copy} />
             </div>
           </section>
 
           <a className={styles.scrollCue} href="#understand">
-            <span>FOLLOW THE LENS</span>
-            <strong>Meaning → places → one real day</strong>
+            <span>{copy.followLens}</span>
+            <strong>{copy.followPath}</strong>
             <Icon name="chevron" size={16} />
           </a>
-        </section>
+      </section>
 
-        <section className={styles.promiseStrip} aria-label="How Korea Lens works" data-reveal>
-          <div><span>01</span><p>WATCHED IT</p><strong>Begin with the title you loved.</strong></div>
-          <div><span>02</span><p>UNDERSTAND IT</p><strong>See the Korea behind the frame.</strong></div>
-          <div><span>03</span><p>EXPERIENCE IT</p><strong>Choose what belongs in your day.</strong></div>
+        <section className={styles.promiseStrip} data-lens-section="promise" aria-label={copy.howItWorks} data-reveal>
+          {copy.steps.map((step, index) => (
+            <div key={step.label}><span>{String(index + 1).padStart(2, "0")}</span><p>{step.label}</p><strong>{step.text}</strong></div>
+          ))}
         </section>
 
         <div className={styles.contentWrap}>
-          <section id="understand" className={styles.lensStatement} data-reveal>
+          <section id="understand" className={styles.lensStatement} data-lens-section="understand" data-reveal>
             <div>
-              <p className={styles.eyebrow}>THE KOREA IT SHOWED</p>
+              <p className={styles.eyebrow}>{copy.koreaShown}</p>
               <h2>{lens.presentation.thesisTitle}</h2>
             </div>
             <div className={styles.statementCopy}>
@@ -519,13 +520,13 @@ export function KoreaLensPilot({ locale, lens }: { locale: Locale; lens: KoreaLe
             </div>
           </section>
 
-          <MomentsThatStay lens={lens} />
-          <KoreaBehindTheScene lens={lens} />
+          <MomentsThatStay lens={lens} copy={copy} />
+          <KoreaBehindTheScene lens={lens} copy={copy} />
 
-          <section id="places" className={styles.placesSection}>
+          <section id="places" className={styles.placesSection} data-lens-section="places">
             <div className={styles.sectionHeading} data-reveal>
               <div>
-                <p className={styles.eyebrow}>{choice.label.toUpperCase()} · SELECTED</p>
+                <p className={styles.eyebrow}>{choice.label.toUpperCase()} · {copy.selected}</p>
                 <h2>{lens.presentation.experienceTitle}</h2>
               </div>
               <p>{lens.presentation.experienceHelp}</p>
@@ -533,7 +534,7 @@ export function KoreaLensPilot({ locale, lens }: { locale: Locale; lens: KoreaLe
 
             <div className={styles.experienceList}>
               {experiences.map((experience, index) => (
-                <ExperienceCard key={`${choice.id}-${experience.id}`} lens={lens} experience={experience} index={index} />
+                <ExperienceCard key={`${choice.id}-${experience.id}`} lens={lens} experience={experience} index={index} copy={copy} />
               ))}
             </div>
 
@@ -550,27 +551,27 @@ export function KoreaLensPilot({ locale, lens }: { locale: Locale; lens: KoreaLe
                   return next;
                 })}
               >
-                <span><Icon name="pin" size={18} /> See this Lens on the map</span>
-                <span>{experiences.length} {experiences.length === 1 ? "place" : "places"} <Icon name="chevron" size={15} /></span>
+                <span><Icon name="pin" size={18} /> {copy.mapOpen}</span>
+                <span>{experiences.length} {experiences.length === 1 ? copy.place : copy.places} <Icon name="chevron" size={15} /></span>
               </button>
               {mapOpen ? (
                 <div className={styles.mapCanvas}>
                   <LeafletMap markers={markers} polyline={markers.length > 1} height="h-[360px]" />
-                  <p>Use this for orientation, then confirm live navigation before you leave.</p>
+                  <p>{copy.mapHelp}</p>
                 </div>
               ) : null}
             </div>
           </section>
 
-          <TripCut lens={lens} choice={choice} />
+          <TripCut lens={lens} choice={choice} copy={copy} />
           <AdPlacement />
 
-          <section id="reality-check" className={styles.realityCheck} data-reveal>
+          <section id="reality-check" className={styles.realityCheck} data-lens-section="reality" data-reveal>
             <div className={styles.realityIntro}>
-              <p className={styles.eyebrowLight}>REALITY CHECK</p>
+              <p className={styles.eyebrowLight}>{copy.realityCheck}</p>
               <h2>{lens.presentation.realityTitle}</h2>
               <p>{lens.presentation.realityIntro}</p>
-              <span>{lens.status === "draft" ? "EDITORIAL DRAFT · SOURCE CHECK REQUIRED" : lens.fieldChecked ? "FIELD CHECKED" : "NO ON-SITE VISIT YET"}</span>
+              <span>{lens.status === "draft" ? copy.draftState : lens.fieldChecked ? copy.fieldChecked : copy.noVisit}</span>
             </div>
             <div className={styles.checkList}>
               {lens.realityChecks.map((item) => (
@@ -582,8 +583,8 @@ export function KoreaLensPilot({ locale, lens }: { locale: Locale; lens: KoreaLe
             </div>
           </section>
 
-          <section className={styles.nextStory} data-reveal>
-            <p className={styles.eyebrow}>KEEP YOUR KOREA MOVING</p>
+          <section className={styles.nextStory} data-lens-section="next" data-reveal>
+            <p className={styles.eyebrow}>{copy.keepMoving}</p>
             <h2>{lens.presentation.nextTitle}</h2>
             <div>
               {lens.presentation.nextLinks.map((item) => (
@@ -600,6 +601,7 @@ export function KoreaLensPilot({ locale, lens }: { locale: Locale; lens: KoreaLe
 
           <details
             className={styles.sources}
+            data-lens-section="sources"
             data-reveal
             onToggle={(event) => {
               emitLensEvent(lens, ANALYTICS_EVENTS.koreaLensSourcesToggled, {
@@ -607,7 +609,7 @@ export function KoreaLensPilot({ locale, lens }: { locale: Locale; lens: KoreaLe
               });
             }}
           >
-            <summary>{lens.status === "draft" ? "Working evidence" : "Editorial evidence"} · {lens.sources.length} sources <Icon name="chevron" size={15} /></summary>
+            <summary>{lens.status === "draft" ? copy.workingEvidence : copy.editorialEvidence} · {lens.sources.length} {copy.sources} <Icon name="chevron" size={15} /></summary>
             <ul>
               {lens.sources.map((sourceId) => {
                 const source = evidenceForLens(lens, sourceId);
@@ -621,16 +623,7 @@ export function KoreaLensPilot({ locale, lens }: { locale: Locale; lens: KoreaLe
               })}
             </ul>
           </details>
-        </div>
-      </main>
-
-      <footer className={styles.lensFooter}>
-        <div>
-          <strong className={styles.footerMark}><span className={styles.logoK}>K</span><span className={styles.logoSpot}>SPOT</span></strong>
-          <p>See Korea through what you watched.</p>
-        </div>
-        <p>Independent travel editorial. Titles identify the works discussed; no production stills are used.</p>
-      </footer>
+      </div>
     </article>
   );
 }

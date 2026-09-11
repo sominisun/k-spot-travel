@@ -75,48 +75,6 @@
   font-family: inherit;
 }
 
-.lensNav {
-  position: relative;
-  z-index: 20;
-  display: flex;
-  width: min(1200px, calc(100% - 64px));
-  height: 76px;
-  margin: 0 auto;
-  align-items: center;
-  justify-content: space-between;
-  border-bottom: .5px solid rgba(23, 36, 61, .22);
-  color: var(--sea);
-}
-
-.wordmark {
-  display: inline-flex;
-  align-items: baseline;
-  font-size: 21px;
-  font-weight: 800;
-  letter-spacing: -0.04em;
-}
-
-.logoK { color: var(--orange); }
-.logoSpot { margin-left: 1px; color: var(--teal); }
-.wordmark small {
-  margin-left: 9px;
-  color: var(--teal-ink);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-}
-
-.navLinks { display: flex; align-items: center; gap: 28px; }
-.navLinks a {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  color: var(--sea);
-  font-size: 12px;
-  font-weight: 600;
-}
-.navLinks a:hover { color: var(--tangerine); }
-
 .hero {
   display: grid;
   grid-template-columns: minmax(0, .9fr) minmax(500px, 1.1fr);
@@ -159,6 +117,14 @@
   font-size: clamp(46px, 4.1vw, 62px);
   font-weight: 800;
   line-height: .98;
+}
+
+.originalTitle {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .02em;
 }
 
 .heroCopy h2 {
@@ -980,22 +946,6 @@
 .sources a { display: block; color: #49636b; font-size: 12px; line-height: 1.6; }
 .sources a span { margin-right: 8px; color: var(--tangerine); font-weight: 800; }
 
-.lensFooter {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 40px;
-  padding: 45px max(24px, calc((100vw - 1200px) / 2));
-  border-top: .5px solid var(--line);
-  background: #fff;
-  color: var(--sea);
-}
-.lensFooter strong { font-size: 22px; }
-.lensFooter .logoK { color: var(--orange); }
-.lensFooter .logoSpot { color: var(--teal); }
-.lensFooter div p { margin: 2px 0 0; font-size: 12px; }
-.lensFooter > p { max-width: 500px; margin: 0; color: var(--muted); font-size: 10px; text-align: right; }
-
 .landing [data-reveal] { opacity: 1; transform: none; }
 .landing [data-reveal][data-visible="true"] {
   animation: section-in .6s cubic-bezier(.2,.7,.2,1) both;
@@ -1098,8 +1048,6 @@
 }
 
 @media (max-width: 900px) {
-  .lensNav { width: min(100% - 32px, 760px); height: 66px; }
-  .navLinks a:not(:last-child) { display: none; }
   .hero {
     grid-template-columns: 1fr;
     grid-template-areas: "copy" "chooser" "cue" "media";
@@ -1163,12 +1111,9 @@
   .checkList > div { grid-template-columns: 1fr; gap: 5px; }
   .nextStory { padding-top: 70px; }
   .nextStory > div { grid-template-columns: 1fr; }
-  .lensFooter { display: block; padding: 33px 20px; }
-  .lensFooter > p { margin-top: 18px; text-align: left; }
 }
 
 @media (max-width: 430px) {
-  .wordmark small { display: none; }
   .heroCopy h1 { font-size: 39px; }
   .heroCopy h2 { font-size: 24px; }
   .choiceGrid {

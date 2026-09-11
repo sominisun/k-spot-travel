@@ -1,4 +1,4 @@
-// Build-time font subsetting for the Route Pass PDF.
+// Build-time font subsetting for generated editorial PDF assets.
 // Collects every Hangul character used anywhere in the site data (plus the
 // full printable-ASCII range and PDF punctuation) and produces small TTFs
 // in public/fonts/. Runs automatically via the "prebuild" npm hook, so a
