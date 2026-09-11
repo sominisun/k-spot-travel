@@ -5,7 +5,15 @@ import { PARTNERS, SITE } from "@/lib/site";
 import { NewsletterForm } from "@/components/NewsletterForm";
 import { ConsentPreferencesButton } from "@/components/ConsentPreferencesButton";
 
-export function Footer({ locale, dict }: { locale: Locale; dict: Dict }) {
+export function Footer({
+  locale,
+  dict,
+  newsletterEnabled,
+}: {
+  locale: Locale;
+  dict: Dict;
+  newsletterEnabled: boolean;
+}) {
   const f = dict.footer;
   const cols = [
     {
@@ -27,7 +35,6 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dict }) {
         { href: l(locale, "/map"), label: dict.nav.map },
         { href: l(locale, "/quiz"), label: dict.nav.quiz },
         { href: l(locale, "/drops"), label: dict.footer.drops },
-        { href: l(locale, "/community"), label: dict.nav.community },
       ],
     },
     {
@@ -52,7 +59,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dict }) {
             </span>
           </p>
           <p className="mt-2 max-w-sm text-sm text-ink-soft">{f.tagline}</p>
-          <div className="mt-4 max-w-sm">
+          {newsletterEnabled ? <div className="mt-4 max-w-sm">
             <p className="text-[11px] font-bold tracking-[0.18em] text-ink-faint uppercase">
               {dict.newsletter.title}
             </p>
@@ -60,7 +67,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dict }) {
             <div className="mt-2">
               <NewsletterForm locale={locale} dict={dict} compact />
             </div>
-          </div>
+          </div> : null}
           <p className="mt-4 text-sm">
             <span className="text-[11px] font-bold tracking-[0.18em] text-ink-faint uppercase">
               {f.support}

@@ -48,7 +48,7 @@ const KO: Record<string, DropL10n> = {
       "예약창은 약 30일 전에 열리고 순식간에 사라집니다. 추적 중인 식당 12곳 전부의 알람-투-테이블 시퀀스.",
     body: [
       "이제 모든 식당 페이지에 정확한 예약 채널·오픈 타이밍·워크인 확률이 실립니다. 통하는 패턴: 자정 KST 30일 전 오픈에 알람을 걸고, 가장 어려운 테이블(모수, 그다음 최도트)부터 잡고, 티엔미미를 믿을 만한 워크인 앵커로 남겨두는 것.",
-      "플래너의 루트 패스는 이 마감일들을 캘린더에 자동으로 넣습니다 — 예약 알람이 여행 일정과 함께 .ics로 들어갑니다.",
+      "필요한 식당 페이지를 저장하고, 운영 정보 옆 출처 링크에서 예약 창을 다시 확인하세요.",
     ],
     linkLabels: ["흑백요리사 식당 전체", "캐치테이블 단계별 가이드"],
   },
@@ -91,7 +91,7 @@ const JA: Record<string, DropL10n> = {
       "予約枠は約30日前に開き、瞬時に消えます。追跡中の全12店のアラームからテーブルまでのシーケンス。",
     body: [
       "全レストランページに正確な予約チャネル・オープンのタイミング・ウォークインの確率が載りました。有効なパターン：KST深夜0時の30日前ドロップにアラームを設定し、最難関のテーブル（モス、次いでチェ・ドット）から押さえ、ティエンミミを頼れるウォークインの錨として残すこと。",
-      "プランナーのルートパスはこれらの締切をカレンダーに自動で組み込みます — 予約アラームが旅程と一緒に.icsに入ります。",
+      "必要なレストランページを保存し、運営情報の横にある出典リンクで予約期間を再確認してください。",
     ],
     linkLabels: ["全CCWレストラン", "CatchTableステップガイド"],
   },
@@ -134,7 +134,7 @@ const ZH: Record<string, DropL10n> = {
       "订位窗口约提前 30 天打开，转瞬即空。我们追踪的 12 家餐厅，从闹钟到餐桌的完整序列。",
     body: [
       "现在每个餐厅页面都载明精确的订位渠道、放位时间和 walk-in 概率。有效的套路：给 KST 午夜的 30 天放位定闹钟，先抢最难的桌子（Mosu，其次 Choi Dot），把甜蜜蜜留作可靠的 walk-in 锚点。",
-      "规划器的路线通行证会把这些截止日自动写进你的日历 — 订位闹钟随行程一起进入 .ics。",
+      "保存需要的餐厅页面，并通过运营信息旁的来源链接再次确认订位时间。",
     ],
     linkLabels: ["全部黑白厨师餐厅", "CatchTable 分步指南"],
   },
@@ -177,7 +177,7 @@ const ES: Record<string, DropL10n> = {
       "Las plazas se abren ~30 días antes y se evaporan. La secuencia exacta de alarma-a-mesa para los 12 restaurantes que seguimos.",
     body: [
       "Cada página de restaurante lleva ahora su canal de reserva preciso, el momento de apertura y las probabilidades de entrar sin reserva. El patrón que funciona: alarma para la apertura de 30 días a medianoche KST, reservar primero la mesa más difícil (Mosu, luego Choi Dot) y guardar Tian Mi Mi como ancla fiable de walk-in.",
-      "El Route Pass del planificador integra estos plazos en tu calendario automáticamente: las alarmas de reserva llegan al .ics junto con el propio viaje.",
+      "Guarda las páginas de los restaurantes que necesites y confirma cada plazo en el enlace de la fuente junto a la información operativa.",
     ],
     linkLabels: ["Todos los restaurantes de CCW", "CatchTable paso a paso"],
   },

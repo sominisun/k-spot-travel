@@ -5,6 +5,7 @@ import { oldSeoulEdition as edition } from "@/data/old-seoul-edition";
 import { resolveLocale } from "@/lib/page-utils";
 import { EditionCheckoutButton } from "@/components/EditionCheckoutButton";
 import { EditionAnalytics } from "@/components/EditionAnalytics";
+import { SITE_CAPABILITIES } from "@/lib/capabilities";
 import styles from "./OldSeoulEdition.module.css";
 
 export function generateStaticParams() {
@@ -46,7 +47,7 @@ export default async function OldSeoulEditionPage({
           <p className={styles.subtitle}>{edition.product.subtitle}</p>
           <p className={styles.deck}>{edition.freePage.deck}</p>
           <div className={styles.heroActions}>
-            <EditionCheckoutButton locale={locale} source="edition-hero" className={styles.buyButton}>
+            <EditionCheckoutButton locale={locale} source="edition-hero" enabled={SITE_CAPABILITIES.tripEditionCheckout} className={styles.buyButton}>
               Take this edition - {edition.product.price}
             </EditionCheckoutButton>
             <a className={styles.readButton} href="#free-trip-cut">
@@ -158,7 +159,7 @@ export default async function OldSeoulEditionPage({
             <li>Rain, low-energy, late-start, Monday and Sunday versions</li>
             <li>Sources, version and information date</li>
           </ul>
-          <EditionCheckoutButton locale={locale} source="edition-card" className={styles.purchaseButton}>
+          <EditionCheckoutButton locale={locale} source="edition-card" enabled={SITE_CAPABILITIES.tripEditionCheckout} className={styles.purchaseButton}>
             Take this edition
           </EditionCheckoutButton>
           <p>{edition.product.delivery}</p>

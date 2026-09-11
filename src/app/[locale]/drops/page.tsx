@@ -6,7 +6,7 @@ import { DROPS } from "@/data/drops";
 import { lDrop } from "@/data/drops-l10n";
 import { SectionHeading } from "@/components/ui";
 import { NewsletterForm } from "@/components/NewsletterForm";
-import { InsiderDrop } from "@/components/InsiderDrop";
+import { SITE_CAPABILITIES } from "@/lib/capabilities";
 
 export function generateStaticParams() {
   return localeParams();
@@ -40,25 +40,16 @@ export default async function DropsPage({
       <SectionHeading title={t.title} />
       <p className="mt-2 max-w-2xl text-ink-soft">{t.sub}</p>
 
-      <div className="mt-6 rounded-[8px] border border-line bg-band p-5">
+      {SITE_CAPABILITIES.newsletter ? <div className="mt-6 rounded-[8px] border border-line bg-band p-5">
         <p className="text-[11px] font-bold tracking-[0.18em] text-indigo uppercase">
           {dict.newsletter.title}
         </p>
         <p className="mt-1 text-sm text-ink-soft">{dict.newsletter.sub}</p>
         <NewsletterForm locale={locale} dict={dict} />
-      </div>
+      </div> : null}
 
       <div className="mt-10 space-y-10">
-        {DROPS.map(lDropRaw => lDrop(lDropRaw, locale)).map((drop) =>
-          drop.insiderUntil && drop.insiderUntil > new Date().toISOString().slice(0, 10) ? (
-            <InsiderDrop
-              key={drop.slug}
-              drop={drop}
-              locale={locale}
-              tagLabel={t[TAG_KEY[drop.tag]]}
-              lockedText={t.insiderLocked}
-            />
-          ) : (
+        {DROPS.map(lDropRaw => lDrop(lDropRaw, locale)).map((drop) => (
           <article key={drop.slug} className="border-b border-line pb-9">
             <p className="text-xs text-ink-faint">
               <span className="mr-2 rounded-[4px] border border-celadon px-1.5 py-0.5 text-[10px] font-bold tracking-wide text-celadon uppercase">
@@ -85,11 +76,8 @@ export default async function DropsPage({
               ))}
             </p>
           </article>
-          ),
-        )}
+        ))}
       </div>
-
-      <p className="mt-8 text-sm text-ink-faint">{t.insiderNote}</p>
     </div>
   );
 }

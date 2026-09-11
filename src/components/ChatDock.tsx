@@ -19,12 +19,12 @@ interface Msg {
   voted?: boolean;
 }
 
-const COMPANION_COPY: Record<Locale, { label: string; hint: string; title: string; context: string }> = {
-  en: { label: "K-SPOT Companion", hint: "Plan with what you saved", title: "Your travel companion", context: "Using this page and your saved Lens as context" },
-  ko: { label: "K-SPOT Companion", hint: "저장한 취향으로 여행 상담", title: "나의 여행 동행", context: "현재 페이지와 저장한 Lens를 문맥으로 확인 중" },
-  ja: { label: "K-SPOT Companion", hint: "保存した好みで旅相談", title: "旅のコンパニオン", context: "このページと保存したLensを参考にしています" },
-  zh: { label: "K-SPOT Companion", hint: "根据收藏规划旅行", title: "你的旅行伙伴", context: "正参考当前页面和已保存的Lens" },
-  es: { label: "K-SPOT Companion", hint: "Planea con tus guardados", title: "Tu compañero de viaje", context: "Usando esta página y tu Lens guardado como contexto" },
+const COMPANION_COPY: Record<Locale, { label: string; hint: string; title: string; context: string; editorial: string; enhanced: string }> = {
+  en: { label: "K-SPOT Companion", hint: "Search the verified guides", title: "Guide companion", context: "Using this page and your saved Lens as context", editorial: "Editor-curated guide search", enhanced: "AI-assisted guide search" },
+  ko: { label: "K-SPOT Companion", hint: "검증된 가이드에서 찾기", title: "가이드 동행", context: "현재 페이지와 저장한 Lens를 문맥으로 확인 중", editorial: "에디터 검수 가이드 검색", enhanced: "AI 보조 가이드 검색" },
+  ja: { label: "K-SPOT Companion", hint: "検証済みガイドを検索", title: "ガイド・コンパニオン", context: "このページと保存したLensを参考にしています", editorial: "編集部監修のガイド検索", enhanced: "AI支援ガイド検索" },
+  zh: { label: "K-SPOT Companion", hint: "搜索已核实指南", title: "指南助手", context: "正参考当前页面和已保存的Lens", editorial: "编辑核实的指南搜索", enhanced: "AI辅助指南搜索" },
+  es: { label: "K-SPOT Companion", hint: "Busca en guías verificadas", title: "Asistente de guías", context: "Usando esta página y tu Lens guardado como contexto", editorial: "Búsqueda editorial verificada", enhanced: "Búsqueda de guías asistida por IA" },
 };
 
 function subscribeContext(onStoreChange: () => void) {
@@ -42,7 +42,7 @@ function contextSnapshot() {
   return JSON.stringify({ savedIds: wishList(), myLens: savedKoreaLens(myLensSnapshot()) });
 }
 
-export function ChatDock({ locale, dict }: { locale: Locale; dict: Dict["chat"] }) {
+export function ChatDock({ locale, dict, aiEnabled, feedbackEnabled }: { locale: Locale; dict: Dict["chat"]; aiEnabled: boolean; feedbackEnabled: boolean }) {
   const pathname = usePathname();
   const copy = COMPANION_COPY[locale];
   const [open, setOpen] = useState(false);
@@ -130,7 +130,7 @@ export function ChatDock({ locale, dict }: { locale: Locale; dict: Dict["chat"] 
     <section className={styles.sheet} role="dialog" aria-label={copy.label}>
       <header className={styles.head}>
         <CompanionPet state={busy ? "thinking" : "listening"} />
-        <div><p className={styles.headTitle}>{copy.title}</p><p className={styles.headSub}>{dict.sub}</p></div>
+        <div><p className={styles.headTitle}>{copy.title}</p><p className={styles.headSub}>{aiEnabled ? copy.enhanced : copy.editorial}</p></div>
         <button type="button" className={styles.close} aria-label="Close" onClick={() => setOpen(false)}><Icon name="x" size={16} /></button>
       </header>
       <p className={styles.context}>{copy.context}</p>
@@ -147,7 +147,7 @@ export function ChatDock({ locale, dict }: { locale: Locale; dict: Dict["chat"] 
               <p className={styles.sourceLabel}>{dict.sources}</p>
               {message.links.map((link) => <Link key={link.href} href={link.href.startsWith("/") ? l(locale, link.href) : link.href} className={styles.source} onClick={() => setOpen(false)}>{link.label} →</Link>)}
             </div> : null}
-            {message.role === "assistant" && !message.voted ? <div className={styles.vote}>
+            {feedbackEnabled && message.role === "assistant" && !message.voted ? <div className={styles.vote}>
               <button type="button" aria-label={dict.helpful} onClick={() => void vote(index, true)}><Icon name="thumbUp" size={13} /></button>
               <button type="button" aria-label={dict.notHelpful} onClick={() => void vote(index, false)}><Icon name="thumbDown" size={13} /></button>
             </div> : message.role === "assistant" && message.voted ? <p className={styles.sourceLabel}>{dict.thanksFeedback}</p> : null}

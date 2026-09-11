@@ -2,6 +2,7 @@
 
 import { useEffect, useSyncExternalStore } from "react";
 import { consentAccepted, subscribeToConsent } from "@/lib/consent";
+import { ANALYTICS_EVENTS, emitAnalyticsEvent } from "@/lib/analytics-events";
 
 type Props = {
   href: string;
@@ -21,16 +22,13 @@ export function EditionDelivery({ href, label, editionSlug, checkoutId, orderId 
     sessionStorage.setItem(storageKey, "1");
 
     const timer = window.setTimeout(() => {
-      window.dispatchEvent(new CustomEvent("ks2:analytics-event", {
-        detail: {
-          name: "purchase",
+      emitAnalyticsEvent(ANALYTICS_EVENTS.tripEditionPurchased, {
           transaction_id: orderId,
           value: 4.9,
           currency: "USD",
           edition_slug: editionSlug,
           items: [{ item_id: editionSlug, item_name: "K-SPOT Trip Edition 01 - Old Seoul on Screen", price: 4.9, quantity: 1 }],
-        },
-      }));
+      });
     }, 0);
 
     return () => window.clearTimeout(timer);
@@ -40,9 +38,7 @@ export function EditionDelivery({ href, label, editionSlug, checkoutId, orderId 
     <a
       href={href}
       className="block rounded-[6px] bg-[#315be8] px-6 py-4 text-center text-sm font-extrabold text-white hover:bg-[#2449c9]"
-      onClick={() => window.dispatchEvent(new CustomEvent("ks2:analytics-event", {
-        detail: { name: "trip_edition_downloaded", edition_slug: editionSlug, transaction_id: orderId },
-      }))}
+      onClick={() => emitAnalyticsEvent(ANALYTICS_EVENTS.tripEditionDownloaded, { edition_slug: editionSlug, transaction_id: orderId })}
     >
       {label} ↓
     </a>

@@ -56,7 +56,7 @@ export const zhArticlesPractical: Record<string, ArticleL10n> = {
       { q: "回程要提前多久到机场？", a: "3小时。出境安检和退税柜台高峰都排长队 — 还得留时间在免税区的Olive Young做最后冲刺。" },
       { q: "仁川机场能用Uber吗？", a: "韩国的Uber基本是用App叫普通出租车。本地标准是Kakao T，派单通常也更快。" },
     ],
-    relatedLabels: ["T-money与地铁完全攻略", "eSIM与必备App", "用AI规划器排动线"],
+    relatedLabels: ["T-money与地铁完全攻略", "eSIM与必备App", "创建免费My Korea Lens"],
   },
   "tmoney-and-subway": {
     title: "T-money、气候同行卡与首尔地铁：粉丝交通大师课",
@@ -342,6 +342,6 @@ export const zhArticlesPractical: Record<string, ArticleL10n> = {
       { q: "穿着有讲究吗？", a: "首尔时尚且包容。真正的规范只有两条：寺庙宫殿遮肩，精致餐厅稍作打扮。" },
       { q: "能跟陌生人聊韩剧吗？", a: "看场合 — 取景地的店员和咖啡馆老板求之不得；地铁里刷手机的通勤族则不。像在家乡一样读空气。" },
     ],
-    relatedLabels: ["取景地拍照礼仪", "这些规矩生效的街区", "来Discord练句子"],
+    relatedLabels: ["取景地拍照礼仪", "这些规矩生效的街区", "旅行韩语短句"],
   },
 };

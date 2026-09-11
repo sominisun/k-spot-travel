@@ -1,11 +1,10 @@
 "use client";
 
-// localStorage-backed client state: wishlist hearts, pilgrimage stamps,
-// and the Route Pass flag. No accounts needed — by design (1-person ops).
+// localStorage-backed client state: wishlist hearts, pilgrimage stamps and
+// My Korea Lens. No account is required.
 
 const WISH_KEY = "ks2-wishlist";
 const STAMP_KEY = "ks2-stamps";
-const PASS_KEY = "ks2-pass";
 export const WISH_EVENT = "ks2:wish";
 export const STAMP_EVENT = "ks2:stamp";
 export const MY_LENS_EVENT = "ks2:my-lens";
@@ -57,31 +56,6 @@ export function toggleStamp(spotSlug: string): boolean {
     : [...cur, spotSlug];
   write(STAMP_KEY, next, STAMP_EVENT);
   return next.includes(spotSlug);
-}
-
-// --- route pass -----------------------------------------------------------------
-
-const PASS_TOKEN_KEY = "ks2-pass-token";
-const PASS_TIER_KEY = "ks2-pass-tier";
-
-export function hasPass(): boolean {
-  if (typeof window === "undefined") return false;
-  return localStorage.getItem(PASS_KEY) === "1";
-}
-/** Store the server-issued pass token (demo mode passes "demo"). */
-export function grantPass(token = "demo", tier: "pass" | "insider" = "pass") {
-  localStorage.setItem(PASS_KEY, "1");
-  localStorage.setItem(PASS_TOKEN_KEY, token);
-  localStorage.setItem(PASS_TIER_KEY, tier);
-}
-export function passToken(): string {
-  if (typeof window === "undefined") return "";
-  return localStorage.getItem(PASS_TOKEN_KEY) ?? "";
-}
-export function passTier(): "pass" | "insider" | null {
-  if (typeof window === "undefined") return null;
-  const t = localStorage.getItem(PASS_TIER_KEY);
-  return t === "insider" || t === "pass" ? t : hasPass() ? "pass" : null;
 }
 
 // --- My Korea Lens -----------------------------------------------------------

@@ -25,7 +25,7 @@ export interface LegalL10n {
 export const en: LegalL10n = {
   about: {
     p1: "K-SPOT Travel is an independent, fan-made travel magazine and planning tool. We turn the K-dramas, films and shows people love on Netflix, Disney+ and Apple TV+ into real, walkable Korea itineraries — {shows} titles and {spots} verified locations and counting.",
-    p2: "The site is run by a small editorial team (currently: one very committed editor) with help from a community of travelers who send corrections, photos and fresh reports from the field. Premium planner features (the Route Pass and Insider membership) and affiliate partnerships keep the guides free for everyone.",
+    p2: "The site is run by a small editorial team (currently: one very committed editor). My Korea Lens is free; the one-time Trip Edition and affiliate partnerships fund continued editorial verification.",
     policyTitle: "Our verification policy",
     bullets: [
       { b: "Locations:", t: "we only publish filming locations confirmed by official tourism bodies (KTO, Visit Seoul, regional city pages) or major press. No rumors, no set-only sites presented as visitable." },
@@ -38,8 +38,8 @@ export const en: LegalL10n = {
   contact: {
     rows: [
       { title: "Email the editor", note: "Corrections, partnerships, press — answered within 2 business days." },
-      { title: "Ask the community", body: "Discord — fastest for trip questions", note: "Recent travelers usually answer within hours." },
-      { title: "Chatbot", body: "The “Ask the Editor” bar, bottom-right", note: "Instant answers from our guides; unanswered questions reach the editor automatically." },
+      { title: "Community", body: "Discord invitation", note: "Shown only while an active community invitation is configured." },
+      { title: "K-SPOT Companion", body: "The guide-search bar, bottom-right", note: "Answers use verified guides; contact the editor separately when you need support." },
     ],
     outro1: "Found outdated info on a page? Every spot, restaurant and guide has a",
     outro2: "link at the bottom — it lands directly in the editor's inbox with the page attached.",
@@ -52,8 +52,8 @@ export const en: LegalL10n = {
       ps: [
         "Browsing data: optional analytics data (pages visited, referrer and device class) used to improve the site after you consent.",
         "Chatbot logs: questions asked to the “Ask the Editor” assistant are stored anonymously (no account, session-scoped) so we can improve answers and write the guides people actually need. Do not include personal data in chat messages.",
-        "Local storage: your wishlist hearts, pilgrimage stamps, cookie choice and Route Pass status are stored in YOUR browser only — we never see them and they never leave your device.",
-        "Email addresses: only when you explicitly provide one — to receive a Route Pass PDF or (in future) the newsletter. Used solely for that purpose.",
+        "Local storage: your wishlist hearts, pilgrimage stamps, cookie choice and My Korea Lens result are stored in YOUR browser only — we never see them and they never leave your device.",
+        "Email addresses: only when you explicitly use a configured contact or newsletter form, or complete a Trip Edition purchase. They are used only for the stated reply, subscription or order purpose.",
         "Payments: processed entirely by our merchant of record (Creem). We never see or store card numbers; we receive only order confirmation and the email needed to deliver your purchase.",
       ],
     },
@@ -67,7 +67,7 @@ export const en: LegalL10n = {
     {
       h: "Sharing",
       ps: [
-        "We do not sell personal data. Service providers we rely on: hosting (Vercel), payments (Creem), transactional email (Resend), community (Discord — governed by Discord's own policies when you join). Outbound affiliate links (Klook, Trazy, Olive Young Global, StyleKorean, YesStyle, Agoda and similar) are governed by those sites' policies once you leave ours.",
+        "We do not sell personal data. Service providers we rely on when configured: hosting (Vercel), payments (Creem), email delivery (Resend) and operator notifications (Discord webhook), when configured. Outbound affiliate links (Klook, Trazy, Olive Young Global, StyleKorean, YesStyle, Agoda and similar) are governed by those sites' policies once you leave ours.",
       ],
     },
     {
@@ -116,7 +116,7 @@ export const en: LegalL10n = {
     {
       h: "5. Your content",
       ps: [
-        "By submitting photos or reports (via Discord or email) for the Fan Frame or spot pages, you confirm you took/own the content and grant us a non-exclusive license to publish it on this site with credit to you. You can withdraw permission any time and we will remove it.",
+        "By submitting photos or reports through the contact channel for spot pages, you confirm you took or own the content and grant us a non-exclusive license to publish it on this site with credit to you. You can withdraw permission any time and we will remove it.",
       ],
     },
     {

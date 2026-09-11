@@ -3,8 +3,8 @@ import { notifyOperator } from "@/lib/notify";
 
 export const runtime = "nodejs";
 
-// Contact form -> operator inbox (Discord webhook + forwarded email +
-// local JSONL backstop). See lib/notify.ts for the channel details.
+// Contact form -> configured operator inbox. Local logs are diagnostic only
+// and never count as successful delivery.
 export async function POST(request: NextRequest) {
   let email = "";
   let message = "";
@@ -30,9 +30,7 @@ export async function POST(request: NextRequest) {
     logFile: "contact.jsonl",
     logEntry: { email, topic, message, locale },
   });
-  // On serverless the local log is ephemeral: if no delivery channel is
-  // configured, fail honestly instead of pretending the message arrived.
-  if (!delivered && process.env.VERCEL) {
+  if (!delivered) {
     return NextResponse.json({ ok: false, error: "inbox-not-configured" }, { status: 503 });
   }
   return NextResponse.json({ ok: true });

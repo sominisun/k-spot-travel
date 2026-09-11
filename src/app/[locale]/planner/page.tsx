@@ -12,23 +12,23 @@ export function generateStaticParams() {
 const META = {
   en: {
     title: "My Korea Lens — Turn your watchlist into a Korea travel direction",
-    description: "Choose three to five K-content titles and see the themes, feeling, city and Korea travel route they share.",
+    description: "Choose three to five K-content titles and see their shared themes, city match and editor-curated next reads.",
   },
   ko: {
     title: "나의 Korea Lens — 시청 목록으로 찾는 한국 여행",
-    description: "좋아한 작품 3~5개를 골라 공통 주제, 감정, 도시와 어울리는 한국 여행 방향을 확인하세요.",
+    description: "좋아한 작품 3~5개를 골라 공통 주제, 도시 매치와 에디터가 고른 다음 읽을거리를 확인하세요.",
   },
   ja: {
     title: "My Korea Lens — 視聴リストから見つける韓国旅行",
-    description: "好きな作品を3〜5本選び、共通するテーマ・気分・都市・韓国旅行ルートを見つけます。",
+    description: "好きな作品を3〜5本選び、共通テーマ、都市マッチ、編集部が選ぶ次のガイドを見つけます。",
   },
   zh: {
     title: "My Korea Lens — 从片单找到韩国旅行方向",
-    description: "选择3至5部喜欢的作品，找到共同的主题、感受、城市和韩国旅行路线。",
+    description: "选择3至5部喜欢的作品，查看共同主题、城市匹配和编辑推荐的后续阅读。",
   },
   es: {
     title: "My Korea Lens — Convierte tu lista en una dirección de viaje",
-    description: "Elige de 3 a 5 títulos y descubre el tema, la emoción, la ciudad y la ruta de Corea que comparten.",
+    description: "Elige de 3 a 5 títulos y descubre sus temas, ciudad afín y próximas lecturas editoriales.",
   },
 } as const;
 

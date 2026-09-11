@@ -683,7 +683,7 @@ export const routes: TravelRoute[] = [
       },
     ],
     tips: [
-      "Post this plan in our Discord before you fly — members fine-tune it daily.",
+      "Recheck each stop's operating information and official source before you fly.",
       "Climate Card short-term passes cover all the Seoul transit here.",
       "Keep day 5 luggage-light: buy the beauty haul last.",
     ],

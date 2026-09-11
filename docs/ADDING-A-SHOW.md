@@ -18,7 +18,7 @@
 | 5 | `src/data/scene-guides.ts` | 대표 장면 1~2개: shotTip(서는 위치·방향·시간대) + nowNote(현장 실태). 에피소드 번호는 확실할 때만 |
 | 6 | `src/data/l10n/{ko,ja,zh,es}-core.ts` | 작품 제목·시놉시스·장면노트 번역 (미번역 필드는 영어 폴백 — 급하면 나중에) |
 | 7 | `src/data/faq.ts` | 작품명 키워드 항목 1개 (한·일·중 제목 포함, 4자+ CJK는 자동 2점) |
-| 8 | `src/data/drops.ts` 상단 | 드롭 1편 (insiderUntil = date+7) + `src/data/drops-l10n.ts`에 4개 언어 |
+| 8 | `src/data/drops.ts` 상단 | 공개 드롭 1편 + `src/data/drops-l10n.ts`에 4개 언어 |
 
 ## 2. 톤앤매너 (글쓰기 헌법)
 
@@ -37,8 +37,8 @@ npx vercel --prod --yes                # CLI 배포 시
 ```
 
 - 배포 후 `/{locale}/shows/{slug}` 5개 언어 열어 깨진 곳 확인.
-- Discord·뉴스레터에 드롭 링크 공유 (뉴스레터는 Resend 대시보드에서 드롭 본문 재사용).
+- 뉴스레터가 실제 설정된 경우에만 Resend에서 공개 드롭 링크를 공유합니다.
 
-## 4. 챗봇·플래너는 손대지 않는다
+## 4. Companion·My Korea Lens는 손대지 않는다
 
-데이터 파일만 추가하면 검색 인덱스·플래너·지도·sitemap·hreflang이 전부 자동 반영된다. 별도 작업 0.
+데이터 파일을 추가하면 검색 인덱스·My Korea Lens·지도·sitemap·hreflang에 반영됩니다. 상품 계약은 `20-PRODUCT-FUNCTION-CONTRACT.md`를 따릅니다.

@@ -103,7 +103,7 @@ export const esRoutes: Record<string, RouteL10n> = {
       ["El haul K-beauty con nuestra lista; tax refund en caja.", "Kalguksu de despedida.", "Última pantalla idol + Starfield Library."],
     ],
     stopTitles: { "1-1": "Almuerzo — Tosokchon Samgyetang", "2-1": "Almuerzo — Tian Mi Mi", "3-1": "Almuerzo — wang-galbi", "4-0": "Flagship Olive Young Myeongdong", "4-1": "Almuerzo — Myeongdong Kyoja" },
-    tips: ["Publica este plan en nuestro Discord antes de volar — la comunidad lo afina a diario.", "Los pases cortos de la Climate Card cubren todo el transporte de Seúl de esta ruta.", "Día 5 con equipaje ligero: el haul de belleza, al final."],
+    tips: ["Antes de volar, vuelve a comprobar la información operativa y la fuente oficial de cada parada.", "Los pases cortos de la Climate Card cubren todo el transporte de Seúl de esta ruta.", "Día 5 con equipaje ligero: el haul de belleza, al final."],
   },
 };
 

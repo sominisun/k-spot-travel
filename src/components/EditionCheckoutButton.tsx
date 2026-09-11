@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import type { Locale } from "@/i18n/config";
+import { ANALYTICS_EVENTS, emitAnalyticsEvent } from "@/lib/analytics-events";
 
 const ERROR_COPY: Record<Locale, string> = {
   en: "Checkout is being connected. Please try again shortly.",
@@ -11,25 +12,33 @@ const ERROR_COPY: Record<Locale, string> = {
   es: "Estamos conectando el pago. Inténtalo de nuevo en breve.",
 };
 
+const UNAVAILABLE_COPY: Record<Locale, string> = {
+  en: "Purchase temporarily unavailable",
+  ko: "구매 준비 중",
+  ja: "購入準備中",
+  zh: "购买暂不可用",
+  es: "Compra temporalmente no disponible",
+};
+
 export function EditionCheckoutButton({
   locale,
   className,
   children,
   source,
+  enabled,
 }: {
   locale: Locale;
   className?: string;
   children: React.ReactNode;
   source: "edition-hero" | "edition-card" | "pricing";
+  enabled: boolean;
 }) {
   const [state, setState] = useState<"idle" | "busy" | "error">("idle");
 
   const startCheckout = async () => {
     if (state === "busy") return;
     setState("busy");
-    window.dispatchEvent(new CustomEvent("ks2:analytics-event", {
-      detail: { name: "trip_edition_checkout_started", edition_slug: "old-seoul-on-screen", source },
-    }));
+    emitAnalyticsEvent(ANALYTICS_EVENTS.tripEditionCheckoutStarted, { edition_slug: "old-seoul-on-screen", source });
     try {
       const response = await fetch("/api/editions/old-seoul-on-screen/checkout", {
         method: "POST",
@@ -41,16 +50,14 @@ export function EditionCheckoutButton({
       window.location.assign(data.checkoutUrl);
     } catch {
       setState("error");
-      window.dispatchEvent(new CustomEvent("ks2:analytics-event", {
-        detail: { name: "trip_edition_checkout_error", edition_slug: "old-seoul-on-screen", source },
-      }));
+      emitAnalyticsEvent(ANALYTICS_EVENTS.tripEditionCheckoutError, { edition_slug: "old-seoul-on-screen", source });
     }
   };
 
   return (
     <span className="inline-grid gap-1">
-      <button type="button" className={className} onClick={startCheckout} disabled={state === "busy"}>
-        {state === "busy" ? "Connecting…" : children}
+      <button type="button" className={className} onClick={startCheckout} disabled={!enabled || state === "busy"}>
+        {!enabled ? UNAVAILABLE_COPY[locale] : state === "busy" ? "Connecting…" : children}
       </button>
       {state === "error" ? (
         <small role="status" className="max-w-xs text-[10px] leading-snug text-current opacity-75">

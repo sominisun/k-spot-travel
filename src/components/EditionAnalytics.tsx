@@ -2,6 +2,7 @@
 
 import { useEffect, useSyncExternalStore } from "react";
 import { consentAccepted, subscribeToConsent } from "@/lib/consent";
+import { ANALYTICS_EVENTS, emitAnalyticsEvent } from "@/lib/analytics-events";
 
 export function EditionAnalytics({ editionSlug }: { editionSlug: string }) {
   const hasConsent = useSyncExternalStore(subscribeToConsent, consentAccepted, () => false);
@@ -9,9 +10,7 @@ export function EditionAnalytics({ editionSlug }: { editionSlug: string }) {
   useEffect(() => {
     if (!hasConsent) return;
     const timer = window.setTimeout(() => {
-      window.dispatchEvent(new CustomEvent("ks2:analytics-event", {
-        detail: { name: "trip_edition_viewed", edition_slug: editionSlug },
-      }));
+      emitAnalyticsEvent(ANALYTICS_EVENTS.tripEditionViewed, { edition_slug: editionSlug });
     }, 0);
     return () => window.clearTimeout(timer);
   }, [editionSlug, hasConsent]);

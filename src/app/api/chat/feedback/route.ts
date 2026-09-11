@@ -6,7 +6,7 @@ export const runtime = "nodejs";
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
-    await logChat({
+    const { delivered } = await logChat({
       ts: new Date().toISOString(),
       kind: "feedback",
       locale: typeof body.locale === "string" ? body.locale : undefined,
@@ -14,6 +14,9 @@ export async function POST(request: NextRequest) {
       answer: typeof body.answer === "string" ? body.answer.slice(0, 500) : undefined,
       helpful: Boolean(body.helpful),
     });
+    if (!delivered) {
+      return NextResponse.json({ ok: false, error: "feedback-not-configured" }, { status: 503 });
+    }
     return NextResponse.json({ ok: true });
   } catch {
     return NextResponse.json({ ok: false }, { status: 400 });

@@ -1,6 +1,6 @@
 // The Weekly Drop — one editorial dispatch per week (fandom engine #3).
 // Operator routine: add one entry at the top, push. Newest first.
-// Insiders see drops the moment they publish; the newsletter recaps weekly.
+// Public editorial update archive.
 export interface Drop {
   slug: string;
   date: string; // yyyy-mm-dd
@@ -9,15 +9,12 @@ export interface Drop {
   excerpt: string;
   body: string[];
   links: { label: string; href: string }[];
-  /** Insider early access: body stays locked for the public until this date */
-  insiderUntil?: string; // yyyy-mm-dd
 }
 
 export const DROPS: Drop[] = [
   {
     slug: "scene-recreation-guides",
     date: "2026-07-19",
-    insiderUntil: "2026-07-26",
     tag: "playbook",
     title: "Scene-recreation guides land on 23 spot pages",
     excerpt:
@@ -72,7 +69,7 @@ export const DROPS: Drop[] = [
       "Slots open ~30 days out and evaporate. Here's the exact alarm-to-table sequence for all 12 tracked restaurants.",
     body: [
       "Every restaurant page now carries its precise booking channel, drop timing and walk-in odds. The pattern that works: set a phone alarm for the 30-day drop at midnight KST, book the hardest table first (Mosu, then Choi Dot), and keep Tian Mi Mi as the reliable walk-in anchor.",
-      "The planner's Route Pass builds these deadlines into your calendar automatically — reservation alarms land in your .ics with the trip itself.",
+      "Save the restaurant pages you need and confirm each booking window from the source link shown beside its operating information.",
     ],
     links: [
       { label: "Every CCW restaurant", href: "/food" },

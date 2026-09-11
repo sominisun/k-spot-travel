@@ -3,9 +3,8 @@
 import Script from "next/script";
 import { useEffect, useSyncExternalStore } from "react";
 import { consentAccepted, subscribeToConsent } from "@/lib/consent";
+import { ANALYTICS_EVENT } from "@/lib/analytics-events";
 
-const LENS_EVENT = "ks2:lens-event";
-const PRODUCT_EVENT = "ks2:analytics-event";
 const measurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 
 type AnalyticsEventDetail = Record<string, unknown> & { name: string };
@@ -53,12 +52,16 @@ export function AnalyticsBridge() {
       window.__ks2GaConfigured = true;
     }
 
-    const forwardEvent = (fallbackCategory: "korea_lens" | "trip_edition") => (event: Event) => {
+    const forwardEvent = (event: Event) => {
       const detail = (event as CustomEvent<AnalyticsEventDetail>).detail;
       if (!detail?.name) return;
 
       const { name, ...parameters } = detail;
-      const category = name.startsWith("my_lens_") ? "my_korea_lens" : fallbackCategory;
+      const category = name.startsWith("my_korea_lens_")
+        ? "my_korea_lens"
+        : name.startsWith("trip_edition_")
+          ? "trip_edition"
+          : "korea_lens";
       window.gtag?.("event", name, {
         ...parameters,
         event_category: category,
@@ -66,13 +69,9 @@ export function AnalyticsBridge() {
       });
     };
 
-    const forwardLensEvent = forwardEvent("korea_lens");
-    const forwardProductEvent = forwardEvent("trip_edition");
-    window.addEventListener(LENS_EVENT, forwardLensEvent);
-    window.addEventListener(PRODUCT_EVENT, forwardProductEvent);
+    window.addEventListener(ANALYTICS_EVENT, forwardEvent);
     return () => {
-      window.removeEventListener(LENS_EVENT, forwardLensEvent);
-      window.removeEventListener(PRODUCT_EVENT, forwardProductEvent);
+      window.removeEventListener(ANALYTICS_EVENT, forwardEvent);
     };
   }, [enabled]);
 

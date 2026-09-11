@@ -16,15 +16,6 @@ export const ADSENSE = {
   slotList: process.env.NEXT_PUBLIC_ADSENSE_SLOT_LIST ?? "",
 } as const;
 
-/** Monetization ladder — checkout links come alive via env; demo mode otherwise. */
-export const PAYMENTS = {
-  passCheckoutUrl: process.env.NEXT_PUBLIC_CHECKOUT_PASS_URL ?? "",
-  insiderCheckoutUrl: process.env.NEXT_PUBLIC_CHECKOUT_INSIDER_URL ?? "",
-  get demoMode() {
-    return !this.passCheckoutUrl;
-  },
-} as const;
-
 /**
  * Affiliate tracking. Each program's tracking query string is supplied via env
  * (e.g. NEXT_PUBLIC_AFF_KLOOK="aid=12345&aff_adid=678"). Until a program is

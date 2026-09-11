@@ -6,6 +6,7 @@ import { l, type Locale } from "@/i18n/config";
 import { ADSENSE } from "@/lib/site";
 import { isWished, toggleWish, WISH_EVENT } from "@/lib/client-store";
 import { consentAccepted, subscribeToConsent } from "@/lib/consent";
+import { ANALYTICS_EVENTS, emitAnalyticsEvent, type AnalyticsEventName } from "@/lib/analytics-events";
 import {
   evidenceForLens,
   placeForLens,
@@ -26,10 +27,8 @@ const connectionLabel: Record<LensConnectionType, string> = {
   "editorial-pairing": "Chosen for your day",
 };
 
-function emitLensEvent(lens: KoreaLensRecord, name: string, detail: Record<string, string>) {
-  window.dispatchEvent(new CustomEvent("ks2:lens-event", {
-    detail: { name, lens_slug: lens.slug, ...detail },
-  }));
+function emitLensEvent(lens: KoreaLensRecord, name: AnalyticsEventName, detail: Record<string, string>) {
+  emitAnalyticsEvent(name, { lens_slug: lens.slug, ...detail });
 }
 
 function lensSaveId(lens: KoreaLensRecord, choiceId: LensChoice["id"]) {
@@ -54,7 +53,7 @@ function LensSaveButton({ lens, choice, quiet = false }: { lens: KoreaLensRecord
       onClick={() => {
         const next = toggleWish(id);
         setSaved(next);
-        emitLensEvent(lens, "lens_save", { choice: choice.id, state: next ? "saved" : "removed" });
+        emitLensEvent(lens, ANALYTICS_EVENTS.koreaLensSaved, { choice: choice.id, state: next ? "saved" : "removed" });
       }}
       className={`${styles.saveButton} ${quiet ? styles.saveButtonQuiet : ""} ${saved ? styles.saveButtonSaved : ""}`}
     >
@@ -162,7 +161,7 @@ function ExperienceCard({ lens, experience, index }: { lens: KoreaLensRecord; ex
           className={styles.practical}
           onToggle={(event) => {
             if (event.currentTarget.open) {
-              emitLensEvent(lens, "lens_place_expand", { experience: experience.id });
+              emitLensEvent(lens, ANALYTICS_EVENTS.koreaLensPlaceExpanded, { experience: experience.id });
             }
           }}
         >
@@ -186,7 +185,7 @@ function ExperienceCard({ lens, experience, index }: { lens: KoreaLensRecord; ex
               href={primarySource.url}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => emitLensEvent(lens, "lens_official_source_click", { experience: experience.id })}
+              onClick={() => emitLensEvent(lens, ANALYTICS_EVENTS.koreaLensSourceOpened, { experience: experience.id })}
             >
               {primarySource.sourceTier === "C" ? "Open working place record" : "Check supporting source"} <Icon name="external" size={14} />
             </a>
@@ -320,12 +319,12 @@ export function KoreaLensPilot({ locale, lens }: { locale: Locale; lens: KoreaLe
   const selectChoice = (id: LensChoice["id"]) => {
     setChoiceId(id);
     setMapOpen(false);
-    emitLensEvent(lens, "lens_route_choice", { choice: id });
+    emitLensEvent(lens, ANALYTICS_EVENTS.koreaLensChoiceSelected, { choice: id });
   };
 
   useEffect(() => {
     if (!analyticsEnabled) return;
-    const timer = window.setTimeout(() => emitLensEvent(lens, "lens_viewed", { locale }), 0);
+    const timer = window.setTimeout(() => emitLensEvent(lens, ANALYTICS_EVENTS.koreaLensViewed, { locale }), 0);
     return () => window.clearTimeout(timer);
   }, [analyticsEnabled, lens, locale]);
 
@@ -336,7 +335,7 @@ export function KoreaLensPilot({ locale, lens }: { locale: Locale; lens: KoreaLe
 
     const observer = new IntersectionObserver((entries) => {
       if (!entries.some((entry) => entry.isIntersecting)) return;
-      emitLensEvent(lens, "lens_trip_cut_viewed", { choice: choiceId });
+      emitLensEvent(lens, ANALYTICS_EVENTS.koreaLensTripCutViewed, { choice: choiceId });
       observer.disconnect();
     }, { threshold: 0.35 });
     observer.observe(tripCut);
@@ -544,7 +543,7 @@ export function KoreaLensPilot({ locale, lens }: { locale: Locale; lens: KoreaLe
                 aria-expanded={mapOpen}
                 onClick={() => setMapOpen((open) => {
                   const next = !open;
-                  emitLensEvent(lens, "lens_map_toggle", {
+                  emitLensEvent(lens, ANALYTICS_EVENTS.koreaLensMapToggled, {
                     choice: choice.id,
                     state: next ? "opened" : "closed",
                   });
@@ -591,7 +590,7 @@ export function KoreaLensPilot({ locale, lens }: { locale: Locale; lens: KoreaLe
                 <Link
                   key={item.href}
                   href={l(locale, item.href)}
-                  onClick={() => emitLensEvent(lens, "lens_next_action", { destination: item.destination })}
+                  onClick={() => emitLensEvent(lens, ANALYTICS_EVENTS.koreaLensNextActionOpened, { destination: item.destination })}
                 >
                   <span>{item.eyebrow}</span><strong>{item.label} <Icon name="arrow" size={18} /></strong>
                 </Link>
@@ -603,7 +602,7 @@ export function KoreaLensPilot({ locale, lens }: { locale: Locale; lens: KoreaLe
             className={styles.sources}
             data-reveal
             onToggle={(event) => {
-              emitLensEvent(lens, "lens_sources_toggle", {
+              emitLensEvent(lens, ANALYTICS_EVENTS.koreaLensSourcesToggled, {
                 state: event.currentTarget.open ? "opened" : "closed",
               });
             }}

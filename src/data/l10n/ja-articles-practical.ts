@@ -56,7 +56,7 @@ export const jaArticlesPractical: Record<string, ArticleL10n> = {
       { q: "帰国便は空港にどれくらい早く?", a: "3時間。出国の保安検査も税金還付カウンターもピークは長蛇の列 — 制限区域のオリーブヤング駆け込みの時間も要ります。" },
       { q: "仁川空港でUberは使えますか?", a: "韓国のUberはほぼ一般タクシーの配車です。現地標準はKakao Tで、マッチングも概して速いです。" },
     ],
-    relatedLabels: ["T-moneyと地下鉄、完全攻略", "eSIMと必須アプリ", "AIプランナーでルートを組む"],
+    relatedLabels: ["T-moneyと地下鉄、完全攻略", "eSIMと必須アプリ", "無料のMy Korea Lensを作る"],
   },
   "tmoney-and-subway": {
     title: "T-money・気候同行カード&ソウル地下鉄:ファンのための交通マスタークラス",
@@ -342,6 +342,6 @@ export const jaArticlesPractical: Record<string, ArticleL10n> = {
       { q: "服装は自由でいい?", a: "ソウルはファッションに寛容です。実質的な規範は2つだけ:寺と宮殿では肩を隠す、ファインダイニングは少しだけ装う。" },
       { q: "見知らぬ人にK-ドラマの話をしてもいい?", a: "文脈次第 — ロケ地の店員やカフェのオーナーは大歓迎、通勤中にスマホを見る人は違います。母国と同じく空気を読んで。" },
     ],
-    relatedLabels: ["ロケ地での写真の作法", "そのルールが生きる街たち", "Discordでフレーズ練習"],
+    relatedLabels: ["ロケ地での写真の作法", "そのルールが生きる街たち", "旅行者向け韓国語フレーズ"],
   },
 };

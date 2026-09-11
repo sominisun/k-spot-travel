@@ -1,19 +1,15 @@
 import { NextRequest, NextResponse } from "next/server";
-import { notifyOperator } from "@/lib/notify";
 
 export const runtime = "nodejs";
 
 // Newsletter signup ("The K Edit Weekly").
-// With RESEND_API_KEY + RESEND_AUDIENCE_ID: contact goes straight into the
-// Resend audience. Without keys: appended to a local JSONL queue and pinged
-// to the Discord inbox so no address is ever lost pre-launch.
+// The form is rendered only when the Resend audience is configured. This
+// endpoint keeps the same contract for direct requests.
 export async function POST(request: NextRequest) {
   let email = "";
-  let locale = "en";
   try {
     const body = await request.json();
     email = typeof body.email === "string" ? body.email.trim() : "";
-    locale = typeof body.locale === "string" ? body.locale : "en";
   } catch {
     return NextResponse.json({ ok: false, error: "bad-request" }, { status: 400 });
   }
@@ -38,17 +34,5 @@ export async function POST(request: NextRequest) {
     }
   }
 
-  const { delivered } = await notifyOperator({
-    kind: "newsletter",
-    subject: `[K-SPOT newsletter] signup: ${email}`,
-    text: `Newsletter signup: ${email} (${locale}) — add to the Resend audience.`,
-    logFile: "newsletter.jsonl",
-    logEntry: { email, locale },
-  });
-  // Same honesty rule as the contact form: no channel on serverless = the
-  // address would be lost, so surface an error rather than a fake success.
-  if (!delivered && process.env.VERCEL) {
-    return NextResponse.json({ ok: false, error: "inbox-not-configured" }, { status: 503 });
-  }
-  return NextResponse.json({ ok: true, queued: true });
+  return NextResponse.json({ ok: false, error: "newsletter-not-configured" }, { status: 503 });
 }

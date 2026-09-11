@@ -27,7 +27,7 @@ function productIdOf(checkout: CheckoutShape) {
 }
 
 function accessSecret() {
-  const configured = process.env.EDITION_ACCESS_SECRET || process.env.PASS_SECRET;
+  const configured = process.env.EDITION_ACCESS_SECRET;
   if (configured) return configured;
   return process.env.NODE_ENV === "development" ? "kspot-gate5-local-edition-demo" : "";
 }
@@ -57,10 +57,6 @@ export async function createEditionCheckout(origin: string, locale: string) {
     const checkout = (await response.json()) as { checkout_url?: string };
     if (!checkout.checkout_url) throw new Error("Creem did not return a checkout URL");
     return { checkoutUrl: checkout.checkout_url, mode: "creem" as const };
-  }
-
-  if (process.env.NEXT_PUBLIC_CHECKOUT_PASS_URL) {
-    return { checkoutUrl: process.env.NEXT_PUBLIC_CHECKOUT_PASS_URL, mode: "static" as const };
   }
 
   if (process.env.NODE_ENV === "development") {

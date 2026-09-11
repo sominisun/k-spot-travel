@@ -104,7 +104,8 @@ async function claudeReply(messages: IncomingMessage[], locale: string, context:
     ...allRoutes.map((r) => `- ${r.title} | /routes/${r.slug} | ${r.days}d | ${r.city}`),
     "RESTAURANTS (name | url | booking):",
     ...allRestaurants.map((r) => `- ${r.name} | /food/${r.slug} | ${r.bookingMethod.slice(0, 80)}`),
-    "PAGES: /planner (AI trip planner; Route Pass $4.90 adds timed PDF), /beauty, /guide, /map, /quiz, /stamps, /community (Discord).",
+    "PRODUCTS: /planner is the free My Korea Lens taste matcher (select 3–5 titles; results stay in the browser). /editions/old-seoul-on-screen is the fixed, editor-curated Trip Edition 01 PDF sold for $4.90 one-time. It is not a custom itinerary or subscription.",
+    "PAGES: /beauty, /guide, /map, /quiz, /stamps, /contact.",
   ].join("\n");
 
   const resolved = resolveCompanionContext(context);
@@ -222,7 +223,7 @@ function localReply(query: string, locale: string, context: CompanionClientConte
     reply:
       "Here's where our guides cover that:\n" +
       scored.map((s) => `• ${s.doc.title}`).join("\n") +
-      "\n\nOpen any of these for the verified details — and the Planner can weave them into an itinerary.",
+      "\n\nOpen any of these for verified details, then save the places you want to compare.",
     links: scored.map((s) => ({ label: s.doc.title, href: s.doc.href })),
   };
 }

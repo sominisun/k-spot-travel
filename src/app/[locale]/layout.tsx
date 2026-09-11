@@ -11,6 +11,7 @@ import { ChatDock } from "@/components/ChatDock";
 import { CookieConsent } from "@/components/CookieConsent";
 import { AnalyticsBridge } from "@/components/AnalyticsBridge";
 import { AdSenseBridge } from "@/components/AdSenseBridge";
+import { SITE_CAPABILITIES } from "@/lib/capabilities";
 
 const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 const GA_CONSENT_DEFAULT = `
@@ -81,8 +82,13 @@ export default async function LocaleLayout({
         <AdSenseBridge />
         <Header locale={locale} dict={dict.nav} />
         <main className="min-h-[70vh]">{children}</main>
-        <Footer locale={locale} dict={dict} />
-        <ChatDock locale={locale} dict={dict.chat} />
+        <Footer locale={locale} dict={dict} newsletterEnabled={SITE_CAPABILITIES.newsletter} />
+        <ChatDock
+          locale={locale}
+          dict={dict.chat}
+          aiEnabled={SITE_CAPABILITIES.chatbotMode === "ai-assisted"}
+          feedbackEnabled={SITE_CAPABILITIES.chatFeedback}
+        />
         <AnalyticsBridge />
         <CookieConsent locale={locale} />
       </body>

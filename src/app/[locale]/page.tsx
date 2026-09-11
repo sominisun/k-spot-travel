@@ -90,13 +90,13 @@ const EN: HomeCopy = {
   citiesTitle: "Let one place hold the story together.",
   citiesIntro: "City pages group Lens decisions, public screen connections and practical routes without mixing unverified pins into the map.",
   cityDescriptions: { Seoul: "Subway scenes, neighborhood life and the city beneath global hits.", Jeju: "Sea labor, distance and the volcanic coast behind island stories.", Busan: "Harbor scale, hillside streets and screen journeys beyond Seoul." },
-  editionsKicker: "TRIP EDITIONS",
-  editionsTitle: "When one free day becomes a deeper journey.",
-  editionsIntro: "Multi-day editions come after the free Lens has already helped you choose. They add logistics and sequence, not a longer pin list.",
-  editionLabel: "EDITOR-BUILT EDITION",
+  editionsKicker: "TRIP EDITION",
+  editionsTitle: "One finished Seoul day, ready to carry.",
+  editionsIntro: "Trip Edition 01 is a fixed, editor-curated 10-page PDF. It adds timing, transfers, Korean address cards, map QR codes and practical alternatives.",
+  editionLabel: "PAID · EDITOR-BUILT",
   openEdition: "Open edition",
   finalTitle: "Your watchlist already knows where to begin.",
-  finalText: "Choose three to five titles and find the places, themes and city rhythm they share.",
+  finalText: "Choose three to five titles and find the themes, feeling and city rhythm they share.",
   finalCta: "Build My Korea Lens",
   lenses: [
     { title: "When Life Gives You Tangerines — The Jeju It Showed Us", eyebrow: "THE SEA THAT RAISED THEM", meta: ["JEJU", "5–7 HOURS", "1 EXACT PLACE"], text: "Start with haenyeo work, then let one volcanic coast carry the day.", decision: "Choose East Jeju or one quiet west-coast walk", href: "/shows/when-life-gives-you-tangerines", imageSlug: "seongsan-ilchulbong", keywords: "tangerines jeju sea haenyeo island east west 폭싹 속았수다" },
@@ -142,13 +142,13 @@ const KO: HomeCopy = {
   citiesTitle: "한 도시가 이야기를 이어주게 하세요.",
   citiesIntro: "도시 페이지는 미확인 핀을 섞지 않고 Lens 선택, 공개 촬영 연결, 실제 이동 동선을 묶습니다.",
   cityDescriptions: { Seoul: "지하철 장면, 생활권, 세계적인 작품 아래의 서울.", Jeju: "섬 이야기 뒤의 바다 노동, 거리와 화산 해안.", Busan: "항구의 스케일과 산복도로, 서울 밖의 화면 여행." },
-  editionsKicker: "TRIP EDITIONS",
-  editionsTitle: "무료 하루가 더 깊은 여정이 될 때.",
-  editionsIntro: "무료 Lens로 방향을 정한 뒤 여러 날의 이동과 순서를 더합니다. 장소 목록만 길게 만들지 않습니다.",
-  editionLabel: "에디터 구성 EDITION",
+  editionsKicker: "TRIP EDITION",
+  editionsTitle: "완성된 서울의 하루를 그대로 들고 가세요.",
+  editionsIntro: "Trip Edition 01은 에디터가 완성한 고정형 10쪽 PDF입니다. 시간·이동·한국어 주소·지도 QR·상황별 대안을 제공합니다.",
+  editionLabel: "유료 · 에디터 구성",
   openEdition: "Edition 열기",
   finalTitle: "시청 목록이 이미 시작점을 알고 있습니다.",
-  finalText: "작품 3~5개를 고르면 서로 겹치는 장소, 주제와 도시 리듬을 찾습니다.",
+  finalText: "작품 3~5개를 고르면 서로 겹치는 주제, 감정과 도시 리듬을 찾습니다.",
   finalCta: "나의 Korea Lens 만들기",
   lenses: [
     { ...EN.lenses[0], eyebrow: "그들을 키운 바다", meta: ["제주", "5–7시간", "공식 장소 1곳"], text: "해녀의 노동에서 시작해 하나의 화산 해안으로 하루를 이어갑니다.", decision: "제주 동부 또는 조용한 서부 해안 중 선택" },
@@ -173,8 +173,6 @@ const CITIES = [
 
 const EDITIONS = [
   { title: "Old Seoul on Screen", days: "1 DAY · $4.90", text: "Palace stone, hanok lanes, market steam and Vincenzo's concrete arcade in one field-ready day.", href: "/editions/old-seoul-on-screen" },
-  { title: "Seoul Trending Now", days: "2 DAYS", text: "A current-city route through public screen connections, neighborhoods and skyline stops.", href: "/routes/seoul-trending-now" },
-  { title: "Jeju: The Tangerines Trail", days: "4 DAYS", text: "A slower island edition for travelers who want the coast, culture and distance to set the pace.", href: "/routes/jeju-tangerines-trail" },
 ];
 
 export default async function Home({ params }: { params: Promise<{ locale: string }> }) {

@@ -26,7 +26,7 @@ export const articles: Article[] = [
           "Korea is compact but not teleport-compact. The classic first-timer error is planning Seoul, Jeju, Busan and a Gangwon coast sunrise into five days — a schedule that spends more hours in transit than in scenes. The working rule: each region you add costs half a day of pure logistics.",
           "Group your shows' locations by region using our Spots map and be ruthless. A Seoul-heavy watchlist (Itaewon Class, Squid Game, Goblin) is a pure Seoul trip with day trips. When Life Gives You Tangerines demands Jeju — three nights minimum to feel it rather than tick it. Five to seven days comfortably covers Seoul plus ONE other region; save the rest for the sequel trip.",
         ],
-        tip: "Our AI planner does this grouping automatically — select your shows and days, and it clusters spots into geographically sane days you can then edit.",
+        tip: "Use My Korea Lens to identify your strongest city match, then compare the curated Routes section and each place's verified operating information.",
       },
       {
         heading: "Step three: anchor bookings before dreaming further",
@@ -68,7 +68,7 @@ export const articles: Article[] = [
       },
       {
         q: "What if my favorite show isn't on this site yet?",
-        a: "Tell us in the Discord — verified location requests from members are how the database grows.",
+        a: "Send the title through Contact. We add locations only after an editor verifies a visitable place and its source.",
       },
     ],
     related: [
@@ -91,7 +91,7 @@ export const articles: Article[] = [
         heading: "Seoul is a collection of small towns",
         paragraphs: [
           "Dramas understand something guidebooks miss: Seoul is not one city but dozens of villages wearing a skyline. Writers choose neighborhoods the way they cast actors — Bukchon plays old money and heritage, Ssangmun-dong plays working-class warmth, Itaewon plays ambition and reinvention. Learn the typecasting and the whole city becomes legible.",
-          "This guide walks the districts fans actually seek out, what each one played, and — the question we get most in Discord — which one to sleep in.",
+          "This guide walks the districts fans actually seek out, what each one played, and which one makes the most practical base.",
         ],
       },
       {
@@ -174,7 +174,7 @@ export const articles: Article[] = [
           "Korean barbecue needs no introduction, but dramas encode its real function: it is where hierarchies dissolve. Order samgyeopsal, let the ajumma cut it with scissors, wrap it in perilla leaf, and understand every team-dinner scene retroactively. Neighborhood joints with charcoal and low stools beat famous chains; follow the smoke and office workers around 19:00.",
           "Jjajangmyeon — the black-bean noodles of moving day, heartbreak and Chinese-restaurant scenes — is best in old-school 중국집 where the wok breath is real. Samgyetang, the whole-chicken ginseng soup, has its institution: Tosokchon near Gyeongbokgung, a hanok courtyard where presidents and drama crews have queued alike. Naengmyeon, the icy buckwheat noodle of summer scenes and Pyongyang-style purists, divides Koreans into factions; Eulji Myeonok's austere broth is the classicist's answer.",
         ],
-        tip: "Solo diners: Korean BBQ's two-portion minimums are the one real barrier in Korean food. Lunchtime set menus (and a growing wave of solo-BBQ counters) solve it — or make BBQ your Discord-meetup meal.",
+        tip: "Solo diners: Korean BBQ's two-portion minimums are the one real barrier in Korean food. Lunchtime set menus (and a growing wave of solo-BBQ counters) solve it — or make BBQ the one shared meal in your trip.",
       },
       {
         heading: "The ritual canon: chimaek and convenience-store ramyeon",
@@ -328,7 +328,7 @@ export const articles: Article[] = [
         heading: "People, permissions and posting",
         paragraphs: [
           "Korean law and custom both frown on identifiable strangers as your subject; wide crowd scenes are fine, portraits of unwitting locals are not. Kids are an absolute no without a parent's yes. Street vendors photographed mid-craft usually enjoy it — after a purchase and a nod.",
-          "When posting, geotag famous spots freely but consider withholding exact pins for small residential finds — several beloved locations have begged platforms for de-listing after fan floods. Adding the visiting-etiquette note to your caption costs nothing and trains the algorithmic tide you are part of. Share your best frames in our Discord's #spot-photos — the community's collective location wisdom started exactly there.",
+          "When posting, geotag famous spots freely but consider withholding exact pins for small residential finds — several beloved locations have begged platforms for de-listing after fan floods. Adding the visiting-etiquette note to your caption costs nothing and trains the algorithmic tide you are part of.",
         ],
       },
     ],
@@ -349,7 +349,7 @@ export const articles: Article[] = [
     related: [
       { label: "Etiquette beyond the camera", href: "/guide/korea-travel-etiquette" },
       { label: "All filming locations", href: "/spots" },
-      { label: "Share shots in the community", href: "/community" },
+      { label: "Read our image policy", href: "/about" },
     ],
   },
   {

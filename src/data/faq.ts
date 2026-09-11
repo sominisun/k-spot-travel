@@ -1,6 +1,5 @@
-// Chatbot fast-path answers — the "100 expected questions" instant-reply bank.
-// The weekly ops loop appends entries here from the Discord #chat-inbox log —
-// user questions literally become the roadmap.
+// Companion fast-path answers — the operator-reviewed instant-reply bank.
+// Questions become editorial backlog only through a configured operator inbox.
 //
 // Matching (see /api/chat matchFaq): a question scoring 2+ keyword points hits
 // an entry. Keywords are lowercase substrings; a CJK keyword of 4+ chars
@@ -488,51 +487,36 @@ export const FAQ: FaqEntry[] = [
     ],
   },
 
-  // ─────────────── G. Planner, Route Pass & site features ───────────────
+  // ─────────────── G. My Korea Lens, Trip Edition & site features ───────────────
   {
-    keywords: ["route pass", "pdf", "paid", "price", "cost", "subscription", "insider", "루트 패스", "유료", "가격", "料金", "有料", "价格", "订阅", "precio", "suscripción"],
+    keywords: ["my korea lens", "planner free", "is it free", "무료", "마이 코리아 렌즈", "無料", "免费", "gratis"],
     answer:
-      "The free planner gives you a full day-by-day summary. The Route Pass ($4.90 one-time) upgrades one plan with minute timings, a booking-deadline checklist and a PDF sent to your email; Insider ($3.90/mo) makes detailed plans unlimited and unlocks early drops.",
+      "My Korea Lens is free and needs no account. Choose 3–5 titles and it returns an editor-curated taste profile, city match and recommended Korea Lens. The result is stored only in this browser.",
+    links: [{ label: "Build My Korea Lens", href: "/planner" }],
+  },
+  {
+    keywords: ["trip edition", "pdf", "paid", "price", "cost", "purchase", "유료", "가격", "구매", "料金", "有料", "价格", "precio"],
+    answer:
+      "Trip Edition 01 — Old Seoul on Screen is a fixed, editor-curated 10-page PDF for $4.90 one-time. It includes a timed Seoul day, transfers, Korean address cards, map QR codes and weather/day alternatives. It is not a custom itinerary or subscription.",
     links: [
-      { label: "Build a plan", href: "/planner" },
-      { label: "Pass & Insider details", href: "/planner#pass" },
-    ],
-  },
-  {
-    keywords: ["planner free", "is it free", "summary plan", "무료 플래너", "공짜", "プランナー", "免费", "规划", "gratis planificador"],
-    answer:
-      "Yes — the planner is free with no account: pick the shows you've watched, set days and pace, and get a complete day-by-day route with maps. The paid Route Pass only adds the convenience layer (minute-level timings, booking calendar, emailed PDF).",
-    links: [{ label: "Try the planner", href: "/planner" }],
-  },
-  {
-    keywords: ["ics", "calendar file", "add to calendar", "캘린더 추가", "일정 파일", "カレンダー", "日历", "calendario"],
-    answer:
-      "Every generated plan exports a free .ics file — one tap adds your entire route as calendar events to Google Calendar, Apple Calendar or Outlook, with each stop's notes attached. Look for 'Add to calendar' under your plan.",
-    links: [{ label: "Build a plan", href: "/planner" }],
-  },
-  {
-    keywords: ["license key", "activate", "didn't get pass", "bought but", "라이선스 키", "활성화", "구매했는데", "ライセンスキー", "購入したのに", "激活", "授权码", "clave de licencia"],
-    answer:
-      "After purchase you receive a license key by email. On the planner's Route Pass box, choose 'Already bought it?', paste the key and hit Activate — the pass unlocks on that browser. Key not arriving? Check spam, then contact us and we'll sort it fast.",
-    links: [
-      { label: "Activate on the planner", href: "/planner" },
-      { label: "Contact the editors", href: "/contact" },
+      { label: "View Trip Edition 01", href: "/editions/old-seoul-on-screen" },
+      { label: "Pricing", href: "/pricing" },
     ],
   },
   {
     keywords: ["refund", "money back", "cancel purchase", "환불", "返金", "退款", "reembolso"],
     answer:
-      "Digital goods: a Route Pass that hasn't been used to generate a PDF is refundable within 14 days — just email us your order info. Insider subscriptions cancel anytime and simply run out the paid period. Full terms are on the site.",
+      "Trip Edition 01 is refundable within 14 days if its PDF has not been downloaded or delivered. Contact the editor with the order email; the full conditions are in the Terms of use.",
     links: [
       { label: "Terms of use", href: "/terms" },
       { label: "Contact us", href: "/contact" },
     ],
   },
   {
-    keywords: ["regenerate", "different plan", "shuffle", "variety", "다시 생성", "다른 조합", "組み合わせ", "重新生成", "otro plan"],
+    keywords: ["subscription", "insider", "route pass", "license key", "ics", "calendar file", "구독", "루트 패스", "라이선스", "订阅", "路线通行证", "suscripción"],
     answer:
-      "Hit 'Shuffle the mix' and the planner rebuilds your route with a different but equally geographic-sensible combination — same shows, fresh sequence and restaurant picks. Pass holders can regenerate their detailed plan up to 3 times within 30 days.",
-    links: [{ label: "Open the planner", href: "/planner" }],
+      "K-SPOT currently sells no subscription, license-key plan or calendar export. The free product is My Korea Lens; the only paid product is the fixed Trip Edition 01 PDF.",
+    links: [{ label: "Current pricing", href: "/pricing" }],
   },
   {
     keywords: ["stamp", "check in", "visited", "pilgrimage badge", "스탬프", "다녀왔", "スタンプ", "巡礼", "盖章", "sello"],
@@ -564,14 +548,14 @@ export const FAQ: FaqEntry[] = [
   {
     keywords: ["discord", "community", "ask human", "real person", "디스코드", "커뮤니티", "コミュニティ", "社区", "comunidad"],
     answer:
-      "Our Discord is where recent travelers answer trip questions fast, share fresh spot photos and give feedback on planner results — free to join.",
-    links: [{ label: "Join the community", href: "/community" }],
+      "The community is not currently part of the public product. Its page shows an external invitation only when an active channel has been configured; use Contact for support in the meantime.",
+    links: [{ label: "Contact the editor", href: "/contact" }],
   },
   {
     keywords: ["fan frame", "photo submit", "my photo", "featured", "팬 프레임", "사진 제보", "사진 올리", "投稿", "照片", "enviar foto"],
     answer:
-      "Post your spot photos in Discord's #spot-photos and each month we feature one as the homepage 'Fan Frame' — with your credit, permission asked first. Community shots also fill spots we haven't photographed yet, always credited.",
-    links: [{ label: "Community & Fan Frame", href: "/community" }],
+      "Public photo submissions are on hold. We publish only subject-accurate images with a confirmed license or direct permission and full credit.",
+    links: [{ label: "Our image policy", href: "/about" }],
   },
 
   // ─────────────────── H. Seasons & trip planning ───────────────────
@@ -635,10 +619,10 @@ export const FAQ: FaqEntry[] = [
   {
     keywords: ["itinerary help", "plan for me", "make itinerary", "일정 짜줘", "여행 계획 짜", "旅程", "行程", "hazme un itinerario"],
     answer:
-      "That's literally what the planner does: tell it which shows you've watched, your days and pace, and it clusters filming spots geographically, slots in the right restaurants and hands you a day-by-day route — free. Refine it with the community's feedback after.",
+      "My Korea Lens does not generate a custom itinerary. Choose 3–5 titles for an editorial taste and city match, then open its recommended Korea Lens or the fixed Trip Edition. Use the curated Routes section when you need a ready route.",
     links: [
-      { label: "Build my plan", href: "/planner" },
-      { label: "Get plan feedback on Discord", href: "/community" },
+      { label: "Build My Korea Lens", href: "/planner" },
+      { label: "Browse curated routes", href: "/routes" },
     ],
   },
   {
@@ -707,11 +691,8 @@ export const FAQ: FaqEntry[] = [
   {
     keywords: ["no photo", "missing image", "picture yet", "why typographic", "사진이 없", "사진 왜 없", "写真がない", "写真なし", "没有照片", "sin foto"],
     answer:
-      "A spot without a photo means we haven't found a legally licensed, subject-accurate image yet — we'd rather show a clean typographic card than the wrong place or a stolen still. Been there? Share your shot in Discord's #spot-photos and we'll publish it with your credit.",
-    links: [
-      { label: "Share a photo on Discord", href: "/community" },
-      { label: "Our image policy", href: "/about" },
-    ],
+      "A spot without a photo means we have not confirmed a subject-accurate image with a usable license. We keep the typographic card rather than publish the wrong place or an unauthorized still.",
+    links: [{ label: "Our image policy", href: "/about" }],
   },
 
   // ─────────────────── K. Experiences & culture ───────────────────
@@ -763,7 +744,7 @@ export const FAQ: FaqEntry[] = [
       "K-pop tickets sell via Interpark Global, Yes24 Global and Melon Ticket — foreigner-friendly English flows exist, but big acts sell out in minutes; join fan-club presales when possible. For spontaneous trips, check smaller venues and university festivals (spring/fall) — often free.",
     links: [
       { label: "COEX K-pop Square", href: "/spots/coex-kpop-square" },
-      { label: "Ask fans on Discord", href: "/community" },
+      { label: "Browse the travel guide", href: "/guide" },
     ],
   },
   {
@@ -915,16 +896,13 @@ export const FAQ: FaqEntry[] = [
   {
     keywords: ["contact", "email you", "editor", "press", "partnership", "문의", "연락", "제휴", "お問い合わせ", "連絡", "联系", "合作", "contacto"],
     answer:
-      "Fastest lane is Discord for trip questions; for press, partnerships or anything formal, the contact page lists our email and what to include. We're a small editorial team — expect a human reply, not a ticket number.",
-    links: [
-      { label: "Contact page", href: "/contact" },
-      { label: "Community", href: "/community" },
-    ],
+      "Use the contact page for corrections, purchase support, press and partnerships. The page always lists the editor email; its message form appears only when a delivery inbox is configured.",
+    links: [{ label: "Contact page", href: "/contact" }],
   },
   {
     keywords: ["who are you", "about site", "who runs", "이 사이트 뭐", "누가 운영", "このサイトは", "運営者", "这个网站", "谁运营", "quién está detrás"],
     answer:
-      "K-SPOT Travel is an independent set-jetting magazine and planner: verified filming locations for 20 shows, food and K-beauty intel, and an AI planner that turns your watchlist into an itinerary. Read the full mission — and our verification rules — on the About page.",
+      "K-SPOT Travel is an independent set-jetting magazine: verified filming locations, food and K-beauty context, free My Korea Lens matching and one fixed editor-curated Trip Edition. Read the full mission — and our verification rules — on the About page.",
     links: [{ label: "About K-SPOT Travel", href: "/about" }],
   },
 ];

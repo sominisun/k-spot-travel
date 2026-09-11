@@ -57,7 +57,7 @@ export default async function CommunityPage({
         )}
       </div>
 
-      <section className="mt-9">
+      {COMMUNITY.discordInvite ? <section className="mt-9">
         <h2 className="font-display text-xl font-bold">{c.channels}</h2>
         <ul className="mt-3 space-y-2.5">
           {channels.map((ch) => (
@@ -70,12 +70,12 @@ export default async function CommunityPage({
             </li>
           ))}
         </ul>
-      </section>
+      </section> : null}
 
-      <section className="mt-9 rounded-[8px] border-l-2 border-indigo bg-indigo-soft/40 p-5">
+      {COMMUNITY.discordInvite ? <section className="mt-9 rounded-[8px] border-l-2 border-indigo bg-indigo-soft/40 p-5">
         <h2 className="font-display text-lg font-bold text-indigo">{c.fanFrame}</h2>
         <p className="mt-1.5 text-sm text-ink-soft">{c.fanFrameSub}</p>
-      </section>
+      </section> : null}
     </div>
   );
 }

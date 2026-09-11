@@ -6,6 +6,7 @@ import { SITE } from "@/lib/site";
 import { oldSeoulEdition as edition } from "@/data/old-seoul-edition";
 import { Icon, Kicker } from "@/components/ui";
 import { EditionCheckoutButton } from "@/components/EditionCheckoutButton";
+import { SITE_CAPABILITIES } from "@/lib/capabilities";
 
 const COPY = {
   en: {
@@ -99,6 +100,7 @@ export default async function PricingPage({
           <EditionCheckoutButton
             locale={locale}
             source="pricing"
+            enabled={SITE_CAPABILITIES.tripEditionCheckout}
             className="mt-6 block w-full rounded-[8px] border-0 bg-indigo px-5 py-2.5 text-center text-sm font-bold text-white hover:bg-indigo-deep"
           >
             {copy.cta} →

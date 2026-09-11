@@ -3,7 +3,7 @@ import type { LegalL10n } from "./en";
 export const es: LegalL10n = {
   about: {
     p1: "K-SPOT Travel es una revista de viajes y herramienta de planificación independiente, hecha por fans. Convertimos los K-dramas, películas y programas que la gente ama en Netflix, Disney+ y Apple TV+ en itinerarios reales y caminables por Corea — {shows} títulos y {spots} localizaciones verificadas, y subiendo.",
-    p2: "El sitio lo lleva un equipo editorial pequeño (actualmente: una editora muy comprometida) con la ayuda de una comunidad de viajeros que envía correcciones, fotos y reportes frescos desde el terreno. Las funciones premium del planificador (Route Pass y la membresía Insider) y las alianzas de afiliados mantienen las guías gratis para todos.",
+    p2: "El sitio lo lleva un equipo editorial pequeño (actualmente: una editora muy comprometida). My Korea Lens es gratis; la Trip Edition de pago único y las alianzas de afiliados financian la verificación editorial.",
     policyTitle: "Nuestra política de verificación",
     bullets: [
       { b: "Localizaciones:", t: "solo publicamos lugares de rodaje confirmados por organismos oficiales de turismo (KTO, Visit Seoul, páginas municipales) o prensa relevante. Sin rumores ni sets cerrados presentados como visitables." },
@@ -16,8 +16,8 @@ export const es: LegalL10n = {
   contact: {
     rows: [
       { title: "Escribe a la editora", note: "Correcciones, alianzas, prensa — respuesta en 2 días hábiles." },
-      { title: "Pregunta a la comunidad", body: "Discord — lo más rápido para dudas de viaje", note: "Viajeros recién llegados suelen responder en horas." },
-      { title: "Chatbot", body: "La barra «Pregunta al editor», abajo a la derecha", note: "Respuestas instantáneas desde nuestras guías; las preguntas sin respuesta llegan solas a la editora." },
+      { title: "Comunidad", body: "Invitación de Discord", note: "Se muestra solo cuando hay una invitación activa configurada." },
+      { title: "K-SPOT Companion", body: "La barra de búsqueda de guías, abajo a la derecha", note: "Responde desde guías verificadas; para soporte, contacta aparte con el equipo editorial." },
     ],
     outro1: "¿Encontraste información desactualizada? Cada lugar, restaurante y guía tiene un enlace",
     outro2: "al pie — aterriza directo en la bandeja de la editora con la página adjunta.",
@@ -30,8 +30,8 @@ export const es: LegalL10n = {
       ps: [
         "Datos de navegación: datos analíticos opcionales (páginas visitadas, referente y tipo de dispositivo) usados para mejorar el sitio tras tu consentimiento.",
         "Registros del chatbot: las preguntas al asistente «Pregunta al editor» se guardan de forma anónima (sin cuenta, por sesión) para mejorar respuestas y escribir las guías que la gente de verdad necesita. No incluyas datos personales en los mensajes.",
-        "Almacenamiento local: tus corazones de favoritos, sellos de peregrinaje, elección de cookies y estado del Route Pass se guardan SOLO en tu navegador — nunca los vemos y nunca salen de tu dispositivo.",
-        "Direcciones de email: solo cuando la proporcionas explícitamente — para recibir el PDF del Route Pass o (en el futuro) la newsletter. Se usan únicamente para eso.",
+        "Almacenamiento local: tus favoritos, sellos, elección de cookies y resultado de My Korea Lens se guardan SOLO en tu navegador.",
+        "Direcciones de email: solo cuando usas un formulario configurado o completas una compra de Trip Edition. Se usan únicamente para responder, suscribirte o gestionar ese pedido.",
         "Pagos: los procesa íntegramente nuestro merchant of record (Creem). Nunca vemos ni guardamos números de tarjeta; solo recibimos la confirmación del pedido y el email necesario para entregar tu compra.",
       ],
     },
@@ -45,7 +45,7 @@ export const es: LegalL10n = {
     {
       h: "Con quién compartimos",
       ps: [
-        "No vendemos datos personales. Proveedores en los que nos apoyamos: hosting (Vercel), pagos (Creem), email transaccional (Resend), comunidad (Discord — regida por sus propias políticas al unirte). Los enlaces de afiliados salientes (Klook, Trazy, Olive Young Global, StyleKorean, YesStyle, Agoda y similares) se rigen por las políticas de esos sitios una vez sales del nuestro.",
+        "No vendemos datos personales. Proveedores que usamos cuando están configurados: hosting (Vercel), pagos (Creem), email (Resend) y avisos al operador (webhook de Discord), solo cuando están configurados. Los enlaces de afiliados salientes (Klook, Trazy, Olive Young Global, StyleKorean, YesStyle, Agoda y similares) se rigen por las políticas de esos sitios una vez sales del nuestro.",
       ],
     },
     {
@@ -94,7 +94,7 @@ export const es: LegalL10n = {
     {
       h: "5. Tu contenido",
       ps: [
-        "Al enviar fotos o reportes (por Discord o email) para el Fan Frame o las páginas de lugares, confirmas que el contenido es tuyo y nos concedes una licencia no exclusiva para publicarlo en este sitio con crédito a tu nombre. Puedes retirar el permiso en cualquier momento y lo eliminaremos.",
+        "Al enviar fotos o reportes mediante el canal de contacto para las páginas de lugares, confirmas que el contenido es tuyo y nos concedes una licencia no exclusiva para publicarlo en este sitio con crédito a tu nombre. Puedes retirar el permiso en cualquier momento y lo eliminaremos.",
       ],
     },
     {

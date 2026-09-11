@@ -12,6 +12,7 @@ import {
   savedKoreaLens,
 } from "@/lib/client-store";
 import { consentAccepted, subscribeToConsent } from "@/lib/consent";
+import { ANALYTICS_EVENTS, emitAnalyticsEvent, type AnalyticsEventName } from "@/lib/analytics-events";
 import type {
   KoreaLensMood,
   KoreaLensPace,
@@ -226,8 +227,8 @@ function topValue<T extends string>(items: T[]): { value: T; count: number } {
   );
 }
 
-function sendLensEvent(name: string, parameters: Record<string, string>) {
-  window.dispatchEvent(new CustomEvent("ks2:lens-event", { detail: { name, ...parameters } }));
+function sendLensEvent(name: AnalyticsEventName, parameters: Record<string, string>) {
+  emitAnalyticsEvent(name, parameters);
 }
 
 function subscribeToSavedLens(onStoreChange: () => void) {
@@ -303,9 +304,9 @@ export function MyLensClient({ locale, shows, initialShows }: { locale: Locale; 
     setSelected(next);
     if (!active && !started.current) {
       started.current = true;
-      sendLensEvent("my_lens_started", { entry: "first_selection" });
+      sendLensEvent(ANALYTICS_EVENTS.myKoreaLensStarted, { entry: "first_selection" });
     }
-    sendLensEvent(active ? "my_lens_title_removed" : "my_lens_title_selected", { show_slug: slug, selected_count: String(next.length) });
+    sendLensEvent(active ? ANALYTICS_EVENTS.myKoreaLensTitleRemoved : ANALYTICS_EVENTS.myKoreaLensTitleSelected, { show_slug: slug, selected_count: String(next.length) });
     setRevealed(false);
     setShared(false);
   };
@@ -315,14 +316,14 @@ export function MyLensClient({ locale, shows, initialShows }: { locale: Locale; 
     setRevealed(true);
     const url = `${window.location.pathname}?shows=${selected.join(",")}`;
     window.history.replaceState(null, "", url);
-    sendLensEvent("my_lens_generated", { result_id: result.id, primary_region: result.region, selected_count: String(selected.length) });
+    sendLensEvent(ANALYTICS_EVENTS.myKoreaLensGenerated, { result_id: result.id, primary_region: result.region, selected_count: String(selected.length) });
     window.requestAnimationFrame(() => document.getElementById("my-lens-result")?.scrollIntoView({ behavior: "smooth", block: "start" }));
   };
 
   const save = () => {
     if (!result) return;
     saveKoreaLens({ version: 1, selected, resultId: result.id, savedAt: new Date().toISOString() });
-    sendLensEvent("my_lens_saved", { result_id: result.id, selected_count: String(selected.length) });
+    sendLensEvent(ANALYTICS_EVENTS.myKoreaLensSaved, { result_id: result.id, selected_count: String(selected.length) });
   };
 
   const share = async () => {
@@ -332,7 +333,7 @@ export function MyLensClient({ locale, shows, initialShows }: { locale: Locale; 
       if (navigator.share) await navigator.share({ title: copy.resultTitles[result.id], text: copy.resultIntro, url });
       else await navigator.clipboard.writeText(url);
       setShared(true);
-      sendLensEvent("my_lens_shared", { result_id: result.id, selected_count: String(selected.length) });
+      sendLensEvent(ANALYTICS_EVENTS.myKoreaLensShared, { result_id: result.id, selected_count: String(selected.length) });
     } catch {
       // Closing the native share sheet is a user choice, not an error state.
     }
@@ -345,13 +346,13 @@ export function MyLensClient({ locale, shows, initialShows }: { locale: Locale; 
     setRevealed(next.length >= 3);
     setShared(false);
     started.current = true;
-    sendLensEvent("my_lens_resumed", { selected_count: String(next.length), result_id: saved.resultId });
+    sendLensEvent(ANALYTICS_EVENTS.myKoreaLensResumed, { selected_count: String(next.length), result_id: saved.resultId });
   };
 
   useEffect(() => {
     if (!analyticsEnabled) return;
     const timer = window.setTimeout(() => {
-      sendLensEvent("my_lens_viewed", { locale, entry: sharedSelection.length >= 3 ? "shared_result" : "direct" });
+      sendLensEvent(ANALYTICS_EVENTS.myKoreaLensViewed, { locale, entry: sharedSelection.length >= 3 ? "shared_result" : "direct" });
     }, 0);
     return () => window.clearTimeout(timer);
   }, [analyticsEnabled, locale, sharedSelection.length]);
@@ -423,7 +424,7 @@ export function MyLensClient({ locale, shows, initialShows }: { locale: Locale; 
           <div className={styles.actions}>
             <button type="button" className={currentSaved ? styles.savedButton : ""} onClick={save}><Icon name="heart" size={18} className={currentSaved ? "fill-current" : ""} />{currentSaved ? copy.saved : copy.save}</button>
             <button type="button" onClick={share}><Icon name="copy" size={17} />{shared ? copy.shared : copy.share}</button>
-            <button type="button" onClick={() => { setSelected([]); setRevealed(false); started.current = false; sendLensEvent("my_lens_reset", { previous_count: String(selected.length) }); window.history.replaceState(null, "", window.location.pathname); window.scrollTo({ top: 0, behavior: "smooth" }); }}>{copy.reset}</button>
+            <button type="button" onClick={() => { setSelected([]); setRevealed(false); started.current = false; sendLensEvent(ANALYTICS_EVENTS.myKoreaLensReset, { previous_count: String(selected.length) }); window.history.replaceState(null, "", window.location.pathname); window.scrollTo({ top: 0, behavior: "smooth" }); }}>{copy.reset}</button>
             <small>{copy.localOnly}</small>
           </div>
         </div>
@@ -431,9 +432,9 @@ export function MyLensClient({ locale, shows, initialShows }: { locale: Locale; 
         <div className={styles.recommendations}>
           <h3>{copy.recommendations}</h3>
           <div className={styles.recommendationGrid}>
-            <article><span>{copy.lens}</span><h4>{result.lens.title}</h4><p>{locale === "ko" ? result.lens.note.ko : result.lens.note.en}</p><Link href={l(locale, `/shows/${result.lens.slug}`)} onClick={() => sendLensEvent("my_lens_recommendation_opened", { destination: "korea_lens", result_id: result.id })}>{copy.openLens}<Icon name="arrow" size={15} /></Link></article>
-            <article><span>{copy.cityGuide}</span><h4>{label(REGION_LABELS, result.region, locale)}</h4><p>{label(THEME_LABELS, result.theme, locale)} · {label(MOOD_LABELS, result.mood, locale)}</p><Link href={l(locale, `/spots?region=${result.region}`)} onClick={() => sendLensEvent("my_lens_recommendation_opened", { destination: "city", result_id: result.id })}>{copy.exploreCity}<Icon name="arrow" size={15} /></Link></article>
-            <article><span>{copy.trip}</span><h4>{TRIP_EDITION}</h4><p>{label(PACE_LABELS, result.pace, locale)} · Seoul · one day</p><Link href={l(locale, "/editions/old-seoul-on-screen")} onClick={() => sendLensEvent("my_lens_recommendation_opened", { destination: "trip_edition", result_id: result.id })}>{copy.openTrip}<Icon name="arrow" size={15} /></Link></article>
+            <article><span>{copy.lens}</span><h4>{result.lens.title}</h4><p>{locale === "ko" ? result.lens.note.ko : result.lens.note.en}</p><Link href={l(locale, `/shows/${result.lens.slug}`)} onClick={() => sendLensEvent(ANALYTICS_EVENTS.myKoreaLensRecommendationOpened, { destination: "korea_lens", result_id: result.id })}>{copy.openLens}<Icon name="arrow" size={15} /></Link></article>
+            <article><span>{copy.cityGuide}</span><h4>{label(REGION_LABELS, result.region, locale)}</h4><p>{label(THEME_LABELS, result.theme, locale)} · {label(MOOD_LABELS, result.mood, locale)}</p><Link href={l(locale, `/spots?region=${result.region}`)} onClick={() => sendLensEvent(ANALYTICS_EVENTS.myKoreaLensRecommendationOpened, { destination: "city", result_id: result.id })}>{copy.exploreCity}<Icon name="arrow" size={15} /></Link></article>
+            <article><span>{copy.trip}</span><h4>{TRIP_EDITION}</h4><p>{label(PACE_LABELS, result.pace, locale)} · Seoul · one day</p><Link href={l(locale, "/editions/old-seoul-on-screen")} onClick={() => sendLensEvent(ANALYTICS_EVENTS.myKoreaLensRecommendationOpened, { destination: "trip_edition", result_id: result.id })}>{copy.openTrip}<Icon name="arrow" size={15} /></Link></article>
           </div>
         </div>
       </section> : null}

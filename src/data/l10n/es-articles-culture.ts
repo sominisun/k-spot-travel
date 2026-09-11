@@ -20,7 +20,7 @@ export const esArticlesCulture: Record<string, ArticleL10n> = {
           "Corea es compacta, pero no al nivel de teletransporte. El error clásico del primerizo es meter Seúl, Jeju, Busan y un amanecer en la costa de Gangwon en cinco días — un plan que pasa más horas en tránsito que dentro de las escenas. Regla de trabajo: cada región que añades cuesta medio día de pura logística.",
           "Agrupa las localizaciones de tus series por región con nuestro mapa de Lugares y sé implacable. Una lista cargada de Seúl (Itaewon Class, El juego del calamar, Goblin) es un viaje puro de Seúl con excursiones. Si la vida te da mandarinas exige Jeju — tres noches mínimo para sentirla y no solo tacharla. Cinco a siete días cubren cómodamente Seúl más UNA región; guarda el resto para el viaje secuela.",
         ],
-        tip: "Nuestro planificador con IA hace esta agrupación automáticamente — elige series y días, y él ordena los lugares en jornadas geográficamente sensatas que luego editas.",
+        tip: "Usa My Korea Lens para identificar la ciudad más afín y compara después las rutas editoriales y la información operativa verificada de cada lugar.",
       },
       {
         heading: "Paso tres: ancla las reservas antes de seguir soñando",
@@ -54,7 +54,7 @@ export const esArticlesCulture: Record<string, ArticleL10n> = {
     faq: [
       { q: "¿Cuántos días necesito para un primer viaje K-drama?", a: "Cinco días completos hacen cantar a Seúl; siete permiten añadir Jeju o una costa. Con menos de cuatro, haz solo Seúl y hazlo despacio." },
       { q: "¿Tour guiado o por libre?", a: "Ambos funcionan. Los tours de día brillan en clústeres remotos (costas de Gangwon, sitios cercanos a CLOY) donde el tránsito en solitario se come el día; las ciudades van mejor por libre — nuestras rutas están hechas justo para eso." },
-      { q: "¿Y si mi serie favorita aún no está en el sitio?", a: "Cuéntanoslo en Discord — las peticiones de localizaciones verificadas de los miembros son la forma en que crece la base de datos." },
+      { q: "¿Y si mi serie favorita aún no está en el sitio?", a: "Envíanos el título desde Contacto. Solo añadimos un lugar cuando el equipo editorial confirma que es visitable y verifica su fuente." },
     ],
     relatedLabels: ["Genera tu plan ahora", "Explora rutas listas", "Cuándo ir (guía de estaciones)"],
   },
@@ -67,7 +67,7 @@ export const esArticlesCulture: Record<string, ArticleL10n> = {
         heading: "Seúl es una colección de pueblos",
         paragraphs: [
           "Los dramas entienden algo que las guías pasan por alto: Seúl no es una ciudad sino docenas de aldeas con skyline puesto. Los guionistas eligen barrios como se elige reparto — Bukchon interpreta el linaje y el patrimonio, Ssangmun-dong la calidez obrera, Itaewon la ambición y la reinvención. Aprende ese casting y la ciudad entera se vuelve legible.",
-          "Esta guía recorre los distritos que los fans realmente buscan, qué interpretó cada uno y — la pregunta más repetida en Discord — en cuál dormir.",
+          "Esta guía recorre los distritos que los fans realmente buscan, qué interpretó cada uno y cuál funciona mejor como base práctica.",
         ],
       },
       {
@@ -132,7 +132,7 @@ export const esArticlesCulture: Record<string, ArticleL10n> = {
           "La barbacoa coreana no necesita presentación, pero los dramas codifican su verdadera función: es donde se disuelven las jerarquías. Pide samgyeopsal, deja que la ajumma lo corte con tijeras, envuélvelo en hoja de perilla y entiende retroactivamente cada cena de equipo. Los locales de barrio con carbón y taburetes bajos ganan a las cadenas famosas; sigue el humo y a los oficinistas hacia las 19:00.",
           "El jjajangmyeon — los fideos de judía negra de las mudanzas, los desamores y las escenas de restaurante chino — sabe mejor en los 중국집 de vieja escuela donde el aliento del wok es real. El samgyetang tiene su institución: Tosokchon junto a Gyeongbokgung, un patio hanok donde han hecho cola presidentes y equipos de rodaje por igual. Y el naengmyeon, el fideo helado de las escenas de verano y de los puristas del estilo Pyongyang, divide a los coreanos en facciones; el caldo austero de Eulji Myeonok es la respuesta clasicista.",
         ],
-        tip: "Para quien viaja solo: el mínimo de dos raciones del KBBQ es la única barrera real de la comida coreana. Los menús de mediodía (y la ola creciente de barras de BBQ individual) lo resuelven — o convierte la barbacoa en tu quedada de Discord.",
+        tip: "Para quien viaja solo: el mínimo de dos raciones del KBBQ es la única barrera real de la comida coreana. Los menús de mediodía (y la ola creciente de barras de BBQ individual) lo resuelven — o reserva la barbacoa como la comida compartida del viaje.",
       },
       {
         heading: "El canon ritual: chimaek y ramyeon de tienda",
@@ -250,7 +250,7 @@ export const esArticlesCulture: Record<string, ArticleL10n> = {
         heading: "Personas, permisos y publicación",
         paragraphs: [
           "La ley y la costumbre coreanas fruncen el ceño ante desconocidos identificables como sujeto; las escenas amplias de multitud están bien, los retratos de vecinos desprevenidos no. Con niños, no absoluto sin el sí de un padre. Los vendedores callejeros fotografiados en plena faena suelen disfrutarlo — tras una compra y un gesto de cabeza.",
-          "Al publicar, geolocaliza sin miedo los sitios famosos, pero considera reservarte el pin exacto de los pequeños hallazgos residenciales — varias localizaciones queridas han suplicado a las plataformas ser retiradas tras inundaciones de fans. Añadir la nota de etiqueta al pie no cuesta nada y educa la marea algorítmica de la que formas parte. Comparte tus mejores encuadres en el #spot-photos de nuestro Discord — la sabiduría colectiva de localizaciones de esta comunidad empezó exactamente ahí.",
+          "Al publicar, geolocaliza sin miedo los sitios famosos, pero considera reservarte el pin exacto de los pequeños hallazgos residenciales — varias localizaciones queridas han suplicado a las plataformas ser retiradas tras inundaciones de fans. Añadir la nota de etiqueta al pie no cuesta nada y educa la marea algorítmica de la que formas parte. ",
         ],
       },
     ],

@@ -342,6 +342,6 @@ export const esArticlesPractical: Record<string, ArticleL10n> = {
       { q: "¿Puedo vestir como quiera?", a: "Seúl es fashion y tolerante. Las únicas normas reales: hombros cubiertos en templos y palacios, y arreglarse un poco para el fine dining." },
       { q: "¿Está bien hablar de K-dramas con desconocidos?", a: "El contexto manda — dependientes y dueños de cafés en localizaciones lo adoran; los pasajeros absortos en el móvil, no. Lee el ambiente como en casa." },
     ],
-    relatedLabels: ["Etiqueta fotográfica en localizaciones", "Barrios donde estas reglas importan", "Practica frases en nuestro Discord"],
+    relatedLabels: ["Etiqueta fotográfica en localizaciones", "Barrios donde estas reglas importan", "Frases coreanas para viajeros"],
   },
 };

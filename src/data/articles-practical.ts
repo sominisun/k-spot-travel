@@ -78,7 +78,7 @@ export const articles: Article[] = [
     related: [
       { label: "T-money & the subway, explained", href: "/guide/tmoney-and-subway" },
       { label: "SIM, eSIM and the apps you need", href: "/guide/sim-esim-apps" },
-      { label: "Plan your route with the AI planner", href: "/planner" },
+      { label: "Build your free My Korea Lens", href: "/planner" },
     ],
   },
   {
@@ -230,7 +230,7 @@ export const articles: Article[] = [
     related: [
       { label: "How to book hot restaurants", href: "/guide/booking-restaurants-catchtable" },
       { label: "Transit masterclass", href: "/guide/tmoney-and-subway" },
-      { label: "Ask our AI concierge anything", href: "/planner" },
+      { label: "Search the verified guides", href: "/planner" },
     ],
   },
   {
@@ -464,7 +464,7 @@ export const articles: Article[] = [
     related: [
       { label: "Photo etiquette at filming spots", href: "/guide/filming-location-photo-etiquette" },
       { label: "Neighborhoods where the rules matter", href: "/guide/seoul-neighborhoods-for-fans" },
-      { label: "Join our Discord for phrase practice", href: "/community" },
+      { label: "Korean phrases for travelers", href: "/guide/korean-phrases-for-travelers" },
     ],
   },
 ];

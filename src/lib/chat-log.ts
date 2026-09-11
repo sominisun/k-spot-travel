@@ -17,7 +17,7 @@ export interface ChatLogEntry {
   helpful?: boolean;
 }
 
-export async function logChat(entry: ChatLogEntry): Promise<void> {
+export async function logChat(entry: ChatLogEntry): Promise<{ delivered: boolean }> {
   try {
     const dir = path.join(process.cwd(), ".chatlog");
     await mkdir(dir, { recursive: true });
@@ -27,7 +27,7 @@ export async function logChat(entry: ChatLogEntry): Promise<void> {
   }
 
   const webhook = process.env.DISCORD_WEBHOOK_URL;
-  if (!webhook) return;
+  if (!webhook) return { delivered: false };
   try {
     const flag =
       entry.kind === "feedback"
@@ -44,12 +44,13 @@ export async function logChat(entry: ChatLogEntry): Promise<void> {
     ]
       .filter(Boolean)
       .join("\n");
-    await fetch(webhook, {
+    const response = await fetch(webhook, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ content }),
     });
+    return { delivered: response.ok };
   } catch {
-    /* best-effort */
+    return { delivered: false };
   }
 }
