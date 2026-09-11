@@ -9,6 +9,7 @@ import { googleMapsUrl, naverMapUrl, SITE } from "@/lib/site";
 import { FactRow, Icon, Pill, Rule } from "@/components/ui";
 import { WishHeart } from "@/components/WishHeart";
 import { JsonLd } from "@/components/JsonLd";
+import { EditorialDetailHeader, EditorialDetailShell } from "@/components/EditorialDetail";
 
 export function generateStaticParams() {
   return LOCALES.flatMap((locale) =>
@@ -41,7 +42,7 @@ export default async function RestaurantPage({
   const r = lRestaurant(source, locale);
 
   return (
-    <article className="mx-auto max-w-3xl px-4 py-10">
+    <EditorialDetailShell category="food" width="reading">
       <nav className="text-xs font-semibold text-ink-faint">
         <Link href={l(locale, "/food")} className="hover:text-indigo">
           {dict.nav.food}
@@ -49,7 +50,7 @@ export default async function RestaurantPage({
         / {r.name}
       </nav>
 
-      <header className="mt-5 flex items-start justify-between gap-4">
+      <EditorialDetailHeader className="flex items-start justify-between gap-4">
         <div>
           <div className="flex flex-wrap items-center gap-1.5">
             {r.sourceShow ? <Pill tone="indigo">{r.sourceShow}</Pill> : null}
@@ -69,7 +70,7 @@ export default async function RestaurantPage({
           ) : null}
         </div>
         <WishHeart id={`food:${r.slug}`} size={18} />
-      </header>
+      </EditorialDetailHeader>
 
       <p className="mt-5 text-lg leading-relaxed text-ink-soft">{r.description}</p>
 
@@ -163,6 +164,6 @@ export default async function RestaurantPage({
           description: r.description,
         }}
       />
-    </article>
+    </EditorialDetailShell>
   );
 }

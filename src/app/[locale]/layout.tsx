@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
-import Script from "next/script";
 import { notFound } from "next/navigation";
 import "../globals.css";
 import { DEFAULT_LOCALE, isLocale, LOCALES, type Locale } from "@/i18n/config";
 import { getDict } from "@/i18n/dict";
 import { FONT_VARS, localeClass } from "@/i18n/fonts";
-import { ADSENSE, SITE } from "@/lib/site";
+import { SITE } from "@/lib/site";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { ChatDock } from "@/components/ChatDock";
 import { CookieConsent } from "@/components/CookieConsent";
 import { AnalyticsBridge } from "@/components/AnalyticsBridge";
+import { AdSenseBridge } from "@/components/AdSenseBridge";
 
 const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 const GA_CONSENT_DEFAULT = `
@@ -78,14 +78,7 @@ export default async function LocaleLayout({
         </head>
       ) : null}
       <body>
-        {ADSENSE.client ? (
-          <Script
-            async
-            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE.client}`}
-            crossOrigin="anonymous"
-            strategy="afterInteractive"
-          />
-        ) : null}
+        <AdSenseBridge />
         <Header locale={locale} dict={dict.nav} />
         <main className="min-h-[70vh]">{children}</main>
         <Footer locale={locale} dict={dict} />

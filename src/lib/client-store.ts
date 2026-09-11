@@ -8,6 +8,7 @@ const STAMP_KEY = "ks2-stamps";
 const PASS_KEY = "ks2-pass";
 export const WISH_EVENT = "ks2:wish";
 export const STAMP_EVENT = "ks2:stamp";
+export const MY_LENS_EVENT = "ks2:my-lens";
 
 function read(key: string): string[] {
   if (typeof window === "undefined") return [];
@@ -81,4 +82,35 @@ export function passTier(): "pass" | "insider" | null {
   if (typeof window === "undefined") return null;
   const t = localStorage.getItem(PASS_TIER_KEY);
   return t === "insider" || t === "pass" ? t : hasPass() ? "pass" : null;
+}
+
+// --- My Korea Lens -----------------------------------------------------------
+
+const MY_LENS_KEY = "ks2-my-korea-lens";
+
+export interface SavedKoreaLens {
+  version: 1;
+  selected: string[];
+  resultId: string;
+  savedAt: string;
+}
+
+export function myLensSnapshot(): string {
+  if (typeof window === "undefined") return "";
+  return localStorage.getItem(MY_LENS_KEY) ?? "";
+}
+
+export function savedKoreaLens(snapshot = myLensSnapshot()): SavedKoreaLens | null {
+  try {
+    if (!snapshot) return null;
+    const value = JSON.parse(snapshot) as SavedKoreaLens;
+    return value.version === 1 && Array.isArray(value.selected) ? value : null;
+  } catch {
+    return null;
+  }
+}
+
+export function saveKoreaLens(value: SavedKoreaLens) {
+  localStorage.setItem(MY_LENS_KEY, JSON.stringify(value));
+  window.dispatchEvent(new Event(MY_LENS_EVENT));
 }

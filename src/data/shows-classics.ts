@@ -112,9 +112,9 @@ export const shows: Show[] = [
           "The real traditional market that played Gongjin's town center — several storefronts still carry drama-era signage.",
       },
       {
-        spotSlug: "igari-anchor-observatory",
+        spotSlug: "sabang-memorial-park",
         sceneNote:
-          "The anchor-shaped seaside deck from the show's coastal panoramas, on the Pohang shore road.",
+          "The park and Mugeunbong hill where Chief Hong's boat hideout looks over the Pohang coast.",
       },
     ],
     themeColor: "ocean",
@@ -209,6 +209,25 @@ export const spots: Spot[] = [
       "The walkway is free once you are at the summit; queues peak at midday.",
     ],
     mapQuery: "First Cliff Walk, Grindelwald",
+  },
+  {
+    slug: "sabang-memorial-park",
+    name: "Sabang Memorial Park",
+    koreanName: "사방기념공원",
+    type: "nature",
+    region: "gyeongsang",
+    area: "Buk-gu, Pohang",
+    address: "1801 Haean-ro, Buk-gu, Pohang-si, Gyeongsangbuk-do",
+    description:
+      "A coastal park and hillside trail where the boat used as Chief Hong's hideout was placed for Hometown Cha-Cha-Cha. The retained outdoor set and East Sea view remain subject to maintenance and weather.",
+    howToGet:
+      "From Pohang Station, use local buses toward Cheongha and transfer for Sabang Memorial Park, or take a taxi/rental car for the coastal route.",
+    admission: "Free outdoor park; verify current access notices",
+    tips: [
+      "The boat is reached by an uphill walk; wear shoes with grip.",
+      "Verify the current condition of the retained set before making it the trip's only goal.",
+    ],
+    mapQuery: "Sabang Memorial Park, Pohang",
   },
   {
     slug: "jumunjin-breakwater",
@@ -335,13 +354,13 @@ export const spots: Spot[] = [
     area: "Pohang, North Gyeongsang",
     address: "Igari, Cheongha-myeon, Buk-gu, Pohang-si, Gyeongsangbuk-do",
     description:
-      "An anchor-shaped viewing deck stretching over the East Sea on Pohang's coastal road, featured in Hometown Cha-Cha-Cha's sweeping shoreline scenes.",
+      "An anchor-shaped viewing deck stretching over the East Sea on Pohang's coastal road. Korea Tourism Organization identifies it as a filming location for Run On; it is not used as a confirmed Hometown Cha-Cha-Cha anchor here.",
     howToGet:
       "Best by taxi or rental car along the Pohang coastal road, 10 min from Cheongha Market.",
     admission: "Free",
     tips: [
-      "Morning light hits the deck straight-on — ideal for photos.",
-      "The pine-backed beach below is a quiet picnic spot.",
+      "Check current access restrictions before making the coastal drive.",
+      "Use Cheongha Market and Sabang Memorial Park for the confirmed Hometown Cha-Cha-Cha route.",
     ],
     mapQuery: "Igari Anchor Observatory, Pohang",
   },

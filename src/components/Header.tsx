@@ -23,15 +23,21 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dict["nav"] }) 
 
   const rest = pathname.replace(/^\/[a-z]{2}(?=\/|$)/, "") || "/";
 
+  const iaLabels: Record<Locale, { titles: string; lens: string; cities: string; editions: string }> = {
+    en: { titles: "Titles", lens: "Korea Lens", cities: "Cities", editions: "Trip Editions" },
+    ko: { titles: "작품", lens: "Korea Lens", cities: "도시", editions: "Trip Editions" },
+    ja: { titles: "作品", lens: "Korea Lens", cities: "都市", editions: "Trip Editions" },
+    zh: { titles: "作品", lens: "Korea Lens", cities: "城市", editions: "Trip Editions" },
+    es: { titles: "Títulos", lens: "Korea Lens", cities: "Ciudades", editions: "Trip Editions" },
+  };
+  const ia = iaLabels[locale];
+
   const NAV: { href: string; label: string }[] = [
-    { href: "/shows", label: dict.shows },
-    { href: "/spots", label: dict.spots },
-    { href: "/map", label: dict.map },
-    { href: "/routes", label: dict.routes },
-    { href: "/food", label: dict.food },
-    { href: "/beauty", label: dict.beauty },
+    { href: "/shows", label: ia.titles },
+    { href: "/#featured-lenses", label: ia.lens },
+    { href: "/#cities", label: ia.cities },
+    { href: "/routes", label: ia.editions },
     { href: "/guide", label: dict.guide },
-    { href: "/community", label: dict.community },
   ];
 
   const isActive = (href: string) => rest.startsWith(href);
@@ -41,12 +47,12 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dict["nav"] }) 
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-3 px-4">
         <Link
           href={l(locale, "/")}
-          className="font-display text-lg font-bold tracking-tight"
+          className="flex items-end gap-1 font-display tracking-tight"
           onClick={() => setOpen(false)}
         >
-          K<span className="text-indigo">·</span>SPOT{" "}
-          <span className="text-[10px] font-semibold tracking-[0.22em] text-ink-faint uppercase">
-            Travel
+          <span className="text-lg font-extrabold leading-none"><span className="text-[#ffae20]">K</span><span className="text-[#2497c9]">SPOT</span></span>
+          <span className="pb-px text-[8px] font-bold leading-none tracking-[0.16em] text-[#176482] uppercase">
+            Korea Lens
           </span>
         </Link>
 

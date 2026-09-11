@@ -26,10 +26,11 @@
 | `RESEND_API_KEY` | resend.com | 문의 이메일 포워딩 + 루트패스 PDF 이메일 발송(플래너에 이메일 입력란 자동 표시) |
 | `CONTACT_FORWARD_EMAIL` | 내 이메일 | 문의·가입 알림 수신 주소 |
 | `RESEND_AUDIENCE_ID` | Resend → Audiences | 뉴스레터 가입자가 자동으로 발송 리스트에 적재 |
-| `NEXT_PUBLIC_CHECKOUT_PASS_URL` / `NEXT_PUBLIC_CHECKOUT_INSIDER_URL` | Creem 상품별 결제 링크 | 결제 버튼이 실제 체크아웃으로 연결 |
-| `CREEM_API_KEY` + `PASS_SECRET` | Creem Developers→API Keys + 아무 랜덤 문자열(40자+) | **실결제 게이트 가동** (둘 다 있어야 데모모드 해제) |
-| `CREEM_INSIDER_PRODUCT_ID` | Creem Insider 상품 ID (`prod_...`) | Insider 키를 자동 구분 |
+| `CREEM_API_KEY` | Creem Developers → API Keys | 서버에서 결제 세션 생성·완료 상태 확인 |
+| `CREEM_EDITION_PRODUCT_ID` | Creem Products → Trip Edition → Copy ID | 결제 상품과 전달 PDF를 일치시킴 |
 | `CREEM_TEST_MODE` | `1`이면 샌드박스 API 사용 | 테스트 결제 검증용 (라이브 전환 시 비우기) |
+| `EDITION_ACCESS_SECRET` | 40자 이상 임의 문자열 | 결제 확인 후 PDF 다운로드 링크 서명 |
+| `NEXT_PUBLIC_CHECKOUT_PASS_URL` | Creem 정적 결제 링크 | API 방식이 없을 때만 사용하는 임시 호환 경로 |
 | `ANTHROPIC_API_KEY` | console.anthropic.com | 챗봇이 FAQ 밖 질문도 5개 언어로 즉답 |
 | `NEXT_PUBLIC_AFF_*` (Klook 등 6종) | 각 제휴 대시보드 | 제휴 링크에 트래킹 자동 부착 |
 | `NEXT_PUBLIC_ADSENSE_*` | AdSense 승인 후 | 광고 슬롯 표시 |
@@ -38,16 +39,16 @@
 
 ## 3. Creem 결제 연결 (단계별)
 
-1. 기존 Creem 계정의 대시보드에서 상품 2개 생성:
-   - "K-SPOT Route Pass" — 일회성 $4.90, 세금 포함 켜기, **상품 기능 → 라이선스 키**(만료 없음·한도 3)
-   - "K-SPOT Insider" — 구독 $3.90/월, 동일하게 라이선스 키 기능
-2. 각 상품의 **결제 링크(checkout URL)** 복사 → `NEXT_PUBLIC_CHECKOUT_PASS_URL`, `NEXT_PUBLIC_CHECKOUT_INSIDER_URL`
-3. Insider 상품의 ID(`prod_...`, 상품 페이지 URL에 표시) → `CREEM_INSIDER_PRODUCT_ID`
-4. **Developers → API Keys**에서 키 발급 → `CREEM_API_KEY` (Vercel에 직접 입력)
-5. `PASS_SECRET`는 긴 랜덤 문자열 — 패스 토큰 서명 키 (한 번 정하면 유지)
-6. 테스트: Creem 테스트 모드 키 + `CREEM_TEST_MODE=1`로 배포 → 테스트 카드 결제 → 이메일로 받은 라이선스 키를 플래너 "이미 구매하셨나요?"에 입력 → 패스 활성화 확인 → 라이브 키로 교체하고 `CREEM_TEST_MODE` 비우기
+1. Creem 테스트 모드에서 `K-SPOT Trip Edition 01 - Old Seoul on Screen` 상품 하나를 만든다.
+2. 가격은 `$4.90`, 과금은 `one-time`, 설명과 환불 문구는 `docs/15-GATE-4-PAID-EDITION-SIGNOFF.md`의 상품 정본을 사용한다.
+3. Products에서 상품 ID(`prod_...`)를 복사해 `CREEM_EDITION_PRODUCT_ID`에 넣는다.
+4. Developers → API Keys에서 테스트 키를 발급해 `CREEM_API_KEY`에 넣고 `CREEM_TEST_MODE=1`을 설정한다.
+5. `EDITION_ACCESS_SECRET`에는 한 번 생성한 40자 이상 랜덤 문자열을 넣고 이후 유지한다.
+6. 로컬에서는 환경변수가 비어 있을 때 개발 전용 모의 결제로 성공 페이지와 PDF 전달을 확인할 수 있다. 운영 빌드에서는 모의 결제가 비활성화된다.
+7. 테스트 결제 후 `/[locale]/editions/old-seoul-on-screen/success`에서 결제 상태와 상품 ID가 일치해야 다운로드 버튼이 나타나는지 확인한다.
+8. 테스트가 끝나면 라이브 상품 ID와 라이브 API 키로 바꾸고 `CREEM_TEST_MODE`를 비운다. 이 교체는 Gate 6 승인 후 진행한다.
 
-구매 흐름: 결제(Creem이 세금·환불 처리) → 이메일로 라이선스 키 수령 → 사이트에 키 입력 → 서버가 Creem에 검증(`/v1/licenses/activate`) → 서명 토큰 발급. **웹훅·DB·계정 시스템 불필요.**
+구매 흐름: 사이트가 Creem 결제 세션 생성 → Creem 결제 → 성공 URL 복귀 → 서버가 checkout ID로 완료 상태와 상품 ID 재검증 → 장기 서명 다운로드 링크 발급 → 비공개 PDF 전달. 로그인과 데이터베이스는 사용하지 않는다.
 
 ## 4. 주간 루틴 (합계 약 2.5~3시간)
 

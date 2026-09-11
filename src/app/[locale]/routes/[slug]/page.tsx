@@ -10,6 +10,11 @@ import { LeafletMap, type MapMarker } from "@/components/LeafletMap";
 import { SourcedImage } from "@/components/SourcedImage";
 import { Icon, Pill, Rule } from "@/components/ui";
 import { JsonLd } from "@/components/JsonLd";
+import {
+  EditorialDetailHeader,
+  EditorialDetailShell,
+  EditorialPolaroid,
+} from "@/components/EditorialDetail";
 
 export function generateStaticParams() {
   return LOCALES.flatMap((locale) =>
@@ -48,7 +53,7 @@ export default async function RoutePage({
     .map((s) => lShow(s!, locale));
 
   return (
-    <article className="mx-auto max-w-4xl px-4 py-10">
+    <EditorialDetailShell category="route">
       <nav className="text-xs font-semibold text-ink-faint">
         <Link href={l(locale, "/routes")} className="hover:text-indigo">
           {dict.nav.routes}
@@ -56,7 +61,7 @@ export default async function RoutePage({
         / {route.title}
       </nav>
 
-      <header className="mt-5">
+      <EditorialDetailHeader>
         <div className="flex flex-wrap items-center gap-1.5">
           <Pill tone="indigo">
             {route.days} {dict.common.days}
@@ -78,10 +83,10 @@ export default async function RoutePage({
             </Pill>
           ))}
         </div>
-      </header>
+      </EditorialDetailHeader>
 
       {heroSpot ? (
-        <div className="mt-6">
+        <EditorialPolaroid className="mt-6">
           <SourcedImage
             slug={heroSpot}
             alt={route.title}
@@ -89,7 +94,7 @@ export default async function RoutePage({
             priority
             fallbackTitle={route.title}
           />
-        </div>
+        </EditorialPolaroid>
       ) : null}
 
       {/* Day-by-day timeline */}
@@ -230,6 +235,6 @@ export default async function RoutePage({
           })),
         }}
       />
-    </article>
+    </EditorialDetailShell>
   );
 }

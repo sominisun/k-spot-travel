@@ -1,5 +1,45 @@
 @import "tailwindcss" source("../");
 
+@font-face {
+  font-family: "Paperlogy";
+  src: url("/fonts/Paperlogy-6SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Paperlogy";
+  src: url("/fonts/Paperlogy-8ExtraBold.woff2") format("woff2");
+  font-weight: 700 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("/fonts/Pretendard-Regular.woff2") format("woff2");
+  font-weight: 400 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("/fonts/Pretendard-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("/fonts/Pretendard-Bold.woff2") format("woff2");
+  font-weight: 700 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* ---- Design constitution: white paper, ink, one indigo. 4px/8px radii. ---- */
 @theme {
   --color-paper: #ffffff;
@@ -15,28 +55,19 @@
   --color-kred: #c8102e;
 }
 
-/* Runtime font mapping — --fd/--fb are set per locale below. */
+/* Approved Korea Lens typography: Paperlogy display, Pretendard body/UI. */
 @theme inline {
   --font-display: var(--fd);
   --font-body: var(--fb);
 }
 
 html.loc-en,
-html.loc-es {
-  --fd: var(--f-caslon), Georgia, serif;
-  --fb: var(--f-inter), system-ui, sans-serif;
-}
-html.loc-ko {
-  --fd: var(--f-serif-kr), var(--f-caslon), serif;
-  --fb: var(--f-sans-kr), var(--f-inter), sans-serif;
-}
-html.loc-ja {
-  --fd: var(--f-serif-jp), var(--f-caslon), serif;
-  --fb: var(--f-sans-jp), var(--f-inter), sans-serif;
-}
+html.loc-es,
+html.loc-ko,
+html.loc-ja,
 html.loc-zh {
-  --fd: var(--f-serif-sc), var(--f-caslon), serif;
-  --fb: var(--f-sans-sc), var(--f-inter), sans-serif;
+  --fd: "Paperlogy", "Pretendard", system-ui, sans-serif;
+  --fb: "Pretendard", system-ui, sans-serif;
 }
 
 html {
@@ -52,9 +83,237 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--fd);
+}
+
 ::selection {
   background: var(--color-indigo-soft);
   color: var(--color-indigo-deep);
+}
+
+/* Shared Korea Lens editorial frame for every catalogue detail page. */
+.editorial-detail {
+  --lens-sea: #315ade;
+  --lens-sky: #2497c9;
+  --lens-sky-ink: #176482;
+  --lens-sun: #ffd23f;
+  --lens-orange: #ffae20;
+  --detail-accent: #ffae20;
+  --detail-wash: rgba(255, 210, 63, .2);
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  color: #17243d;
+  font-family: var(--fb);
+}
+
+.editorial-detail[data-detail-category="spot"] {
+  --detail-accent: #2497c9;
+  --detail-wash: rgba(36, 151, 201, .18);
+}
+
+.editorial-detail[data-detail-category="route"] {
+  --detail-accent: #ffae20;
+  --detail-wash: rgba(255, 174, 32, .2);
+}
+
+.editorial-detail[data-detail-category="food"] {
+  --detail-accent: #c44c00;
+  --detail-wash: rgba(196, 76, 0, .14);
+}
+
+.editorial-detail[data-detail-category="guide"] {
+  --detail-accent: #176482;
+  --detail-wash: rgba(23, 100, 130, .15);
+}
+
+.editorial-detail::before {
+  position: absolute;
+  z-index: -1;
+  top: 54px;
+  right: -38px;
+  left: -38px;
+  height: 270px;
+  content: "";
+  opacity: .58;
+  background:
+    linear-gradient(102deg, color-mix(in srgb, var(--detail-accent) 46%, transparent) 0 12%, transparent 12% 78%, var(--detail-wash) 78%),
+    url("/textures/kspot-handmade-paper-v1.jpg") center / cover;
+  background-blend-mode: multiply,soft-light;
+  box-shadow: 0 24px 44px rgba(23,36,61,.12);
+  -webkit-mask: url("/textures/kspot-torn-paper-mask-v1.png") center / 100% 100% no-repeat;
+  mask: url("/textures/kspot-torn-paper-mask-v1.png") center / 100% 100% no-repeat;
+  clip-path: polygon(0 8%,44% 0,78% 7%,100% 2%,97% 31%,100% 66%,96% 100%,58% 94%,23% 100%,2% 92%,5% 56%);
+}
+
+.editorial-detail > nav {
+  color: var(--lens-sky-ink);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.editorial-detail-header {
+  position: relative;
+  isolation: isolate;
+  min-height: 218px;
+  padding: 28px 30px 34px;
+  margin-right: -26px;
+  margin-left: -26px;
+}
+
+.editorial-detail-header::before {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  content: "";
+  background:
+    linear-gradient(112deg, rgba(255,255,255,.82), var(--detail-wash)),
+    url("/textures/kspot-handmade-paper-v1.jpg") center / cover;
+  background-blend-mode: normal,soft-light;
+  box-shadow: 0 16px 34px rgba(23,36,61,.09);
+  -webkit-mask: url("/textures/kspot-torn-paper-mask-v1.png") center / 100% 100% no-repeat;
+  mask: url("/textures/kspot-torn-paper-mask-v1.png") center / 100% 100% no-repeat;
+}
+
+.editorial-detail-header::after {
+  position: absolute;
+  z-index: -1;
+  right: 18px;
+  bottom: 17px;
+  width: 124px;
+  height: 34px;
+  content: "";
+  opacity: .76;
+  background: linear-gradient(var(--detail-accent),var(--detail-accent)),url("/textures/kspot-handmade-paper-v1.jpg") center / cover;
+  background-blend-mode: multiply,soft-light;
+  clip-path: polygon(3% 11%,97% 0,94% 92%,0 100%);
+  transform: rotate(-3deg);
+}
+
+.editorial-detail-header h1 {
+  max-width: 760px;
+  color: var(--lens-sea);
+  font-family: var(--fd);
+  font-weight: 800;
+  letter-spacing: -.025em;
+  line-height: .98;
+  text-wrap: balance;
+}
+
+.editorial-detail h2,
+.editorial-detail h3 {
+  font-family: var(--fd);
+  letter-spacing: -.02em;
+}
+
+.editorial-detail section > h2 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #17243d;
+}
+
+.editorial-detail section > h2::after {
+  height: 2px;
+  min-width: 42px;
+  flex: 1;
+  content: "";
+  opacity: .58;
+  background: linear-gradient(90deg, var(--detail-accent), transparent);
+}
+
+.editorial-polaroid {
+  position: relative;
+  z-index: 1;
+  padding: 11px 11px 34px;
+  background: #fff;
+  box-shadow: 0 24px 54px rgba(23,36,61,.2);
+  transform: rotate(-.8deg);
+}
+
+.editorial-polaroid::before {
+  position: absolute;
+  z-index: 3;
+  top: -14px;
+  left: 43%;
+  width: 92px;
+  height: 28px;
+  content: "";
+  opacity: .82;
+  background: linear-gradient(rgba(255,210,63,.72),rgba(255,210,63,.72)),url("/textures/kspot-handmade-paper-v1.jpg") center / cover;
+  background-blend-mode: multiply,soft-light;
+  clip-path: polygon(4% 8%,100% 0,95% 91%,0 100%);
+  transform: rotate(-2deg);
+}
+
+.editorial-polaroid > figure > div,
+.editorial-detail section figure:has(img) > div {
+  border-radius: 1px !important;
+}
+
+.editorial-polaroid > figure:not(:has(img)) {
+  position: relative;
+  overflow: hidden;
+  border: 0;
+  background:
+    linear-gradient(135deg, transparent 0 46%, color-mix(in srgb, var(--detail-accent) 14%, transparent) 46% 47%, transparent 47%),
+    repeating-linear-gradient(0deg, transparent 0 25px, rgba(23,36,61,.045) 26px),
+    url("/textures/kspot-handmade-paper-v1.jpg") center / cover,
+    #f3efe7;
+  background-blend-mode: normal,multiply,soft-light,normal;
+}
+
+.editorial-polaroid > figure:not(:has(img))::before,
+.editorial-polaroid > figure:not(:has(img))::after {
+  position: absolute;
+  content: "";
+  background: var(--detail-accent);
+  opacity: .42;
+  clip-path: polygon(3% 8%,100% 0,94% 92%,0 100%);
+}
+
+.editorial-polaroid > figure:not(:has(img))::before { top: 14%; right: -5%; width: 32%; height: 14%; transform: rotate(-4deg); }
+.editorial-polaroid > figure:not(:has(img))::after { bottom: 10%; left: -4%; width: 46%; height: 18%; transform: rotate(3deg); }
+
+.editorial-polaroid > figure:not(:has(img)) > span {
+  position: relative;
+  z-index: 1;
+}
+
+.editorial-polaroid figcaption {
+  margin: 8px 3px -23px !important;
+}
+
+.editorial-detail section figure:has(img) {
+  padding: 7px 7px 22px;
+  background: #fff;
+  box-shadow: 0 14px 30px rgba(23,36,61,.16);
+  transform: rotate(.7deg);
+}
+
+.editorial-detail section figure:not(:has(img)) {
+  border: 1px dashed color-mix(in srgb, var(--detail-accent) 52%, #d8dde6);
+  background:
+    linear-gradient(120deg, rgba(255,255,255,.82), var(--detail-wash)),
+    url("/textures/kspot-handmade-paper-v1.jpg") center / cover;
+  background-blend-mode: normal,soft-light;
+  box-shadow: 0 12px 24px rgba(23,36,61,.08);
+}
+
+.editorial-detail section figure:has(img):nth-of-type(even) {
+  transform: rotate(-.9deg);
+}
+
+@media (max-width: 640px) {
+  .editorial-detail::before { right: -16px; left: -16px; height: 300px; }
+  .editorial-detail-header { min-height: 0; padding: 22px 14px 28px; margin-right: -10px; margin-left: -10px; }
+  .editorial-detail-header::after { right: 10px; bottom: 8px; width: 84px; height: 24px; }
+  .editorial-polaroid { padding: 7px 7px 27px; transform: rotate(-.35deg); }
+  .editorial-polaroid::before { left: 38%; width: 72px; height: 22px; }
 }
 
 .leaflet-popup-content-wrapper {
@@ -70,4 +329,26 @@ body:has(.korea-lens-landing) > header,
 body:has(.korea-lens-landing) > footer,
 body:has(.korea-lens-landing) > button {
   display: none;
+}
+
+.korea-lens-detail-body {
+  width: min(960px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 8px 0 64px;
+  color: #17243d;
+  font-family: var(--fb);
+}
+
+.korea-lens-detail-body > section {
+  scroll-margin-top: 24px;
+}
+
+.korea-lens-detail-body > section > h2 {
+  font-family: var(--fd);
+  font-size: clamp(28px, 3.4vw, 38px);
+  line-height: 1.05;
+}
+
+@media (max-width: 640px) {
+  .korea-lens-detail-body { width: calc(100% - 32px); }
 }

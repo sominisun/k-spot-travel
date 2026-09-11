@@ -9,14 +9,14 @@ export const esShows: Record<string, ShowL10n> = {
     whyVisit: "Los juegos se rodaron en sets, pero el mundo de Gi-hun es el Seúl real: las callejuelas obreras de Ssangmun-dong y el andén donde el Reclutador cambió todo con el ddakji. Caminarlas conecta el fenómeno con la ciudad que lo creó.",
     scenes: {
       "ssangmun-dong-neighborhood": "El barrio de Gi-hun — los mercados y cuestas del norte de Seúl que sostienen toda la serie.",
-      "yangjae-citizens-forest-station": "El andén donde el Reclutador desafía a Gi-hun al ddakji — la bofetada que dio la vuelta al mundo.",
+      "seoul-forest-station": "El andén de Seoul Forest donde el Reclutador propone el ddakji a Gi-hun, confirmado por Netflix.",
     },
   },
   "when-life-gives-you-tangerines": {
     title: "Si la vida te da mandarinas...",
     genres: ["Romance", "Saga familiar"],
     synopsis: "Un retrato de cuatro estaciones del amor de Ae-sun y Gwan-sik, desplegado a lo largo de décadas de vida en Jeju desde los años 50. El K-drama más querido de 2025 en el mundo — una obra maestra de lágrimas y mandarinas.",
-    whyVisit: "Es la carta de amor de Jeju a sí misma: aldeas de muros de piedra, campos de canola y el mar de las haenyeo. El turismo se disparó tras el estreno; recorrer la isla de Ae-sun es la ruta más emotiva de este sitio.",
+    whyVisit: "Es la carta de amor de Jeju a sí misma: aldeas de piedra, el mar de las haenyeo y una costa volcánica marcada por la distancia y el trabajo. Recorre una parte de la isla con calma, no una lista completa.",
     scenes: {
       "gwangnyeong-ri-village": "Las callejuelas de piedra que interpretaron el pueblo natal de Ae-sun — muros de lava, tejados bajos y mandarinos en los patios.",
       "handam-coastal-trail": "El paseo costero de Aewol que enmarca los momentos junto al mar de la pareja.",
@@ -129,7 +129,7 @@ export const esShows: Record<string, ShowL10n> = {
   "culinary-class-wars": {
     genres: ["Cocina", "Competición"],
     synopsis: "Cien chefs — retadores anónimos 'Cuchara Negra' contra maestros consagrados 'Cuchara Blanca' — batallan en duelos a ciegas. El programa que dejó al mundo entero con hambre de Seúl.",
-    whyVisit: "Es de los pocos programas que literalmente puedes saborear: las reservas en los restaurantes de los concursantes subieron más de un 300% y Corea puso el gastroturismo en el centro de su estrategia. Nuestra sección Gastronomía mapea cada restaurante verificado con probabilidades honestas de mesa.",
+    whyVisit: "Es de los pocos programas que puedes saborear: elige un restaurante de participante actualmente verificado o un mercado tradicional como contexto cultural, y confirma las reglas de reserva antes de organizar el día en torno a una mesa.",
     scenes: {
       "gwangjang-market": "El hogar espiritual de la cultura que celebra el programa — planchas de bindaetteok, el callejón del yukhoe y mayak gimbap en una sola galería bulliciosa.",
     },
@@ -312,13 +312,13 @@ export const esSpots: Record<string, SpotL10n> = {
     admission: "Gratis",
     tips: ["Es zona residencial, no una atracción — pasea el mercado, come local y fotografía con discreción.", "Súmale una parada de chimaek: pollo frito y cerveza son el idioma del barrio."],
   },
-  "yangjae-citizens-forest-station": {
-    name: "Estación Yangjae Citizen's Forest",
-    area: "Seocho-gu, Seúl",
-    description: "El andén tranquilo de la línea Sinbundang donde el Reclutador juega al ddakji con Gi-hun. El parque contiguo convierte la visita en una peregrinación amable.",
-    howToGet: "Línea Sinbundang hasta Yangjae Citizen's Forest.",
+  "seoul-forest-station": {
+    name: "Estación Seoul Forest",
+    area: "Seongdong-gu, Seúl",
+    description: "La estación de la línea Suin-Bundang que Netflix identifica para la escena del Reclutador y el ddakji. Continúa la visita breve en el cercano Seoul Forest.",
+    howToGet: "Línea Suin-Bundang hasta Seoul Forest.",
     admission: "Tarifa normal de metro",
-    tips: ["Compra un set de ddakji en una papelería antes, para la foto.", "Es un andén operativo — recreaciones breves y corteses."],
+    tips: ["No representes el juego ni bloquees el paso en el andén.", "Haz una visita breve y continúa en Seoul Forest."],
   },
   "gwangnyeong-ri-village": {
     name: "Aldea de Gwangnyeong-ri",

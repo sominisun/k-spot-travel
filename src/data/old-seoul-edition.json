@@ -1,0 +1,180 @@
+{
+  "product": {
+    "sku": "KSPOT-TE-01",
+    "name": "K-SPOT Trip Edition 01 - Old Seoul on Screen",
+    "shortName": "Old Seoul on Screen",
+    "subtitle": "Stories, Streets and a Korean Table",
+    "price": "$4.90",
+    "format": "10-page mobile-ready PDF",
+    "version": "1.0",
+    "verifiedOn": "2026-09-09",
+    "season": "Year-round; strongest in spring and autumn",
+    "startArea": "City Hall Station, Seoul",
+    "promise": "One coherent day in old Seoul, edited through the screen - with the context to understand it and the practical details to walk it.",
+    "creemDescription": "A 10-page, editor-curated field edition for one screen-inspired day through Deoksugung, Bukchon, Gwangjang Market and Sewoon Arcade, with timed transfers, Korean address cards, map QR codes and five fallback versions.",
+    "refund": "Full refund within 14 days of purchase if the PDF has not been downloaded or delivered. Contact hello@kspottravel.com with the order email.",
+    "delivery": "Instant PDF download after checkout. No account required."
+  },
+  "freePage": {
+    "kicker": "K-SPOT TRIP EDITION 01",
+    "headline": "Old Seoul is never only old.",
+    "deck": "Palace stone, hanok lanes, market steam and a concrete arcade reveal how screen stories keep placing different eras of Seoul in the same frame.",
+    "essayTitle": "Why the screen returns to these streets",
+    "essay": [
+      "Old Seoul works on screen because its history is not sealed behind one gate. At Deoksugung, Korean palace buildings sit beside the Western forms of the Korean Empire. In Bukchon, lived-in hanok lanes remain part of a modern neighborhood. Farther east, Gwangjang Market and Sewoon Arcade turn trade, food and postwar industry into a city texture that still moves.",
+      "This route uses three kinds of connection honestly. Bukchon's public streets are linked to True Beauty by an official tourism source. Gwangjang Market's food alley is connected to Netflix's Street Food. Sewoon Arcade is the confirmed stand-in for Geumga Plaza in Vincenzo. Deoksugung and Jeongdong open the day as an editorial pairing: the right historical prologue, without claiming one specific scene."
+    ],
+    "tripCutTitle": "One day, four acts",
+    "tripCut": [
+      "09:00 - Deoksugung and Jeongdong: old Seoul meeting the Korean Empire",
+      "10:50 - Bukchon: public streets used across True Beauty",
+      "13:00 - Gwangjang Market: the working table seen in Street Food",
+      "14:35 - Sewoon Arcade and Cheonggyecheon: Vincenzo's Geumga Plaza",
+      "16:10 - Euljiro finish: coffee, rest or an early dinner"
+    ],
+    "safety": [
+      "Bukchon is residential. Use the public Yunboseon-gil approach, keep voices low and never photograph through doors or windows.",
+      "Do not enter Bukchon-ro 11-gil's red zone before 10:00 or after 17:00. Sunday is the neighborhood's designated rest day; use the Sunday version instead.",
+      "Market aisles and Sewoon workshops are working spaces. Keep bags close, ask before photographing people and yield to carts and deliveries.",
+      "Recheck operating information on the morning of travel. Temporary closures and special-event controls can override regular hours."
+    ]
+  },
+  "day": {
+    "recommendedDays": "Tuesday-Saturday",
+    "start": "09:00",
+    "finish": "17:00",
+    "distance": "About 5 km walking, plus one subway transfer",
+    "movingTime": "About 75 minutes",
+    "difficulty": "Moderate: uneven stone, slopes and stairs",
+    "indoorOutdoor": "Mostly outdoors; indoor shelter at the palace, market and arcade",
+    "budget": "KRW 22,000-45,000 excluding shopping",
+    "routeNote": "Times are editorial allowances, not live navigation estimates. Recheck the route in Naver Map before leaving each stop."
+  },
+  "legend": [
+    { "label": "SCREEN CONFIRMED", "meaning": "An official tourism source identifies the place or area on screen." },
+    { "label": "EDITOR'S PAIRING", "meaning": "Chosen to make the day coherent; it is not presented as a confirmed filming site." },
+    { "label": "WORKING PLACE", "meaning": "A real neighborhood, market or business where daily life comes first." }
+  ],
+  "stops": [
+    {
+      "act": "ACT 1",
+      "actTitle": "Opening in old Seoul",
+      "name": "Deoksugung Palace and Stonewall Walkway",
+      "koreanName": "덕수궁 · 덕수궁 돌담길",
+      "connection": "EDITOR'S PAIRING",
+      "screenContext": "The Seoul Metropolitan Government describes the stonewall walkway as a location used by many television dramas. Here it serves as the day's historical prologue rather than a claim about one title.",
+      "arrival": "09:00",
+      "stay": "75 minutes",
+      "depart": "10:15",
+      "address": "99 Sejong-daero, Jung-gu, Seoul",
+      "koreanAddress": "서울특별시 중구 세종대로 99",
+      "entrance": "Daehanmun Gate, beside City Hall Station exits 1-2",
+      "hours": "Palace 09:00-21:00, last admission 20:00; closed Monday. Stonewall Walkway is open 24 hours.",
+      "price": "KRW 1,000 adult general admission; verify special admission rules",
+      "routeToNext": "City Hall Station Line 1 to Jongno 3-ga, transfer to Line 3 for Anguk. Allow 35 minutes including the transfer and exit walk.",
+      "etiquette": "Keep the palace visit focused: Daehanmun, Junghwajeon and the traditional-Western contrast. Do not let a long museum stop break the route.",
+      "planB": "On Monday or during an unexpected palace closure, walk the public stonewall path and Jeongdong-gil for 45 minutes, then leave for Anguk at 09:50.",
+      "naverQuery": "덕수궁 대한문",
+      "googleQuery": "Deoksugung Palace Daehanmun Gate"
+    },
+    {
+      "act": "ACT 2",
+      "actTitle": "The city between eras",
+      "name": "Bukchon public street cluster",
+      "koreanName": "북촌 윤보선길 일대",
+      "connection": "SCREEN CONFIRMED · WORKING PLACE",
+      "screenContext": "VISITKOREA identifies the Bukchon area between Gyeongbokgung, Changdeokgung and Jongmyo as a major True Beauty filming area and recommends starting on Yunboseon-gil from Anguk Station Exit 1.",
+      "arrival": "10:50",
+      "stay": "70 minutes",
+      "depart": "12:00",
+      "address": "Yunboseon-gil area, Jongno-gu, Seoul",
+      "koreanAddress": "서울특별시 종로구 윤보선길 일대",
+      "entrance": "Anguk Station Line 3, Exit 1; remain on public commercial and cultural streets",
+      "hours": "Public route planned for 10:00-17:00 Monday-Saturday. Do not enter the red zone during restricted hours; use the Sunday version on Sunday.",
+      "price": "Free for the public street route; shops and museums vary",
+      "routeToNext": "Walk back toward Anguk, then take Line 3 to Jongno 3-ga and Line 1 to Jongno 5-ga. Allow 30 minutes including transfers, exits and market entry.",
+      "etiquette": "No doorway portraits, drones, loud group calls or residence close-ups. Treat school gates and closed businesses as boundaries, not photo props.",
+      "planB": "On Sunday, replace Bukchon with Seoul Museum of Craft Art and Insadong's public cultural streets, then continue to Gwangjang Market's food alley.",
+      "naverQuery": "북촌 윤보선길",
+      "googleQuery": "Yunboseon-gil Bukchon Seoul"
+    },
+    {
+      "act": "ACT 3",
+      "actTitle": "A Korean table",
+      "name": "Gwangjang Market Food Street",
+      "koreanName": "광장시장 먹거리장터",
+      "connection": "SCREEN CONFIRMED · WORKING PLACE",
+      "screenContext": "Official tourism guides note that a noodle stall in Gwangjang Market appeared in Netflix's Street Food. The wider market remains a working place, not a studio set.",
+      "arrival": "13:00",
+      "stay": "80 minutes",
+      "depart": "14:20",
+      "address": "88 Changgyeonggung-ro, Jongno-gu, Seoul",
+      "koreanAddress": "서울특별시 종로구 창경궁로 88",
+      "entrance": "Jongno 5-ga Station Line 1, Exit 7 or 8; enter the food street from the east side",
+      "hours": "General market 09:00-18:00; food street 09:00-23:00. General market closes Sunday, while the food street is listed as open year-round.",
+      "price": "Plan KRW 12,000-25,000 per person for a shared tasting lunch; prices vary by stall",
+      "routeToNext": "Walk west along Cheonggyecheon to Sewoon Arcade. Official tourism guidance describes this as about a 10-minute walk; allow 15 minutes at an easy pace.",
+      "etiquette": "Choose one seated stall before adding snacks. Ask before filming vendors, keep narrow aisles moving and do not occupy a seat after finishing.",
+      "planB": "If the food alley is too crowded, use a seated restaurant on the market perimeter or move the meal to Euljiro; keep the market visit to one walkthrough.",
+      "naverQuery": "광장시장 먹거리장터",
+      "googleQuery": "Gwangjang Market Food Street"
+    },
+    {
+      "act": "ACT 4",
+      "actTitle": "Evening after the scene",
+      "name": "Sewoon Arcade and Cheonggyecheon",
+      "koreanName": "세운상가 · 청계천",
+      "connection": "SCREEN CONFIRMED · WORKING PLACE",
+      "screenContext": "VISITKOREA confirms that Sewoon Arcade stood in for Geumga Plaza in Vincenzo, including the surrounding plaza and the tteokbokki sequence.",
+      "arrival": "14:35",
+      "stay": "90 minutes",
+      "depart": "16:05",
+      "address": "159 Cheonggyecheon-ro, Jongno-gu, Seoul",
+      "koreanAddress": "서울특별시 종로구 청계천로 159",
+      "entrance": "Use the public plaza and arcade entrances facing Cheonggyecheon; some workshop levels may be closed",
+      "hours": "Official tourism listing: 09:00-20:00, open year-round. Individual shops and decks keep their own hours.",
+      "price": "Free for public circulation; purchases optional",
+      "routeToNext": "Finish with a 15-25 minute Cheonggyecheon walk or an Euljiro cafe. Euljiro 3-ga and 4-ga stations provide several subway lines home.",
+      "etiquette": "Yield to workshop traffic, keep away from loading areas and do not assume every corridor is a visitor attraction.",
+      "planB": "If upper levels or the plaza are closed, view the public exterior from Cheonggyecheon, then continue on the stream or move to an Euljiro cafe.",
+      "naverQuery": "세운상가",
+      "googleQuery": "Sewoon Arcade Seoul"
+    }
+  ],
+  "food": {
+    "title": "Build one meal, not a checklist",
+    "booking": "No reservation is required for this edition. Deoksugung tickets are sold onsite; market stalls are walk-in.",
+    "order": [
+      "Start with one anchor dish: bindaetteok, kalguksu or mandu.",
+      "Add one shared bite only after sitting down. A crowded aisle is a poor place to compare ten stalls.",
+      "Useful Korean: 'One serving, please' = 일 인분 주세요. 'Is this spicy?' = 이거 매워요?",
+      "For allergies, show a translated allergy card. Cross-contact is common at open stalls."
+    ],
+    "fallback": "If queues exceed 20 minutes, use a seated perimeter restaurant or save the main meal for Euljiro. The route does not depend on one celebrity stall."
+  },
+  "variants": {
+    "rain": "Keep Deoksugung brief, replace the Bukchon lane loop with Seoul Museum of Craft Art, eat seated inside Gwangjang Market, and use covered levels at Sewoon Arcade.",
+    "lowEnergy": "Use taxis for Deoksugung to Anguk and Anguk to Gwangjang. Limit Bukchon to Yunboseon-gil and remove the final Cheonggyecheon walk.",
+    "lateStart": "Start Bukchon at 11:00, eat at 12:30, reach Sewoon by 14:30, and move Deoksugung to a separate evening visit before 20:00 entry. Never push Bukchon past 17:00.",
+    "monday": "Deoksugung Palace is closed. Use the public stonewall and Jeongdong-gil, then follow the normal route.",
+    "sunday": "Bukchon alleyways have a designated rest day and the general market is closed. Replace Bukchon with Seoul Museum of Craft Art plus Insadong, then use Gwangjang's food street only if operating that day; otherwise eat in Euljiro."
+  },
+  "addressCards": [
+    { "label": "Deoksugung", "korean": "덕수궁 대한문", "address": "서울특별시 중구 세종대로 99", "question": "덕수궁 대한문 앞에 내려 주세요." },
+    { "label": "Bukchon start", "korean": "북촌 윤보선길", "address": "서울특별시 종로구 윤보선길 일대", "question": "안국역 1번 출구로 가 주세요." },
+    { "label": "Gwangjang Market", "korean": "광장시장 먹거리장터", "address": "서울특별시 종로구 창경궁로 88", "question": "광장시장 동문 쪽에 내려 주세요." },
+    { "label": "Sewoon Arcade", "korean": "세운상가", "address": "서울특별시 종로구 청계천로 159", "question": "세운상가 청계천 쪽에 내려 주세요." }
+  ],
+  "sources": [
+    { "title": "Deoksugung Palace - VISITKOREA", "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=110650", "supports": "address, hours, Monday closure, admission" },
+    { "title": "A Walk Through Time - Seoul official guide", "url": "https://world.seoul.go.kr/wp-content/uploads/2025/01/2025-Tourist-guidebookENG.pdf", "supports": "stonewall walkway access and palace visitor details" },
+    { "title": "Captivated by Seoul - Seoul Metropolitan Government", "url": "https://english.seoul.go.kr/wp-content/uploads/2023/05/Captivated_by_Seoul.pdf", "supports": "stonewall walkway screen context" },
+    { "title": "Bukchon visitor restrictions - Seoul Metropolitan Government", "url": "https://english.seoul.go.kr/notice-on-restrictions-for-tourist-visits-to-bukchon-special-management-area-effective-from-november-2024/", "supports": "red-zone hours, enforcement, Sunday rest day" },
+    { "title": "Behind the Scenes of True Beauty - VISITKOREA", "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=138100", "supports": "Bukchon screen connection and Yunboseon-gil approach" },
+    { "title": "Gwangjang Market - VISITKOREA", "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=106345", "supports": "address, hours, Sunday operation and access" },
+    { "title": "Meet the Past and Present of Seoul - VISITKOREA", "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=278&vcontsId=138010", "supports": "Street Food connection and market food context" },
+    { "title": "K-Foods in K-Dramas - VISITKOREA", "url": "https://english.visitkorea.or.kr/svc/thingsToDo/foodTrip/special_view.do?menuSn=536&vcontsId=187425", "supports": "Vincenzo tteokbokki scene and walk from Gwangjang" },
+    { "title": "Vincenzo filming locations - VISITKOREA", "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=224799", "supports": "Sewoon Arcade screen connection, address, hours and access" }
+  ],
+  "updatePolicy": "Core places are rechecked before each edition revision and at least quarterly while the edition is sold. Buyers should recheck time-sensitive details on the official links on the morning of travel. Corrections: hello@kspottravel.com."
+}

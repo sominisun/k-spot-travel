@@ -178,6 +178,21 @@
   line-height: 1.68;
 }
 
+.draftNotice {
+  width: fit-content;
+  margin: 12px 0 0;
+  padding: 5px 9px;
+  border: 1px solid rgba(196, 76, 0, .28);
+  border-radius: 999px;
+  background: rgba(255, 210, 63, .16);
+  color: var(--tangerine);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
 .trustStrip {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -235,8 +250,12 @@
   inset: 6% 1% 4% 2%;
   background:
     linear-gradient(86deg, transparent 0 53%, rgba(49, 90, 222, .08) 53% 55%, transparent 55%),
+    url("/textures/kspot-handmade-paper-v1.jpg") center / cover,
     #eee9df;
+  background-blend-mode: normal, soft-light, normal;
   box-shadow: 0 22px 42px rgba(23, 36, 61, .14);
+  -webkit-mask: url("/textures/kspot-torn-paper-mask-v1.png") center / 100% 100% no-repeat;
+  mask: url("/textures/kspot-torn-paper-mask-v1.png") center / 100% 100% no-repeat;
   clip-path: polygon(0 5%, 10% 3%, 17% 6%, 27% 2%, 39% 5%, 50% 1%, 61% 4%, 72% 2%, 84% 6%, 100% 3%, 97% 17%, 100% 31%, 98% 47%, 100% 62%, 97% 78%, 99% 96%, 87% 94%, 76% 98%, 64% 95%, 52% 99%, 39% 96%, 28% 99%, 16% 95%, 0 98%, 3% 81%, 0 64%, 2% 49%, 0 32%, 3% 17%);
   transform: rotate(-1.1deg);
 }
@@ -252,8 +271,12 @@
   color: rgba(23, 36, 61, .78);
   background:
     repeating-linear-gradient(0deg, transparent 0 8px, rgba(23, 36, 61, .06) 8px 9px),
+    url("/textures/kspot-handmade-paper-v1.jpg") center / cover,
     #f6f1e8;
+  background-blend-mode: multiply, soft-light, normal;
   box-shadow: 0 12px 24px rgba(23, 36, 61, .12);
+  -webkit-mask: url("/textures/kspot-torn-paper-mask-v1.png") center / 100% 100% no-repeat;
+  mask: url("/textures/kspot-torn-paper-mask-v1.png") center / 100% 100% no-repeat;
   clip-path: polygon(0 3%, 14% 0, 28% 4%, 43% 1%, 58% 5%, 73% 2%, 100% 6%, 96% 23%, 100% 43%, 95% 62%, 98% 83%, 89% 100%, 70% 96%, 52% 100%, 35% 95%, 17% 99%, 2% 94%);
   transform: rotate(-4deg);
   animation: paper-unfold .85s cubic-bezier(.2,.75,.2,1) .18s both;
@@ -286,8 +309,11 @@
   height: 76%;
   top: 2%;
   right: .5%;
-  background: var(--sun);
+  background: linear-gradient(rgba(255,210,63,.92),rgba(255,210,63,.92)),url("/textures/kspot-handmade-paper-v1.jpg") center / cover;
+  background-blend-mode: multiply,soft-light;
   box-shadow: 0 10px 20px rgba(23, 36, 61, .1);
+  -webkit-mask: url("/textures/kspot-torn-paper-mask-v1.png") center / 100% 100% no-repeat;
+  mask: url("/textures/kspot-torn-paper-mask-v1.png") center / 100% 100% no-repeat;
   clip-path: polygon(9% 0, 93% 3%, 100% 18%, 94% 34%, 100% 51%, 93% 69%, 100% 86%, 88% 100%, 4% 96%, 10% 78%, 2% 61%, 8% 43%, 0 25%);
   transform: rotate(1.7deg);
   animation: sun-paper-rise .85s cubic-bezier(.2,.75,.2,1) .32s both;
@@ -304,6 +330,8 @@
     radial-gradient(circle at 24% 30%, rgba(255,255,255,.2) 0 6%, transparent 7%),
     linear-gradient(135deg, #35abd8 0%, #2497c9 58%, #168cf4 100%);
   filter: saturate(1.04);
+  -webkit-mask: url("/textures/kspot-torn-paper-mask-v1.png") center / 100% 100% no-repeat;
+  mask: url("/textures/kspot-torn-paper-mask-v1.png") center / 100% 100% no-repeat;
   clip-path: polygon(0 28%, 8% 19%, 17% 22%, 27% 12%, 37% 18%, 49% 8%, 60% 15%, 73% 5%, 85% 13%, 100% 0, 97% 25%, 100% 48%, 95% 70%, 99% 95%, 83% 91%, 68% 100%, 52% 92%, 36% 98%, 21% 90%, 5% 96%);
   transform-origin: 24% 50%;
   animation: watercolor-spread 1.05s cubic-bezier(.2,.7,.2,1) .35s both;
@@ -318,10 +346,16 @@
   pointer-events: none;
 }
 .sketchRoute,
+.routeShadow,
 .routeMask {
   fill: none;
   stroke-linecap: round;
   stroke-linejoin: round;
+}
+.routeUnderlay { opacity: .26; }
+.routeShadow {
+  stroke: #17243d;
+  stroke-dasharray: 2 8 11 7 4 10 14 9;
 }
 .routeMask {
   stroke: #fff;
@@ -329,46 +363,39 @@
   stroke-linecap: butt;
   stroke-dasharray: 1 1;
   stroke-dashoffset: 1;
-  animation: route-reveal-fade 5s linear .35s both;
+  animation: route-reveal-fade 5.07s linear .27s both;
 }
 .sketchRoute {
-  opacity: .64;
-  stroke: #fffdf6;
-  stroke-width: 2.6;
-  stroke-dasharray: 8 11;
-  filter: drop-shadow(0 1px 1px rgba(23, 36, 61, .44));
+  opacity: .82;
+  stroke: #fff0bc;
+  stroke-dasharray: 2 8 11 7 4 10 14 9;
+  filter: drop-shadow(0 0 1.4px rgba(23, 36, 61, .58));
 }
+.brush1 { stroke-width: 1.2; }
+.brush2 { stroke-width: 1.8; }
+.brush3 { stroke-width: 2.6; }
+.brush4 { stroke-width: 3.7; }
+.brush5 { stroke-width: 2.7; }
+.brush6 { stroke-width: 1.25; }
+.routeShadow.brush1 { stroke-width: 2.5; }
+.routeShadow.brush2 { stroke-width: 3.1; }
+.routeShadow.brush3 { stroke-width: 3.9; }
+.routeShadow.brush4 { stroke-width: 5; }
+.routeShadow.brush5 { stroke-width: 4; }
+.routeShadow.brush6 { stroke-width: 2.5; }
 .sketchPlane,
 .sketchPlaneRest {
-  filter: drop-shadow(1px 2px 0 rgba(255,255,255,.92));
+  filter: drop-shadow(0 4px 5px rgba(23,36,61,.35));
 }
 .sketchPlane {
+  visibility: hidden;
   opacity: 0;
   animation: plane-appear .01s linear .2s both;
 }
 .sketchPlaneRest {
   display: none;
 }
-.planeBody {
-  fill: rgba(255, 253, 246, .98);
-  stroke: var(--ink);
-  stroke-width: 2.6;
-  stroke-linejoin: round;
-  paint-order: stroke fill;
-}
-.planeShade {
-  fill: url("#paper-plane-hatch");
-  color: var(--ink);
-  stroke: var(--ink);
-  stroke-width: 1.2;
-}
-.planeFold {
-  fill: none;
-  stroke: var(--ink);
-  stroke-width: 2.2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
+.aircraftImage { transform-box: fill-box; transform-origin: center; }
 .heroPhotoMain,
 .heroPhotoSecondary {
   position: absolute;
@@ -508,42 +535,44 @@
 .passportStampRound {
   right: 5%;
   bottom: 3%;
-  width: 92px;
-  height: 92px;
-  border: 2px solid currentColor;
-  border-radius: 50%;
+  width: 96px;
+  height: 93px;
+  border: 0;
+  background: url("/stamps/kspot-ink-ring-v1.png") center/100% 100% no-repeat;
+  filter: saturate(.76) contrast(.92);
   transform: rotate(11deg);
   animation: stamp-hit .4s cubic-bezier(.2,.8,.2,1) 2.2s both;
 }
 .passportStampRound::before {
   position: absolute;
-  inset: 6px;
+  inset: 17%;
   content: "";
-  border: 1px dashed currentColor;
-  border-radius: inherit;
+  border-radius: 50%;
+  background: repeating-linear-gradient(102deg, transparent 0 5px, rgba(23, 100, 130, .11) 6px 7px);
+  mix-blend-mode: multiply;
 }
-.passportStampRound span { font-size: 6px; font-weight: 800; letter-spacing: .15em; }
-.passportStampRound strong { margin: 2px 0; font-family: "Paperlogy", sans-serif; font-size: 17px; line-height: 1; }
-.passportStampRound small { font-size: 6px; font-weight: 800; letter-spacing: .08em; }
+.passportStampRound span { position: relative; font-size: 6px; font-weight: 800; letter-spacing: .15em; text-shadow: .5px 0 currentColor; }
+.passportStampRound strong { position: relative; margin: 2px 0; font-family: "Paperlogy", sans-serif; font-size: 17px; line-height: 1; text-shadow: .6px 0 currentColor; }
+.passportStampRound small { position: relative; font-size: 6px; font-weight: 800; letter-spacing: .08em; }
 .passportStampAngle {
   left: 3%;
   top: 53%;
-  width: 72px;
-  height: 58px;
-  border: 1.5px solid rgba(196, 76, 0, .72);
-  color: rgba(196, 76, 0, .76);
-  clip-path: polygon(13% 0, 87% 0, 100% 24%, 100% 76%, 87% 100%, 13% 100%, 0 76%, 0 24%);
+  width: 86px;
+  height: 54px;
+  border: 0;
+  color: rgba(165,61,18,.84);
+  background: url("/stamps/kspot-ink-frame-v1.png") center/100% 100% no-repeat;
+  filter: saturate(.82) contrast(.9);
   transform: rotate(-9deg);
   animation: stamp-hit-angle .36s cubic-bezier(.2,.8,.2,1) 2.34s both;
 }
 .passportStampAngle::before {
   position: absolute;
-  inset: 4px;
+  inset: 14% 10%;
   content: "";
-  border: 1px solid currentColor;
-  clip-path: inherit;
+  background: repeating-linear-gradient(98deg,transparent 0 5px,rgba(196,76,0,.1) 6px 7px);
 }
-.passportStampAngle span { position: relative; z-index: 1; font-size: 8px; font-weight: 800; line-height: 1.05; letter-spacing: .08em; }
+.passportStampAngle span { position: relative; z-index: 1; font-size: 8px; font-weight: 800; line-height: 1.05; letter-spacing: .08em; text-shadow: .4px 0 currentColor; }
 .passportStampAngle small { position: relative; z-index: 1; margin-top: 4px; font-size: 5px; font-weight: 800; letter-spacing: .06em; }
 
 .chooser {
@@ -806,7 +835,7 @@
   background: #fff;
   box-shadow: 0 9px 20px rgba(23, 36, 61, .1);
 }
-.experienceMedia > figure > div { height: auto !important; border-radius: 1px !important; }
+.experienceMedia > figure > div { height: auto !important; aspect-ratio: 4 / 3 !important; border-radius: 1px !important; }
 .experienceMedia :global(figcaption) { margin-top: 9px !important; color: var(--muted) !important; }
 
 .mapSection { margin-top: 18px; }
@@ -871,6 +900,25 @@
 .adPlaceholder span { color: var(--teal-ink); font-size: 8px; font-weight: 800; letter-spacing: .18em; }
 .adPlaceholder p { margin: 3px 0 0; font-size: 10px; }
 
+.momentsSection { padding: 92px 0 0; }
+.momentGrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 36px; }
+.momentGrid article {
+  display: flex;
+  min-height: 300px;
+  padding: 30px;
+  flex-direction: column;
+  border: .5px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+}
+.momentGrid article > div { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.momentGrid article > div span { color: var(--tangerine); font-family: "Paperlogy"; font-size: 12px; font-weight: 800; }
+.momentGrid article > div small { color: var(--muted); font-size: 8px; font-style: normal; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+.momentGrid h3 { margin: 35px 0 0; color: var(--sea); font-size: 26px; line-height: 1.12; }
+.momentGrid p { margin: 15px 0 0; color: var(--muted); font-size: 13px; line-height: 1.68; }
+.momentGrid strong { margin-top: 18px; color: var(--ink); font-size: 13px; line-height: 1.55; }
+.momentGrid em { margin-top: auto; padding-top: 20px; border-top: .5px solid var(--line); color: var(--teal-ink); font-size: 11px; font-style: normal; line-height: 1.6; }
+
 .travelActions { padding: 100px 0 0; }
 .actionGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 36px; }
 .actionGrid article {
@@ -926,10 +974,10 @@
 .nextStory a strong { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 16px; }
 
 .sources { margin-bottom: 76px; border-top: .5px solid var(--line); border-bottom: .5px solid var(--line); }
-.sources summary { display: flex; cursor: pointer; list-style: none; align-items: center; justify-content: center; gap: 8px; padding: 18px; color: var(--muted); font-size: 11px; font-weight: 600; }
+.sources summary { display: flex; cursor: pointer; list-style: none; align-items: center; justify-content: center; gap: 8px; padding: 18px; color: var(--muted); font-size: 12px; font-weight: 600; }
 .sources ul { margin: 0; padding: 8px 24px 24px; list-style: none; }
-.sources li { padding: 8px 0; border-top: .5px solid var(--line); }
-.sources a { color: #49636b; font-size: 11px; }
+.sources li { padding: 10px 0; border-top: .5px solid var(--line); }
+.sources a { display: block; color: #49636b; font-size: 12px; line-height: 1.6; }
 .sources a span { margin-right: 8px; color: var(--tangerine); font-weight: 800; }
 
 .lensFooter {
@@ -987,13 +1035,13 @@
 
 @keyframes route-reveal-fade {
   0% { opacity: 1; stroke-dashoffset: 1; }
-  62% { opacity: 1; stroke-dashoffset: 0; }
-  72% { opacity: 1; stroke-dashoffset: 0; }
+  69% { opacity: 1; stroke-dashoffset: .045; }
+  74% { opacity: 1; stroke-dashoffset: .045; }
   99% { opacity: 1; stroke-dashoffset: -1; }
   100% { opacity: 0; stroke-dashoffset: -1; }
 }
 @keyframes plane-appear {
-  to { opacity: 1; }
+  from, to { visibility: visible; opacity: 1; }
 }
 
 @keyframes photo-reveal {
@@ -1106,6 +1154,9 @@
   .tripCut { grid-template-columns: 1fr; gap: 34px; margin-top: 62px; padding: 29px 21px; }
   .tripSave { grid-column: 1; width: 100%; }
   .travelActions { padding-top: 70px; }
+  .momentsSection { padding-top: 60px; }
+  .momentGrid { grid-template-columns: 1fr; }
+  .momentGrid article { min-height: 260px; padding: 24px; }
   .actionGrid { grid-template-columns: 1fr; }
   .actionGrid article { min-height: 245px; }
   .realityCheck { grid-template-columns: 1fr; gap: 34px; margin-top: 70px; padding: 29px 21px; }

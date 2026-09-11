@@ -110,8 +110,8 @@ export const routes: TravelRoute[] = [
         stops: [
           {
             time: "10:00",
-            spotSlug: "yangjae-citizens-forest-station",
-            note: "Recreate the Recruiter's ddakji challenge (bring your own ddakji).",
+            spotSlug: "seoul-forest-station",
+            note: "See the confirmed recruiter-scene station briefly, then continue above ground without blocking commuters.",
           },
           {
             time: "11:30",

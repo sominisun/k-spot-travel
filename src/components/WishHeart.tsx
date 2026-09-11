@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import { isWished, toggleWish, WISH_EVENT } from "@/lib/client-store";
-import { Icon } from "./ui";
 
 export function WishHeart({ id, size = 16 }: { id: string; size?: number }) {
   const [on, setOn] = useState(false);

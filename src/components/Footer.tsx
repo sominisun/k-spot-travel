@@ -3,6 +3,7 @@ import { l, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/dict";
 import { PARTNERS, SITE } from "@/lib/site";
 import { NewsletterForm } from "@/components/NewsletterForm";
+import { ConsentPreferencesButton } from "@/components/ConsentPreferencesButton";
 
 export function Footer({ locale, dict }: { locale: Locale; dict: Dict }) {
   const f = dict.footer;
@@ -44,10 +45,10 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dict }) {
     <footer className="mt-20 border-t border-line bg-band">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 md:grid-cols-[2fr_1fr_1fr_1fr]">
         <div>
-          <p className="font-display text-lg font-bold">
-            K<span className="text-indigo">·</span>SPOT{" "}
-            <span className="text-[10px] font-semibold tracking-[0.22em] text-ink-faint uppercase">
-              Travel
+          <p className="flex items-end gap-1 font-display tracking-tight">
+            <span className="text-lg font-extrabold leading-none"><span className="text-[#f26a2e]">K</span><span className="text-[#2497c9]">SPOT</span></span>
+            <span className="pb-px text-[8px] font-bold leading-none tracking-[0.16em] text-ink-faint uppercase">
+              Korea Lens
             </span>
           </p>
           <p className="mt-2 max-w-sm text-sm text-ink-soft">{f.tagline}</p>
@@ -119,7 +120,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dict }) {
         ))}
       </div>
       <div className="border-t border-line py-5 text-center text-xs text-ink-faint">
-        © {new Date().getFullYear()} {SITE.name}. {f.madeWith}
+        © {new Date().getFullYear()} {SITE.name}. {f.madeWith} · <ConsentPreferencesButton locale={locale} />
       </div>
     </footer>
   );

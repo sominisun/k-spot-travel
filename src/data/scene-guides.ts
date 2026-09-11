@@ -39,12 +39,12 @@ export const SCENE_GUIDES: Record<string, SceneGuide> = {
     nowNote:
       "This is a lived-in residential district, not a set: keep voices down, don't photograph into windows or open gates, and buy something at a corner store — the shopkeepers have seen a lot of pilgrims.",
   },
-  "squid-game:yangjae-citizens-forest-station": {
+  "squid-game:seoul-forest-station": {
     episode: "Episode 1",
     shotTip:
-      "The ddakji recruitment scene lives on the station bench. Any quiet bench on the platform reads correctly on camera — bring a folded blue and red ddakji (stationery stores sell them) as the prop that makes the photo.",
+      "Netflix identifies Seoul Forest Station for the ddakji recruitment scene. Observe the working platform briefly rather than staging the game or occupying a bench for a shoot.",
     nowNote:
-      "A working commuter station (Sinbundang line): shoot quickly between trains, keep clear of the platform edge, and skip rush hour entirely.",
+      "A working commuter station on the Suin-Bundang Line: keep clear of doors and platform edges, respect staff directions, and let passenger flow take priority.",
   },
   "when-life-gives-you-tangerines:seongsan-ilchulbong": {
     shotTip:

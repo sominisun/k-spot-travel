@@ -313,7 +313,7 @@ export const FAQ: FaqEntry[] = [
   {
     keywords: ["squid game", "dalgona", "오징어게임", "오징어 게임", "イカゲーム", "鱿鱼游戏", "juego del calamar", "filming", "촬영지", "ロケ地", "取景地"],
     answer:
-      "Squid Game filmed mostly on closed sets, but the pilgrimage works: Ssangmun-dong's alleys (Gi-hun's neighborhood), Yangjae Citizens' Forest station's business-card scene, and the dalgona candy stalls that resurged citywide. Our show page separates visitable spots from studio-only rumors.",
+      "Squid Game used large production sets, but its public Seoul connections include the broader Ssangmun-dong neighborhood and Seoul Forest Station, which Netflix identifies for the recruiter and ddakji scene. Our Lens separates exact places, public-area context and dismantled or private locations.",
     links: [
       { label: "Squid Game visitable spots", href: "/shows/squid-game" },
       { label: "Seoul trending-now route", href: "/routes/seoul-trending-now" },

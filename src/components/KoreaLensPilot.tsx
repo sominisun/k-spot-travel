@@ -1,17 +1,18 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { l, type Locale } from "@/i18n/config";
 import { ADSENSE } from "@/lib/site";
 import { isWished, toggleWish, WISH_EVENT } from "@/lib/client-store";
+import { consentAccepted, subscribeToConsent } from "@/lib/consent";
 import {
   evidenceForLens,
   placeForLens,
+  type KoreaLensRecord,
   type LensChoice,
   type LensConnectionType,
   type LensExperience,
-  wlgYTJejuLens,
 } from "@/data/korea-lens";
 import { AdSlot } from "@/components/AdSlot";
 import { LeafletMap, type MapMarker } from "@/components/LeafletMap";
@@ -19,42 +20,24 @@ import { SourcedImage } from "@/components/SourcedImage";
 import { Icon } from "@/components/ui";
 import styles from "./KoreaLensPilot.module.css";
 
-const lens = wlgYTJejuLens;
-
-const choiceStory: Record<
-  LensChoice["id"],
-  { number: string; feeling: string; promise: string; cue: string }
-> = {
-  "east-jeju": {
-    number: "01",
-    feeling: "The sea that raised them",
-    promise: "Follow the work, resilience and volcanic coast behind the story.",
-    cue: "HAENYEO · WORK · WIDE-OPEN SEA",
-  },
-  "west-jeju": {
-    number: "02",
-    feeling: "The coast that lets you breathe",
-    promise: "Keep the feeling, lose the checklist, and take one unhurried walk.",
-    cue: "SLOW WALK · SMALL RADIUS · SUNSET",
-  },
-};
-
 const connectionLabel: Record<LensConnectionType, string> = {
   exact: "Screen-confirmed place",
   "cultural-context": "Understand the story here",
   "editorial-pairing": "Chosen for your day",
 };
 
-function emitLensEvent(name: string, detail: Record<string, string>) {
-  window.dispatchEvent(new CustomEvent("ks2:lens-event", { detail: { name, ...detail } }));
+function emitLensEvent(lens: KoreaLensRecord, name: string, detail: Record<string, string>) {
+  window.dispatchEvent(new CustomEvent("ks2:lens-event", {
+    detail: { name, lens_slug: lens.slug, ...detail },
+  }));
 }
 
-function lensSaveId(choiceId: LensChoice["id"]) {
+function lensSaveId(lens: KoreaLensRecord, choiceId: LensChoice["id"]) {
   return `lens:${lens.slug}:${choiceId}`;
 }
 
-function LensSaveButton({ choice, quiet = false }: { choice: LensChoice; quiet?: boolean }) {
-  const id = lensSaveId(choice.id);
+function LensSaveButton({ lens, choice, quiet = false }: { lens: KoreaLensRecord; choice: LensChoice; quiet?: boolean }) {
+  const id = lensSaveId(lens, choice.id);
   const [saved, setSaved] = useState(false);
 
   useEffect(() => {
@@ -71,21 +54,28 @@ function LensSaveButton({ choice, quiet = false }: { choice: LensChoice; quiet?:
       onClick={() => {
         const next = toggleWish(id);
         setSaved(next);
-        emitLensEvent("lens_save", { choice: choice.id, state: next ? "saved" : "removed" });
+        emitLensEvent(lens, "lens_save", { choice: choice.id, state: next ? "saved" : "removed" });
       }}
       className={`${styles.saveButton} ${quiet ? styles.saveButtonQuiet : ""} ${saved ? styles.saveButtonSaved : ""}`}
     >
       <Icon name="heart" size={17} />
-      <span>{saved ? "Saved to My Lens" : `Save ${choice.label} Lens`}</span>
+      <span>{saved ? "Saved to My Lens" : `Save ${choice.label}${choice.label.endsWith("Lens") ? "" : " Lens"}`}</span>
     </button>
   );
 }
 
-function TrustStrip() {
+function TrustStrip({ lens }: { lens: KoreaLensRecord }) {
+  const isDraft = lens.status === "draft";
   const items = [
     { label: "Story", value: "Light spoilers", tone: "orange" },
-    { label: "Facts", value: "Checked 06 Sep 2026", tone: "teal" },
-    { label: "Field visit", value: "Not yet", tone: "cream" },
+    {
+      label: isDraft ? "Status" : "Facts",
+      value: isDraft
+        ? "Editorial draft"
+        : `Checked ${new Date(`${lens.lastEditorialReview}T00:00:00Z`).toLocaleDateString("en-GB", { day: "2-digit", month: "short", year: "numeric", timeZone: "UTC" })}`,
+      tone: "teal",
+    },
+    { label: "Field visit", value: lens.fieldChecked ? "Completed" : "Not yet", tone: "cream" },
   ];
 
   return (
@@ -109,8 +99,6 @@ function ChoiceCard({
   selected: boolean;
   onSelect: () => void;
 }) {
-  const story = choiceStory[choice.id];
-
   return (
     <button
       type="button"
@@ -119,21 +107,21 @@ function ChoiceCard({
       className={`${styles.choiceCard} ${selected ? styles.choiceSelected : ""}`}
     >
       <span className={styles.choiceTopline}>
-        <span>{story.number} · {choice.label.toUpperCase()}</span>
+        <span>{choice.number} · {choice.label.toUpperCase()}</span>
         <span className={styles.choiceRadio} aria-hidden>
           {selected ? <Icon name="check" size={13} /> : null}
         </span>
       </span>
-      <strong className={styles.choiceFeeling}>{story.feeling}</strong>
-      <span className={styles.choicePromise}>{story.promise}</span>
-      <span className={styles.choiceCue}>{story.cue}</span>
+      <strong className={styles.choiceFeeling}>{choice.feeling}</strong>
+      <span className={styles.choicePromise}>{choice.promise}</span>
+      <span className={styles.choiceCue}>{choice.cue}</span>
     </button>
   );
 }
 
-function ExperienceCard({ experience, index }: { experience: LensExperience; index: number }) {
-  const place = placeForLens(experience.placeSlug);
-  const primarySource = evidenceForLens(experience.evidenceIds[0]);
+function ExperienceCard({ lens, experience, index }: { lens: KoreaLensRecord; experience: LensExperience; index: number }) {
+  const place = placeForLens(lens, experience.placeSlug);
+  const primarySource = evidenceForLens(lens, experience.evidenceIds[0]);
   const hasImage = Boolean(experience.imageSlug);
 
   return (
@@ -174,7 +162,7 @@ function ExperienceCard({ experience, index }: { experience: LensExperience; ind
           className={styles.practical}
           onToggle={(event) => {
             if (event.currentTarget.open) {
-              emitLensEvent("lens_place_expand", { experience: experience.id });
+              emitLensEvent(lens, "lens_place_expand", { experience: experience.id });
             }
           }}
         >
@@ -198,9 +186,9 @@ function ExperienceCard({ experience, index }: { experience: LensExperience; ind
               href={primarySource.url}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => emitLensEvent("lens_official_source_click", { experience: experience.id })}
+              onClick={() => emitLensEvent(lens, "lens_official_source_click", { experience: experience.id })}
             >
-              Check official source <Icon name="external" size={14} />
+              {primarySource.sourceTier === "C" ? "Open working place record" : "Check supporting source"} <Icon name="external" size={14} />
             </a>
           </div>
         </details>
@@ -210,9 +198,10 @@ function ExperienceCard({ experience, index }: { experience: LensExperience; ind
         <div className={styles.experienceMedia}>
           <SourcedImage
             slug={experience.imageSlug}
-            alt={`${place.name}, Jeju`}
+            alt={`${place.name}, ${lens.presentation.placeLabel}`}
             ratio="aspect-[4/3] lg:aspect-[3/4]"
             sizes="(min-width: 1024px) 270px, 100vw"
+            unoptimized
           />
         </div>
       ) : null}
@@ -220,13 +209,13 @@ function ExperienceCard({ experience, index }: { experience: LensExperience; ind
   );
 }
 
-function TripCut({ choice }: { choice: LensChoice }) {
+function TripCut({ lens, choice }: { lens: KoreaLensRecord; choice: LensChoice }) {
   return (
     <section id="trip-cut" className={styles.tripCut} data-reveal>
       <div className={styles.tripCutIntro}>
         <p className={styles.eyebrowLight}>YOUR FREE TRIP CUT</p>
-        <h2>A day with a point of view.</h2>
-        <p>This is the useful shape of the story: enough direction to move, enough room to travel.</p>
+        <h2>{lens.presentation.tripCutTitle}</h2>
+        <p>{lens.presentation.tripCutIntro}</p>
         <div className={styles.durationBadge}>{choice.durationLabel} · {choice.label}</div>
       </div>
 
@@ -242,53 +231,117 @@ function TripCut({ choice }: { choice: LensChoice }) {
           </li>
         ))}
       </ol>
-      <div className={styles.tripSave}><LensSaveButton choice={choice} quiet /></div>
+      <div className={styles.tripSave}><LensSaveButton lens={lens} choice={choice} quiet /></div>
+    </section>
+  );
+}
+
+function MomentsThatStay({ lens }: { lens: KoreaLensRecord }) {
+  return (
+    <section className={styles.momentsSection} aria-labelledby="moments-title">
+      <div className={styles.sectionHeading} data-reveal>
+        <div>
+          <p className={styles.eyebrow}>MOMENTS THAT STAY WITH YOU</p>
+          <h2 id="moments-title">The screen memory behind the choice.</h2>
+        </div>
+        <p>Each moment separates what the work makes you feel from what a traveler can responsibly experience.</p>
+      </div>
+      <div className={styles.momentGrid}>
+        {lens.moments.map((moment, index) => (
+          <article key={moment.title} data-reveal>
+            <div><span>0{index + 1}</span><small>{moment.spoilerLabel}</small></div>
+            <h3>{moment.title}</h3>
+            <p>{moment.context}</p>
+            <strong>{moment.whyItStays}</strong>
+            <em>{moment.reality}</em>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function KoreaBehindTheScene({ lens }: { lens: KoreaLensRecord }) {
+  return (
+    <section className={styles.travelActions} aria-labelledby="behind-scene-title">
+      <div className={styles.sectionHeading} data-reveal>
+        <div>
+          <p className={styles.eyebrow}>KOREA BEHIND THE SCENE</p>
+          <h2 id="behind-scene-title">{lens.presentation.actionTitle}</h2>
+        </div>
+        <p>{lens.presentation.actionHelp}</p>
+      </div>
+      <div className={styles.actionGrid}>
+        {lens.culturalActions.map((item, index) => (
+          <article key={item.title} data-reveal>
+            <span>0{index + 1}</span>
+            <h3>{item.title}</h3>
+            <p>{item.context}</p>
+            <strong>{item.action}</strong>
+          </article>
+        ))}
+      </div>
     </section>
   );
 }
 
 function AdPlacement() {
-  if (ADSENSE.client && ADSENSE.slotArticle) {
-    return <AdSlot slot={ADSENSE.slotArticle} className={styles.liveAd} />;
-  }
-  return (
-    <div className={styles.adPlaceholder}>
-      <span>ADVERTISEMENT</span>
-      <p>One quiet responsive placement, after the free travel value.</p>
-    </div>
-  );
+  if (!ADSENSE.client || !ADSENSE.slotArticle) return null;
+  return <AdSlot slot={ADSENSE.slotArticle} className={styles.liveAd} />;
 }
 
-export function KoreaLensPilot({ locale }: { locale: Locale }) {
+export function KoreaLensPilot({ locale, lens }: { locale: Locale; lens: KoreaLensRecord }) {
   const landingRef = useRef<HTMLElement>(null);
-  const [choiceId, setChoiceId] = useState<LensChoice["id"]>("east-jeju");
+  const analyticsEnabled = useSyncExternalStore(subscribeToConsent, consentAccepted, () => false);
+  const [choiceId, setChoiceId] = useState<LensChoice["id"]>(lens.choices[0].id);
   const [mapOpen, setMapOpen] = useState(false);
   const choice = lens.choices.find((item) => item.id === choiceId) ?? lens.choices[0];
   const experiences = useMemo(
     () => lens.experiences.filter((item) => choice.experienceIds.includes(item.id)),
-    [choice.experienceIds],
+    [choice.experienceIds, lens.experiences],
   );
 
   const markers = useMemo<MapMarker[]>(
-    () => experiences.map((experience, index) => {
-      const place = placeForLens(experience.placeSlug);
-      return {
+    () => experiences.flatMap((experience, index): MapMarker[] => {
+      const place = placeForLens(lens, experience.placeSlug);
+      if (place.lat == null || place.lng == null) return [];
+      return [{
         lat: place.lat,
         lng: place.lng,
         label: place.name,
         sub: experience.badge,
         num: index + 1,
         approx: place.coordinateType === "approximate",
-      };
+      }];
     }),
-    [experiences],
+    [experiences, lens],
   );
 
   const selectChoice = (id: LensChoice["id"]) => {
     setChoiceId(id);
     setMapOpen(false);
-    emitLensEvent("lens_route_choice", { choice: id });
+    emitLensEvent(lens, "lens_route_choice", { choice: id });
   };
+
+  useEffect(() => {
+    if (!analyticsEnabled) return;
+    const timer = window.setTimeout(() => emitLensEvent(lens, "lens_viewed", { locale }), 0);
+    return () => window.clearTimeout(timer);
+  }, [analyticsEnabled, lens, locale]);
+
+  useEffect(() => {
+    if (!analyticsEnabled) return;
+    const tripCut = document.getElementById("trip-cut");
+    if (!tripCut || !("IntersectionObserver" in window)) return;
+
+    const observer = new IntersectionObserver((entries) => {
+      if (!entries.some((entry) => entry.isIntersecting)) return;
+      emitLensEvent(lens, "lens_trip_cut_viewed", { choice: choiceId });
+      observer.disconnect();
+    }, { threshold: 0.35 });
+    observer.observe(tripCut);
+    return () => observer.disconnect();
+  }, [analyticsEnabled, choiceId, lens]);
 
   useEffect(() => {
     const root = landingRef.current;
@@ -351,7 +404,7 @@ export function KoreaLensPilot({ locale }: { locale: Locale }) {
           <small>KOREA LENS</small>
         </Link>
         <div className={styles.navLinks}>
-          <a href="#choose-lens">Choose your Jeju</a>
+          <a href="#choose-lens">Choose your Lens</a>
           <a href="#reality-check">How we checked</a>
           <Link href={l(locale, "/saved")}><Icon name="heart" size={16} /> Saved</Link>
         </div>
@@ -360,95 +413,68 @@ export function KoreaLensPilot({ locale }: { locale: Locale }) {
       <main>
         <section className={styles.hero}>
           <header className={styles.heroCopy}>
-            <p className={styles.eyebrow}>KOREA THROUGH THE SCREEN · JEJU 01</p>
-            <h1>When Life Gives You Tangerines</h1>
-            <h2>Choose the Jeju you want to carry home.</h2>
-            <p className={styles.heroDek}>
-              The series made Jeju feel bigger than a beautiful backdrop. Turn what stayed with you into one coast you can actually experience.
-            </p>
-            <TrustStrip />
+            <p className={styles.eyebrow}>{lens.presentation.editionLabel}</p>
+            <h1>{lens.title.split(" — ")[0]}</h1>
+            <h2>{lens.presentation.proposition}</h2>
+            <p className={styles.heroDek}>{lens.presentation.heroIntro}</p>
+            {lens.status === "draft" ? (
+              <p className={styles.draftNotice}>Editorial preview · filming sources and live access still require review</p>
+            ) : null}
+            <TrustStrip lens={lens} />
           </header>
 
           <div className={styles.heroMedia}>
             <div className={styles.collagePaper} aria-hidden="true" />
             <div className={styles.collageNewsprint} aria-hidden="true">
-              <span>THE JEJU FIELD NOTE</span>
-              <strong>THE SEA<br />RAISED THEM</strong>
-              <p>WORK · WEATHER · FAMILY · COAST</p>
+              <span>{lens.presentation.fieldNote}</span>
+              <strong>{lens.presentation.fieldNoteTitle.split("\n").map((line) => <span key={line}>{line}<br /></span>)}</strong>
+              <p>{lens.presentation.fieldNoteTags}</p>
             </div>
             <div className={styles.collageSunPaper} aria-hidden="true" />
             <div className={styles.collageWash} aria-hidden="true" />
-            <svg className={styles.collageSketch} viewBox="0 0 520 560" aria-hidden="true">
-              <defs>
-                <path id="jeju-flight-path" d="M20 520C100 490 160 440 190 390C220 360 232 320 210 295C185 266 138 278 128 315C117 354 151 388 190 379C245 366 286 330 320 282C365 218 417 151 478 108" />
-                <pattern id="paper-plane-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(18)">
-                  <line x1="0" y1="0" x2="0" y2="5" stroke="currentColor" strokeWidth="1" />
-                </pattern>
-                <mask id="jeju-flight-reveal">
-                  <path className={styles.routeMask} pathLength="1" d="M20 520C100 490 160 440 190 390C220 360 232 320 210 295C185 266 138 278 128 315C117 354 151 388 190 379C245 366 286 330 320 282C365 218 417 151 478 108" />
-                </mask>
-              </defs>
-              <path className={styles.sketchRoute} mask="url(#jeju-flight-reveal)" d="M20 520C100 490 160 440 190 390C220 360 232 320 210 295C185 266 138 278 128 315C117 354 151 388 190 379C245 366 286 330 320 282C365 218 417 151 478 108" />
-              <g className={styles.sketchPlane}>
-                <g transform="translate(16 -34)">
-                  <path className={styles.planeBody} d="M-39-18L42 0L9 31L-3 16L-16 34L-22 4Z" />
-                  <path className={styles.planeShade} d="M-22 4L42 0L-3 16L-16 34Z" />
-                  <path className={styles.planeFold} d="M-39-18L42 0L-22 4M42 0L-3 16L9 31M-3 16L-16 34" />
-                </g>
-                <animateMotion dur="3.2s" begin=".2s" fill="freeze" rotate="auto">
-                  <mpath href="#jeju-flight-path" />
-                </animateMotion>
-              </g>
-              <g className={styles.sketchPlaneRest} transform="translate(478 108) rotate(-36)">
-                <g transform="translate(16 -34)">
-                  <path className={styles.planeBody} d="M-39-18L42 0L9 31L-3 16L-16 34L-22 4Z" />
-                  <path className={styles.planeShade} d="M-22 4L42 0L-3 16L-16 34Z" />
-                  <path className={styles.planeFold} d="M-39-18L42 0L-22 4M42 0L-3 16L9 31M-3 16L-16 34" />
-                </g>
-              </g>
-            </svg>
             <div className={styles.heroPhotoMain}>
               <span className={styles.photoTape} aria-hidden="true" />
               <SourcedImage
                 slug={lens.heroMediaId}
-                alt="Seongsan Ilchulbong at blue hour on Jeju Island"
+                alt={lens.presentation.heroAlt}
                 ratio="aspect-[16/11]"
                 sizes="(min-width: 1000px) 39vw, 82vw"
                 priority
+                unoptimized
               />
             </div>
-            <div className={styles.heroPhotoSecondary}>
+            {lens.secondaryMediaId ? <div className={styles.heroPhotoSecondary}>
               <span className={styles.photoCorner} aria-hidden="true" />
               <SourcedImage
-                slug="seopjikoji"
-                alt="The coastal path at Seopjikoji on Jeju Island"
+                slug={lens.secondaryMediaId}
+                alt={lens.presentation.secondaryAlt ?? lens.presentation.heroAlt}
                 ratio="aspect-[4/3]"
                 sizes="(min-width: 1000px) 20vw, 45vw"
                 unoptimized
               />
-            </div>
+            </div> : null}
             <div className={styles.collageNote}>
-              <span>KOREA LENS / JEJU 01</span>
-              <strong>From a screen feeling<br />to a real coast.</strong>
-              <small>WORK · WEATHER · COAST</small>
+              <span>{lens.presentation.collageNote}</span>
+              <strong>{lens.presentation.collageNoteTitle.split("\n").map((line) => <span key={line}>{line}<br /></span>)}</strong>
+              <small>{lens.presentation.collageNoteTags}</small>
             </div>
-            <div className={styles.mediaFlagBottom}>02 · REAL JEJU</div>
+            <div className={styles.mediaFlagBottom}>{lens.presentation.mediaFlag}</div>
             <div className={styles.passportStampRound} aria-hidden="true">
               <span>K-SPOT JOURNEY</span>
-              <strong>JEJU</strong>
-              <small>06 · SEP · 2026</small>
+              <strong>{lens.presentation.stampLabel}</strong>
+              <small>{lens.lastEditorialReview}</small>
             </div>
             <div className={styles.passportStampAngle} aria-hidden="true">
-              <span>SCREEN<br />TO COAST</span>
-              <small>KOREA LENS 01</small>
+              <span>{lens.presentation.stampRoute.split(" ").slice(0, 2).join(" ")}<br />{lens.presentation.stampRoute.split(" ").slice(2).join(" ")}</span>
+              <small>{lens.presentation.editionLabel.split("·").at(-1)?.trim()}</small>
             </div>
           </div>
 
           <section id="choose-lens" className={styles.chooser} aria-labelledby="choice-title">
             <div className={styles.chooserHeading}>
-              <p className={styles.eyebrowLight}>START WITH A FEELING, NOT A PIN</p>
-              <h2 id="choice-title">Which Jeju stayed with you?</h2>
-              <p>Your answer changes the places, pace and route below.</p>
+              <p className={styles.eyebrowLight}>{lens.presentation.choiceEyebrow}</p>
+              <h2 id="choice-title">{lens.presentation.choiceTitle}</h2>
+              <p>{lens.presentation.choiceHelp}</p>
             </div>
             <div className={styles.choiceGrid}>
               {lens.choices.map((item) => (
@@ -465,7 +491,7 @@ export function KoreaLensPilot({ locale }: { locale: Locale }) {
                 <span>YOUR LENS · {choice.durationLabel}</span>
                 <strong>{choice.routeSummary}</strong>
               </div>
-              <LensSaveButton choice={choice} />
+              <LensSaveButton lens={lens} choice={choice} />
             </div>
           </section>
 
@@ -486,26 +512,29 @@ export function KoreaLensPilot({ locale }: { locale: Locale }) {
           <section id="understand" className={styles.lensStatement} data-reveal>
             <div>
               <p className={styles.eyebrow}>THE KOREA IT SHOWED</p>
-              <h2>See the work before the view.</h2>
+              <h2>{lens.presentation.thesisTitle}</h2>
             </div>
             <div className={styles.statementCopy}>
               {lens.lensThesis.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
-              <a href="#places">Take this Lens into Jeju <Icon name="arrow" size={17} /></a>
+              <a href="#places">{lens.presentation.thesisCta} <Icon name="arrow" size={17} /></a>
             </div>
           </section>
+
+          <MomentsThatStay lens={lens} />
+          <KoreaBehindTheScene lens={lens} />
 
           <section id="places" className={styles.placesSection}>
             <div className={styles.sectionHeading} data-reveal>
               <div>
                 <p className={styles.eyebrow}>{choice.label.toUpperCase()} · SELECTED</p>
-                <h2>{choice.id === "east-jeju" ? "Three stops. Three honest connections." : "One coast. One honest connection."}</h2>
+                <h2>{lens.presentation.experienceTitle}</h2>
               </div>
-              <p>Every label tells you why a place is here before you decide to go.</p>
+              <p>{lens.presentation.experienceHelp}</p>
             </div>
 
             <div className={styles.experienceList}>
               {experiences.map((experience, index) => (
-                <ExperienceCard key={experience.id} experience={experience} index={index} />
+                <ExperienceCard key={`${choice.id}-${experience.id}`} lens={lens} experience={experience} index={index} />
               ))}
             </div>
 
@@ -515,7 +544,7 @@ export function KoreaLensPilot({ locale }: { locale: Locale }) {
                 aria-expanded={mapOpen}
                 onClick={() => setMapOpen((open) => {
                   const next = !open;
-                  emitLensEvent("lens_map_toggle", {
+                  emitLensEvent(lens, "lens_map_toggle", {
                     choice: choice.id,
                     state: next ? "opened" : "closed",
                   });
@@ -534,35 +563,15 @@ export function KoreaLensPilot({ locale }: { locale: Locale }) {
             </div>
           </section>
 
-          <TripCut choice={choice} />
+          <TripCut lens={lens} choice={choice} />
           <AdPlacement />
-
-          <section className={styles.travelActions}>
-            <div className={styles.sectionHeading} data-reveal>
-              <div>
-                <p className={styles.eyebrow}>TRAVEL DIFFERENTLY</p>
-                <h2>Let the story change your behavior.</h2>
-              </div>
-              <p>Three small decisions make this more than a filming-location hunt.</p>
-            </div>
-            <div className={styles.actionGrid}>
-              {lens.culturalActions.map((item, index) => (
-                <article key={item.title} data-reveal>
-                  <span>0{index + 1}</span>
-                  <h3>{item.title}</h3>
-                  <p>{item.context}</p>
-                  <strong>{item.action}</strong>
-                </article>
-              ))}
-            </div>
-          </section>
 
           <section id="reality-check" className={styles.realityCheck} data-reveal>
             <div className={styles.realityIntro}>
               <p className={styles.eyebrowLight}>REALITY CHECK</p>
-              <h2>Know what is fact, context or our edit.</h2>
-              <p>Trust does not require us to pretend we have stood everywhere. It requires us to show exactly what we know.</p>
-              <span>NO ON-SITE VISIT YET</span>
+              <h2>{lens.presentation.realityTitle}</h2>
+              <p>{lens.presentation.realityIntro}</p>
+              <span>{lens.status === "draft" ? "EDITORIAL DRAFT · SOURCE CHECK REQUIRED" : lens.fieldChecked ? "FIELD CHECKED" : "NO ON-SITE VISIT YET"}</span>
             </div>
             <div className={styles.checkList}>
               {lens.realityChecks.map((item) => (
@@ -576,20 +585,17 @@ export function KoreaLensPilot({ locale }: { locale: Locale }) {
 
           <section className={styles.nextStory} data-reveal>
             <p className={styles.eyebrow}>KEEP YOUR KOREA MOVING</p>
-            <h2>One screen story can become a real journey.</h2>
+            <h2>{lens.presentation.nextTitle}</h2>
             <div>
-              <Link
-                href={l(locale, "/routes/jeju-tangerines-trail")}
-                onClick={() => emitLensEvent("lens_next_action", { destination: "longer_route" })}
-              >
-                <span>Go deeper in Jeju</span><strong>Explore the longer route <Icon name="arrow" size={18} /></strong>
-              </Link>
-              <Link
-                href={l(locale, "/quiz")}
-                onClick={() => emitLensEvent("lens_next_action", { destination: "lens_quiz" })}
-              >
-                <span>Connect more titles</span><strong>Find My Korea Lens <Icon name="arrow" size={18} /></strong>
-              </Link>
+              {lens.presentation.nextLinks.map((item) => (
+                <Link
+                  key={item.href}
+                  href={l(locale, item.href)}
+                  onClick={() => emitLensEvent(lens, "lens_next_action", { destination: item.destination })}
+                >
+                  <span>{item.eyebrow}</span><strong>{item.label} <Icon name="arrow" size={18} /></strong>
+                </Link>
+              ))}
             </div>
           </section>
 
@@ -597,15 +603,15 @@ export function KoreaLensPilot({ locale }: { locale: Locale }) {
             className={styles.sources}
             data-reveal
             onToggle={(event) => {
-              emitLensEvent("lens_sources_toggle", {
+              emitLensEvent(lens, "lens_sources_toggle", {
                 state: event.currentTarget.open ? "opened" : "closed",
               });
             }}
           >
-            <summary>Editorial evidence · {lens.sources.length} sources <Icon name="chevron" size={15} /></summary>
+            <summary>{lens.status === "draft" ? "Working evidence" : "Editorial evidence"} · {lens.sources.length} sources <Icon name="chevron" size={15} /></summary>
             <ul>
               {lens.sources.map((sourceId) => {
-                const source = evidenceForLens(sourceId);
+                const source = evidenceForLens(lens, sourceId);
                 return (
                   <li key={source.id}>
                     <a href={source.url} target="_blank" rel="noopener noreferrer">

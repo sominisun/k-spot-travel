@@ -1,3 +1,6 @@
+import { EXPANDED_KOREA_LENSES } from "@/data/korea-lens-expanded";
+import type { Region } from "@/lib/types";
+
 export type LensConnectionType =
   | "exact"
   | "cultural-context"
@@ -30,13 +33,13 @@ export interface PlaceRecord {
   slug: string;
   name: string;
   koreanName: string;
-  region: "jeju";
+  region: Region;
   area: string;
   officialAddress: string;
-  lat: number;
-  lng: number;
+  lat?: number;
+  lng?: number;
   coordinateType: "entrance" | "center" | "approximate";
-  visitability: "public" | "limited";
+  visitability: "public" | "limited" | "dynamic" | "not-visitable";
   officialSourceIds: string[];
   operationalFacts: OperationalFact[];
 }
@@ -57,9 +60,13 @@ export interface LensExperience {
 }
 
 export interface LensChoice {
-  id: "east-jeju" | "west-jeju";
+  id: string;
+  number: string;
   label: string;
   eyebrow: string;
+  feeling: string;
+  promise: string;
+  cue: string;
   signals: string[];
   experienceIds: string[];
   durationLabel: string;
@@ -83,16 +90,56 @@ export interface KoreaLensRecord {
   originalTitle: string;
   dek: string;
   lensThesis: string[];
+  moments: {
+    title: string;
+    spoilerLabel: string;
+    context: string;
+    whyItStays: string;
+    reality: string;
+  }[];
   spoilerLevel: "light";
   durationLabel: string;
   heroMediaId: string;
+  secondaryMediaId?: string;
+  presentation: {
+    editionLabel: string;
+    placeLabel: string;
+    proposition: string;
+    heroIntro: string;
+    heroAlt: string;
+    secondaryAlt?: string;
+    fieldNote: string;
+    fieldNoteTitle: string;
+    fieldNoteTags: string;
+    collageNote: string;
+    collageNoteTitle: string;
+    collageNoteTags: string;
+    mediaFlag: string;
+    stampLabel: string;
+    stampRoute: string;
+    choiceEyebrow: string;
+    choiceTitle: string;
+    choiceHelp: string;
+    thesisTitle: string;
+    thesisCta: string;
+    experienceTitle: string;
+    experienceHelp: string;
+    tripCutTitle: string;
+    tripCutIntro: string;
+    actionTitle: string;
+    actionHelp: string;
+    realityTitle: string;
+    realityIntro: string;
+    nextTitle: string;
+    nextLinks: { eyebrow: string; label: string; href: string; destination: string }[];
+  };
   lastEditorialReview: string;
   fieldChecked: boolean;
   choices: LensChoice[];
   experiences: LensExperience[];
   places: PlaceRecord[];
   evidence: EvidenceRecord[];
-  tripCuts: Record<LensChoice["id"], TripCutStop[]>;
+  tripCuts: Record<string, TripCutStop[]>;
   culturalActions: { title: string; context: string; action: string }[];
   realityChecks: {
     label: string;
@@ -120,16 +167,72 @@ export const wlgYTJejuLens: KoreaLensRecord = {
     "Jeju is not scenery placed behind Ae-sun and Gwan-sik. Distance, weather and work shape what their family can dream of — and what it costs to keep going.",
     "Start with the people and the labor, then look at the landscape. The coast will mean more than a familiar frame.",
   ],
+  moments: [
+    {
+      title: "The sea as work",
+      spoilerLabel: "Light context",
+      context: "The coast repeatedly appears as a place where women work, households survive and knowledge passes between generations.",
+      whyItStays: "The landscape carries responsibility before it becomes a view.",
+      reality: "Use the Haenyeo Museum to understand the living culture; do not expect a staged dive on demand.",
+    },
+    {
+      title: "Distance shaping family life",
+      spoilerLabel: "Light context",
+      context: "Weather, roads and the distance between island communities change what the family can choose and how quickly help can arrive.",
+      whyItStays: "Jeju feels emotionally larger than its map.",
+      reality: "Build one coast into the day instead of treating East and West as a single checklist.",
+    },
+  ],
   spoilerLevel: "light",
   durationLabel: "5–7 hours",
   heroMediaId: "seongsan-ilchulbong",
+  secondaryMediaId: "seopjikoji",
+  presentation: {
+    editionLabel: "KOREA THROUGH THE SCREEN · JEJU 01",
+    placeLabel: "Jeju",
+    proposition: "Choose the Jeju you want to carry home.",
+    heroIntro: "The series made Jeju feel bigger than a beautiful backdrop. Turn what stayed with you into one coast you can actually experience.",
+    heroAlt: "Seongsan Ilchulbong at blue hour on Jeju Island",
+    secondaryAlt: "The coastal path at Seopjikoji on Jeju Island",
+    fieldNote: "THE JEJU FIELD NOTE",
+    fieldNoteTitle: "THE SEA\nRAISED THEM",
+    fieldNoteTags: "WORK · WEATHER · FAMILY · COAST",
+    collageNote: "KOREA LENS / JEJU 01",
+    collageNoteTitle: "From a screen feeling\nto a real coast.",
+    collageNoteTags: "WORK · WEATHER · COAST",
+    mediaFlag: "02 · REAL JEJU",
+    stampLabel: "JEJU",
+    stampRoute: "SCREEN TO COAST",
+    choiceEyebrow: "START WITH A FEELING, NOT A PIN",
+    choiceTitle: "Which Jeju stayed with you?",
+    choiceHelp: "Your answer changes the places, pace and route below.",
+    thesisTitle: "See the work before the view.",
+    thesisCta: "Take this Lens into Jeju",
+    experienceTitle: "Honest connections for the coast you chose.",
+    experienceHelp: "Every label tells you why a place is here before you decide to go.",
+    tripCutTitle: "A day with a point of view.",
+    tripCutIntro: "Enough direction to move, enough room to travel.",
+    actionTitle: "Let the story change your behavior.",
+    actionHelp: "Three small decisions make this more than a filming-location hunt.",
+    realityTitle: "Know what is fact, context or our edit.",
+    realityIntro: "Trust means showing exactly what we know, including what has not been field checked.",
+    nextTitle: "One screen story can become a real journey.",
+    nextLinks: [
+      { eyebrow: "Go deeper in Jeju", label: "Explore the longer route", href: "/routes/jeju-tangerines-trail", destination: "longer_route" },
+      { eyebrow: "Connect more titles", label: "Find My Korea Lens", href: "/planner", destination: "my_lens" },
+    ],
+  },
   lastEditorialReview: CHECKED_AT,
   fieldChecked: false,
   choices: [
     {
       id: "east-jeju",
+      number: "01",
       label: "East Jeju",
       eyebrow: "The deeper Lens",
+      feeling: "The sea that raised them",
+      promise: "Follow the work, resilience and volcanic coast behind the story.",
+      cue: "HAENYEO · WORK · WIDE-OPEN SEA",
       signals: ["haenyeo", "sea labor", "volcanic coast"],
       experienceIds: ["haenyeo-museum", "seongsan", "seopjikoji"],
       durationLabel: "5–7 hours",
@@ -139,8 +242,12 @@ export const wlgYTJejuLens: KoreaLensRecord = {
     },
     {
       id: "west-jeju",
+      number: "02",
       label: "West Jeju",
       eyebrow: "The lighter option",
+      feeling: "The coast that lets you breathe",
+      promise: "Keep the feeling, lose the checklist, and take one unhurried walk.",
+      cue: "SLOW WALK · SMALL RADIUS · SUNSET",
       signals: ["quiet coast", "slow walk", "sunset"],
       experienceIds: ["handam"],
       durationLabel: "2–3 hours",
@@ -441,14 +548,508 @@ export const wlgYTJejuLens: KoreaLensRecord = {
   },
 };
 
-export function placeForLens(slug: string): PlaceRecord {
-  const place = wlgYTJejuLens.places.find((item) => item.slug === slug);
+export const culinaryClassWarsLens: KoreaLensRecord = {
+  slug: "culinary-class-wars",
+  workSlug: "culinary-class-wars",
+  status: "review",
+  title: "Culinary Class Wars — The Korean Table After the Competition",
+  originalTitle: "흑백요리사",
+  dek: "Understand the range of Korean dining shown by the competition, then build one meal you can actually enjoy.",
+  lensThesis: [
+    "Culinary Class Wars uses rank as drama, but every round returns to whether technique serves taste and whether a cook can make a clear decision under pressure.",
+    "Outside the studio, Korean dining is not divided neatly into famous and authentic. Choose one format, check its current rules and taste what is actually being served.",
+  ],
+  moments: [
+    {
+      title: "Blind judgment after visible rank",
+      spoilerLabel: "Format only",
+      context: "The competition introduces cooks through status, then repeatedly asks judges to respond to the plate itself.",
+      whyItStays: "Recognition creates expectation, while tasting still has to support it.",
+      reality: "A television reputation explains demand; it does not guarantee today's menu, service or fit for your group.",
+    },
+    {
+      title: "Specialists under pressure",
+      spoilerLabel: "Participant context",
+      context: "Anonymous challengers and established chefs both rely on repetition, technique and a clear food decision.",
+      whyItStays: "The show makes craft visible beyond credentials.",
+      reality: "Look for what a market stall or restaurant does repeatedly well instead of collecting the longest list of names.",
+    },
+  ],
+  spoilerLevel: "light",
+  durationLabel: "2–4 hours",
+  heroMediaId: "gwangjang-market",
+  secondaryMediaId: "hero-food",
+  presentation: {
+    editionLabel: "KOREA THROUGH THE SCREEN · SEOUL 02",
+    placeLabel: "Seoul table",
+    proposition: "Choose the table you can enter well.",
+    heroIntro: "The competition made status part of the spectacle. Your Seoul meal can pay attention to craft without copying the ranking.",
+    heroAlt: "Gwangjang Market food arcade in Seoul",
+    secondaryAlt: "Street food in Seoul",
+    fieldNote: "THE SEOUL TABLE NOTE",
+    fieldNoteTitle: "CRAFT AFTER\nTHE RANKING",
+    fieldNoteTags: "MARKET · CHEF · BOOKING · TASTE",
+    collageNote: "KOREA LENS / SEOUL 02",
+    collageNoteTitle: "One table.\nOne clear decision.",
+    collageNoteTags: "ACCESS · CRAFT · CONTEXT",
+    mediaFlag: "02 · REAL SEOUL",
+    stampLabel: "SEOUL",
+    stampRoute: "SCREEN TO TABLE",
+    choiceEyebrow: "CHOOSE THE MEAL BEFORE THE NAMES",
+    choiceTitle: "Which table fits your day?",
+    choiceHelp: "The two cuts are alternatives. Build around the table you can actually enter.",
+    thesisTitle: "See the craft after the competition.",
+    thesisCta: "Take this Lens to the table",
+    experienceTitle: "Three cards. Three different kinds of truth.",
+    experienceHelp: "A market, a cast-linked table and a practical Plan B carry different evidence and booking conditions.",
+    tripCutTitle: "Give one meal the whole frame.",
+    tripCutIntro: "Choose the market or the reservation. Do not cross Seoul to complete a checklist.",
+    actionTitle: "Let the show change how you eat.",
+    actionHelp: "Current information and considerate behavior matter more than television reputation.",
+    realityTitle: "Separate the show connection from today's table.",
+    realityIntro: "Restaurant operation, menus, chef presence and availability can change after publication.",
+    nextTitle: "Continue through Seoul with one useful connection.",
+    nextLinks: [
+      { eyebrow: "Plan the table you can enter", label: "Read the restaurant booking guide", href: "/guide/booking-restaurants-catchtable", destination: "booking_guide" },
+      { eyebrow: "Connect more titles", label: "Find My Korea Lens", href: "/planner", destination: "my_lens" },
+    ],
+  },
+  lastEditorialReview: "2026-09-08",
+  fieldChecked: false,
+  choices: [
+    {
+      id: "market-seoul",
+      number: "01",
+      label: "Market Lens",
+      eyebrow: "Flexible and public",
+      feeling: "Access and variety",
+      promise: "Notice specialist repetition without planning the whole day around one seat.",
+      cue: "MARKET · EVERYDAY FOOD · FLEXIBILITY",
+      signals: ["market", "everyday food", "flexibility"],
+      experienceIds: ["gwangjang-market", "market-plan-b"],
+      durationLabel: "2–3 hours",
+      choiceNote: "Choose this if access, variety and market behavior matter more than collecting chef names.",
+      routeSummary: "Market orientation → one focused tasting → leave with room",
+      isPrimary: true,
+    },
+    {
+      id: "chef-table-seoul",
+      number: "02",
+      label: "Chef-Table Lens",
+      eyebrow: "Reservation first",
+      feeling: "One chef-led meal",
+      promise: "Let one confirmed reservation be the event, then keep the rest of the day nearby.",
+      cue: "BOOKING · CRAFT · ONE NEIGHBORHOOD",
+      signals: ["reservation", "chef craft", "slow meal"],
+      experienceIds: ["trid-table", "market-plan-b"],
+      durationLabel: "3–4 hours",
+      choiceNote: "Choose this only after a live booking confirms the table, menu and terms.",
+      routeSummary: "Confirmed table → the meal → one nearby finish",
+      isPrimary: false,
+    },
+  ],
+  experiences: [
+    {
+      id: "gwangjang-market",
+      placeSlug: "gwangjang-market",
+      connectionType: "cultural-context",
+      evidenceIds: ["visitkorea-gwangjang"],
+      badge: "Cultural context",
+      contextLabel: "Public market · No filming claim",
+      whyHere: "Gwangjang shows market food as a living system: small vendors, repeated specialties, shared seating and fast decisions.",
+      screenContext: "K-SPOT has not found an official source confirming the market as a filming location for this series. It is a cultural context and a practical alternative to a hard-to-book restaurant.",
+      travelerDecision: "Walk one lane before ordering, choose one or two foods you want, and ask before filming a vendor at close range.",
+      visitDecisions: [
+        "Food-street and general-market hours differ; individual vendors set their own schedule.",
+        "Shared seating should keep moving during busy periods.",
+        "Crowding and sensory intensity are part of a working market.",
+      ],
+      isOptional: false,
+      imageSlug: "gwangjang-market",
+    },
+    {
+      id: "trid-table",
+      placeSlug: "trid-cheongdam",
+      connectionType: "cultural-context",
+      evidenceIds: ["netflix-ccw-season-one", "catchtable-ccw"],
+      badge: "Cast-linked venue",
+      contextLabel: "Reservation-dependent · Not a filming claim",
+      whyHere: "Netflix Tudum links Season 1 participant Triple Star to Trid, making it a verified participant connection rather than a filming location.",
+      screenContext: "The connection does not guarantee a particular chef, menu or dish seen on screen. The live booking page is the source for today's operation.",
+      travelerDecision: "Confirm the date, menu, deposit and cancellation terms before building the day around this table.",
+      visitDecisions: [
+        "Open the restaurant's live booking source before planning transport.",
+        "Disclose dietary needs before the visit.",
+        "Keep the rest of the day in the immediate neighborhood.",
+      ],
+      isOptional: false,
+    },
+    {
+      id: "market-plan-b",
+      placeSlug: "current-area-plan-b",
+      connectionType: "editorial-pairing",
+      evidenceIds: ["catchtable-ccw"],
+      badge: "Travel decision",
+      contextLabel: "Live availability · No static promise",
+      whyHere: "A failed reservation should lead to a nearby table that suits the group now, even when it has no television connection.",
+      screenContext: "This is an editorial decision tool, not a filming or cast connection.",
+      travelerDecision: "Check what is open, suitable for the group and close to the current area before checking fame.",
+      visitDecisions: [
+        "Check allergies, children, mobility and budget first.",
+        "Prefer a short walk or one simple transit leg.",
+        "Choose a dish or technique you want to understand.",
+      ],
+      isOptional: true,
+    },
+  ],
+  places: [
+    {
+      slug: "gwangjang-market",
+      name: "Gwangjang Market",
+      koreanName: "광장시장",
+      region: "seoul",
+      area: "Jongno-gu, Seoul",
+      officialAddress: "88 Changgyeonggung-ro, Jongno-gu, Seoul",
+      lat: 37.56978,
+      lng: 127.00065,
+      coordinateType: "entrance",
+      visitability: "public",
+      officialSourceIds: ["visitkorea-gwangjang"],
+      operationalFacts: [
+        { kind: "hours", label: "Food street", value: "Official listing currently notes 09:00–23:00; stalls vary", sourceId: "visitkorea-gwangjang", checkedAt: "2026-09-08", volatility: "high" },
+        { kind: "closure", label: "General market", value: "Official listing currently notes Sunday closure; verify before travel", sourceId: "visitkorea-gwangjang", checkedAt: "2026-09-08", volatility: "high" },
+      ],
+    },
+    {
+      slug: "trid-cheongdam",
+      name: "One verified chef table — Trid",
+      koreanName: "트리드",
+      region: "seoul",
+      area: "Cheongdam-dong, Seoul",
+      officialAddress: "Confirm the current address on the live booking page",
+      coordinateType: "approximate",
+      visitability: "dynamic",
+      officialSourceIds: ["catchtable-ccw"],
+      operationalFacts: [
+        { kind: "hours", label: "Booking", value: "Menu, price, availability and cancellation terms are live and not guaranteed by K-SPOT", sourceId: "catchtable-ccw", checkedAt: "2026-09-08", volatility: "high" },
+      ],
+    },
+    {
+      slug: "current-area-plan-b",
+      name: "A verified Plan B",
+      koreanName: "현재 위치의 대안",
+      region: "seoul",
+      area: "Your current Seoul neighborhood",
+      officialAddress: "Choose only after checking same-day operation",
+      coordinateType: "approximate",
+      visitability: "dynamic",
+      officialSourceIds: ["catchtable-ccw"],
+      operationalFacts: [],
+    },
+  ],
+  evidence: [
+    { id: "netflix-ccw-season-one", publisher: "Netflix Tudum", title: "Culinary Class Wars Season 1 format and participant links", url: "https://www.netflix.com/tudum/articles/culinary-class-wars-season-1-release-date-news", sourceTier: "A", sourceType: "official-title", supports: ["Season 1 format", "participant-to-restaurant examples"], accessedAt: "2026-09-08", language: "en" },
+    { id: "visitkorea-gwangjang", publisher: "VISITKOREA", title: "Gwangjang Market", url: "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=106345", sourceTier: "A", sourceType: "place-operations", supports: ["market context", "address", "published hours"], accessedAt: "2026-09-08", language: "en" },
+    { id: "catchtable-ccw", publisher: "CATCHTABLE", title: "Restaurants behind Culinary Class Wars chefs", url: "https://www.catchtable.net/discovery/the-restaurants-behind-culinary-class-war-chefs.html", sourceTier: "B", sourceType: "place-operations", supports: ["current participant discovery", "live booking decision"], accessedAt: "2026-09-08", language: "en" },
+    { id: "netflix-ccw-title", publisher: "Netflix", title: "Culinary Class Wars", url: "https://www.netflix.com/title/81728365", sourceTier: "A", sourceType: "official-title", supports: ["official title"], accessedAt: "2026-09-08", language: "en" },
+  ],
+  tripCuts: {
+    "market-seoul": [
+      { timeLabel: "Opening", title: "Gwangjang Market", note: "Walk one lane before choosing." },
+      { timeLabel: "Middle", title: "One focused tasting", note: "Sit, taste and notice the specialist." },
+      { timeLabel: "Ending", title: "Leave with room", note: "Continue the day outside the market." },
+    ],
+    "chef-table-seoul": [
+      { timeLabel: "Opening", title: "Confirmed table", note: "Read the current menu and terms." },
+      { timeLabel: "Middle", title: "The meal", note: "Let it be the event, not a checkpoint." },
+      { timeLabel: "Ending", title: "Nearby finish", note: "Choose one walk, tea or drink in the same area." },
+    ],
+  },
+  culturalActions: [
+    { title: "Reputation is context, not proof", context: "A television appearance can explain demand but cannot guarantee today's service or personal fit.", action: "Use the show to form a question, then use current restaurant information to decide." },
+    { title: "A nickname is not a lesser craft", context: "Season 1 hid many cooks behind Black Spoon nicknames while asking viewers to look beyond credentials.", action: "Ask what a place repeats well before asking whether it is famous." },
+    { title: "A reservation is a commitment", context: "Small restaurants protect ingredients and seats through deposits and timed service.", action: "Read the terms, arrive on time and cancel through the proper channel." },
+  ],
+  realityChecks: [
+    { label: "Season 1 premise and 100-chef format", status: "Confirmed by Netflix official sources", state: "confirmed" },
+    { label: "Participant-to-restaurant examples", status: "Confirmed; current operation still requires a live check", state: "confirmed" },
+    { label: "Gwangjang Market as a filming location", status: "Not claimed · cultural context only", state: "editorial" },
+    { label: "Current menu, chef presence, price and availability", status: "Dynamic · not guaranteed", state: "not-confirmed" },
+    { label: "K-SPOT on-site visit", status: "Not yet conducted", state: "not-confirmed" },
+  ],
+  sources: ["netflix-ccw-season-one", "netflix-ccw-title", "visitkorea-gwangjang", "catchtable-ccw"],
+  seo: {
+    title: "Culinary Class Wars Seoul Food Guide: Market or Chef Table",
+    description: "Choose a market or reservation-led Seoul food experience through Culinary Class Wars, with honest connection labels and a practical free Trip Cut.",
+    keywords: ["Culinary Class Wars restaurants", "Gwangjang Market food guide", "Culinary Class Wars Seoul travel"],
+  },
+};
+
+export const squidGameLens: KoreaLensRecord = {
+  slug: "squid-game",
+  workSlug: "squid-game",
+  status: "review",
+  title: "Squid Game — Seoul Beneath the Game",
+  originalTitle: "오징어 게임",
+  dek: "Find the public Seoul around the series without treating homes, commuters or dismantled sets as attractions.",
+  lensThesis: [
+    "The series begins in ordinary places: a station platform, a neighborhood street, a park and a home. The game world feels impossible because the city outside it feels socially recognizable.",
+    "Public transport is still working infrastructure and Ssangmun-dong is still a living neighborhood. Evidence and access must both shape the visit.",
+  ],
+  moments: [
+    {
+      title: "The recruiter on an ordinary platform",
+      spoilerLabel: "Premise only",
+      context: "A familiar public-transit space becomes the entry point to an impossible private game.",
+      whyItStays: "The contrast works because the platform still feels like everyday Seoul.",
+      reality: "Seoul Forest Station is confirmed, but it remains active infrastructure rather than a reenactment set.",
+    },
+    {
+      title: "The neighborhood outside the game",
+      spoilerLabel: "Premise only",
+      context: "Homes, small businesses and steep northern-Seoul streets ground the story's financial pressure in ordinary city life.",
+      whyItStays: "The social setting matters more than one doorway.",
+      reality: "Use the broader district and public commercial streets; private-home pins stay outside the Lens.",
+    },
+  ],
+  spoilerLevel: "light",
+  durationLabel: "2–4 hours",
+  heroMediaId: "seoul-forest-station",
+  secondaryMediaId: "namsan-seoul-tower",
+  presentation: {
+    editionLabel: "KOREA THROUGH THE SCREEN · SEOUL 03",
+    placeLabel: "Seoul",
+    proposition: "Stay with the city outside the game.",
+    heroIntro: "One exact station, one broader neighborhood and one public landscape reveal different kinds of screen truth.",
+    heroAlt: "Seoul Forest Station platform in Seoul",
+    secondaryAlt: "Namsan in central Seoul",
+    fieldNote: "THE SEOUL FIELD NOTE",
+    fieldNoteTitle: "THE CITY\nOUTSIDE THE GAME",
+    fieldNoteTags: "TRANSIT · HOME · ACCESS · RESPECT",
+    collageNote: "KOREA LENS / SEOUL 03",
+    collageNoteTitle: "Follow the evidence.\nLeave homes quiet.",
+    collageNoteTags: "PUBLIC · PRECISE · RESPONSIBLE",
+    mediaFlag: "03 · PUBLIC SEOUL",
+    stampLabel: "SEOUL",
+    stampRoute: "SCREEN TO CITY",
+    choiceEyebrow: "CHOOSE THE TRIP BEFORE THE PLACES",
+    choiceTitle: "Which Seoul stayed with you?",
+    choiceHelp: "Choose one district. Crossing the city does not make either connection more meaningful.",
+    thesisTitle: "See the ordinary city beneath the spectacle.",
+    thesisCta: "Take this Lens into public Seoul",
+    experienceTitle: "Three stops. Three different kinds of truth.",
+    experienceHelp: "A familiar name is not enough; every place needs both an evidence label and an access label.",
+    tripCutTitle: "One district is enough for one good cut.",
+    tripCutIntro: "Keep the exact connection brief, then move into public space without collecting private pins.",
+    actionTitle: "Let the series change how you visit.",
+    actionHelp: "Infrastructure, neighborhoods and temporary sets require different travel decisions.",
+    realityTitle: "Filmed here does not always mean visit here.",
+    realityIntro: "Sets can disappear, islands can remain private and an area label can be more responsible than a pin.",
+    nextTitle: "Continue through Seoul without chasing every frame.",
+    nextLinks: [
+      { eyebrow: "Move through the city well", label: "Read the transit guide", href: "/guide/tmoney-and-subway", destination: "transit_guide" },
+      { eyebrow: "Connect more titles", label: "Find My Korea Lens", href: "/planner", destination: "my_lens" },
+    ],
+  },
+  lastEditorialReview: "2026-09-08",
+  fieldChecked: false,
+  choices: [
+    {
+      id: "transit-seoul",
+      number: "01",
+      label: "Transit Lens",
+      eyebrow: "Exact public connection",
+      feeling: "The station encounter",
+      promise: "Keep one confirmed screen connection brief, then continue into a public park and neighborhood.",
+      cue: "STATION · PARK · SEONGSU",
+      signals: ["transit", "exact place", "public space"],
+      experienceIds: ["seoul-forest-station", "namsan-optional"],
+      durationLabel: "2–4 hours",
+      choiceNote: "Choose this if the recruiter scene is your strongest memory.",
+      routeSummary: "Seoul Forest Station → Seoul Forest → Seongsu",
+      isPrimary: true,
+    },
+    {
+      id: "neighborhood-seoul",
+      number: "02",
+      label: "Neighborhood Lens",
+      eyebrow: "Broader-area context",
+      feeling: "Gi-hun's everyday Seoul",
+      promise: "Use public shops and cafés as the anchor and keep homes and school routes out of the visit.",
+      cue: "SSANGMUN · PUBLIC SHOPS · QUIET HOMES",
+      signals: ["neighborhood", "everyday life", "responsible access"],
+      experienceIds: ["ssangnidan-gil", "namsan-optional"],
+      durationLabel: "2–3 hours",
+      choiceNote: "Choose this if the ordinary neighborhood outside the game stayed with you.",
+      routeSummary: "Ssangmun Station → Ssangnidan-gil → leave homes quiet",
+      isPrimary: false,
+    },
+  ],
+  experiences: [
+    {
+      id: "seoul-forest-station",
+      placeSlug: "seoul-forest-station",
+      connectionType: "exact",
+      evidenceIds: ["netflix-squid-locations"],
+      badge: "Exact place",
+      contextLabel: "Officially confirmed · Active transit",
+      whyHere: "Netflix Tudum identifies Seoul Forest Station as the location where the recruiter challenges Gi-hun to ddakji.",
+      screenContext: "The exact connection is also a working platform. Passenger movement and station instructions always take priority.",
+      travelerDecision: "Look briefly, keep moving with passenger flow and continue above ground rather than waiting for an empty frame.",
+      visitDecisions: [
+        "Do not spread game pieces or stage slaps on the platform.",
+        "Do not block doors or photograph commuters at close range.",
+        "Continue to Seoul Forest and Seongsu as editorial public-space pairings.",
+      ],
+      isOptional: false,
+      imageSlug: "seoul-forest-station",
+    },
+    {
+      id: "ssangnidan-gil",
+      placeSlug: "ssangnidan-gil",
+      connectionType: "cultural-context",
+      evidenceIds: ["netflix-squid-locations", "visitseoul-ssangnidan"],
+      badge: "Exact area",
+      contextLabel: "Confirmed district · Visitor-safe anchor",
+      whyHere: "Netflix identifies Ssangmun-dong as a filming area. K-SPOT uses Ssangnidan-gil as a public commercial anchor within that broader district.",
+      screenContext: "The commercial street is not presented as an exact scene, and fan-posted home addresses do not belong in the route.",
+      travelerDecision: "Stay with public shops, cafés and the broad neighborhood atmosphere, then leave residential entrances quiet.",
+      visitDecisions: [
+        "Use Line 4 Ssangmun Station as the public arrival point.",
+        "Do not collect or share door numbers from fan maps.",
+        "Keep reenactments away from residents and school routes.",
+      ],
+      isOptional: false,
+    },
+    {
+      id: "namsan-optional",
+      placeSlug: "namsan-park",
+      connectionType: "exact",
+      evidenceIds: ["netflix-squid-locations", "visitseoul-namsan"],
+      badge: "Confirmed public location",
+      contextLabel: "Exact scene not identified · Optional",
+      whyHere: "Netflix lists Namsan Mountain Park among the series' Seoul filming locations without naming an exact scene or camera position.",
+      screenContext: "The evidence supports the public location, not a precise frame match.",
+      travelerDecision: "Add it only if weather, walking conditions and your remaining time make a separate late-day choice sensible.",
+      visitDecisions: [
+        "The park and managed facilities may keep different schedules.",
+        "Skip it if the selected district already made a complete visit.",
+        "Check current facility information separately.",
+      ],
+      isOptional: true,
+      imageSlug: "namsan-seoul-tower",
+    },
+  ],
+  places: [
+    {
+      slug: "seoul-forest-station",
+      name: "Seoul Forest Station",
+      koreanName: "서울숲역",
+      region: "seoul",
+      area: "Seongdong-gu, Seoul",
+      officialAddress: "Seoul Forest Station, Suin-Bundang Line",
+      lat: 37.543647,
+      lng: 127.044686,
+      coordinateType: "center",
+      visitability: "public",
+      officialSourceIds: ["netflix-squid-locations"],
+      operationalFacts: [
+        { kind: "transit", label: "Access", value: "Working Suin-Bundang Line station; standard subway fare", sourceId: "netflix-squid-locations", checkedAt: "2026-09-08", volatility: "medium" },
+      ],
+    },
+    {
+      slug: "ssangnidan-gil",
+      name: "Ssangnidan-gil",
+      koreanName: "쌍리단길",
+      region: "seoul",
+      area: "Ssangmun-dong and Chang-dong, Seoul",
+      officialAddress: "Broad commercial area near Ssangmun Station",
+      lat: 37.65293,
+      lng: 127.02494,
+      coordinateType: "approximate",
+      visitability: "public",
+      officialSourceIds: ["visitseoul-ssangnidan"],
+      operationalFacts: [
+        { kind: "transit", label: "Public anchor", value: "Seoul Tourism currently lists Line 4 Ssangmun Station Exit 1, about 290 m", sourceId: "visitseoul-ssangnidan", checkedAt: "2026-09-08", volatility: "medium" },
+      ],
+    },
+    {
+      slug: "namsan-park",
+      name: "Namsan Park",
+      koreanName: "남산공원",
+      region: "seoul",
+      area: "Central Seoul",
+      officialAddress: "Namsan Park, Seoul",
+      lat: 37.55127,
+      lng: 126.98828,
+      coordinateType: "center",
+      visitability: "public",
+      officialSourceIds: ["visitseoul-namsan"],
+      operationalFacts: [
+        { kind: "admission", label: "General admission", value: "Seoul Tourism currently lists the park as free; managed facilities vary", sourceId: "visitseoul-namsan", checkedAt: "2026-09-08", volatility: "medium" },
+      ],
+    },
+  ],
+  evidence: [
+    { id: "netflix-squid-title", publisher: "Netflix", title: "Squid Game", url: "https://www.netflix.com/title/81040344", sourceTier: "A", sourceType: "official-title", supports: ["official title"], accessedAt: "2026-09-08", language: "en" },
+    { id: "netflix-squid-locations", publisher: "Netflix Tudum", title: "Squid Game filming locations guide", url: "https://www.netflix.com/tudum/articles/squid-game-locations-guide", sourceTier: "A", sourceType: "filming", supports: ["Seoul Forest Station", "Ssangmun-dong", "Namsan Park", "dismantled sets", "private island"], accessedAt: "2026-09-08", language: "en" },
+    { id: "visitseoul-ssangnidan", publisher: "Seoul Tourism Organization", title: "Ssangnidan-gil", url: "https://english.visitseoul.net/shopping/Ssangnidangil/ENP041787", sourceTier: "A", sourceType: "place-operations", supports: ["public commercial anchor", "transit"], accessedAt: "2026-09-08", language: "en" },
+    { id: "visitseoul-forest", publisher: "Seoul Tourism Organization", title: "Seoul Forest", url: "https://english.visitseoul.net/attractions/Seoul-Forest/ENP001838", sourceTier: "A", sourceType: "place-operations", supports: ["public park continuation"], accessedAt: "2026-09-08", language: "en" },
+    { id: "visitseoul-namsan", publisher: "Seoul Tourism Organization", title: "Namsan Park", url: "https://english.visitseoul.net/City-Hall-Area/Namsan-Park_/3634", sourceTier: "A", sourceType: "place-operations", supports: ["public access", "general admission"], accessedAt: "2026-09-08", language: "en" },
+  ],
+  tripCuts: {
+    "transit-seoul": [
+      { timeLabel: "Opening", title: "Seoul Forest Station", note: "See the confirmed connection briefly." },
+      { timeLabel: "Middle", title: "Seoul Forest", note: "Move from transit into public space." },
+      { timeLabel: "Ending", title: "Seongsu", note: "Finish with one street, café or workshop area." },
+    ],
+    "neighborhood-seoul": [
+      { timeLabel: "Opening", title: "Ssangmun Station", note: "Enter through public transit." },
+      { timeLabel: "Middle", title: "Ssangnidan-gil", note: "Use shops and cafés as the public anchor." },
+      { timeLabel: "Ending", title: "Leave the homes quiet", note: "End without collecting private pins." },
+    ],
+  },
+  culturalActions: [
+    { title: "A platform is infrastructure", context: "The exact screen connection is where commuters transfer, wait and board.", action: "Keep the station visit brief and let passenger flow decide where you stand." },
+    { title: "An area can be more honest than a pin", context: "Ssangmun-dong gives social context while a private-home coordinate adds intrusion.", action: "Use a public commercial street as the anchor." },
+    { title: "Sets are temporary", context: "Production spaces can be dismantled while online lists continue to circulate.", action: "Check visitability separately from filming evidence." },
+  ],
+  realityChecks: [
+    { label: "Seoul Forest Station recruiter scene", status: "Confirmed by Netflix official guide", state: "confirmed" },
+    { label: "Ssangmun-dong as a filming district", status: "Confirmed; exact homes are not published", state: "confirmed" },
+    { label: "Namsan Park as a filming location", status: "Confirmed · exact scene not identified", state: "confirmed" },
+    { label: "Daejeon game sets", status: "Dismantled · do not route", state: "not-confirmed" },
+    { label: "Seongapdo", status: "Private and inaccessible · do not route", state: "not-confirmed" },
+    { label: "Jeju filming", status: "None according to the official guide", state: "not-confirmed" },
+    { label: "K-SPOT on-site visit", status: "Not yet conducted", state: "not-confirmed" },
+  ],
+  sources: ["netflix-squid-title", "netflix-squid-locations", "visitseoul-ssangnidan", "visitseoul-forest", "visitseoul-namsan"],
+  seo: {
+    title: "Squid Game Seoul Locations: A Responsible Public-Space Guide",
+    description: "Choose a Seoul Forest or Ssangmun experience through Squid Game, with clear filming evidence, access labels and a practical free Trip Cut.",
+    keywords: ["Squid Game filming locations Seoul", "Seoul Forest Station Squid Game", "Ssangmun-dong Squid Game"],
+  },
+};
+
+export const KOREA_LENSES: KoreaLensRecord[] = [
+  wlgYTJejuLens,
+  culinaryClassWarsLens,
+  squidGameLens,
+  ...EXPANDED_KOREA_LENSES,
+];
+
+export function getKoreaLens(slug: string): KoreaLensRecord | undefined {
+  return KOREA_LENSES.find((lens) => lens.slug === slug);
+}
+
+export function placeForLens(lens: KoreaLensRecord, slug: string): PlaceRecord {
+  const place = lens.places.find((item) => item.slug === slug);
   if (!place) throw new Error(`Missing Korea Lens place: ${slug}`);
   return place;
 }
 
-export function evidenceForLens(id: string): EvidenceRecord {
-  const evidence = wlgYTJejuLens.evidence.find((item) => item.id === id);
+export function evidenceForLens(lens: KoreaLensRecord, id: string): EvidenceRecord {
+  const evidence = lens.evidence.find((item) => item.id === id);
   if (!evidence) throw new Error(`Missing Korea Lens evidence: ${id}`);
   return evidence;
 }

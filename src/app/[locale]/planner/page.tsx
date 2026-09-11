@@ -1,36 +1,56 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { l } from "@/i18n/config";
 import { localeParams, resolveLocale } from "@/lib/page-utils";
-import { allRestaurants, allShows, geoOf } from "@/lib/data";
-import { lRestaurant, lShow, lSpotsOfShow } from "@/lib/localize";
-import { SectionHeading } from "@/components/ui";
-import { PlannerClient, type PlannerData } from "./PlannerClient";
+import { allShows } from "@/lib/data";
+import { lShow } from "@/lib/localize";
+import { KOREA_LENS_PROFILES } from "@/data/korea-lens-profiles";
+import { MyLensClient, type MyLensShow } from "./MyLensClient";
 
 export function generateStaticParams() {
   return localeParams();
 }
+
+const META = {
+  en: {
+    title: "My Korea Lens — Turn your watchlist into a Korea travel direction",
+    description: "Choose three to five K-content titles and see the themes, feeling, city and Korea travel route they share.",
+  },
+  ko: {
+    title: "나의 Korea Lens — 시청 목록으로 찾는 한국 여행",
+    description: "좋아한 작품 3~5개를 골라 공통 주제, 감정, 도시와 어울리는 한국 여행 방향을 확인하세요.",
+  },
+  ja: {
+    title: "My Korea Lens — 視聴リストから見つける韓国旅行",
+    description: "好きな作品を3〜5本選び、共通するテーマ・気分・都市・韓国旅行ルートを見つけます。",
+  },
+  zh: {
+    title: "My Korea Lens — 从片单找到韩国旅行方向",
+    description: "选择3至5部喜欢的作品，找到共同的主题、感受、城市和韩国旅行路线。",
+  },
+  es: {
+    title: "My Korea Lens — Convierte tu lista en una dirección de viaje",
+    description: "Elige de 3 a 5 títulos y descubre el tema, la emoción, la ciudad y la ruta de Corea que comparten.",
+  },
+} as const;
 
 export async function generateMetadata({
   params,
   searchParams,
 }: {
   params: Promise<{ locale: string }>;
-  searchParams: Promise<{ shows?: string; days?: string }>;
+  searchParams: Promise<{ shows?: string }>;
 }): Promise<Metadata> {
-  const { dict } = await resolveLocale(params);
-  const { shows, days } = await searchParams;
-  // Shared plan links unfurl with a personalized OG card.
+  const { locale } = await resolveLocale(params);
+  const { shows } = await searchParams;
+  const meta = META[locale];
   if (shows) {
-    const og = `/og/plan?shows=${encodeURIComponent(shows)}&days=${encodeURIComponent(days ?? "3")}`;
+    const og = `/og/plan?shows=${encodeURIComponent(shows)}&days=1`;
     return {
-      title: dict.planner.title,
-      description: dict.planner.sub,
-      openGraph: { images: [og] },
-      twitter: { card: "summary_large_image", images: [og] },
+      ...meta,
+      openGraph: { title: meta.title, description: meta.description, images: [og] },
+      twitter: { card: "summary_large_image", title: meta.title, description: meta.description, images: [og] },
     };
   }
-  return { title: dict.planner.title, description: dict.planner.sub };
+  return meta;
 }
 
 export default async function PlannerPage({
@@ -38,65 +58,29 @@ export default async function PlannerPage({
   searchParams,
 }: {
   params: Promise<{ locale: string }>;
-  searchParams: Promise<{ shows?: string; days?: string }>;
+  searchParams: Promise<{ shows?: string }>;
 }) {
-  const { locale, dict } = await resolveLocale(params);
+  const { locale } = await resolveLocale(params);
   const sp = await searchParams;
-  const validSlugs = new Set(allShows.map((s) => s.slug));
-  const initialShows = (sp.shows ?? "")
-    .split(",")
-    .map((s) => s.trim())
-    .filter((s) => validSlugs.has(s))
-    .slice(0, 6);
-  const initialDays = Math.min(Math.max(Number(sp.days) || 0, 0), 7) || undefined;
+  const profileSlugs = new Set(KOREA_LENS_PROFILES.map((profile) => profile.slug));
+  const initialShows = Array.from(new Set(
+    (sp.shows ?? "")
+      .split(",")
+      .map((slug) => slug.trim())
+      .filter((slug) => profileSlugs.has(slug)),
+  )).slice(0, 5);
 
-  const data: PlannerData = {
-    shows: allShows.map((s) => ({
-      slug: s.slug,
-      title: lShow(s, locale).title,
-      status: s.status,
-      spots: lSpotsOfShow(s, locale).map(({ spot, sceneNote }) => ({
-        slug: spot.slug,
-        name: spot.name,
-        region: spot.region,
-        area: spot.area,
-        scene: sceneNote,
-        geo: geoOf(spot.slug) ?? null,
-        address: spot.address,
-        howToGet: spot.howToGet,
-        koreanName: spot.koreanName,
-      })),
-    })),
-    restaurants: allRestaurants
-      .map((r) => lRestaurant(r, locale))
-      .map((r) => ({
-        slug: r.slug,
-        name: r.name,
-        region: r.region,
-        sourceShow: r.sourceShow,
-        priceRange: r.priceRange,
-        booking: r.bookingMethod,
-      })),
-  };
+  const shows = KOREA_LENS_PROFILES.flatMap<MyLensShow>((profile) => {
+    const show = allShows.find((item) => item.slug === profile.slug);
+    if (!show) return [];
+    const localized = lShow(show, locale);
+    return [{
+      ...profile,
+      title: localized.title,
+      koreanTitle: show.koreanTitle,
+      years: show.years,
+    }];
+  });
 
-  return (
-    <div className="mx-auto max-w-4xl px-4 py-10">
-      <SectionHeading title={dict.planner.title} />
-      <p className="mt-2 max-w-2xl text-ink-soft">{dict.planner.sub}</p>
-      <p className="mt-2 max-w-2xl text-sm text-ink-faint">
-        {dict.planner.pricingLine}{" "}
-        <Link href={l(locale, "/pricing")} className="font-semibold text-indigo hover:underline">
-          {dict.planner.seePricing} →
-        </Link>
-      </p>
-      <PlannerClient
-        locale={locale}
-        dict={dict}
-        data={data}
-        initialShows={initialShows}
-        initialDays={initialDays}
-        emailEnabled={Boolean(process.env.RESEND_API_KEY)}
-      />
-    </div>
-  );
+  return <MyLensClient locale={locale} shows={shows} initialShows={initialShows} />;
 }

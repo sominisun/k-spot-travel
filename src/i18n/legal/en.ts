@@ -50,7 +50,7 @@ export const en: LegalL10n = {
     {
       h: "What we collect",
       ps: [
-        "Browsing data: standard anonymous analytics (pages visited, referrer, device class) used to improve the site.",
+        "Browsing data: optional analytics data (pages visited, referrer and device class) used to improve the site after you consent.",
         "Chatbot logs: questions asked to the “Ask the Editor” assistant are stored anonymously (no account, session-scoped) so we can improve answers and write the guides people actually need. Do not include personal data in chat messages.",
         "Local storage: your wishlist hearts, pilgrimage stamps, cookie choice and Route Pass status are stored in YOUR browser only — we never see them and they never leave your device.",
         "Email addresses: only when you explicitly provide one — to receive a Route Pass PDF or (in future) the newsletter. Used solely for that purpose.",
@@ -60,8 +60,8 @@ export const en: LegalL10n = {
     {
       h: "Cookies and advertising",
       ps: [
-        "We ask for consent via the cookie banner before any non-essential cookies are set.",
-        "Once the site is approved for Google AdSense, Google and its partners may use advertising cookies to personalize ads; you can opt out of personalized advertising at adssettings.google.com. We keep ads off planning and checkout flows.",
+        "We ask for consent before loading analytics or advertising cookies. You can withdraw your choice at any time through Cookie settings in the footer.",
+        "Once the site is approved for Google AdSense, Google and its partners may use advertising cookies on eligible editorial pages. Ads stay off the home hero, My Korea Lens, Trip Edition, checkout, purchase delivery and safety-critical information. You can also manage personalized advertising at adssettings.google.com.",
       ],
     },
     {
@@ -100,11 +100,11 @@ export const en: LegalL10n = {
       ],
     },
     {
-      h: "3. Paid products: Route Pass & Insider",
+      h: "3. Paid product: Trip Edition",
       ps: [
-        "The Route Pass ($4.90 one-time) and K-SPOT Insider ($3.90/month) are digital products sold through our merchant of record, Creem, which handles payment, applicable taxes and receipts. Current prices are always shown on the Pricing page before checkout.",
-        "Refunds: a Route Pass that has not been used to generate a delivered PDF is refundable within 14 days of purchase. Insider subscriptions can be cancelled any time and remain active until the end of the paid period; the current billing period is not refunded once its early-access drops have been delivered. Contact us (or Creem support) with your order email to process a refund.",
-        "Planner outputs are personal travel suggestions generated from our editorial database; they are not professional advice and may contain scheduling imperfections — check opening days for anything critical.",
+        "K-SPOT Trip Edition 01 — Old Seoul on Screen ($4.90 one-time) is a digital PDF sold through our merchant of record, Creem, which handles payment, applicable taxes and receipts. The current price is shown on the Pricing page before checkout.",
+        "Refunds: the Trip Edition is refundable within 14 days of purchase if the PDF has not been downloaded or delivered. Contact us with the order email to process a refund.",
+        "The edition is an editorial travel tool, not professional advice. Recheck opening days, restrictions and other time-sensitive details before travel.",
       ],
     },
     {

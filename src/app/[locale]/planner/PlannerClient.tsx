@@ -128,7 +128,10 @@ export function PlannerClient({
     return d;
   };
 
-  useEffect(() => setPass(hasPass()), []);
+  useEffect(() => {
+    const frame = window.requestAnimationFrame(() => setPass(hasPass()));
+    return () => window.cancelAnimationFrame(frame);
+  }, []);
 
   const activateKey = async () => {
     setKeyState("busy");

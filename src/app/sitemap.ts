@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/spots",
     "/map",
     "/routes",
+    "/editions/old-seoul-on-screen",
     "/food",
     "/beauty",
     "/guide",

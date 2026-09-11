@@ -39,7 +39,7 @@ export const GEO: Record<string, { lat: number; lng: number; approx?: boolean }>
   "hahoe-village": { lat: 36.56325, lng: 128.73074 },
   "dongdaemun-market": { lat: 37.57012, lng: 127.01483 },
   "bulgwangcheon-stream": { lat: 37.59215, lng: 126.91541 },
-  "yangjae-citizens-forest-station": { lat: 37.4701, lng: 127.0382 },
+  "seoul-forest-station": { lat: 37.543647, lng: 127.044686 },
   "changwon-hackberry-tree": { lat: 35.398, lng: 128.554, approx: true },
   "aqua-planet-ilsan": { lat: 37.6663, lng: 126.7536, approx: true },
   "cheongha-market": { lat: 36.1946, lng: 129.3379, approx: true },

@@ -9,14 +9,14 @@ export const zhShows: Record<string, ShowL10n> = {
     whyVisit: "游戏在摄影棚拍摄，但奇勋的世界是真实的首尔：双门洞的平民巷弄，以及招募者拍画片的那个地铁站台。走过它们，你会把这场现象与孕育它的城市连在一起。",
     scenes: {
       "ssangmun-dong-neighborhood": "奇勋的地盘 — 支撑整部剧的北首尔市场与坡道巷弄。",
-      "yangjae-citizens-forest-station": "招募者向奇勋发起画片挑战的站台 — 响彻世界的那记耳光。",
+      "seoul-forest-station": "招募者向奇勋提出玩画片的首尔林站站台 — Netflix官方确认地点。",
     },
   },
   "when-life-gives-you-tangerines": {
     title: "苦尽柑来遇见你",
     genres: ["爱情", "家族史诗"],
     synopsis: "从1950年代起跨越数十年，爱纯与宽植的爱情在济州的四季里徐徐展开。2025年全球最受喜爱的韩剧 — 一部眼泪与柑橘的杰作。",
-    whyVisit: "这是济州写给自己的情书 — 石墙村落、油菜花田、海女的大海。开播后济州旅游激增；沿着爱纯的岛屿走一遍，是本站最动情的路线。",
+    whyVisit: "这是济州写给自己的情书 — 石墙村落、海女的大海，以及由距离与劳动塑造的火山海岸。与其跑遍全岛，不如深入体验爱纯的济州一侧。",
     scenes: {
       "gwangnyeong-ri-village": "饰演爱纯故乡的石墙巷弄 — 火山岩围墙、低矮屋顶、院里的柑橘树。",
       "handam-coastal-trail": "承载两人海边时刻的涯月海岸步道。",
@@ -137,7 +137,7 @@ export const zhShows: Record<string, ShowL10n> = {
     title: "黑白厨师：料理阶级大战",
     genres: ["料理", "竞技"],
     synopsis: "八十位无名『黑汤匙』挑战者对阵二十位成名『白汤匙』大厨 — 蒙眼评审、摘掉头衔的料理战争。让全世界为首尔饥肠辘辘的那档节目。",
-    whyVisit: "这是少数能『吃到』的节目：参赛主厨的真实餐厅预订暴涨超300%，推动韩国把美食旅游放到国家战略中心。本站美食栏整理了核实过的全部餐厅与真实订位难度。",
+    whyVisit: "这是少数能真正品尝的节目：选择一家目前已核实的参赛者餐厅，或把传统市场作为饮食文化背景；若围绕餐厅安排行程，请先确认实时订位规则。",
     scenes: {
       "gwangjang-market": "节目所礼赞的饮食文化的精神原乡 — 绿豆煎饼铁板、生拌牛肉巷、迷你紫菜卷，同在一条喧腾的拱廊里。",
     },
@@ -320,13 +320,13 @@ export const zhSpots: Record<string, SpotL10n> = {
     admission: "免费",
     tips: ["这是居民区 — 逛逛市场、吃吃本地饭，拍照收着点。", "配一顿炸鸡啤酒吧，那是这个街区的语言。"],
   },
-  "yangjae-citizens-forest-station": {
-    name: "良才市民林站",
-    area: "首尔 瑞草区",
-    description: "《鱿鱼游戏》招募者与奇勋拍画片的新盆唐线安静站台。旁边就是市民林公园，是一趟轻松的朝圣。",
-    howToGet: "新盆唐线良才市民林站。",
+  "seoul-forest-station": {
+    name: "首尔林站",
+    area: "首尔 城东区",
+    description: "Netflix确认《鱿鱼游戏》招募者与画片场景所在的水仁盆唐线首尔林站。短暂停留后可前往附近的首尔林。",
+    howToGet: "水仁盆唐线首尔林站。",
     admission: "地铁票价",
-    tips: ["先在文具店买套画片，合影更完整。", "这是运营中的站台 — 复刻要快、要有礼。"],
+    tips: ["不要在站台重演画片游戏或阻挡乘客。", "车站短暂停留后前往地面的首尔林。"],
   },
   "gwangnyeong-ri-village": {
     name: "光令里村",

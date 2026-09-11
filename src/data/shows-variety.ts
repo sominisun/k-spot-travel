@@ -58,7 +58,7 @@ export const shows: Show[] = [
     synopsis:
       "One hundred chefs — anonymous 'Black Spoon' challengers versus celebrated 'White Spoon' masters — battle through escalating cook-offs judged blind. The show that made the whole world hungry for Seoul.",
     whyVisit:
-      "This is the rare show you can literally taste: the contestants' real restaurants saw bookings surge over 300% and pushed Korea to put gastro-tourism at the heart of its strategy. Our Food section maps every chef's restaurant we verified, with honest booking odds.",
+      "This is the rare show you can literally taste. Choose one currently verified participant restaurant or use a traditional market as clearly labeled cultural context, then check live booking rules before building the day around a table.",
     filmingSpots: [
       {
         spotSlug: "gwangjang-market",

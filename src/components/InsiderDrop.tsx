@@ -24,7 +24,10 @@ export function InsiderDrop({
   lockedText: string;
 }) {
   const [insider, setInsider] = useState(false);
-  useEffect(() => setInsider(passTier() === "insider"), []);
+  useEffect(() => {
+    const frame = window.requestAnimationFrame(() => setInsider(passTier() === "insider"));
+    return () => window.cancelAnimationFrame(frame);
+  }, []);
 
   return (
     <article className="border-b border-line pb-9">

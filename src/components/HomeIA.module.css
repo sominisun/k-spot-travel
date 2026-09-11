@@ -1,0 +1,435 @@
+.home {
+  --cobalt: #315ade;
+  --electric: #168cf4;
+  --orange: #ffae20;
+  --sun: #ffd23f;
+  --sky: #2497c9;
+  --sky-ink: #176482;
+  --ink: #17243d;
+  --muted: #657384;
+  --cloud: #f3f5f7;
+  --warm: #fbfaf6;
+  --line: #d9e0e7;
+  overflow: hidden;
+  color: var(--ink);
+}
+
+.home h1,
+.home h2,
+.home h3 {
+  font-family: var(--fd);
+  letter-spacing: -.025em;
+}
+
+.hero {
+  position: relative;
+  background: var(--warm);
+  border-bottom: 1px solid rgba(23, 36, 61, .12);
+}
+
+.heroGrid {
+  display: grid;
+  width: min(1180px, calc(100% - 40px));
+  min-height: 650px;
+  margin: 0 auto;
+  grid-template-columns: minmax(0, 1.02fr) minmax(410px, .98fr);
+  gap: 74px;
+  align-items: center;
+  padding: 70px 0 66px;
+}
+
+.kicker,
+.sectionKicker,
+.cardKicker {
+  margin: 0;
+  color: var(--sky-ink);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .19em;
+  text-transform: uppercase;
+}
+
+.heroCopy h1 {
+  max-width: 680px;
+  margin: 14px 0 0;
+  color: var(--cobalt);
+  font-family: var(--fd);
+  font-size: clamp(48px, 5vw, 72px);
+  font-weight: 800;
+  line-height: .95;
+  text-wrap: balance;
+  animation: title-rise .7s cubic-bezier(.2,.75,.2,1) both;
+}
+
+.heroCopy > p:not(.kicker) {
+  max-width: 620px;
+  margin: 22px 0 0;
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.primaryAction,
+.secondaryAction {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 6px;
+  padding: 0 18px;
+  font-size: 13px;
+  font-weight: 750;
+  transition: transform .18s ease, background .18s ease, color .18s ease;
+}
+
+.primaryAction {
+  background: var(--cobalt);
+  color: white;
+}
+
+.primaryAction:hover { background: #2449c9; transform: translateY(-1px); }
+.secondaryAction { border: 1px solid rgba(23, 36, 61, .24); color: var(--ink); }
+.secondaryAction:hover { border-color: var(--cobalt); color: var(--cobalt); }
+
+.discovery {
+  position: relative;
+  z-index: 8;
+  max-width: 610px;
+  margin-top: 30px;
+}
+
+.searchForm {
+  display: grid;
+  min-height: 60px;
+  grid-template-columns: auto 1fr auto;
+  gap: 12px;
+  align-items: center;
+  padding: 7px 8px 7px 18px;
+  border: 1px solid rgba(23, 36, 61, .25);
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 12px 30px rgba(23, 36, 61, .07);
+}
+
+.searchForm:focus-within { border-color: var(--cobalt); box-shadow: 0 0 0 3px rgba(49, 90, 222, .11); }
+.searchForm svg { color: var(--sky-ink); }
+.searchForm input { width: 100%; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--ink); font: inherit; font-size: 15px; }
+.searchForm input::placeholder { color: #858f9d; }
+.searchForm button { display: grid; width: 44px; height: 44px; place-items: center; border: 0; border-radius: 6px; background: var(--orange); color: var(--ink); cursor: pointer; }
+
+.searchResults {
+  position: absolute;
+  z-index: 12;
+  top: 66px;
+  left: 0;
+  right: 0;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 22px 54px rgba(23, 36, 61, .18);
+}
+
+.searchResults > p { margin: 5px 8px 7px; color: var(--muted); font-size: 9px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+.searchResults a { display: grid; grid-template-columns: 1fr auto; padding: 11px 10px; border-top: 1px solid #edf0f3; }
+.searchResults a:first-of-type { border-top: 0; }
+.searchResults a:hover { background: var(--cloud); }
+.searchResults a span { grid-column: 1; color: var(--sky-ink); font-size: 9px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.searchResults a strong { grid-column: 1; font-size: 14px; line-height: 1.3; }
+.searchResults a small { grid-column: 1; color: var(--muted); font-size: 11px; }
+.searchResults a svg { grid-column: 2; grid-row: 1 / 4; align-self: center; }
+.emptyResult { padding: 20px 10px; color: var(--muted); font-size: 13px; }
+
+.quickLinks { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; margin-top: 10px; color: var(--muted); font-size: 11px; }
+.quickLinks > span { margin-right: 2px; font-weight: 700; }
+.quickLinks a { border-bottom: 1px solid rgba(23, 36, 61, .3); color: var(--ink); font-weight: 650; }
+.quickLinks a:hover { border-color: var(--cobalt); color: var(--cobalt); }
+
+.heroVisual {
+  position: relative;
+  min-height: 520px;
+  perspective: 1200px;
+  isolation: isolate;
+}
+
+.paperBack,
+.paperMap,
+.paperInk,
+.paperSun,
+.paperBlue {
+  position: absolute;
+  pointer-events: none;
+}
+
+.paperBack,
+.paperMap,
+.paperInk,
+.paperSun,
+.paperBlue { background-image: linear-gradient(rgba(255,255,255,.06),rgba(255,255,255,.06)),url("/textures/kspot-handmade-paper-v1.jpg"); background-size: cover; background-blend-mode: soft-light; -webkit-mask: url("/textures/kspot-torn-paper-mask-v1.png") center/100% 100% no-repeat; mask: url("/textures/kspot-torn-paper-mask-v1.png") center/100% 100% no-repeat; filter: drop-shadow(0 16px 18px rgba(23,36,61,.12)); transform-origin: 45% 50%; }
+.paperBack { inset: 4% -12% 2% 2%; z-index: 0; background-color: #eae5da; clip-path: polygon(2% 5%,20% 2%,33% 6%,48% 1%,63% 5%,79% 2%,99% 7%,97% 30%,100% 50%,96% 75%,99% 96%,73% 93%,52% 98%,30% 94%,2% 99%,5% 70%,1% 45%); animation: paper-unfold 1s cubic-bezier(.2,.72,.2,1) .14s both; }
+.paperMap { inset: 13% 1% 9% 8%; z-index: 1; opacity: .78; background-color: #f5f1e8; background-image: repeating-linear-gradient(0deg,transparent 0 23px,rgba(23,36,61,.07) 24px),repeating-linear-gradient(90deg,transparent 0 35px,rgba(23,36,61,.035) 36px),url("/textures/kspot-handmade-paper-v1.jpg"); clip-path: polygon(0 5%,18% 1%,37% 6%,57% 0,77% 5%,100% 2%,97% 29%,100% 53%,96% 77%,100% 98%,73% 94%,48% 100%,25% 96%,2% 99%,5% 73%,0 49%); transform: rotate(1.8deg); animation: map-fold 1.05s cubic-bezier(.2,.72,.2,1) .32s both; }
+.paperInk { z-index: 1; top: 18%; left: 2%; width: 54%; height: 56%; opacity: .92; background-color: #34404d; background-image: repeating-linear-gradient(165deg,transparent 0 31px,rgba(255,255,255,.13) 32px 33px),url("/textures/kspot-handmade-paper-v1.jpg"); background-blend-mode: soft-light,multiply; clip-path: polygon(0 8%,20% 1%,41% 8%,60% 2%,81% 9%,100% 3%,96% 30%,100% 52%,94% 77%,100% 96%,72% 91%,47% 100%,22% 93%,2% 99%,6% 69%); transform: rotate(-4deg); animation: ink-scrap-in .92s cubic-bezier(.2,.72,.2,1) .44s both; }
+.paperSun { z-index: 2; top: 0; right: -9%; width: 46%; height: 70%; background-color: var(--sun); clip-path: polygon(9% 4%,100% 0,92% 34%,100% 62%,88% 100%,0 92%,8% 60%,0 30%); animation: sun-slide .8s cubic-bezier(.2,.78,.2,1) .55s both; }
+.paperBlue { z-index: 2; right: -10%; bottom: 0; width: 80%; height: 42%; background-color: var(--sky); clip-path: polygon(0 17%,14% 5%,29% 13%,43% 1%,59% 12%,76% 3%,96% 15%,100% 100%,3% 96%); animation: blue-rise .9s cubic-bezier(.2,.72,.2,1) .68s both; }
+
+.heroPhoto {
+  position: absolute;
+  z-index: 4;
+  inset: 14% -2% 14% 14%;
+  padding: 12px 12px 34px;
+  transform: rotate(-1.3deg);
+  background: linear-gradient(rgba(255,255,255,.96),rgba(255,255,255,.96)),url("/textures/kspot-handmade-paper-v1.jpg") center/cover;
+  background-blend-mode: normal,soft-light;
+  box-shadow: 0 24px 54px rgba(23, 36, 61, .23);
+  transform-origin: 65% 52%;
+  animation: main-photo-in 1.05s cubic-bezier(.18,.8,.2,1) .82s both;
+}
+
+.heroPhoto figure,
+.heroPhoto figure > div { height: 100%; }
+.heroPhoto figure > div { border-radius: 1px; }
+.heroPhoto figure { animation: photo-develop 1.25s ease-out .85s both; }
+.heroPhoto figcaption { position: absolute; right: 15px; bottom: 10px; left: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.heroPhotoSecondary {
+  position: absolute;
+  z-index: 7;
+  width: 37%;
+  left: 0;
+  bottom: 1%;
+  padding: 8px 8px 6px;
+  transform: rotate(-3.2deg);
+  background: linear-gradient(rgba(255,255,255,.96),rgba(255,255,255,.96)),url("/textures/kspot-handmade-paper-v1.jpg") center/cover;
+  background-blend-mode: normal,soft-light;
+  box-shadow: 0 18px 34px rgba(23, 36, 61, .22);
+  transform-origin: 8% 8%;
+  animation: secondary-photo-in .8s cubic-bezier(.18,.8,.2,1) 1.45s both;
+}
+.heroPhotoSecondary figure > div { border-radius: 1px; }
+.heroPhotoSecondary figcaption { overflow: hidden; margin-top: 5px; font-size: 7px; line-height: 1.2; text-overflow: ellipsis; white-space: nowrap; }
+.photoCorner { position: absolute; z-index: 2; top: -5px; left: -5px; width: 36px; height: 36px; background: linear-gradient(135deg, #f6f1e8 0 50%, transparent 51%); filter: drop-shadow(2px 2px 1px rgba(23,36,61,.14)); }
+.photoTape { position: absolute; z-index: 3; top: -13px; left: 43%; width: 82px; height: 26px; opacity: .87; background: rgba(255,210,63,.78) url("/textures/kspot-handmade-paper-v1.jpg") center/cover; background-blend-mode: soft-light; clip-path: polygon(3% 8%,98% 0,95% 92%,5% 100%); transform: rotate(-2deg); animation: tape-drop .38s ease-out 1.65s both; }
+.heroPhotoAccent { position: absolute; z-index: 3; top: 1%; left: 4%; width: 21%; padding: 7px 7px 20px; transform: rotate(7deg); background: #fff; box-shadow: 0 15px 34px rgba(23,36,61,.25); animation: accent-photo-in .9s cubic-bezier(.18,.8,.2,1) 1.05s both; }
+.heroPhotoAccent figure > div { border-radius: 1px; }
+.heroPhotoAccent figcaption { display: none; }
+.flightRoute { position: absolute; z-index: 8; inset: 0; width: 100%; height: 100%; overflow: visible; color: var(--ink); fill: none; pointer-events: none; }
+.flightLine,.flightLineShadow,.routeMask { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.flightUnderlay { opacity: .26; }
+.flightLineShadow { stroke: #17243d; stroke-dasharray: 2 8 11 7 4 10 14 9; }
+.flightBrush { opacity: .82; }
+.flightLine { stroke: #fff0bc; stroke-dasharray: 2 8 11 7 4 10 14 9; filter: drop-shadow(0 0 1.4px rgba(23,36,61,.58)); }
+.brush1 { stroke-width: 1.2; }
+.brush2 { stroke-width: 1.8; }
+.brush3 { stroke-width: 2.6; }
+.brush4 { stroke-width: 3.7; }
+.brush5 { stroke-width: 2.7; }
+.brush6 { stroke-width: 1.25; }
+.flightLineShadow.brush1 { stroke-width: 2.5; }
+.flightLineShadow.brush2 { stroke-width: 3.1; }
+.flightLineShadow.brush3 { stroke-width: 3.9; }
+.flightLineShadow.brush4 { stroke-width: 5; }
+.flightLineShadow.brush5 { stroke-width: 4; }
+.flightLineShadow.brush6 { stroke-width: 2.5; }
+.routeMask { stroke: #fff; stroke-width: 13; stroke-linecap: butt; stroke-dasharray: 1 1; stroke-dashoffset: 1; animation: route-follow-fade 5.35s linear 1.22s both; }
+.movingPlane { visibility: hidden; opacity: 0; filter: drop-shadow(0 4px 5px rgba(23,36,61,.35)); animation: plane-appear .01s linear 1.15s forwards; }
+.restingPlane { display: none; filter: drop-shadow(0 4px 5px rgba(23,36,61,.35)); }
+.aircraftImage { transform-box: fill-box; transform-origin: center; }
+
+.passportStampRound,
+.passportStampAngle { position: absolute; z-index: 6; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; text-transform: uppercase; mix-blend-mode: multiply; pointer-events: none; }
+.passportStampRound { right: 1%; bottom: 1%; width: 88px; height: 86px; border: 0; color: rgba(19,83,116,.82); background: url("/stamps/kspot-ink-ring-v1.png") center/100% 100% no-repeat; filter: saturate(.76) contrast(.92); transform: rotate(10deg); animation: stamp-hit .4s cubic-bezier(.2,.8,.2,1) 4.15s both; }
+.passportStampRound::before { position: absolute; inset: 17%; border-radius: 50%; background: repeating-linear-gradient(102deg,transparent 0 5px,rgba(23,100,130,.11) 6px 7px); content: ""; mix-blend-mode: multiply; }
+.passportStampRound span { position: relative; font-size: 6px; font-weight: 800; letter-spacing: .14em; text-shadow: .5px 0 currentColor; }
+.passportStampRound strong { position: relative; margin: 2px 0; font-family: var(--fd); font-size: 15px; line-height: 1; text-shadow: .6px 0 currentColor; }
+.passportStampRound small { position: relative; font-size: 5px; font-weight: 800; letter-spacing: .08em; }
+.passportStampAngle { top: 43%; left: 1%; width: 78px; height: 50px; border: 0; color: rgba(165,61,18,.82); background: url("/stamps/kspot-ink-frame-v1.png") center/100% 100% no-repeat; filter: saturate(.82) contrast(.9); transform: rotate(-9deg); animation: stamp-hit-angle .36s cubic-bezier(.2,.8,.2,1) 4.3s both; }
+.passportStampAngle::before { position: absolute; inset: 14% 10%; background: repeating-linear-gradient(98deg,transparent 0 5px,rgba(196,76,0,.1) 6px 7px); content: ""; }
+.passportStampAngle span,.passportStampAngle small { position: relative; z-index: 1; font-weight: 800; }
+.passportStampAngle span { font-size: 7px; line-height: 1.05; letter-spacing: .08em; text-shadow: .4px 0 currentColor; }
+.passportStampAngle small { margin-top: 4px; font-size: 5px; letter-spacing: .06em; }
+
+.fieldNote {
+  position: absolute;
+  z-index: 5;
+  top: 4%;
+  left: 15%;
+  width: 225px;
+  padding: 18px 20px;
+  transform: rotate(-3deg);
+  background: white;
+  box-shadow: 0 14px 28px rgba(23, 36, 61, .16);
+  animation: note-drop .58s cubic-bezier(.2,.75,.2,1) 1.9s both;
+}
+.fieldNote span { color: var(--sky-ink); font-size: 9px; font-weight: 800; letter-spacing: .15em; }
+.fieldNote strong { display: block; margin-top: 5px; font-family: var(--fd); font-size: 23px; line-height: 1.02; }
+.routeSlip { position: absolute; z-index: 5; right: -5%; bottom: 6%; width: 245px; padding: 16px 18px; transform: rotate(2.5deg); background: white; box-shadow: 0 12px 28px rgba(23, 36, 61, .18); animation: slip-in .55s cubic-bezier(.2,.75,.2,1) 2.12s both; }
+.routeSlip span { color: var(--sky-ink); font-size: 9px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+.routeSlip strong { display: block; margin-top: 4px; font-size: 14px; }
+.routeSlip small { display: block; margin-top: 4px; color: var(--muted); font-size: 11px; }
+
+.flow {
+  border-bottom: 1px solid var(--line);
+  background: white;
+}
+.flowInner { display: grid; width: min(1180px, calc(100% - 40px)); margin: 0 auto; grid-template-columns: repeat(3, 1fr); }
+.flowStep { position: relative; display: grid; min-height: 170px; grid-template-columns: auto 1fr; gap: 18px; align-content: center; padding: 32px 42px; border-left: 1px solid var(--line); }
+.flowStep:last-child { border-right: 1px solid var(--line); }
+.flowIndex { display: grid; width: 36px; height: 36px; place-items: center; border-radius: 50%; background: var(--cobalt); color: white; font-size: 12px; font-weight: 800; }
+.flowStep h2 { margin: 0; color: var(--cobalt); font-family: var(--fd); font-size: 23px; }
+.flowStep p { margin: 4px 0 0; color: var(--muted); font-size: 13px; line-height: 1.55; }
+
+.section {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 92px 0;
+}
+.sectionHead { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 32px; }
+.sectionHead h2 { max-width: 680px; margin: 8px 0 0; color: var(--ink); font-family: var(--fd); font-size: clamp(32px, 3.4vw, 48px); line-height: 1.05; }
+.sectionHead > p { max-width: 400px; margin: 0; color: var(--muted); font-size: 14px; }
+.textLink { display: inline-flex; align-items: center; gap: 6px; flex: 0 0 auto; color: var(--cobalt); font-size: 13px; font-weight: 750; }
+
+.lensGrid { display: grid; grid-template-columns: 1.2fr .9fr .9fr; gap: 18px; }
+.lensCard { position: relative; display: flex; min-height: 510px; flex-direction: column; border: 1px solid var(--line); background: white; transition: transform .2s ease, box-shadow .2s ease; }
+.lensCard:hover { transform: translateY(-3px); box-shadow: 0 18px 36px rgba(23, 36, 61, .11); }
+.lensMedia { margin: 12px 12px 0; padding: 8px 8px 6px; background: #fff; box-shadow: 0 10px 22px rgba(23,36,61,.13); }
+.lensMedia figure > div { border-radius: 1px; }
+.lensMedia figcaption { overflow: hidden; margin-top: 5px; font-size: 8px; line-height: 1.2; text-overflow: ellipsis; white-space: nowrap; }
+.lensBody { display: flex; flex: 1; flex-direction: column; padding: 23px 24px 25px; }
+.lensMeta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 13px; }
+.lensMeta span { padding: 3px 7px; border-radius: 3px; background: var(--cloud); color: var(--sky-ink); font-size: 9px; font-weight: 800; letter-spacing: .11em; text-transform: uppercase; }
+.lensCard h3 { margin: 0; font-family: var(--fd); font-size: 27px; line-height: 1.05; }
+.lensCard p { margin: 12px 0 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
+.lensDecision { margin-top: auto; padding-top: 20px; color: var(--cobalt); font-size: 12px; font-weight: 750; }
+
+.connectionBand { background: var(--ink); color: white; }
+.connectionBand .section { padding-top: 80px; padding-bottom: 80px; }
+.connectionBand .sectionKicker { color: #80c9e6; }
+.connectionBand .sectionHead h2 { color: white; }
+.connectionBand .sectionHead > p { color: rgba(255,255,255,.66); }
+.connectionGrid { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid rgba(255,255,255,.22); border-bottom: 1px solid rgba(255,255,255,.22); }
+.connectionCard { min-height: 240px; padding: 30px; border-left: 1px solid rgba(255,255,255,.22); }
+.connectionCard:last-child { border-right: 1px solid rgba(255,255,255,.22); }
+.connectionCard span { display: inline-block; padding: 4px 7px; border-radius: 3px; background: var(--sun); color: var(--ink); font-size: 9px; font-weight: 850; letter-spacing: .12em; text-transform: uppercase; }
+.connectionCard:nth-child(2) span { background: #bfe6d9; }
+.connectionCard:nth-child(3) span { background: #a9d9ec; }
+.connectionCard h3 { margin: 18px 0 0; font-family: var(--fd); font-size: 24px; }
+.connectionCard p { margin: 8px 0 0; color: rgba(255,255,255,.68); font-size: 13px; line-height: 1.65; }
+.connectionCard strong { display: block; margin-top: 22px; color: white; font-size: 12px; }
+
+.citiesSection { background: var(--cloud); }
+.cityGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.cityCard { position: relative; min-height: 390px; padding: 12px; border: 1px solid var(--line); background: white; }
+.cityCard figure { padding: 8px 8px 6px; background: #fff; box-shadow: 0 12px 24px rgba(23,36,61,.14); }
+.cityCard figure > div { border-radius: 1px; }
+.cityCard figcaption { overflow: hidden; margin-top: 5px; font-size: 8px; line-height: 1.2; text-overflow: ellipsis; white-space: nowrap; }
+.cityCopy { padding: 20px 12px 12px; color: var(--ink); }
+.cityCopy span { color: var(--sky-ink); font-size: 9px; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
+.cityCopy h3 { margin: 4px 0 0; font-family: var(--fd); font-size: 32px; }
+.cityCopy p { margin: 4px 0 0; color: var(--muted); font-size: 12px; }
+
+.editionGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.editionCard { display: flex; min-height: 250px; flex-direction: column; padding: 25px; border-top: 4px solid var(--cobalt); background: var(--cloud); }
+.editionCard:nth-child(2) { border-color: var(--sky); }
+.editionCard:nth-child(3) { border-color: var(--orange); }
+.editionCard > span { color: var(--sky-ink); font-size: 9px; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
+.editionCard h3 { margin: 15px 0 0; font-family: var(--fd); font-size: 25px; line-height: 1.08; }
+.editionCard p { margin: 9px 0 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
+.editionCard strong { margin-top: auto; color: var(--cobalt); font-size: 12px; }
+
+.finalCta { width: min(1180px, calc(100% - 40px)); margin: 0 auto 40px; display: grid; grid-template-columns: 1fr auto; gap: 30px; align-items: center; padding: 42px; background: var(--cobalt); color: white; }
+.finalCta h2 { margin: 0; font-family: var(--fd); font-size: clamp(28px, 3vw, 43px); line-height: 1.05; }
+.finalCta p { max-width: 660px; margin: 10px 0 0; color: rgba(255,255,255,.76); }
+.finalCta a { display: inline-flex; min-height: 48px; align-items: center; padding: 0 20px; border-radius: 6px; background: var(--orange); color: var(--ink); font-size: 13px; font-weight: 800; }
+
+@media (max-width: 980px) {
+  .heroGrid { min-height: 0; grid-template-columns: 1fr; gap: 52px; padding-top: 54px; }
+  .heroVisual { min-height: 560px; }
+  .flowStep { padding: 28px 22px; }
+  .lensGrid { grid-template-columns: 1fr 1fr; }
+  .lensCard:first-child { grid-column: 1 / -1; display: grid; grid-template-columns: 1.05fr .95fr; }
+  .lensCard:first-child .lensMedia { margin: 12px; padding: 8px 8px 6px; }
+  .lensCard:first-child .lensMedia figure, .lensCard:first-child .lensMedia figure > div { height: 100%; }
+  .lensCard:first-child .lensBody { padding: 30px; }
+}
+
+@media (max-width: 720px) {
+  .heroGrid, .section, .flowInner, .finalCta { width: min(100% - 28px, 560px); }
+  .heroGrid { gap: 34px; padding: 38px 0 44px; }
+  .heroCopy h1 { font-size: clamp(39px, 12vw, 55px); }
+  .heroCopy > p:not(.kicker) { margin-top: 18px; font-size: 15px; }
+  .heroActions { margin-top: 20px; }
+  .primaryAction, .secondaryAction { flex: 1 1 170px; }
+  .discovery { margin-top: 22px; }
+  .searchForm { min-height: 56px; padding-left: 14px; }
+  .quickLinks { align-items: flex-start; }
+  .quickLinks > span { width: 100%; }
+  .heroVisual { min-height: 410px; }
+  .fieldNote { left: 7%; width: 175px; padding: 13px 15px; }
+  .fieldNote strong { font-size: 18px; }
+  .heroPhoto { inset: 16% -12% 15% 12%; padding: 8px 8px 28px; }
+  .heroPhotoSecondary { width: 39%; left: -2%; bottom: 0; padding: 6px 6px 5px; }
+  .heroPhotoAccent { top: 3%; left: 1%; width: 23%; padding: 5px 5px 14px; }
+  .passportStampRound { right: -3%; width: 66px; height: 66px; }
+  .passportStampAngle { display: none; }
+  .paperBack { right: -18%; }
+  .paperSun { right: -16%; }
+  .paperBlue { right: -18%; }
+  .routeSlip { right: -5%; width: 205px; padding: 12px 14px; }
+  .flowInner { grid-template-columns: 1fr; }
+  .flowStep { min-height: 0; padding: 24px 4px; border-left: 0; border-top: 1px solid var(--line); }
+  .flowStep:first-child { border-top: 0; }
+  .flowStep:last-child { border-right: 0; }
+  .section { padding: 68px 0; }
+  .sectionHead { display: block; margin-bottom: 24px; }
+  .sectionHead > p { margin-top: 12px; }
+  .sectionHead .textLink, .sectionHead + .textLink { margin-top: 16px; }
+  .lensGrid { grid-template-columns: 1fr; }
+  .lensCard, .lensCard:first-child { min-height: 0; display: flex; grid-column: auto; }
+  .lensCard:first-child .lensMedia { margin: 10px 10px 0; padding: 7px 7px 5px; }
+  .lensCard:first-child .lensMedia figure, .lensCard:first-child .lensMedia figure > div { height: auto; }
+  .lensCard:first-child .lensBody { padding: 22px; }
+  .lensBody { min-height: 250px; padding: 22px; }
+  .connectionGrid { grid-template-columns: 1fr; }
+  .connectionCard { min-height: 0; padding: 25px 4px; border-left: 0; border-top: 1px solid rgba(255,255,255,.22); }
+  .connectionCard:first-child { border-top: 0; }
+  .connectionCard:last-child { border-right: 0; }
+  .cityGrid, .editionGrid { grid-template-columns: 1fr; }
+  .cityCard { min-height: 300px; }
+  .editionCard { min-height: 220px; }
+  .finalCta { grid-template-columns: 1fr; padding: 30px 24px; }
+  .finalCta a { justify-content: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .primaryAction,
+  .lensCard { transition: none; }
+  .heroCopy h1,.paperBack,.paperMap,.paperInk,.paperSun,.paperBlue,.heroPhoto,.heroPhoto figure,.heroPhotoSecondary,.heroPhotoAccent,.photoTape,.fieldNote,.routeSlip,.passportStampRound,.passportStampAngle,.movingPlane,.routeMask { animation: none; }
+  .movingPlane { display: none; }
+  .restingPlane { display: block; }
+}
+
+@keyframes title-rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes paper-unfold { from { opacity: 0; transform: perspective(900px) rotateY(-16deg) rotate(-3deg) scale(.88); } to { opacity: 1; transform: perspective(900px) rotateY(0) rotate(0) scale(1); } }
+@keyframes map-fold { from { opacity: 0; transform: perspective(800px) rotateX(18deg) rotate(5deg) translateY(36px) scale(.9); } to { opacity: .78; transform: perspective(800px) rotateX(0) rotate(1.8deg) translateY(0) scale(1); } }
+@keyframes ink-scrap-in { from { opacity: 0; transform: translate(-90px,-45px) rotate(-11deg) scale(.86); } to { opacity: .92; transform: translate(0) rotate(-4deg) scale(1); } }
+@keyframes sun-slide { from { opacity: 0; transform: translate(60px,-32px) rotate(8deg); } to { opacity: 1; transform: translate(0) rotate(0); } }
+@keyframes blue-rise { from { opacity: 0; transform: translateY(82px) rotate(4deg) scale(.92); } to { opacity: 1; transform: translateY(0) rotate(0) scale(1); } }
+@keyframes main-photo-in { from { opacity: 0; transform: translate(34px,30px) rotate(4deg) scale(.91); } to { opacity: 1; transform: translate(0) rotate(-1.3deg) scale(1); } }
+@keyframes secondary-photo-in { from { opacity: 0; transform: perspective(800px) rotateY(-30deg) rotate(-9deg) translate(-25px,30px); } to { opacity: 1; transform: perspective(800px) rotateY(0) rotate(-3.2deg) translate(0); } }
+@keyframes accent-photo-in { from { opacity: 0; transform: translate(-75px,-65px) rotate(-11deg) scale(.84); } to { opacity: 1; transform: translate(0) rotate(7deg) scale(1); } }
+@keyframes photo-develop { from { filter: grayscale(1) contrast(.8) brightness(1.18); opacity: .48; } to { filter: grayscale(0) contrast(1) brightness(1); opacity: 1; } }
+@keyframes tape-drop { from { opacity: 0; transform: translateY(-14px) rotate(-7deg) scale(1.08); } to { opacity: .87; transform: translateY(0) rotate(-2deg) scale(1); } }
+@keyframes note-drop { from { opacity: 0; transform: translate(-18px,-22px) rotate(-8deg) scale(.94); } to { opacity: 1; transform: translate(0) rotate(-3deg) scale(1); } }
+@keyframes slip-in { from { opacity: 0; transform: translate(28px,22px) rotate(7deg); } to { opacity: 1; transform: translate(0) rotate(2.5deg); } }
+@keyframes plane-appear { from,to { visibility: visible; opacity: 1; } }
+@keyframes route-follow-fade { 0% { stroke-dashoffset: 1; opacity: 1; } 69% { stroke-dashoffset: .045; opacity: 1; } 74% { stroke-dashoffset: .045; opacity: 1; } 99% { stroke-dashoffset: -1; opacity: 1; } 100% { stroke-dashoffset: -1; opacity: 0; } }
+@keyframes stamp-hit { 0% { opacity: 0; transform: rotate(16deg) scale(1.42); } 68% { opacity: .9; transform: rotate(8deg) scale(.93); } 100% { opacity: 1; transform: rotate(10deg) scale(1); } }
+@keyframes stamp-hit-angle { 0% { opacity: 0; transform: rotate(-16deg) scale(1.35); } 70% { opacity: .92; transform: rotate(-7deg) scale(.95); } 100% { opacity: 1; transform: rotate(-9deg) scale(1); } }

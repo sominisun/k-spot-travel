@@ -26,6 +26,11 @@ import { StampButton } from "@/components/StampButton";
 import { WishHeart } from "@/components/WishHeart";
 import { FactRow, Icon, Pill, Rule, TipBox } from "@/components/ui";
 import { JsonLd } from "@/components/JsonLd";
+import {
+  EditorialDetailHeader,
+  EditorialDetailShell,
+  EditorialPolaroid,
+} from "@/components/EditorialDetail";
 
 export function generateStaticParams() {
   return LOCALES.flatMap((locale) =>
@@ -65,7 +70,7 @@ export default async function SpotPage({
   const g = geoOf(spot.slug);
 
   return (
-    <article className="mx-auto max-w-4xl px-4 py-10">
+    <EditorialDetailShell category="spot">
       <nav className="text-xs font-semibold text-ink-faint">
         <Link href={l(locale, "/spots")} className="hover:text-indigo">
           {dict.nav.spots}
@@ -73,7 +78,7 @@ export default async function SpotPage({
         / {spot.name}
       </nav>
 
-      <header className="mt-5 flex flex-wrap items-start justify-between gap-4">
+      <EditorialDetailHeader className="flex flex-wrap items-start justify-between gap-4">
         <div>
           <div className="flex flex-wrap items-center gap-1.5">
             <Pill tone="indigo">{regionLabel(spot.region, locale)}</Pill>
@@ -96,9 +101,9 @@ export default async function SpotPage({
             labelDone={dict.stamps.checkedIn}
           />
         </div>
-      </header>
+      </EditorialDetailHeader>
 
-      <div className="mt-6">
+      <EditorialPolaroid className="mt-6">
         <SourcedImage
           slug={spot.slug}
           alt={spot.name}
@@ -107,7 +112,7 @@ export default async function SpotPage({
           fallbackTitle={spot.name}
           fallbackNote={dict.common.noPhotoYet}
         />
-      </div>
+      </EditorialPolaroid>
 
       <p className="mt-6 text-lg leading-relaxed text-ink-soft">{spot.description}</p>
 
@@ -299,6 +304,6 @@ export default async function SpotPage({
           ...(g ? { geo: { "@type": "GeoCoordinates", latitude: g.lat, longitude: g.lng } } : {}),
         }}
       />
-    </article>
+    </EditorialDetailShell>
   );
 }

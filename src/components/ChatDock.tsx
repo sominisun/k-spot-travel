@@ -1,10 +1,15 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { l, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/dict";
+import { MY_LENS_EVENT, WISH_EVENT, myLensSnapshot, savedKoreaLens, wishList } from "@/lib/client-store";
+import type { CompanionClientContext } from "@/lib/companion-context";
 import { Icon } from "./ui";
+import { CompanionPet } from "./CompanionPet";
+import styles from "./CompanionDock.module.css";
 
 interface Msg {
   role: "user" | "assistant";
@@ -14,13 +19,57 @@ interface Msg {
   voted?: boolean;
 }
 
-/** Slim docked "Ask the Editor" bar — expands into a sheet. */
+const COMPANION_COPY: Record<Locale, { label: string; hint: string; title: string; context: string }> = {
+  en: { label: "K-SPOT Companion", hint: "Plan with what you saved", title: "Your travel companion", context: "Using this page and your saved Lens as context" },
+  ko: { label: "K-SPOT Companion", hint: "저장한 취향으로 여행 상담", title: "나의 여행 동행", context: "현재 페이지와 저장한 Lens를 문맥으로 확인 중" },
+  ja: { label: "K-SPOT Companion", hint: "保存した好みで旅相談", title: "旅のコンパニオン", context: "このページと保存したLensを参考にしています" },
+  zh: { label: "K-SPOT Companion", hint: "根据收藏规划旅行", title: "你的旅行伙伴", context: "正参考当前页面和已保存的Lens" },
+  es: { label: "K-SPOT Companion", hint: "Planea con tus guardados", title: "Tu compañero de viaje", context: "Usando esta página y tu Lens guardado como contexto" },
+};
+
+function subscribeContext(onStoreChange: () => void) {
+  window.addEventListener(WISH_EVENT, onStoreChange);
+  window.addEventListener(MY_LENS_EVENT, onStoreChange);
+  window.addEventListener("storage", onStoreChange);
+  return () => {
+    window.removeEventListener(WISH_EVENT, onStoreChange);
+    window.removeEventListener(MY_LENS_EVENT, onStoreChange);
+    window.removeEventListener("storage", onStoreChange);
+  };
+}
+
+function contextSnapshot() {
+  return JSON.stringify({ savedIds: wishList(), myLens: savedKoreaLens(myLensSnapshot()) });
+}
+
 export function ChatDock({ locale, dict }: { locale: Locale; dict: Dict["chat"] }) {
+  const pathname = usePathname();
+  const copy = COMPANION_COPY[locale];
   const [open, setOpen] = useState(false);
   const [input, setInput] = useState("");
   const [msgs, setMsgs] = useState<Msg[]>([]);
   const [busy, setBusy] = useState(false);
   const bottomRef = useRef<HTMLDivElement>(null);
+  const snapshot = useSyncExternalStore(subscribeContext, contextSnapshot, () => '{"savedIds":[],"myLens":null}');
+
+  const context = useMemo<CompanionClientContext>(() => {
+    const stored = JSON.parse(snapshot) as Omit<CompanionClientContext, "path">;
+    return { path: pathname, savedIds: stored.savedIds, myLens: stored.myLens };
+  }, [pathname, snapshot]);
+
+  const suggestions = useMemo(() => {
+    if (pathname.includes("/editions/old-seoul-on-screen")) {
+      return locale === "ko"
+        ? ["이 에디션을 월요일에 이용하려면?", "네 장소 중 이동이 가장 힘든 구간은?", "우천 대체 동선을 알려줘"]
+        : ["How should I use this edition on Monday?", "Which transfer is the hardest?", "Show me the rainy-day fallback"];
+    }
+    if (context.myLens?.selected.length) {
+      return locale === "ko"
+        ? ["내가 고른 작품에 맞는 도시를 비교해줘", "저장한 취향으로 하루 코스를 골라줘", "확인된 촬영지만 보여줘"]
+        : ["Compare cities for my selected titles", "Pick one day from my saved taste", "Show only confirmed filming places"];
+    }
+    return dict.suggestions;
+  }, [context.myLens?.selected.length, dict.suggestions, locale, pathname]);
 
   useEffect(() => {
     bottomRef.current?.scrollIntoView({ behavior: "smooth" });
@@ -34,183 +83,87 @@ export function ChatDock({ locale, dict }: { locale: Locale; dict: Dict["chat"] 
     setInput("");
     setBusy(true);
     try {
-      const res = await fetch("/api/chat", {
+      const response = await fetch("/api/chat", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          locale,
-          messages: next.map((m) => ({ role: m.role, text: m.text })),
-        }),
+        body: JSON.stringify({ locale, context, messages: next.map((message) => ({ role: message.role, text: message.text })) }),
       });
-      const data = await res.json();
-      setMsgs((cur) => [
-        ...cur,
-        { role: "assistant", text: data.reply ?? "…", links: data.links, id: data.id },
-      ]);
+      const data = (await response.json()) as { reply?: string; links?: Msg["links"]; id?: string };
+      if (!response.ok || !data.reply) throw new Error("companion-unavailable");
+      setMsgs((current) => [...current, { role: "assistant", text: data.reply || "…", links: data.links, id: data.id }]);
     } catch {
-      setMsgs((cur) => [
-        ...cur,
-        { role: "assistant", text: dict.escalate, links: [{ label: "Discord", href: l(locale, "/community") }] },
-      ]);
+      setMsgs((current) => [...current, {
+        role: "assistant",
+        text: dict.escalate,
+        links: [{ label: "Contact", href: l(locale, "/contact") }],
+      }]);
     } finally {
       setBusy(false);
     }
   };
 
-  const vote = async (i: number, helpful: boolean) => {
-    const m = msgs[i];
-    const q = msgs
-      .slice(0, i)
-      .reverse()
-      .find((x) => x.role === "user")?.text;
-    setMsgs((cur) => cur.map((x, idx) => (idx === i ? { ...x, voted: true } : x)));
+  const vote = async (index: number, helpful: boolean) => {
+    const message = msgs[index];
+    const question = msgs.slice(0, index).reverse().find((item) => item.role === "user")?.text;
+    setMsgs((current) => current.map((item, itemIndex) => itemIndex === index ? { ...item, voted: true } : item));
     try {
       await fetch("/api/chat/feedback", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ locale, question: q, answer: m.text, helpful }),
+        body: JSON.stringify({ locale, question, answer: message.text, helpful }),
       });
     } catch {
-      /* feedback is best-effort */
+      // Feedback must never interrupt the travel flow.
     }
   };
 
+  if (!open) {
+    return (
+      <button type="button" className={styles.launcher} onClick={() => setOpen(true)} aria-label={copy.label}>
+        <CompanionPet />
+        <span className={styles.launcherCopy}><strong>{copy.label}</strong><small>{copy.hint}</small></span>
+      </button>
+    );
+  }
+
   return (
-    <>
-      {/* Collapsed: slim input-shaped launcher, bottom-right */}
-      {!open ? (
-        <button
-          type="button"
-          onClick={() => setOpen(true)}
-          className="fixed right-4 bottom-4 z-40 flex items-center gap-2 rounded-[8px] border border-indigo/30 bg-paper px-4 py-2.5 text-sm font-semibold text-ink-soft shadow-lg transition-colors hover:border-indigo"
-        >
-          <Icon name="search" size={15} className="text-indigo" />
-          {dict.launcher}
-        </button>
-      ) : (
-        <div className="fixed right-4 bottom-4 z-40 flex max-h-[min(600px,80vh)] w-[min(380px,calc(100vw-2rem))] flex-col overflow-hidden rounded-[8px] border border-line bg-paper shadow-2xl">
-          <div className="flex items-center justify-between border-b border-line px-4 py-3">
-            <div>
-              <p className="font-display text-sm font-bold">{dict.title}</p>
-              <p className="text-[11px] text-ink-faint">{dict.sub}</p>
-            </div>
-            <button
-              type="button"
-              aria-label="Close"
-              onClick={() => setOpen(false)}
-              className="flex h-8 w-8 items-center justify-center rounded-[4px] text-ink-faint hover:bg-band"
-            >
-              <Icon name="x" size={16} />
-            </button>
-          </div>
+    <section className={styles.sheet} role="dialog" aria-label={copy.label}>
+      <header className={styles.head}>
+        <CompanionPet state={busy ? "thinking" : "listening"} />
+        <div><p className={styles.headTitle}>{copy.title}</p><p className={styles.headSub}>{dict.sub}</p></div>
+        <button type="button" className={styles.close} aria-label="Close" onClick={() => setOpen(false)}><Icon name="x" size={16} /></button>
+      </header>
+      <p className={styles.context}>{copy.context}</p>
 
-          <div className="flex-1 space-y-3 overflow-y-auto px-4 py-3">
-            {msgs.length === 0 ? (
-              <div className="space-y-2">
-                {dict.suggestions.map((s) => (
-                  <button
-                    key={s}
-                    type="button"
-                    onClick={() => send(s)}
-                    className="block w-full rounded-[8px] border border-line px-3 py-2 text-left text-[13px] text-ink-soft transition-colors hover:border-indigo hover:text-indigo"
-                  >
-                    {s}
-                  </button>
-                ))}
-              </div>
-            ) : null}
+      <div className={styles.messages}>
+        {msgs.length === 0 ? <div className={styles.suggestions}>{suggestions.map((suggestion) => (
+          <button key={suggestion} type="button" className={styles.suggestion} onClick={() => void send(suggestion)}>{suggestion}</button>
+        ))}</div> : null}
 
-            {msgs.map((m, i) => (
-              <div key={i}>
-                <div
-                  className={`max-w-[85%] rounded-[8px] px-3 py-2 text-[13px] leading-relaxed whitespace-pre-line ${
-                    m.role === "user"
-                      ? "ml-auto bg-indigo text-white"
-                      : "bg-band text-ink"
-                  }`}
-                >
-                  {m.text}
-                </div>
-                {m.role === "assistant" && m.links?.length ? (
-                  <div className="mt-1.5 space-y-1">
-                    <p className="text-[10px] font-bold tracking-wide text-ink-faint uppercase">
-                      {dict.sources}
-                    </p>
-                    {m.links.map((lnk) => (
-                      <Link
-                        key={lnk.href}
-                        href={lnk.href.startsWith("/") ? l(locale, lnk.href) : lnk.href}
-                        className="block rounded-[4px] border border-line px-2.5 py-1.5 text-[12px] font-semibold text-indigo hover:bg-indigo-soft"
-                        onClick={() => setOpen(false)}
-                      >
-                        {lnk.label} →
-                      </Link>
-                    ))}
-                  </div>
-                ) : null}
-                {m.role === "assistant" && !m.voted ? (
-                  <div className="mt-1.5 flex items-center gap-1.5">
-                    <button
-                      type="button"
-                      aria-label={dict.helpful}
-                      onClick={() => vote(i, true)}
-                      className="flex h-6 w-6 items-center justify-center rounded-[4px] text-ink-faint hover:bg-band hover:text-celadon"
-                    >
-                      <Icon name="thumbUp" size={13} />
-                    </button>
-                    <button
-                      type="button"
-                      aria-label={dict.notHelpful}
-                      onClick={() => vote(i, false)}
-                      className="flex h-6 w-6 items-center justify-center rounded-[4px] text-ink-faint hover:bg-band hover:text-kred"
-                    >
-                      <Icon name="thumbDown" size={13} />
-                    </button>
-                  </div>
-                ) : m.role === "assistant" && m.voted ? (
-                  <p className="mt-1 text-[10px] text-ink-faint">{dict.thanksFeedback}</p>
-                ) : null}
-              </div>
-            ))}
-            {busy ? (
-              <p className="text-[12px] text-ink-faint">{dict.thinking}</p>
-            ) : null}
-            <div ref={bottomRef} />
+        {msgs.map((message, index) => (
+          <div className={styles.messageGroup} key={`${message.role}-${index}`}>
+            <div className={`${styles.bubble} ${message.role === "user" ? styles.user : styles.assistant}`}>{message.text}</div>
+            {message.role === "assistant" && message.links?.length ? <div>
+              <p className={styles.sourceLabel}>{dict.sources}</p>
+              {message.links.map((link) => <Link key={link.href} href={link.href.startsWith("/") ? l(locale, link.href) : link.href} className={styles.source} onClick={() => setOpen(false)}>{link.label} →</Link>)}
+            </div> : null}
+            {message.role === "assistant" && !message.voted ? <div className={styles.vote}>
+              <button type="button" aria-label={dict.helpful} onClick={() => void vote(index, true)}><Icon name="thumbUp" size={13} /></button>
+              <button type="button" aria-label={dict.notHelpful} onClick={() => void vote(index, false)}><Icon name="thumbDown" size={13} /></button>
+            </div> : message.role === "assistant" && message.voted ? <p className={styles.sourceLabel}>{dict.thanksFeedback}</p> : null}
           </div>
+        ))}
+        {busy ? <p className={styles.thinking}><CompanionPet state="thinking" />{dict.thinking}</p> : null}
+        <div ref={bottomRef} />
+      </div>
 
-          <div className="border-t border-line p-3">
-            <form
-              onSubmit={(e) => {
-                e.preventDefault();
-                void send(input);
-              }}
-              className="flex gap-2"
-            >
-              <input
-                value={input}
-                onChange={(e) => setInput(e.target.value)}
-                placeholder={dict.placeholder}
-                className="min-w-0 flex-1 rounded-[8px] border border-line px-3 py-2 text-[13px] outline-none focus:border-indigo"
-              />
-              <button
-                type="submit"
-                aria-label={dict.send}
-                disabled={busy || !input.trim()}
-                className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[8px] bg-indigo text-white disabled:opacity-40"
-              >
-                <Icon name="send" size={15} />
-              </button>
-            </form>
-            <Link
-              href={l(locale, "/community")}
-              className="mt-2 block text-center text-[11px] text-ink-faint hover:text-indigo"
-              onClick={() => setOpen(false)}
-            >
-              {dict.escalate}
-            </Link>
-          </div>
-        </div>
-      )}
-    </>
+      <footer className={styles.composer}>
+        <form className={styles.form} onSubmit={(event) => { event.preventDefault(); void send(input); }}>
+          <input className={styles.input} value={input} onChange={(event) => setInput(event.target.value)} placeholder={dict.placeholder} />
+          <button type="submit" className={styles.send} aria-label={dict.send} disabled={busy || !input.trim()}><Icon name="send" size={15} /></button>
+        </form>
+        <Link href={l(locale, "/contact")} className={styles.human} onClick={() => setOpen(false)}>{dict.escalate}</Link>
+      </footer>
+    </section>
   );
 }

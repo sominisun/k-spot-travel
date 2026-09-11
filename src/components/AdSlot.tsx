@@ -1,11 +1,16 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useSyncExternalStore } from "react";
+import { usePathname } from "next/navigation";
 import { ADSENSE } from "@/lib/site";
+import { consentAccepted, subscribeToConsent } from "@/lib/consent";
+import { contentPath } from "@/lib/monetization-policy";
 
 /** Renders nothing until NEXT_PUBLIC_ADSENSE_CLIENT + a slot id are configured. */
 export function AdSlot({ slot, className = "" }: { slot?: string; className?: string }) {
-  const active = Boolean(ADSENSE.client && slot);
+  const pathname = usePathname();
+  const hasConsent = useSyncExternalStore(subscribeToConsent, consentAccepted, () => false);
+  const active = Boolean(ADSENSE.client && slot && hasConsent && contentPath(pathname));
 
   useEffect(() => {
     if (!active) return;

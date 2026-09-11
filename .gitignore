@@ -22,6 +22,7 @@
 
 # misc
 .DS_Store
+._*
 *.pem
 
 # debug
@@ -43,3 +44,11 @@ next-env.d.ts
 
 # chatbot operator inbox log
 .chatlog/
+
+# local generated QA artifacts
+/tmp/
+/output/editorial-qa/
+
+# local conversation archive - never commit
+대화백업/
+/대화백업/

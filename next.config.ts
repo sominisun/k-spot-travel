@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  agentRules: false,
   // react-pdf (and React itself) are runtime-required in the PDF route —
   // see route.tsx for why. That hides them from the bundler AND from file
   // tracing, so the full dependency closure is listed here explicitly to
@@ -23,6 +24,9 @@ const nextConfig: NextConfig = {
       "unicode-properties", "unicode-trie", "util-deprecate",
       "vite-compatible-readable-stream", "yoga-layout",
     ].map((p) => `./node_modules/${p}/**`),
+    "/api/editions/old-seoul-on-screen/download": [
+      "./output/pdf/old-seoul-on-screen-trip-edition-v1.0.pdf",
+    ],
   },
   images: {
     remotePatterns: [

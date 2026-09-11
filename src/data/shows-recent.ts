@@ -23,7 +23,7 @@ export const shows: Show[] = [
           "Gi-hun's home turf — the markets and hillside lanes of his northern Seoul neighborhood ground the whole series.",
       },
       {
-        spotSlug: "yangjae-citizens-forest-station",
+        spotSlug: "seoul-forest-station",
         sceneNote:
           "The platform where the Recruiter challenges Gi-hun to ddakji — the slap heard around the world.",
       },
@@ -43,7 +43,7 @@ export const shows: Show[] = [
     synopsis:
       "A sweeping four-season portrait of Ae-sun and Gwan-sik, whose love story unfolds across decades of Jeju life from the 1950s onward. 2025's most beloved K-drama worldwide — a masterpiece of tears and tangerines.",
     whyVisit:
-      "This is Jeju's love letter to itself: stone-walled villages, canola fields and haenyeo shores. Jeju tourism surged after release, and following Ae-sun's island — orchards, coasts and all — is the most emotional route on this site.",
+      "This is Jeju's love letter to itself: stone-walled villages, haenyeo shores and a volcanic coast shaped by distance and work. Following one side of Ae-sun's island is the most meaningful way to experience it.",
     filmingSpots: [
       {
         spotSlug: "gwangnyeong-ri-village",
@@ -118,17 +118,12 @@ export const shows: Show[] = [
     synopsis:
       "A devoted fan travels back in time to save her favorite idol from tragedy — and rewrites both their lives. The word-of-mouth hit that ruled 2024's global fandom conversation.",
     whyVisit:
-      "Suwon's old town became the drama's romantic universe, and the city leaned in: the official tourism board publishes a Lovely Runner walking course. The pedestrian bridge confession and the bus chase are all within one wander of Hwaseong Fortress.",
+      "Suwon's old town became the drama's romantic universe, and Korea Tourism Organization publishes an official Lovely Runner walking course. The Hwahongmun confession bridge and Haenggung-dong streets fit inside one compact wander of Hwaseong Fortress.",
     filmingSpots: [
-      {
-        spotSlug: "hwaseomun-pedestrian-bridge",
-        sceneNote:
-          "The stream-side footbridge of Seon-jae's confession — the scene that broke fan Twitter.",
-      },
       {
         spotSlug: "hwahongmun-gate",
         sceneNote:
-          "The seven-arched water gate beside the bus-chase and nose-pick comedy beats.",
+          "The bridge in front of this seven-arched water gate is the official-tourism-confirmed setting for Seon-jae's confession to Sol.",
       },
       {
         spotSlug: "haenggung-dong-streets",
@@ -197,22 +192,22 @@ export const spots: Spot[] = [
     mapQuery: "Ssangmun-dong, Dobong-gu, Seoul",
   },
   {
-    slug: "yangjae-citizens-forest-station",
-    name: "Yangjae Citizen's Forest Station",
-    koreanName: "양재시민의숲역",
+    slug: "seoul-forest-station",
+    name: "Seoul Forest Station",
+    koreanName: "서울숲역",
     type: "landmark",
     region: "seoul",
-    area: "Seocho-gu, Seoul",
-    address: "Yangjae Citizen's Forest Station, Sinbundang Line, Seocho-gu, Seoul",
+    area: "Seongdong-gu, Seoul",
+    address: "Seoul Forest Station, Suin-Bundang Line, Seongdong-gu, Seoul",
     description:
-      "The quiet Sinbundang Line platform where Squid Game's Recruiter plays ddakji with Gi-hun. The adjacent Citizens' Forest park makes it a pleasant, low-key pilgrimage.",
-    howToGet: "Sinbundang Line to Yangjae Citizen's Forest Station.",
+      "The working Suin-Bundang Line station that Netflix identifies for Squid Game's recruiter and ddakji scene. Nearby Seoul Forest gives the brief station visit a public-space continuation.",
+    howToGet: "Suin-Bundang Line to Seoul Forest Station.",
     admission: "Standard subway fare",
     tips: [
-      "Buy a ddakji set from a stationery shop beforehand for the photo.",
-      "Keep recreations quick and courteous — it is a working platform.",
+      "Do not stage ddakji or block passenger flow on the platform.",
+      "Keep the station visit brief, then continue above ground to Seoul Forest.",
     ],
-    mapQuery: "Yangjae Citizens Forest Station, Seoul",
+    mapQuery: "Seoul Forest Station, Seoul",
   },
   {
     slug: "gwangnyeong-ri-village",
@@ -379,13 +374,13 @@ export const spots: Spot[] = [
     area: "Paldal-gu, Suwon",
     address: "Near Hwaseomun Gate, Paldal-gu, Suwon-si, Gyeonggi-do",
     description:
-      "The modest footbridge over Suwoncheon stream near Hwaseong Fortress's west gate — stage of Lovely Runner's confession scene, and now a magnet for fans re-enacting it umbrella in hand.",
+      "A modest pedestrian bridge near Hwaseomun Gate on the Suwon Hwaseong circuit. It can support a broader fortress walk, but the official Lovely Runner route places the confession scene in front of Hwahongmun instead.",
     howToGet:
       "Subway Line 1 to Suwon Station, then bus or 10-min taxi toward Hwaseomun; part of the official Lovely Runner walk.",
     admission: "Free",
     tips: [
-      "Bring the umbrella. You know why.",
-      "Evening lighting along the stream flatters photos and hides crowds.",
+      "Treat this as a general fortress stop rather than the drama's confirmed confession bridge.",
+      "Continue east along the wall and stream if Hwahongmun is your screen-location destination.",
     ],
     mapQuery: "Hwaseomun Gate, Suwon",
   },

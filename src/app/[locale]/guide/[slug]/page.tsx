@@ -10,6 +10,7 @@ import { AdSlot } from "@/components/AdSlot";
 import { AffiliateCta } from "@/components/AffiliateCta";
 import { Icon, Pill, Rule, TipBox } from "@/components/ui";
 import { JsonLd } from "@/components/JsonLd";
+import { EditorialDetailHeader, EditorialDetailShell } from "@/components/EditorialDetail";
 
 export function generateStaticParams() {
   return LOCALES.flatMap((locale) =>
@@ -52,7 +53,7 @@ export default async function ArticlePage({
   const ctaSpec = AFF_CTA[slug];
 
   return (
-    <article className="mx-auto max-w-3xl px-4 py-10">
+    <EditorialDetailShell category="guide" width="reading">
       <nav className="text-xs font-semibold text-ink-faint">
         <Link href={l(locale, "/guide")} className="hover:text-indigo">
           {dict.nav.guide}
@@ -60,7 +61,7 @@ export default async function ArticlePage({
         / {article.title}
       </nav>
 
-      <header className="mt-5">
+      <EditorialDetailHeader>
         <div className="flex flex-wrap items-center gap-2">
           <Pill tone="indigo">{categoryLabel(article.category, locale)}</Pill>
           <span className="text-xs font-semibold text-ink-faint">
@@ -77,7 +78,7 @@ export default async function ArticlePage({
             {dict.common.englishOnlyNote}
           </p>
         ) : null}
-      </header>
+      </EditorialDetailHeader>
 
       <AdSlot slot={ADSENSE.slotArticle} className="mt-6" />
 
@@ -214,6 +215,6 @@ export default async function ArticlePage({
           }}
         />
       ) : null}
-    </article>
+    </EditorialDetailShell>
   );
 }

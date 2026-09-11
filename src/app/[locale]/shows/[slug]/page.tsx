@@ -22,7 +22,14 @@ import { JsonLd } from "@/components/JsonLd";
 import { AdSlot } from "@/components/AdSlot";
 import { ADSENSE } from "@/lib/site";
 import { KoreaLensPilot } from "@/components/KoreaLensPilot";
-import { wlgYTJejuLens } from "@/data/korea-lens";
+import { KoreaLensDetailHero } from "@/components/KoreaLensDetailHero";
+import {
+  EditorialDetailHeader,
+  EditorialDetailShell,
+  EditorialPolaroid,
+} from "@/components/EditorialDetail";
+import { getKoreaLens } from "@/data/korea-lens";
+import { KOREA_LENS_PROFILES } from "@/data/korea-lens-profiles";
 
 export function generateStaticParams() {
   return LOCALES.flatMap((locale) =>
@@ -39,14 +46,16 @@ export async function generateMetadata({
   const { slug } = await params;
   const source = getShow(slug);
   if (!source) return {};
-  if (slug === wlgYTJejuLens.slug && locale === "en") {
+  const koreaLens = getKoreaLens(slug);
+  if (koreaLens && locale === "en") {
     return {
-      title: wlgYTJejuLens.seo.title,
-      description: wlgYTJejuLens.seo.description,
-      keywords: wlgYTJejuLens.seo.keywords,
+      title: koreaLens.seo.title,
+      description: koreaLens.seo.description,
+      keywords: koreaLens.seo.keywords,
       alternates: {
-        canonical: `/en/shows/${wlgYTJejuLens.slug}`,
+        canonical: `/en/shows/${koreaLens.slug}`,
       },
+      robots: koreaLens.status === "draft" ? { index: false, follow: true } : undefined,
     };
   }
   const show = lShow(source, locale);
@@ -66,21 +75,22 @@ export default async function ShowPage({
   const source = getShow(slug);
   if (!source) notFound();
 
-  if (slug === wlgYTJejuLens.slug && locale === "en") {
+  const koreaLens = getKoreaLens(slug);
+  if (koreaLens && locale === "en") {
     return (
       <>
-        <KoreaLensPilot locale={locale} />
+        <KoreaLensPilot locale={locale} lens={koreaLens} />
         <JsonLd
           data={{
             "@context": "https://schema.org",
             "@type": "Article",
-            headline: wlgYTJejuLens.title,
-            description: wlgYTJejuLens.seo.description,
-            dateModified: wlgYTJejuLens.lastEditorialReview,
+            headline: koreaLens.title,
+            description: koreaLens.seo.description,
+            dateModified: koreaLens.lastEditorialReview,
             about: {
               "@type": "TVSeries",
-              name: "When Life Gives You Tangerines",
-              alternateName: wlgYTJejuLens.originalTitle,
+              name: koreaLens.title.split(" — ")[0],
+              alternateName: koreaLens.originalTitle,
             },
           }}
         />
@@ -119,54 +129,77 @@ export default async function ShowPage({
       ? [{ lat: g.lat, lng: g.lng, label: spot.name, sub: spot.area, href: l(locale, `/spots/${spot.slug}`), approx: g.approx }]
       : [];
   });
+  const lensProfile = KOREA_LENS_PROFILES.find((profile) => profile.slug === slug);
+  const secondaryImageSlug =
+    source.filmingSpots.find((spot) => spot.spotSlug !== lensProfile?.imageSlug)?.spotSlug ??
+    "hero-seoul";
 
   return (
-    <article className="mx-auto max-w-4xl px-4 py-10">
-      <nav className="text-xs font-semibold text-ink-faint">
-        <Link href={l(locale, "/shows")} className="hover:text-indigo">
-          {dict.nav.shows}
-        </Link>{" "}
-        / {show.title}
-      </nav>
-
-      <header className="mt-5">
-        <div className="flex flex-wrap items-center gap-1.5">
-          {show.status === "trending" ? (
-            <Pill tone="red">{dict.common.trending}</Pill>
-          ) : (
-            <Pill tone="celadon">{dict.common.evergreen}</Pill>
-          )}
-          {show.ott.map((o) => (
-            <Pill key={o}>{OTT_LABELS[o]}</Pill>
-          ))}
-          {show.genres.map((g) => (
-            <Pill key={g}>{g}</Pill>
-          ))}
-          <Pill>{show.years}</Pill>
-        </div>
-        <h1 className="mt-3 font-display text-3xl leading-tight font-bold sm:text-4xl">
-          {show.title}{" "}
-          <span className="text-xl font-semibold text-ink-faint">{show.koreanTitle}</span>
-        </h1>
-        <p className="mt-4 text-lg leading-relaxed text-ink-soft">{show.synopsis}</p>
-      </header>
-
-      <div className="mt-7">
-        <SourcedImage
-          slug={show.filmingSpots[0]?.spotSlug ?? show.slug}
-          alt={`${show.title} filming location`}
-          ratio="aspect-[2/1]"
-          priority
-          fallbackTitle={show.title}
+    <EditorialDetailShell
+      category="show"
+      width={lensProfile ? "full" : "wide"}
+      className={lensProfile ? "korea-lens-landing" : undefined}
+    >
+      {lensProfile ? (
+        <KoreaLensDetailHero
+          locale={locale}
+          show={show}
+          profile={lensProfile}
+          secondaryImageSlug={secondaryImageSlug}
+          showsLabel={dict.nav.shows}
+          whyVisitLabel={dict.shows.whyVisit}
         />
-      </div>
+      ) : (
+        <>
+          <nav className="text-xs font-semibold text-ink-faint">
+            <Link href={l(locale, "/shows")} className="hover:text-indigo">
+              {dict.nav.shows}
+            </Link>{" "}
+            / {show.title}
+          </nav>
 
-      <section className="mt-8 rounded-[4px] border-l-2 border-indigo bg-indigo-soft/40 px-5 py-4">
-        <p className="text-[11px] font-bold tracking-[0.18em] text-indigo uppercase">
-          {dict.shows.whyVisit}
-        </p>
-        <p className="mt-1.5 leading-relaxed text-ink-soft">{show.whyVisit}</p>
-      </section>
+          <EditorialDetailHeader>
+            <div className="flex flex-wrap items-center gap-1.5">
+              {show.status === "trending" ? (
+                <Pill tone="red">{dict.common.trending}</Pill>
+              ) : (
+                <Pill tone="celadon">{dict.common.evergreen}</Pill>
+              )}
+              {show.ott.map((o) => (
+                <Pill key={o}>{OTT_LABELS[o]}</Pill>
+              ))}
+              {show.genres.map((g) => (
+                <Pill key={g}>{g}</Pill>
+              ))}
+              <Pill>{show.years}</Pill>
+            </div>
+            <h1 className="mt-3 font-display text-3xl leading-tight font-bold sm:text-4xl">
+              {show.title}{" "}
+              <span className="text-xl font-semibold text-ink-faint">{show.koreanTitle}</span>
+            </h1>
+            <p className="mt-4 text-lg leading-relaxed text-ink-soft">{show.synopsis}</p>
+          </EditorialDetailHeader>
+
+          <EditorialPolaroid className="mt-7">
+            <SourcedImage
+              slug={show.filmingSpots[0]?.spotSlug ?? show.slug}
+              alt={`${show.title} filming location`}
+              ratio="aspect-[2/1]"
+              priority
+              fallbackTitle={show.title}
+            />
+          </EditorialPolaroid>
+
+          <section className="mt-8 rounded-[4px] border-l-2 border-indigo bg-indigo-soft/40 px-5 py-4">
+            <p className="text-[11px] font-bold tracking-[0.18em] text-indigo uppercase">
+              {dict.shows.whyVisit}
+            </p>
+            <p className="mt-1.5 leading-relaxed text-ink-soft">{show.whyVisit}</p>
+          </section>
+        </>
+      )}
+
+      <div className={lensProfile ? "korea-lens-detail-body" : undefined}>
 
       {/* Filming spots */}
       <section className="mt-10">
@@ -269,6 +302,7 @@ export default async function ShowPage({
           {dict.common.reportInfo}
         </Link>
       </p>
+      </div>
 
       <JsonLd
         data={{
@@ -280,6 +314,6 @@ export default async function ShowPage({
           about: "Filming locations travel guide",
         }}
       />
-    </article>
+    </EditorialDetailShell>
   );
 }

@@ -1,5 +1,5 @@
-import Image from "next/image";
 import { imageOf } from "@/lib/data";
+import { ResilientImage } from "@/components/ResilientImage";
 
 /**
  * The only way images render on this site: photo + visible credit.
@@ -52,14 +52,13 @@ export function SourcedImage({
   return (
     <figure className={className}>
       <div className={`relative ${ratio} overflow-hidden rounded-[4px] bg-band`}>
-        <Image
+        <ResilientImage
           src={img.url}
           alt={alt}
-          fill
           sizes={sizes}
           priority={priority}
           unoptimized={unoptimized}
-          className="object-cover"
+          fallbackLabel={fallbackTitle ?? alt}
         />
       </div>
       <figcaption className="mt-1.5 text-[11px] leading-tight text-ink-faint">
