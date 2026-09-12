@@ -67,6 +67,10 @@ On mobile, the selected route summary now wraps instead of hiding text behind an
 - `npm run lint`: passed
 - `npx tsc --noEmit`: passed
 - `npm run build`: passed; 657 static pages generated
-- Preview deployment: pending in this change until the local commit is created
+- Preview deployment: [Stage 5 preview](https://k-spot-travel-v2-2oyyh6cpe-somins-projects-d79c4fb5.vercel.app/en/shows/when-life-gives-you-tangerines?ga_debug=1) (`READY`)
+- Preview route smoke test: 12 / 12 Korea Lens detail pages returned the application HTML
+- Preview image smoke test: 15 / 15 referenced editorial assets returned successfully
+- Preview representative flow: Jeju, Culinary Class Wars and Goblin completed choice, practical details, map, save and evidence interactions
+- Preview GA4 DebugView: choice, place, map, save, evidence-toggle and source-open events received
 
-The desktop and mobile checks use browser viewports. A physical phone remains the final manual device check after the preview URL is available.
+The desktop and mobile checks use browser viewports. A physical phone remains the final manual device check; the preview is protected by the project's Vercel login.
