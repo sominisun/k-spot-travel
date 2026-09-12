@@ -20,11 +20,13 @@ export function LeafletMap({
   polyline = false,
   height = "h-[420px]",
   className = "",
+  ariaLabel = "Map",
 }: {
   markers: MapMarker[];
   polyline?: boolean;
   height?: string;
   className?: string;
+  ariaLabel?: string;
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const mapRef = useRef<LeafletMapType | null>(null);
@@ -90,6 +92,8 @@ export function LeafletMap({
   return (
     <div
       ref={ref}
+      role="region"
+      aria-label={ariaLabel}
       className={`${height} w-full overflow-hidden rounded-[8px] border border-line ${className}`}
     />
   );

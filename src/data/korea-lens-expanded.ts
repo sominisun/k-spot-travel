@@ -101,6 +101,13 @@ function heroMediaFor(frame: LensFrame) {
 }
 
 function makeLens(frame: LensFrame): KoreaLensRecord {
+  const heroMediaId = heroMediaFor(frame);
+  const secondaryMediaId = frame.secondaryMediaId
+    && frame.secondaryMediaId !== heroMediaId
+    && imageOf(frame.secondaryMediaId)
+    ? frame.secondaryMediaId
+    : undefined;
+
   return {
     slug: frame.slug,
     workSlug: frame.slug,
@@ -112,8 +119,8 @@ function makeLens(frame: LensFrame): KoreaLensRecord {
     moments: frame.moments,
     spoilerLevel: "light",
     durationLabel: frame.choices[0].durationLabel,
-    heroMediaId: heroMediaFor(frame),
-    secondaryMediaId: frame.secondaryMediaId && imageOf(frame.secondaryMediaId) ? frame.secondaryMediaId : undefined,
+    heroMediaId,
+    secondaryMediaId,
     presentation: {
       mediaFocus: {
         hero: frame.mediaFocus?.hero ?? "50% 50%",
@@ -809,7 +816,7 @@ const hometownChaChaCha = makeLens({
     { slug: "sabang-memorial-park", sourceIds: ["hccc-route-source"], facts: [
       { kind: "hours", label: "Visit planning", value: "Outdoor park; use daylight and verify current access or maintenance notices", sourceId: "hccc-route-source", volatility: "high" },
       { kind: "transit", label: "Address", value: "1801 Haean-ro, Buk-gu, Pohang-si, Gyeongsangbuk-do", sourceId: "hccc-route-source", volatility: "low" },
-    ], override: { name: "Sabang Memorial Park", koreanName: "사방기념공원", region: "gyeongsang" as Region, area: "Buk-gu, Pohang", officialAddress: "1801 Haean-ro, Buk-gu, Pohang-si, Gyeongsangbuk-do", coordinateType: "approximate" } },
+    ], override: { name: "Sabang Memorial Park", koreanName: "사방기념공원", region: "gyeongsang" as Region, area: "Buk-gu, Pohang", officialAddress: "1801 Haean-ro, Buk-gu, Pohang-si, Gyeongsangbuk-do", lat: 36.1650177, lng: 129.3981853, coordinateType: "approximate" } },
   ],
   evidence: [
     { id: "hccc-market-source", publisher: "Korea Tourism Organization", title: "Cheongha Gongjin Market", url: "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=206318", sourceTier: "A", sourceType: "place-operations", supports: ["Gongjin Market filming", "market dates", "hours", "address"], accessedAt: CHECKED_AT, language: "en" },

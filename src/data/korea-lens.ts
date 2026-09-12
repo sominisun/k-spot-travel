@@ -749,6 +749,8 @@ export const culinaryClassWarsLens: KoreaLensRecord = {
       region: "seoul",
       area: "Cheongdam-dong, Seoul",
       officialAddress: "Confirm the current address on the live booking page",
+      lat: 37.526708,
+      lng: 127.0416917,
       coordinateType: "approximate",
       visitability: "dynamic",
       officialSourceIds: ["catchtable-ccw"],

@@ -121,11 +121,15 @@ function ChoiceCard({
 function ExperienceCard({ lens, experience, index, copy }: { lens: KoreaLensRecord; experience: LensExperience; index: number; copy: KoreaLensUiCopy }) {
   const place = placeForLens(lens, experience.placeSlug);
   const primarySource = evidenceForLens(lens, experience.evidenceIds[0]);
-  const hasImage = Boolean(experience.imageSlug && imageOf(experience.imageSlug));
+  const imageSlug = experience.imageSlug && imageOf(experience.imageSlug)
+    ? experience.imageSlug
+    : imageOf(experience.placeSlug)
+      ? experience.placeSlug
+      : undefined;
 
   return (
     <article
-      className={`${styles.experienceCard} ${hasImage ? "" : styles.experienceCardTextOnly}`}
+      className={`${styles.experienceCard} ${imageSlug ? "" : styles.experienceCardTextOnly}`}
       data-reveal
     >
       <div className={styles.experienceMain}>
@@ -185,7 +189,11 @@ function ExperienceCard({ lens, experience, index, copy }: { lens: KoreaLensReco
               href={primarySource.url}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => emitLensEvent(lens, ANALYTICS_EVENTS.koreaLensSourceOpened, { experience: experience.id })}
+              onClick={() => emitLensEvent(lens, ANALYTICS_EVENTS.koreaLensSourceOpened, {
+                experience: experience.id,
+                source: primarySource.id,
+                context: "place-details",
+              })}
             >
               {primarySource.sourceTier === "C" ? copy.workingPlaceRecord : copy.supportingSource} <Icon name="external" size={14} />
             </a>
@@ -193,10 +201,10 @@ function ExperienceCard({ lens, experience, index, copy }: { lens: KoreaLensReco
         </details>
       </div>
 
-      {hasImage && experience.imageSlug ? (
+      {imageSlug ? (
         <div className={styles.experienceMedia}>
           <SourcedImage
-            slug={experience.imageSlug}
+            slug={imageSlug}
             alt={`${place.name}, ${lens.presentation.placeLabel}`}
             ratio="aspect-[4/3] lg:aspect-[3/4]"
             sizes="(min-width: 1024px) 270px, 100vw"
@@ -332,6 +340,15 @@ export function KoreaLensPilot({
     setChoiceId(id);
     setMapOpen(false);
     emitLensEvent(lens, ANALYTICS_EVENTS.koreaLensChoiceSelected, { choice: id });
+  };
+
+  const toggleMap = () => {
+    const next = !mapOpen;
+    setMapOpen(next);
+    emitLensEvent(lens, ANALYTICS_EVENTS.koreaLensMapToggled, {
+      choice: choice.id,
+      state: next ? "opened" : "closed",
+    });
   };
 
   useEffect(() => {
@@ -477,7 +494,7 @@ export function KoreaLensPilot({
               <h2 id="choice-title">{lens.presentation.choiceTitle}</h2>
               <p>{lens.presentation.choiceHelp}</p>
             </div>
-            <div className={styles.choiceGrid}>
+            <div className={styles.choiceGrid} role="group" aria-labelledby="choice-title">
               {lens.choices.map((item) => (
                 <ChoiceCard
                   key={item.id}
@@ -543,21 +560,20 @@ export function KoreaLensPilot({
               <button
                 type="button"
                 aria-expanded={mapOpen}
-                onClick={() => setMapOpen((open) => {
-                  const next = !open;
-                  emitLensEvent(lens, ANALYTICS_EVENTS.koreaLensMapToggled, {
-                    choice: choice.id,
-                    state: next ? "opened" : "closed",
-                  });
-                  return next;
-                })}
+                aria-controls={`${lens.slug}-lens-map`}
+                onClick={toggleMap}
               >
-                <span><Icon name="pin" size={18} /> {copy.mapOpen}</span>
+                <span><Icon name="pin" size={18} /> {mapOpen ? copy.mapClose : copy.mapOpen}</span>
                 <span>{experiences.length} {experiences.length === 1 ? copy.place : copy.places} <Icon name="chevron" size={15} /></span>
               </button>
               {mapOpen ? (
-                <div className={styles.mapCanvas}>
-                  <LeafletMap markers={markers} polyline={markers.length > 1} height="h-[360px]" />
+                <div id={`${lens.slug}-lens-map`} className={styles.mapCanvas}>
+                  <LeafletMap
+                    markers={markers}
+                    polyline={markers.length > 1}
+                    height="h-[360px]"
+                    ariaLabel={`${displayTitle} · ${choice.label} · ${copy.mapRegion}`}
+                  />
                   <p>{copy.mapHelp}</p>
                 </div>
               ) : null}
@@ -616,7 +632,15 @@ export function KoreaLensPilot({
                 const source = evidenceForLens(lens, sourceId);
                 return (
                   <li key={source.id}>
-                    <a href={source.url} target="_blank" rel="noopener noreferrer">
+                    <a
+                      href={source.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={() => emitLensEvent(lens, ANALYTICS_EVENTS.koreaLensSourceOpened, {
+                        source: source.id,
+                        context: "source-list",
+                      })}
+                    >
                       <span>{source.sourceTier}</span>{source.publisher} — {source.title}
                     </a>
                   </li>

@@ -378,7 +378,7 @@
   right: 5%;
   clip-path: polygon(1% 1%, 23% 2%, 47% 0, 71% 2%, 99% 1%, 100% 23%, 98% 48%, 100% 72%, 98% 99%, 74% 98%, 51% 100%, 27% 98%, 1% 100%, 2% 74%, 0 49%, 2% 24%);
   transform: rotate(.8deg);
-  animation: photo-reveal 1.2s cubic-bezier(.2,.7,.2,1) .62s both;
+  animation: photo-reveal .9s cubic-bezier(.2,.7,.2,1) .24s both;
 }
 .heroPhotoSecondary {
   z-index: 9;
@@ -387,9 +387,9 @@
   bottom: 2%;
   transform-origin: 12% 8%;
   transform: rotate(-3.2deg);
-  animation: photo-flip-open .78s cubic-bezier(.18,.8,.2,1) 1.42s both;
+  animation: photo-flip-open .72s cubic-bezier(.18,.8,.2,1) .82s both;
 }
-.heroPhotoMain > figure { animation: photo-develop 1.35s ease-out .65s both; }
+.heroPhotoMain > figure { animation: photo-develop .95s ease-out .26s both; }
 .heroPhotoMain > figure > div,
 .heroPhotoSecondary > figure > div { border-radius: 2px !important; }
 .photoTape {
@@ -574,6 +574,18 @@
   transition: border-color .2s ease, box-shadow .2s ease;
 }
 .choiceCard:hover { border-color: var(--electric); }
+.choiceCard:focus-visible,
+.mapSection > button:focus-visible,
+.practical summary:focus-visible,
+.practicalBody a:focus-visible,
+.scrollCue:focus-visible,
+.statementCopy a:focus-visible,
+.nextStory a:focus-visible,
+.sources summary:focus-visible,
+.sources a:focus-visible {
+  outline: 2px solid var(--electric);
+  outline-offset: 3px;
+}
 .choiceSelected {
   border-color: var(--sea);
   background: #f5f8ff;
@@ -648,7 +660,7 @@
 .saveButton svg { fill: transparent; transition: fill .2s ease, transform .2s ease; }
 .saveButton:hover { background: var(--electric); box-shadow: 0 6px 16px rgba(49, 90, 222, .2); }
 .saveButton:active { transform: scale(.985); }
-.saveButton:focus-visible { outline: 1px solid var(--ink); outline-offset: 3px; }
+.saveButton:focus-visible { outline: 2px solid var(--electric); outline-offset: 3px; }
 .saveButtonSaved { color: #fff; background: var(--teal); }
 .saveButtonSaved::before {
   position: absolute;
@@ -782,7 +794,7 @@
 .decisionBox { padding-left: 16px !important; border-left: 1.5px solid var(--orange); }
 .microLabel { color: var(--tangerine); font-size: 8px; font-weight: 800; letter-spacing: .16em; }
 .practical { margin-top: 21px; border-top: .5px solid var(--line); }
-.practical summary { display: flex; cursor: pointer; list-style: none; align-items: center; justify-content: space-between; padding-top: 16px; color: var(--sea); font-size: 12px; font-weight: 800; }
+.practical summary { display: flex; min-height: 44px; cursor: pointer; list-style: none; align-items: center; justify-content: space-between; padding-top: 10px; color: var(--sea); font-size: 12px; font-weight: 800; }
 .practical[open] summary svg { transform: rotate(180deg); }
 .practicalBody { padding-top: 14px; }
 .practicalBody dl > div { display: grid; grid-template-columns: 112px 1fr; gap: 14px; padding: 9px 0; border-bottom: .5px solid var(--line); font-size: 12px; }
@@ -942,7 +954,7 @@
 .nextStory a strong { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 16px; }
 
 .sources { margin-bottom: 76px; border-top: .5px solid var(--line); border-bottom: .5px solid var(--line); }
-.sources summary { display: flex; cursor: pointer; list-style: none; align-items: center; justify-content: center; gap: 8px; padding: 18px; color: var(--muted); font-size: 12px; font-weight: 600; }
+.sources summary { display: flex; min-height: 48px; cursor: pointer; list-style: none; align-items: center; justify-content: center; gap: 8px; padding: 14px 18px; color: var(--muted); font-size: 12px; font-weight: 600; }
 .sources ul { margin: 0; padding: 8px 24px 24px; list-style: none; }
 .sources li { padding: 10px 0; border-top: .5px solid var(--line); }
 .sources a { display: block; color: #49636b; font-size: 12px; line-height: 1.6; overflow-wrap: anywhere; }
@@ -1070,7 +1082,13 @@
   .choiceFeeling { font-size: 14px; }
   .choiceCue { font-size: 7px; }
   .selectedBar { grid-template-columns: 1fr; gap: 11px; padding-top: 14px; }
-  .selectedBar strong { font-size: 11px; }
+  .selectedBar strong {
+    overflow: visible;
+    font-size: 11px;
+    line-height: 1.45;
+    text-overflow: clip;
+    white-space: normal;
+  }
   .scrollCue { padding: 0 3px; }
   .heroMedia { min-height: 500px; margin-top: 8px; }
   .heroMedia { width: 100%; margin-right: 0; }
@@ -1155,7 +1173,8 @@
   .nextStory h2 { font-size: 34px; }
   .placeHeading h3 { font-size: 23px; }
   .practicalBody dl > div { grid-template-columns: 1fr; gap: 2px; }
-  .mapSection > button { padding: 0 14px; }
+  .mapSection > button { padding: 10px 14px; }
+  .mapSection > button > span { min-width: 0; flex-wrap: wrap; }
 }
 
 @media (prefers-reduced-motion: reduce) {

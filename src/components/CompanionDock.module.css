@@ -1,5 +1,11 @@
 .launcher { position: fixed; right: 18px; bottom: 18px; z-index: 40; display: flex; align-items: center; gap: 10px; min-height: 62px; padding: 7px 16px 7px 7px; border: 1px solid rgba(49,91,232,.28); border-radius: 36px 12px 12px 36px; background: #fffdf8; color: #17243d; box-shadow: 0 14px 38px rgba(23,36,61,.17); cursor: pointer; }
 .launcher:hover { border-color: #315be8; transform: translateY(-2px); }
+.launcher:focus-visible,
+.close:focus-visible,
+.suggestion:focus-visible,
+.vote button:focus-visible,
+.send:focus-visible,
+.human:focus-visible { outline: 2px solid #168cf4; outline-offset: 3px; }
 .launcherCopy { display: grid; gap: 1px; text-align: left; }
 .launcherCopy strong { font-size: 12px; line-height: 1.2; }
 .launcherCopy small { color: #687184; font-size: 9px; }
@@ -49,5 +55,9 @@
 @keyframes pet-think { to { transform: rotate(3deg) translateY(-1px); } }
 @keyframes pet-listen { 45% { transform: scale(1.08); } }
 @keyframes pet-dot { 0%,100% { transform: translateY(2px); opacity: .25; } 50% { transform: translateY(-2px); opacity: 1; } }
-@media (max-width: 540px) { .launcher { right: 12px; bottom: 12px; } .sheet { right: 0; bottom: 0; width: 100vw; max-height: min(720px, 86dvh); border-right: 0; border-bottom: 0; border-left: 0; border-radius: 18px 18px 0 0; } }
+@media (max-width: 540px) {
+  .launcher { right: 12px; bottom: 12px; width: 58px; min-height: 58px; padding: 4px; justify-content: center; border-radius: 50%; }
+  .launcherCopy { display: none; }
+  .sheet { right: 0; bottom: 0; width: 100vw; max-height: min(720px, 86dvh); border-right: 0; border-bottom: 0; border-left: 0; border-radius: 18px 18px 0 0; }
+}
 @media (prefers-reduced-motion: reduce) { .pet svg, .pet i { animation: none !important; } .launcher { transition: none; } }
