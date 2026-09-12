@@ -481,10 +481,26 @@
 
 .recommendations { border-top: 1px solid #d9e0e7; padding-top: 34px; }
 .recommendations > h3 { margin: 0; font-family: var(--fd); font-size: 34px; }
-.recommendationGrid { display: grid; margin-top: 19px; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.tripOffer { position: relative; overflow: hidden; display: grid; margin-top: 19px; grid-template-columns: minmax(0,1.25fr) minmax(250px,.55fr); gap: 42px; border: 1px solid rgba(23,36,61,.14); border-top: 5px solid var(--lens-blue); background: linear-gradient(rgba(255,255,255,.95),rgba(255,255,255,.95)),url("/textures/kspot-handmade-paper-v1.jpg") center/cover; padding: 30px 34px; box-shadow: 0 15px 34px rgba(23,36,61,.1); }
+.tripOffer::after { position: absolute; top: -45px; right: 22%; width: 120px; height: 80px; content: ""; opacity: .72; background: var(--lens-yellow); clip-path: polygon(4% 9%,100% 0,92% 100%,0 89%); transform: rotate(5deg); }
+.tripOfferCopy,.tripOfferAction { position: relative; z-index: 1; }
+.tripOfferCopy > span { color: #176482; font-size: 9px; font-weight: 850; letter-spacing: .16em; }
+.tripOfferCopy h4 { margin: 9px 0 0; font-family: var(--fd); font-size: clamp(30px,3.5vw,44px); line-height: 1; }
+.tripOfferCopy > p { max-width: 690px; margin: 13px 0 0; color: var(--lens-muted); font-size: 13px; line-height: 1.65; }
+.tripOfferCopy ul { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 20px 0 0; padding: 0; list-style: none; }
+.tripOfferCopy li { display: inline-flex; align-items: center; gap: 6px; color: var(--lens-ink); font-size: 10px; font-weight: 750; }
+.tripOfferCopy li svg { color: #176482; }
+.tripOfferAction { display: flex; flex-direction: column; justify-content: center; border-left: 1px solid rgba(23,36,61,.14); padding-left: 30px; }
+.tripOfferAction > strong { color: var(--lens-blue); font-family: var(--fd); font-size: 42px; line-height: 1; }
+.tripOfferAction > small { margin-top: 4px; color: var(--lens-muted); font-size: 9px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.tripOfferAction > a { display: flex; min-height: 48px; margin-top: 18px; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; background: var(--lens-blue); padding: 0 18px; color: white; font-size: 12px; font-weight: 850; }
+.tripOfferAction > a:hover { background: #2449c9; }
+.tripOfferAction > p { display: flex; margin: 12px 0 0; align-items: flex-start; gap: 6px; color: var(--lens-muted); font-size: 9px; line-height: 1.45; }
+.tripOfferAction > p svg { flex: 0 0 auto; color: #176482; }
+.secondaryHeading { margin: 30px 0 0; color: var(--lens-muted); font-size: 11px; font-weight: 850; letter-spacing: .11em; text-transform: uppercase; }
+.recommendationGrid { display: grid; margin-top: 12px; grid-template-columns: repeat(2, 1fr); gap: 12px; }
 .recommendationGrid article { display: flex; min-height: 240px; flex-direction: column; border: 1px solid rgba(23,36,61,.12); border-top: 5px solid var(--lens-blue); background: linear-gradient(rgba(255,255,255,.94),rgba(255,255,255,.94)),url("/textures/kspot-handmade-paper-v1.jpg") center/cover; padding: 22px; box-shadow: 0 11px 25px rgba(23,36,61,.07); }
 .recommendationGrid article:nth-child(2) { border-color: var(--lens-sky); }
-.recommendationGrid article:nth-child(3) { border-color: var(--lens-yellow); }
 .recommendationGrid span { color: #176482; font-size: 9px; font-weight: 850; letter-spacing: .16em; text-transform: uppercase; }
 .recommendationGrid h4 { margin: 10px 0 0; font-family: var(--fd); font-size: 25px; line-height: 1.05; }
 .recommendationGrid p { margin: 12px 0 0; color: var(--lens-muted); font-size: 12px; line-height: 1.5; }
@@ -555,6 +571,10 @@
   .whyPanel dd { font-size: 21px; }
   .actions { display: flex; }
   .recommendations > h3 { font-size: 30px; }
+  .tripOffer { grid-template-columns: 1fr; gap: 24px; padding: 25px 22px; }
+  .tripOffer::after { right: -25px; }
+  .tripOfferAction { border-top: 1px solid rgba(23,36,61,.14); border-left: 0; padding: 22px 0 0; }
+  .tripOfferAction > a { width: 100%; }
   .recommendationGrid { grid-template-columns: 1fr; }
   .recommendationGrid article { min-height: 205px; }
 }

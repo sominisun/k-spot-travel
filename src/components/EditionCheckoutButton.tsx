@@ -38,7 +38,13 @@ export function EditionCheckoutButton({
   const startCheckout = async () => {
     if (state === "busy") return;
     setState("busy");
-    emitAnalyticsEvent(ANALYTICS_EVENTS.tripEditionCheckoutStarted, { edition_slug: "old-seoul-on-screen", source });
+    emitAnalyticsEvent(ANALYTICS_EVENTS.tripEditionCheckoutStarted, {
+      edition_slug: "old-seoul-on-screen",
+      source,
+      currency: "USD",
+      value: 4.9,
+      items: [{ item_id: "old-seoul-on-screen", item_name: "K-SPOT Trip Edition 01 - Old Seoul on Screen", price: 4.9, quantity: 1 }],
+    });
     try {
       const response = await fetch("/api/editions/old-seoul-on-screen/checkout", {
         method: "POST",

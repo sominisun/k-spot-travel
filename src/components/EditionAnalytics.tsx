@@ -10,7 +10,12 @@ export function EditionAnalytics({ editionSlug }: { editionSlug: string }) {
   useEffect(() => {
     if (!hasConsent) return;
     const timer = window.setTimeout(() => {
-      emitAnalyticsEvent(ANALYTICS_EVENTS.tripEditionViewed, { edition_slug: editionSlug });
+      emitAnalyticsEvent(ANALYTICS_EVENTS.tripEditionViewed, {
+        edition_slug: editionSlug,
+        currency: "USD",
+        value: 4.9,
+        items: [{ item_id: editionSlug, item_name: "K-SPOT Trip Edition 01 - Old Seoul on Screen", price: 4.9, quantity: 1 }],
+      });
     }, 0);
     return () => window.clearTimeout(timer);
   }, [editionSlug, hasConsent]);

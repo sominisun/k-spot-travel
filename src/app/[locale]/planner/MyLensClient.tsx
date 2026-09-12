@@ -66,6 +66,11 @@ type Copy = {
   openLens: string;
   exploreCity: string;
   openTrip: string;
+  tripOfferCopy: string;
+  tripOfferMeta: string[];
+  tripOfferProof: string;
+  tripPriceNote: string;
+  secondaryRecommendations: string;
   save: string;
   saved: string;
   share: string;
@@ -116,7 +121,12 @@ const EN: Copy = {
   trip: "Trip Edition",
   openLens: "Open this Lens",
   exploreCity: "Explore this city",
-  openTrip: "Open this edition",
+  openTrip: "Take this one-day edition",
+  tripOfferCopy: "Turn your Lens into one walkable Seoul day with exact transfers, Korean address cards, map QR codes and fallback versions.",
+  tripOfferMeta: ["10-page mobile-ready PDF", "Instant download · no account", "14-day refund before download"],
+  tripOfferProof: "Route and operating notes checked 09 Sep 2026",
+  tripPriceNote: "one-time purchase",
+  secondaryRecommendations: "Prefer to keep exploring for free?",
   save: "Save My Lens",
   saved: "Saved to this device",
   share: "Share result",
@@ -168,7 +178,12 @@ const KO: Copy = {
   trip: "Trip Edition",
   openLens: "이 Lens 열기",
   exploreCity: "이 도시 둘러보기",
-  openTrip: "이 Edition 열기",
+  openTrip: "하루 일정 Edition 가져가기",
+  tripOfferCopy: "정확한 환승, 한국어 주소 카드, 지도 QR, 상황별 대안이 담긴 서울 하루 일정으로 Lens를 이어가세요.",
+  tripOfferMeta: ["모바일용 10쪽 PDF", "계정 없이 결제 후 즉시 다운로드", "다운로드 전 14일 환불"],
+  tripOfferProof: "동선·운영 정보 확인일 2026년 9월 9일",
+  tripPriceNote: "1회 결제",
+  secondaryRecommendations: "무료로 더 둘러보고 싶다면",
   save: "나의 Lens 저장",
   saved: "이 기기에 저장됨",
   share: "결과 공유",
@@ -180,9 +195,9 @@ const KO: Copy = {
 const COPY: Record<Locale, Copy> = {
   en: EN,
   ko: KO,
-  ja: { ...EN, title: "視聴リストが選び続ける韓国を見つけよう。", intro: "3〜5作品を選ぶと、共通する編集タグからLens・都市・Trip Editionを提案します。", privateNote: "ログイン不要。保存結果はこのブラウザだけに残ります。", chooseTitle: "心に残った物語は？", search: "作品を検索", minimum: "3作品以上選んでください", ready: "Lensを作成できます", generate: "My Korea Lensを見る", save: "Lensを保存", saved: "この端末に保存済み", share: "結果を共有", shared: "リンクをコピーしました", reset: "選び直す" },
-  zh: { ...EN, title: "找到你的片单反复选择的韩国。", intro: "选择3至5部作品，我们会比较编辑标签，并连接到一个Lens、一座城市和一个Trip Edition。", privateNote: "无需登录，保存结果只保留在此浏览器中。", chooseTitle: "哪些故事一直留在你心里？", search: "搜索作品", minimum: "请至少选择3部作品", ready: "可以生成Lens了", generate: "查看我的Korea Lens", save: "保存我的Lens", saved: "已保存到此设备", share: "分享结果", shared: "链接已复制", reset: "重新选择" },
-  es: { ...EN, title: "Descubre la Corea que tu lista sigue eligiendo.", intro: "Elige de 3 a 5 títulos. Comparamos sus etiquetas editoriales y los conectamos con un Lens, una ciudad y una Trip Edition.", privateNote: "Sin cuenta. El resultado guardado permanece en este navegador.", chooseTitle: "¿Qué historias se quedaron contigo?", search: "Buscar títulos", minimum: "Elige al menos 3 títulos", ready: "Tu Lens está listo", generate: "Ver mi Korea Lens", save: "Guardar mi Lens", saved: "Guardado en este dispositivo", share: "Compartir resultado", shared: "Enlace copiado", reset: "Elegir de nuevo" },
+  ja: { ...EN, title: "視聴リストが選び続ける韓国を見つけよう。", intro: "3〜5作品を選ぶと、共通する編集タグからLens・都市・Trip Editionを提案します。", privateNote: "ログイン不要。保存結果はこのブラウザだけに残ります。", chooseTitle: "心に残った物語は？", search: "作品を検索", minimum: "3作品以上選んでください", ready: "Lensを作成できます", generate: "My Korea Lensを見る", openTrip: "1日版を手に入れる", tripOfferCopy: "正確な乗り換え、韓国語住所カード、地図QR、代替案を含むソウルの1日にLensをつなげます。", tripOfferMeta: ["モバイル対応10ページPDF", "アカウント不要・決済後すぐDL", "未ダウンロードなら14日以内返金"], tripOfferProof: "ルート・営業情報確認日 2026年9月9日", tripPriceNote: "買い切り", secondaryRecommendations: "無料で探索を続けるなら", save: "Lensを保存", saved: "この端末に保存済み", share: "結果を共有", shared: "リンクをコピーしました", reset: "選び直す" },
+  zh: { ...EN, title: "找到你的片单反复选择的韩国。", intro: "选择3至5部作品，我们会比较编辑标签，并连接到一个Lens、一座城市和一个Trip Edition。", privateNote: "无需登录，保存结果只保留在此浏览器中。", chooseTitle: "哪些故事一直留在你心里？", search: "搜索作品", minimum: "请至少选择3部作品", ready: "可以生成Lens了", generate: "查看我的Korea Lens", openTrip: "获取一日行程版", tripOfferCopy: "用准确换乘、韩文地址卡、地图二维码和备用方案，把你的Lens变成可执行的首尔一日路线。", tripOfferMeta: ["10页手机适配PDF", "无需账户·付款后立即下载", "下载前14天退款"], tripOfferProof: "路线及运营信息核验于2026年9月9日", tripPriceNote: "一次性购买", secondaryRecommendations: "想先免费继续探索？", save: "保存我的Lens", saved: "已保存到此设备", share: "分享结果", shared: "链接已复制", reset: "重新选择" },
+  es: { ...EN, title: "Descubre la Corea que tu lista sigue eligiendo.", intro: "Elige de 3 a 5 títulos. Comparamos sus etiquetas editoriales y los conectamos con un Lens, una ciudad y una Trip Edition.", privateNote: "Sin cuenta. El resultado guardado permanece en este navegador.", chooseTitle: "¿Qué historias se quedaron contigo?", search: "Buscar títulos", minimum: "Elige al menos 3 títulos", ready: "Tu Lens está listo", generate: "Ver mi Korea Lens", openTrip: "Llévate la edición de un día", tripOfferCopy: "Convierte tu Lens en un día caminable por Seúl con traslados exactos, direcciones en coreano, QR de mapas y planes alternativos.", tripOfferMeta: ["PDF móvil de 10 páginas", "Descarga inmediata · sin cuenta", "Reembolso de 14 días antes de descargar"], tripOfferProof: "Ruta y datos operativos revisados el 9 sep 2026", tripPriceNote: "pago único", secondaryRecommendations: "¿Prefieres seguir explorando gratis?", save: "Guardar mi Lens", saved: "Guardado en este dispositivo", share: "Compartir resultado", shared: "Enlace copiado", reset: "Elegir de nuevo" },
 };
 
 const THEME_LABELS: Record<KoreaLensTheme, { en: string; ko: string }> = {
@@ -455,10 +470,24 @@ export function MyLensClient({ locale, shows, initialShows }: { locale: Locale; 
 
         <div className={styles.recommendations}>
           <h3>{copy.recommendations}</h3>
+          <article className={styles.tripOffer}>
+            <div className={styles.tripOfferCopy}>
+              <span>{copy.trip} · VERIFIED FIELD EDITION</span>
+              <h4>{TRIP_EDITION}</h4>
+              <p>{copy.tripOfferCopy}</p>
+              <ul>{copy.tripOfferMeta.map((item) => <li key={item}><Icon name="check" size={14} />{item}</li>)}</ul>
+            </div>
+            <div className={styles.tripOfferAction}>
+              <strong>$4.90</strong>
+              <small>{copy.tripPriceNote}</small>
+              <Link href={l(locale, "/editions/old-seoul-on-screen")} onClick={() => sendLensEvent(ANALYTICS_EVENTS.myKoreaLensRecommendationOpened, { destination: "trip_edition", result_id: result.id, source: "primary_result_cta" })}>{copy.openTrip}<Icon name="arrow" size={16} /></Link>
+              <p><Icon name="stamp" size={14} />{copy.tripOfferProof}</p>
+            </div>
+          </article>
+          <h4 className={styles.secondaryHeading}>{copy.secondaryRecommendations}</h4>
           <div className={styles.recommendationGrid}>
             <article><span>{copy.lens}</span><h4>{result.lens.title}</h4><p>{locale === "ko" ? result.lens.note.ko : result.lens.note.en}</p><Link href={l(locale, `/shows/${result.lens.slug}`)} onClick={() => sendLensEvent(ANALYTICS_EVENTS.myKoreaLensRecommendationOpened, { destination: "korea_lens", result_id: result.id })}>{copy.openLens}<Icon name="arrow" size={15} /></Link></article>
             <article><span>{copy.cityGuide}</span><h4>{label(REGION_LABELS, result.region, locale)}</h4><p>{label(THEME_LABELS, result.theme, locale)} · {label(MOOD_LABELS, result.mood, locale)}</p><Link href={l(locale, `/spots?region=${result.region}`)} onClick={() => sendLensEvent(ANALYTICS_EVENTS.myKoreaLensRecommendationOpened, { destination: "city", result_id: result.id })}>{copy.exploreCity}<Icon name="arrow" size={15} /></Link></article>
-            <article><span>{copy.trip}</span><h4>{TRIP_EDITION}</h4><p>{label(PACE_LABELS, result.pace, locale)} · Seoul · one day</p><Link href={l(locale, "/editions/old-seoul-on-screen")} onClick={() => sendLensEvent(ANALYTICS_EVENTS.myKoreaLensRecommendationOpened, { destination: "trip_edition", result_id: result.id })}>{copy.openTrip}<Icon name="arrow" size={15} /></Link></article>
           </div>
         </div>
       </section> : null}
