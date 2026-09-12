@@ -57,10 +57,15 @@ export default async function SavedPage({
   ];
 
   return (
-    <div className="mx-auto max-w-3xl px-4 py-10">
-      <SectionHeading title={dict.saved.title} />
-      <p className="mt-2 text-ink-soft">{dict.saved.sub}</p>
-      <SavedClient locale={locale} dict={dict} catalog={catalog} />
-    </div>
+    <main className="editorial-index-page">
+      <header className="editorial-index-hero">
+        <p className="editorial-index-kicker">MY FIELD FILE · SAVED ON THIS DEVICE</p>
+        <SectionHeading title={dict.saved.title} as="h1" />
+        <p>{dict.saved.sub}</p>
+      </header>
+      <div className="editorial-index-body editorial-saved-body">
+        <SavedClient locale={locale} dict={dict} catalog={catalog} />
+      </div>
+    </main>
   );
 }

@@ -36,7 +36,7 @@ export const en = {
     trending: "Trending",
     evergreen: "Evergreen",
     new: "New",
-    noPhotoYet: "Photo pending — a correctly licensed image has not been confirmed yet.",
+    noPhotoYet: "We do not use a generic stock image here. Use the verified place notes, map and sources below.",
     appearsIn: "Appears in",
     sceneNote: "The scene",
     shotTip: "Recreate the shot",

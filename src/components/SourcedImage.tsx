@@ -40,13 +40,15 @@ export function SourcedImage({
   if (!img) {
     return (
       <figure
-        className={`flex ${ratio} flex-col items-center justify-center gap-2 rounded-[4px] border border-line bg-band px-6 text-center ${className}`}
+        className={`image-fallback-card ${ratio} ${className}`}
       >
-        <span className="font-display text-lg font-bold text-ink-soft">
+        <span className="image-fallback-grid" aria-hidden="true" />
+        <span className="image-fallback-label">FIELD NOTE · VERIFIED WITHOUT STOCK</span>
+        <span className="relative font-display text-lg font-bold text-ink">
           {fallbackTitle ?? alt}
         </span>
         {fallbackNote ? (
-          <span className="max-w-xs text-xs text-ink-faint">{fallbackNote}</span>
+          <span className="relative max-w-xs text-xs text-ink-soft">{fallbackNote}</span>
         ) : null}
       </figure>
     );

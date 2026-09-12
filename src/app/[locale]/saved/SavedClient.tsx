@@ -49,15 +49,16 @@ export function SavedClient({
   }
 
   return (
-    <ul className="mt-6 space-y-2.5">
+    <ul className="saved-field-list mt-6">
       {items.map((item) => (
         <li
           key={item.id}
-          className="flex items-center justify-between gap-3 rounded-[8px] border border-line p-4"
+          className="saved-field-card"
         >
           <Link href={l(locale, item.href)} className="min-w-0">
-            <p className="truncate font-bold hover:text-indigo">{item.title}</p>
-            <p className="text-xs text-ink-faint">{item.sub}</p>
+            <span>{item.id.split(":", 1)[0].toUpperCase()}</span>
+            <p className="font-display font-bold hover:text-indigo">{item.title}</p>
+            <small>{item.sub}</small>
           </Link>
           <WishHeart id={item.id} />
         </li>

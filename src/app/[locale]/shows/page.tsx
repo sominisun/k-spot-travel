@@ -39,7 +39,7 @@ export default async function ShowsPage({
     <Link
       key={href + label}
       href={href}
-      className={`rounded-[8px] border px-3 py-1.5 text-[13px] font-semibold transition-colors ${
+      className={`inline-flex min-h-11 items-center rounded-[8px] border px-3 py-1.5 text-[13px] font-semibold transition-colors ${
         active
           ? "border-indigo bg-indigo text-white"
           : "border-line text-ink-soft hover:border-indigo hover:text-indigo"
@@ -52,9 +52,13 @@ export default async function ShowsPage({
   const base = l(locale, "/shows");
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-10">
-      <SectionHeading title={dict.shows.title} />
-      <p className="mt-2 max-w-2xl text-ink-soft">{dict.shows.sub}</p>
+    <main className="editorial-index-page">
+      <header className="editorial-index-hero">
+        <p className="editorial-index-kicker">KOREA LENS CATALOG · 12 FIELD EDITS</p>
+        <SectionHeading title={dict.shows.title} as="h1" />
+        <p>{dict.shows.sub}</p>
+      </header>
+      <div className="editorial-index-body">
 
       <div className="mt-6 flex flex-wrap items-center gap-2">
         {chip(base, dict.common.filterAll, !status && !ott)}
@@ -70,11 +74,12 @@ export default async function ShowsPage({
         {shows.length} {dict.common.results}
       </p>
 
-      <div className="mt-6 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="editorial-show-grid mt-6 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
         {shows.map((show) => (
           <ShowCard key={show.slug} show={lShow(show, locale)} locale={locale} dict={dict} />
         ))}
       </div>
-    </div>
+      </div>
+    </main>
   );
 }

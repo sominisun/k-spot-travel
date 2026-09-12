@@ -38,7 +38,7 @@ export const ja: Dict = {
     trending: "話題沸騰",
     evergreen: "定番",
     new: "新着",
-    noPhotoYet: "写真準備中 — 場所とライセンスを確認できる画像をまだ確保できていません。",
+    noPhotoYet: "無関係な素材写真は使用しません。下の確認済みの場所情報、地図、出典をご覧ください。",
     appearsIn: "登場作品",
     sceneNote: "あのシーン",
     shotTip: "あのシーンを再現",

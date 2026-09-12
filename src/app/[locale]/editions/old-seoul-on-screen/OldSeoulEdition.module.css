@@ -91,7 +91,9 @@
 .includedCard ul { margin: 23px 0; padding-left: 18px; }
 .includedCard li { margin: 8px 0; font-size: 12px; }
 .purchaseButton { width: 100%; padding: 14px 18px; border: 0; border-radius: 5px; background: var(--orange); color: var(--ink); text-align: center; font-size: 13px; font-weight: 850; cursor: pointer; }
-.purchaseButton:disabled, .buyButton:disabled { cursor: wait; opacity: .72; }
+.purchaseButton:disabled, .buyButton:disabled { cursor: not-allowed; opacity: 1; }
+.buyButton:disabled { background: #dfe4ea; color: #5f6978; }
+.purchaseButton:disabled { background: #d7dde4; color: #536071; }
 .includedCard > p { margin: 12px 0 0; color: rgba(255,255,255,.76); font-size: 9px; line-height: 1.5; }
 .sources { border-top: 1px solid var(--line); }
 .sources ol { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 30px; margin: 42px 0 0; padding: 0; list-style-position: inside; }

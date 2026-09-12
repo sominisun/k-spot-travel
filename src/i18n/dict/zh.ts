@@ -38,7 +38,7 @@ export const zh: Dict = {
     trending: "热播中",
     evergreen: "长青经典",
     new: "新增",
-    noPhotoYet: "照片待补 — 尚未确认地点准确且授权合适的图片。",
+    noPhotoYet: "这里不会使用无关的素材图片。请查看下方已核实的地点信息、地图与来源。",
     appearsIn: "出现于",
     sceneNote: "那个场景",
     shotTip: "复刻同款镜头",

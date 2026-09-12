@@ -38,7 +38,7 @@ export const es: Dict = {
     trending: "Tendencia",
     evergreen: "Clásico",
     new: "Nuevo",
-    noPhotoYet: "Foto pendiente — aún no hay una imagen correcta con licencia confirmada.",
+    noPhotoYet: "No usamos una foto de archivo genérica. Consulta abajo los datos, el mapa y las fuentes verificadas.",
     appearsIn: "Aparece en",
     sceneNote: "La escena",
     shotTip: "Recrea la escena",

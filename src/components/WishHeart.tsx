@@ -23,7 +23,7 @@ export function WishHeart({ id, size = 16 }: { id: string; size?: number }) {
         e.stopPropagation();
         setOn(toggleWish(id));
       }}
-      className={`flex h-8 w-8 items-center justify-center rounded-full border bg-paper/90 backdrop-blur transition-colors ${
+      className={`flex h-11 w-11 items-center justify-center rounded-full border bg-paper/90 backdrop-blur transition-colors ${
         on ? "border-kred text-kred" : "border-line text-ink-faint hover:text-kred"
       }`}
     >

@@ -267,6 +267,7 @@ export function MyLensClient({ locale, shows, initialShows }: { locale: Locale; 
     () => selected.map((slug) => shows.find((show) => show.slug === slug)).filter(Boolean) as MyLensShow[],
     [selected, shows],
   );
+  const heroProfiles = (selectedProfiles.length ? selectedProfiles : shows).slice(0, 3);
 
   const result = useMemo(() => {
     if (selectedProfiles.length < 3) return null;
@@ -363,12 +364,27 @@ export function MyLensClient({ locale, shows, initialShows }: { locale: Locale; 
   return (
     <main className={styles.page}>
       <section className={styles.hero}>
-        <div className={styles.heroShapes} aria-hidden><i /><i /><i /></div>
         <div className={styles.heroInner}>
           <p className={styles.kicker}>{copy.kicker}</p>
           <h1>{copy.title}</h1>
           <p className={styles.intro}>{copy.intro}</p>
           <p className={styles.privateNote}><Icon name="lock" size={16} />{copy.privateNote}</p>
+        </div>
+        <div className={styles.heroJournal} aria-hidden="true">
+          <div className={styles.journalBack} />
+          <div className={styles.journalTrace}><span>WATCHED</span><strong>FEELING</strong><small>PLACE</small></div>
+          {heroProfiles.map((show, index) => (
+            <div className={`${styles.heroPhotoCard} ${styles[`heroPhoto${index + 1}`]}`} key={show.slug}>
+              <SourcedImage slug={show.imageSlug} alt="" ratio="aspect-[4/3]" sizes="260px" captionLink={false} unoptimized />
+              <strong>{show.title}</strong>
+            </div>
+          ))}
+          <div className={styles.heroMemo}>
+            <span>{selected.length ? `${selected.length}/5 ${copy.selected}` : "3–5 TITLES"}</span>
+            <strong>{copy.howTitle}</strong>
+            <small>{copy.steps.join(" → ")}</small>
+          </div>
+          <div className={styles.heroSeal}><span>K-SPOT</span><strong>LENS</strong><small>FIELD NOTE</small></div>
         </div>
       </section>
 
@@ -405,8 +421,16 @@ export function MyLensClient({ locale, shows, initialShows }: { locale: Locale; 
 
       {revealed && result ? <section id="my-lens-result" className={styles.result} aria-live="polite">
         <div className={styles.resultHero}>
-          <div><p className={styles.resultKicker}>{copy.resultKicker}</p><h2>{copy.resultTitles[result.id]}</h2><p>{copy.resultIntro}</p></div>
-          <span className={styles.stamp}>{result.sharedSignals}<small>SIGNALS</small></span>
+          <div className={styles.resultCopy}><p className={styles.resultKicker}>{copy.resultKicker}</p><h2>{copy.resultTitles[result.id]}</h2><p>{copy.resultIntro}</p></div>
+          <div className={styles.resultCollage} aria-hidden="true">
+            <div className={styles.resultTrace}><span>{label(THEME_LABELS, result.theme, locale)}</span><strong>{label(REGION_LABELS, result.region, locale)}</strong><small>{label(PACE_LABELS, result.pace, locale)}</small></div>
+            {selectedProfiles.slice(0, 3).map((show, index) => (
+              <div className={`${styles.resultPhoto} ${styles[`resultPhoto${index + 1}`]}`} key={show.slug}>
+                <SourcedImage slug={show.imageSlug} alt="" ratio="aspect-[4/3]" sizes="180px" captionLink={false} unoptimized />
+              </div>
+            ))}
+            <span className={styles.stamp}>{result.sharedSignals}<small>SIGNALS</small></span>
+          </div>
         </div>
 
         <div className={styles.resultBody}>

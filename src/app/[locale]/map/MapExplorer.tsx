@@ -28,10 +28,26 @@ export function MapExplorer({
   filterLabel: string;
 }) {
   const [filter, setFilter] = useState<string>("");
+  const [scope, setScope] = useState<"korea" | "overseas">("korea");
+  const scopeCopy = {
+    en: { korea: "Korea", overseas: "Overseas scenes" },
+    ko: { korea: "한국", overseas: "해외 촬영지" },
+    ja: { korea: "韓国", overseas: "海外ロケ地" },
+    zh: { korea: "韩国", overseas: "海外取景地" },
+    es: { korea: "Corea", overseas: "Escenas internacionales" },
+  }[locale];
+
+  const scoped = useMemo(
+    () => spots.filter((spot) => {
+      const inKorea = spot.lat >= 32 && spot.lat <= 40 && spot.lng >= 123 && spot.lng <= 133;
+      return scope === "korea" ? inKorea : !inKorea;
+    }),
+    [scope, spots],
+  );
 
   const filtered = useMemo(
-    () => (filter ? spots.filter((s) => s.shows.includes(filter)) : spots),
-    [filter, spots],
+    () => (filter ? scoped.filter((s) => s.shows.includes(filter)) : scoped),
+    [filter, scoped],
   );
 
   const markers = filtered.map((s) => ({
@@ -45,15 +61,28 @@ export function MapExplorer({
 
   return (
     <div className="mt-6">
+      <div className="mb-4 flex flex-wrap gap-2" aria-label="Map region">
+        {(["korea", "overseas"] as const).map((value) => (
+          <button
+            key={value}
+            type="button"
+            aria-pressed={scope === value}
+            onClick={() => { setScope(value); setFilter(""); }}
+            className={`min-h-11 rounded-[6px] border px-4 text-[13px] font-bold ${scope === value ? "border-indigo bg-indigo text-white" : "border-line bg-paper text-ink-soft hover:border-indigo hover:text-indigo"}`}
+          >
+            {scopeCopy[value]}
+          </button>
+        ))}
+      </div>
       <div className="flex flex-wrap items-center gap-2">
         <label className="text-[13px] font-semibold text-ink-faint">{filterLabel}:</label>
         <select
           value={filter}
           onChange={(e) => setFilter(e.target.value)}
-          className="rounded-[8px] border border-line bg-paper px-3 py-2 text-[13px] font-semibold outline-none focus:border-indigo"
+          className="min-h-11 rounded-[8px] border border-line bg-paper px-3 py-2 text-[13px] font-semibold outline-none focus:border-indigo"
         >
           <option value="">
-            {allLabel} ({spots.length})
+            {allLabel} ({scoped.length})
           </option>
           {shows.map((s) => (
             <option key={s.slug} value={s.slug}>

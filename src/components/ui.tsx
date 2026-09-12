@@ -120,17 +120,20 @@ export function SectionHeading({
   kicker,
   title,
   className = "",
+  as = "h2",
 }: {
   kicker?: string;
   title: string;
   className?: string;
+  as?: "h1" | "h2";
 }) {
+  const Heading = as;
   return (
     <div className={className}>
       {kicker ? <Kicker>{kicker}</Kicker> : null}
-      <h2 className="mt-1 font-display text-2xl leading-snug font-bold sm:text-3xl">
+      <Heading className="mt-1 font-display text-2xl leading-snug font-bold sm:text-3xl">
         {title}
-      </h2>
+      </Heading>
     </div>
   );
 }

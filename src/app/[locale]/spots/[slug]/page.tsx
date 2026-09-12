@@ -6,6 +6,7 @@ import { resolveLocale } from "@/lib/page-utils";
 import {
   allSpots,
   geoOf,
+  imageOf,
   getSpot,
   restaurantsInRegion,
   routesWithSpot,
@@ -68,6 +69,7 @@ export default async function SpotPage({
     .slice(0, 2)
     .map((r) => lRestaurant(r, locale));
   const g = geoOf(spot.slug);
+  const hasPhoto = Boolean(imageOf(spot.slug));
 
   return (
     <EditorialDetailShell category="spot">
@@ -103,16 +105,17 @@ export default async function SpotPage({
         </div>
       </EditorialDetailHeader>
 
-      <EditorialPolaroid className="mt-6">
-        <SourcedImage
-          slug={spot.slug}
-          alt={spot.name}
-          ratio="aspect-[2/1]"
-          priority
-          fallbackTitle={spot.name}
-          fallbackNote={dict.common.noPhotoYet}
-        />
-      </EditorialPolaroid>
+      {hasPhoto ? (
+        <EditorialPolaroid className="mt-6">
+          <SourcedImage slug={spot.slug} alt={spot.name} ratio="aspect-[2/1]" priority />
+        </EditorialPolaroid>
+      ) : (
+        <div className="editorial-no-photo mt-6">
+          <span>VERIFIED PLACE · FIELD NOTE</span>
+          <strong>{spot.name}</strong>
+          <p>{dict.common.noPhotoYet}</p>
+        </div>
+      )}
 
       <p className="mt-6 text-lg leading-relaxed text-ink-soft">{spot.description}</p>
 

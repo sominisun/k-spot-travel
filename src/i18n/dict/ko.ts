@@ -38,7 +38,7 @@ export const ko: Dict = {
     trending: "지금 화제",
     evergreen: "스테디셀러",
     new: "신규",
-    noPhotoYet: "사진 준비 중 — 장소와 라이선스가 확인된 이미지를 아직 확보하지 못했습니다.",
+    noPhotoYet: "무관한 스톡 사진을 대신 사용하지 않습니다. 아래의 검증된 장소 정보, 지도와 출처를 확인하세요.",
     appearsIn: "등장 작품",
     sceneNote: "그 장면",
     shotTip: "그 장면 그대로 찍기",

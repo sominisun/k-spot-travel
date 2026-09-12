@@ -73,7 +73,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dict["nav"] }) 
         <div className="flex items-center gap-1.5">
           <Link
             href={l(locale, "/saved")}
-            className="relative flex h-9 w-9 items-center justify-center rounded-[8px] text-ink-soft hover:bg-band"
+            className="relative flex h-11 w-11 items-center justify-center rounded-[8px] text-ink-soft hover:bg-band"
             aria-label={dict.saved}
           >
             <Icon name="heart" />
@@ -123,7 +123,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dict["nav"] }) 
           <button
             type="button"
             aria-label="Menu"
-            className="flex h-9 w-9 items-center justify-center rounded-[8px] text-ink-soft hover:bg-band lg:hidden"
+            className="flex h-11 w-11 items-center justify-center rounded-[8px] text-ink-soft hover:bg-band lg:hidden"
             onClick={() => setOpen((v) => !v)}
           >
             <Icon name={open ? "x" : "menu"} />

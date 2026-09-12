@@ -190,13 +190,13 @@
   background-blend-mode: normal,soft-light;
   box-shadow: 0 24px 54px rgba(23, 36, 61, .23);
   transform-origin: 65% 52%;
-  animation: main-photo-in 1.05s cubic-bezier(.18,.8,.2,1) .82s both;
+  animation: main-photo-in .9s cubic-bezier(.18,.8,.2,1) .18s both;
 }
 
 .heroPhoto figure,
 .heroPhoto figure > div { height: 100%; }
 .heroPhoto figure > div { border-radius: 1px; }
-.heroPhoto figure { animation: photo-develop 1.25s ease-out .85s both; }
+.heroPhoto figure { animation: photo-develop .9s ease-out .18s both; }
 .heroPhoto figcaption { position: absolute; right: 15px; bottom: 10px; left: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 .heroPhotoSecondary {
@@ -422,7 +422,7 @@
 @keyframes ink-scrap-in { from { opacity: 0; transform: translate(-90px,-45px) rotate(-11deg) scale(.86); } to { opacity: .92; transform: translate(0) rotate(-4deg) scale(1); } }
 @keyframes sun-slide { from { opacity: 0; transform: translate(60px,-32px) rotate(8deg); } to { opacity: 1; transform: translate(0) rotate(0); } }
 @keyframes blue-rise { from { opacity: 0; transform: translateY(82px) rotate(4deg) scale(.92); } to { opacity: 1; transform: translateY(0) rotate(0) scale(1); } }
-@keyframes main-photo-in { from { opacity: 0; transform: translate(34px,30px) rotate(4deg) scale(.91); } to { opacity: 1; transform: translate(0) rotate(-1.3deg) scale(1); } }
+@keyframes main-photo-in { from { opacity: 1; transform: translate(24px,20px) rotate(2deg) scale(.95); } to { opacity: 1; transform: translate(0) rotate(-1.3deg) scale(1); } }
 @keyframes secondary-photo-in { from { opacity: 0; transform: perspective(800px) rotateY(-30deg) rotate(-9deg) translate(-25px,30px); } to { opacity: 1; transform: perspective(800px) rotateY(0) rotate(-3.2deg) translate(0); } }
 @keyframes accent-photo-in { from { opacity: 0; transform: translate(-75px,-65px) rotate(-11deg) scale(.84); } to { opacity: 1; transform: translate(0) rotate(7deg) scale(1); } }
 @keyframes photo-develop { from { filter: grayscale(1) contrast(.8) brightness(1.18); opacity: .48; } to { filter: grayscale(0) contrast(1) brightness(1); opacity: 1; } }

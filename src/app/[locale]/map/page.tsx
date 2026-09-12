@@ -48,16 +48,15 @@ export default async function MapPage({
   }));
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-10">
-      <SectionHeading title={dict.map.title} />
-      <p className="mt-2 max-w-2xl text-ink-soft">{dict.map.sub}</p>
-      <MapExplorer
-        locale={locale}
-        spots={spots}
-        shows={showOptions}
-        allLabel={dict.map.allSpots}
-        filterLabel={dict.map.filterByShow}
-      />
-    </div>
+    <main className="editorial-index-page">
+      <header className="editorial-index-hero">
+        <p className="editorial-index-kicker">FIELD MAP · VERIFIED CONNECTIONS</p>
+        <SectionHeading title={dict.map.title} as="h1" />
+        <p>{dict.map.sub}</p>
+      </header>
+      <div className="editorial-index-body">
+        <MapExplorer locale={locale} spots={spots} shows={showOptions} allLabel={dict.map.allSpots} filterLabel={dict.map.filterByShow} />
+      </div>
+    </main>
   );
 }
