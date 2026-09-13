@@ -5,6 +5,14 @@ import { SITE } from "@/lib/site";
 
 export const runtime = "nodejs";
 
+function checkoutOrigin(request: NextRequest) {
+  if (process.env.NODE_ENV === "development") return request.nextUrl.origin;
+  if (process.env.VERCEL_ENV === "preview" && process.env.VERCEL_URL) {
+    return `https://${process.env.VERCEL_URL}`;
+  }
+  return new URL(SITE.url).origin;
+}
+
 export async function POST(request: NextRequest) {
   let locale = "en";
   try {
@@ -15,9 +23,7 @@ export async function POST(request: NextRequest) {
   }
 
   try {
-    const origin = process.env.NODE_ENV === "development"
-      ? request.nextUrl.origin
-      : new URL(SITE.url).origin;
+    const origin = checkoutOrigin(request);
     const checkout = await createEditionCheckout(origin, locale);
     return NextResponse.json({ ok: true, ...checkout });
   } catch (error) {
