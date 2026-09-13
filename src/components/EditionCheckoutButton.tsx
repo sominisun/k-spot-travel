@@ -49,7 +49,10 @@ export function EditionCheckoutButton({
       const response = await fetch("/api/editions/old-seoul-on-screen/checkout", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ locale }),
+        body: JSON.stringify({
+          locale,
+          gaDebug: window.sessionStorage.getItem("kspot-ga-debug") === "1",
+        }),
       });
       const data = (await response.json()) as { ok?: boolean; checkoutUrl?: string };
       if (!response.ok || !data.ok || !data.checkoutUrl) throw new Error("checkout-unavailable");

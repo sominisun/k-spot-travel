@@ -36,11 +36,13 @@ export function editionCommerceConfigured() {
   return Boolean(process.env.CREEM_API_KEY && process.env.CREEM_EDITION_PRODUCT_ID && accessSecret());
 }
 
-export async function createEditionCheckout(origin: string, locale: string) {
+export async function createEditionCheckout(origin: string, locale: string, gaDebug = false) {
   const apiKey = process.env.CREEM_API_KEY;
   const productId = process.env.CREEM_EDITION_PRODUCT_ID;
 
   if (apiKey && productId) {
+    const successUrl = new URL(`/${locale}/editions/${OLD_SEOUL_EDITION_SLUG}/success`, origin);
+    if (gaDebug) successUrl.searchParams.set("ga_debug", "1");
     const response = await fetch(`${creemBaseUrl()}/v1/checkouts`, {
       method: "POST",
       headers: { "Content-Type": "application/json", "x-api-key": apiKey },
@@ -48,7 +50,7 @@ export async function createEditionCheckout(origin: string, locale: string) {
         product_id: productId,
         request_id: `kspot-${crypto.randomUUID()}`,
         units: 1,
-        success_url: `${origin}/${locale}/editions/${OLD_SEOUL_EDITION_SLUG}/success`,
+        success_url: successUrl.toString(),
         metadata: { edition: OLD_SEOUL_EDITION_SLUG },
       }),
       cache: "no-store",
@@ -66,6 +68,7 @@ export async function createEditionCheckout(origin: string, locale: string) {
     url.searchParams.set("order_id", `order_${checkoutId}`);
     url.searchParams.set("product_id", "local_old_seoul");
     url.searchParams.set("mode", "local");
+    if (gaDebug) url.searchParams.set("ga_debug", "1");
     return { checkoutUrl: url.toString(), mode: "local" as const };
   }
 
