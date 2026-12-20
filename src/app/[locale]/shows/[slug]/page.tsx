@@ -54,7 +54,9 @@ export async function generateMetadata({
   if (koreaLens) {
     const show = lShow(source, locale);
     return pageMetadata(locale, `/shows/${slug}`, {
-      title: `${show.title} — Korea Lens`,
+      title: koreaLens.experiences.some((item) => item.connectionType === "exact")
+        ? `${show.title} — ${dict.shows.filmingSpots} · Korea Lens`
+        : `${show.title} — Korea Lens`,
       description: koreaLens.seo.description,
       keywords: koreaLens.seo.keywords,
       alternates: {
