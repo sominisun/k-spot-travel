@@ -31,6 +31,7 @@ import {
 } from "@/lib/localize";
 import { googleMapsUrl, naverMapUrl, PARTNERS, SITE } from "@/lib/site";
 import { sceneGuide } from "@/data/scene-guides";
+import { spotDeepDive } from "@/data/spot-deep-dives";
 import { SourcedImage } from "@/components/SourcedImage";
 import { LeafletMap } from "@/components/LeafletMap";
 import { StampButton } from "@/components/StampButton";
@@ -59,7 +60,8 @@ export async function generateMetadata({
   const source = getSpot(slug);
   if (!source) return {};
   const spot = lSpot(source, locale);
-  return pageMetadata(locale, `/spots/${slug}`, { title: `${spot.name} — ${dict.nav.spots}`, description: spot.description });
+  const deepDive = spotDeepDive(slug, locale);
+  return pageMetadata(locale, `/spots/${slug}`, { title: deepDive?.metaTitle ?? `${spot.name} — ${dict.nav.spots}`, description: deepDive?.metaDescription ?? spot.description });
 }
 
 export default async function SpotPage({
@@ -74,6 +76,8 @@ export default async function SpotPage({
   const spot = lSpot(source, locale);
 
   const review = placeDecisionReview(spot.slug);
+  const deepDive = spotDeepDive(spot.slug, locale);
+  const sources = [...new Map([...(spot.sources ?? []), ...(deepDive?.sources ?? [])].map((item) => [item.url, item])).values()];
   const directionsAvailable = placeDirectionsAvailable(spot.slug);
   const overseas = ["first-cliff-walk-grindelwald", "iseltwald-pier"].includes(spot.slug);
   const shows = lShowsAtSpot(spot.slug, locale);
@@ -151,6 +155,25 @@ export default async function SpotPage({
       ) : null}
 
       <p className="mt-6 text-lg leading-relaxed text-ink-soft">{spot.description}</p>
+
+      {deepDive?.sections.map((section) => (
+        <section key={section.heading} className="mt-8">
+          <h2 className="font-display text-xl font-bold">{section.heading}</h2>
+          {section.paragraphs.map((paragraph) => (
+            <p key={paragraph} className="mt-3 leading-relaxed text-ink-soft">{paragraph}</p>
+          ))}
+          {section.list ? (
+            <ul className="mt-3 space-y-2">
+              {section.list.map((item) => (
+                <li key={item} className="flex gap-2 text-sm leading-relaxed text-ink-soft">
+                  <Icon name="check" size={15} className="mt-0.5 shrink-0 text-celadon" />
+                  {item}
+                </li>
+              ))}
+            </ul>
+          ) : null}
+        </section>
+      ))}
 
       {/* Appears in */}
       {shows.length > 0 ? <section className="mt-8">
@@ -326,16 +349,16 @@ export default async function SpotPage({
 
       <JourneyNextSteps locale={locale} guides={["how-to-plan-kdrama-trip", "best-time-to-visit-korea"]} />
       <Rule className="mt-10" />
-      {spot.sources?.length ? (
+      {sources.length ? (
         <section className="mt-6">
           <h2 className="font-display text-xl font-bold">{{ en: "Sources checked online", ko: "온라인 확인 출처", ja: "オンライン確認資料", zh: "在线核实来源", "zh-hant": taiwanCopy("在线核实来源"), es: "Fuentes consultadas en línea" }[locale]}</h2>
           <ul className="mt-3 space-y-2 text-sm">
-            {spot.sources.map(ref => <li key={ref.url}><a href={ref.url} target="_blank" rel="noopener noreferrer" className="text-indigo underline underline-offset-2">{ref.title} · {ref.publisher}</a></li>)}
+            {sources.map(ref => <li key={ref.url}><a href={ref.url} target="_blank" rel="noopener noreferrer" className="text-indigo underline underline-offset-2">{ref.title} · {ref.publisher}</a></li>)}
           </ul>
         </section>
       ) : null}
       <p className="mt-4 text-xs text-ink-faint">
-        {dict.common.lastVerified}: {spot.checkedAt ?? SITE.lastVerified} ·{" "}
+        {dict.common.lastVerified}: {deepDive?.checkedAt ?? spot.checkedAt ?? SITE.lastVerified} ·{" "}
         <Link
           href={l(locale, "/contact")}
           className="underline underline-offset-2 hover:text-indigo"
