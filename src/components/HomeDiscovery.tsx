@@ -44,7 +44,7 @@ export function HomeDiscovery({
   const showResults = focused;
 
   return (
-    <div className={styles.discovery} onFocus={() => setFocused(true)} onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setFocused(false); }} onKeyDown={(event) => { if (event.key === "Escape") { event.preventDefault(); setFocused(false); } }}>
+    <div className={styles.discovery} onFocus={(event) => { if (event.target instanceof HTMLInputElement) setFocused(true); }} onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setFocused(false); }} onKeyDown={(event) => { if (event.key === "Escape") { event.preventDefault(); setFocused(false); } }}>
       <form
         className={styles.searchForm}
         role="search"

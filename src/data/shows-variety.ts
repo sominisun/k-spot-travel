@@ -75,11 +75,11 @@ export const shows: Show[] = [
     ott: ["netflix"],
     category: "variety",
     genres: ["Dating", "Reality"],
-    years: "2021–2025",
+    years: "2021–2026",
     status: "trending",
     popularity: 80,
     synopsis:
-      "Gorgeous singles are stranded on a spartan island where only couples who match can escape to 'Paradise' — a luxury hotel night. Netflix's first Korean dating megahit, four seasons strong.",
+      "Gorgeous singles are stranded on a spartan island where only couples who match can escape to 'Paradise' — a luxury hotel night. Netflix's first Korean dating megahit. Each season uses its own settings, so check which season a place belongs to.",
     whyVisit:
       "You can book the actual Paradise: the resort used for the couples' escape nights is a real Incheon destination with pools, art and spas — a fun splurge stop before a flight home.",
     filmingSpots: [

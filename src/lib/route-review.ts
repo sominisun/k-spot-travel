@@ -1,13 +1,12 @@
 import { restaurantReview } from "@/data/restaurant-review";
 import copy from "@/data/l10n/route-review.json";
-import { taiwanCopy } from "@/i18n/traditional";
 import type { Locale } from "@/i18n/config";
 import type { TravelRoute, Spot } from "./types";
 
 export type RouteCopyKey = keyof typeof copy;
-export const ROUTE_EDITED_AT = "2026-10-01";
+export const ROUTE_EDITED_AT = "2026-12-20";
 export function routeCopy(key: RouteCopyKey, locale: Locale): string {
-  return locale === "zh-hant" ? taiwanCopy(copy[key].zh) : copy[key][locale];
+  return copy[key][locale];
 }
 const KEYS: Record<string, [RouteCopyKey, RouteCopyKey]> = {
   "seoul-kdrama-classics": ["classicSummary", "classicTip"],

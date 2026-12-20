@@ -1,5 +1,6 @@
 import { JourneyNextSteps } from "@/components/JourneyNextSteps";
-import { routesWithRestaurant } from "@/lib/journey-navigation";
+import { placesForRestaurant, routesWithRestaurant } from "@/lib/journey-navigation";
+import { taiwanCopy } from "@/i18n/traditional";
 import { restaurantReview, restaurantLabel } from "@/data/restaurant-review";
 import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
@@ -7,8 +8,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { l, LOCALES } from "@/i18n/config";
 import { resolveLocale } from "@/lib/page-utils";
-import { allRestaurants, getRestaurant } from "@/lib/data";
-import { lRestaurant, regionLabel } from "@/lib/localize";
+import { allRestaurants, getRestaurant, getSpot } from "@/lib/data";
+import { lRestaurant, lShowsAtSpot, lSpot, regionLabel } from "@/lib/localize";
 import { googleMapsUrl, naverMapUrl } from "@/lib/site";
 import { FactRow, Icon, Pill, Rule } from "@/components/ui";
 import { WishHeart } from "@/components/WishHeart";
@@ -45,6 +46,10 @@ export default async function RestaurantPage({
   if (!source) notFound();
   const r = lRestaurant(source, locale);
   const review = restaurantReview(slug, locale);
+  const pairedPlaces = review.mode === "hold" ? [] : placesForRestaurant(slug).map((placeSlug) => ({
+    spot: lSpot(getSpot(placeSlug)!, locale),
+    show: lShowsAtSpot(placeSlug, locale)[0]?.show,
+  }));
 
   return (
     <EditorialDetailShell category="food" width="reading">
@@ -135,6 +140,21 @@ export default async function RestaurantPage({
           )}
         </div>
       </section>
+
+      {pairedPlaces.length > 0 ? (
+        <section className="mt-8">
+          <h2 className="font-display text-lg font-bold">{{ en: "Places to pair with this meal", ko: "이 식사와 함께 갈 만한 곳", ja: "この食事と組み合わせたい場所", zh: "可与这一餐搭配的地点", "zh-hant": taiwanCopy("可与这一餐搭配的地点"), es: "Lugares para combinar con esta comida" }[locale]}</h2>
+          <p className="mt-2 text-sm text-ink-soft">{{ en: "These places share a day with this restaurant in our free itineraries. Check the transfer and your table time before fixing the order.", ko: "무료 코스에서 이 식당과 같은 날에 묶인 장소입니다. 순서를 정하기 전에 이동 경로와 식사 시간을 확인하세요.", ja: "無料コースでこの店と同じ日に組んでいる場所です。順番を決める前に、移動経路と食事の時間をご確認ください。", zh: "这些地点在免费行程中与本餐厅安排在同一天。确定顺序前，请先确认交通路线和用餐时间。", "zh-hant": taiwanCopy("这些地点在免费行程中与本餐厅安排在同一天。确定顺序前，请先确认交通路线和用餐时间。"), es: "Estos lugares comparten día con el restaurante en nuestros itinerarios gratuitos. Revisa el traslado y la hora de tu mesa antes de fijar el orden." }[locale]}</p>
+          <div className="mt-3 grid gap-4 sm:grid-cols-2">
+            {pairedPlaces.map(({ spot, show }) => (
+              <Link key={spot.slug} href={l(locale, `/spots/${spot.slug}`)} className="rounded-[8px] border border-line p-4 hover:border-indigo">
+                <p className="text-xs text-ink-faint">{show ? `${show.title} · ` : ""}{spot.area}</p>
+                <p className="mt-0.5 font-display font-bold">{spot.name} →</p>
+              </Link>
+            ))}
+          </div>
+        </section>
+      ) : null}
 
       <section className="mt-8" aria-labelledby="restaurant-sources">
         <h2 id="restaurant-sources" className="font-display text-lg font-bold">{restaurantLabel("sources", locale)}</h2>

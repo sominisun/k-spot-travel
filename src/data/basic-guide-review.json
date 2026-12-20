@@ -3,41 +3,41 @@
   "sources": [
     {
       "id": "moving-seoul",
-      "publisher": "Visit Seoul",
-      "title": "Moving: real Seoul and recommended neighborhoods",
-      "url": "https://english.visitseoul.net/hallyu/movingseoul_/44795",
-      "sourceTier": "A",
+      "publisher": "덕질 길잡이",
+      "title": "Moving · Dongdaemun and Bulgwangcheon (independent guide)",
+      "url": "https://deokjiltrip.com/korea/works/moving",
+      "sourceTier": "C",
       "sourceType": "filming",
       "supports": [
-        "Moving: real Seoul and recommended neighborhoods"
+        "Reported market district and stream only. No verified stall or camera position."
       ],
-      "accessedAt": "2026-09-18",
-      "language": "en"
+      "accessedAt": "2026-12-20",
+      "language": "ko"
     },
     {
       "id": "vincenzo-building",
       "publisher": "Visit Seoul",
       "title": "Sewoon Cheonggye Shopping Center — Geumga Plaza",
-      "url": "https://english.visitseoul.net/PalaceArea/Sewoon-Cheonggye-Shopping-Center/ENP037890",
+      "url": "https://english.visitseoul.net/entertainment/Sewoon-Cheonggye-Shopping-Center/ENP037890",
       "sourceTier": "A",
       "sourceType": "filming",
       "supports": [
         "Sewoon Cheonggye Shopping Center — Geumga Plaza"
       ],
-      "accessedAt": "2026-09-18",
+      "accessedAt": "2026-12-20",
       "language": "en"
     },
     {
       "id": "vincenzo-seoul",
-      "publisher": "Visit Seoul",
-      "title": "Vincenzo filming locations in Seoul",
-      "url": "https://english.visitseoul.net/hallyu/Vincenzo-Netflix-Filming-Locations/ENN037860",
+      "publisher": "Korea Tourism Organization",
+      "title": "Vincenzo · Sewoon Cheonggye Plaza and the bridge",
+      "url": "https://english.visitkorea.or.kr/svc/sp/HallyuNew/contentsView.do?dataSetId=72&menuSn=862&vcontsId=200861",
       "sourceTier": "A",
       "sourceType": "filming",
       "supports": [
-        "Vincenzo filming locations in Seoul"
+        "Geumga Plaza and the surrounding commercial district"
       ],
-      "accessedAt": "2026-09-18",
+      "accessedAt": "2026-12-20",
       "language": "en"
     },
     {
@@ -344,16 +344,16 @@
       "journey": "Dongdaemun Station → Shopping Complex neighborhood → Dongdaemun Station",
       "cost": "No admission for the public walk. Adult transit-card base fare KRW 1,550 each way, KRW 3,100 for two rides; distance supplements extra. With optional food/drink KRW 10,000–20,000, plan from KRW 13,100–23,100. Food is an allowance, not a menu quote; shopping and card purchase extra.",
       "planB": "Rain or a stream closure: do not enter the lower path. Keep the market option only if shops are open; otherwise postpone or return to your station.",
-      "limit": "The official Moving article’s market name, address and website do not fully agree. This market route uses the independently verified Dongdaemun Shopping Complex as a neighborhood visit, not a confirmed stall. Yongnidan-gil and private apartments are not part of either route.",
-      "whyVisit": "Find the everyday Seoul behind the superpowers: a market district with people at work, or the stream Visit Seoul connects to Doo-sik’s flight. Each choice returns to its own station.",
+      "limit": "The map marks public areas. The specific stall and camera position remain unverified. Skip private apartments and plan Yongnidan-gil separately.",
+      "whyVisit": "Follow the everyday lives behind the superpowers. Explore the market district or walk along Bulgwangcheon, then return to your starting station.",
       "filmingSpots": [
         {
           "spotSlug": "dongdaemun-market",
-          "sceneNote": "Visit Seoul connects the wider Dongdaemun market with Jae-man. Its address and linked complex do not match; this pin is a neighborhood anchor, not a verified scene."
+          "sceneNote": "An independent guide links Jae-man to the Dongdaemun market district. Use the Shopping Complex as a meeting point. No specific stall has been verified."
         },
         {
           "spotSlug": "bulgwangcheon-stream",
-          "sceneNote": "Visit Seoul names Bulgwangcheon for Doo-sik’s flight. The exact scene position is not established here."
+          "sceneNote": "An independent location guide links Doo-sik’s flight to Bulgwangcheon. The map marks the stream. The exact camera position is unknown."
         }
       ],
       "sourceIds": [

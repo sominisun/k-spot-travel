@@ -1,4 +1,6 @@
 import { taiwanCopy } from "@/i18n/traditional";
+import { lensVisitHref } from "@/lib/lens-links";
+import { oldSeoulEdition } from "@/data/old-seoul-edition";
 import { HOME_INTRO_COPY } from "@/data/home-intro-copy";
 import { EDITION_PURCHASE_COPY } from "@/data/edition-purchase-copy";
 import { HOME_CITY_COPY } from "@/data/home-city-copy";
@@ -23,7 +25,6 @@ type HomeCopy = {
   title: string;
   intro: string;
   primary: string;
-  secondary: string;
   searchPlaceholder: string;
   searchLabel: string;
   emptyLabel: string;
@@ -69,9 +70,8 @@ type HomeCopy = {
 const EN: HomeCopy = {
   kicker: "KOREA THROUGH WHAT YOU WATCHED",
   title: "You watched the story. Now choose the Korea it opens.",
-  intro: "Korea Lens turns a title you loved into one honest travel decision: what the story reveals, which places truly connect, and one day that makes sense on the ground.",
-  primary: "Explore Korea Lens",
-  secondary: "Build My Korea Lens",
+  intro: "Follow When Life Gives You Tangerines along Jeju’s east coast. See the stops, travel time and map for a free day trip.",
+  primary: "See the free Jeju route",
   searchPlaceholder: "Search a title, feeling, or city",
   searchLabel: "Search titles and regions",
   emptyLabel: "No match yet. Try a title, Korean name or region, or browse the trips below.",
@@ -104,7 +104,7 @@ const EN: HomeCopy = {
   cityDescriptions: { Seoul: "Subway scenes, neighborhood life and the city beneath global hits.", Jeju: "Sea labor, distance and the volcanic coast behind island stories.", Busan: "Harbor scale, hillside streets and screen journeys beyond Seoul." },
   editionsKicker: "TRIP EDITION",
   editionsTitle: "One finished Seoul day, ready to carry.",
-  editionsIntro: "Trip Edition 01 is a fixed, editor-curated 10-page PDF. It adds timing, transfers, Korean address cards, map QR codes and practical alternatives.",
+  editionsIntro: "Carry the day offline with transfer notes, Korean address cards, map QR codes and backup plans.",
   editionLabel: "PAID · EDITOR-BUILT",
   openEdition: "Open edition",
   finalTitle: "Your watchlist already knows where to begin.",
@@ -121,9 +121,8 @@ const KO: HomeCopy = {
   ...EN,
   kicker: "내가 본 작품으로 이해하는 한국",
   title: "본 이야기가, 여행할 한국을 열어줍니다.",
-  intro: "Korea Lens는 좋아한 작품을 하나의 정직한 여행 선택으로 바꿉니다. 작품이 보여준 한국, 실제로 연결된 장소, 현장에서 무리 없는 하루를 함께 제시합니다.",
-  primary: "Korea Lens 둘러보기",
-  secondary: "나의 Korea Lens 만들기",
+  intro: "〈폭싹 속았수다〉 속 제주 동쪽 바다를 따라가 보세요. 하루에 들를 곳과 소요 시간, 지도를 무료로 볼 수 있어요.",
+  primary: "제주 하루 코스 무료로 보기",
   searchPlaceholder: "작품·감정·도시로 검색",
   searchLabel: "작품·지역 검색",
   emptyLabel: "검색 결과가 없습니다. 작품명이나 지역을 짧게 입력하거나 지역으로 장소를 찾아보세요.",
@@ -156,7 +155,7 @@ const KO: HomeCopy = {
   cityDescriptions: { Seoul: "지하철 장면, 생활권, 세계적인 작품 아래의 서울.", Jeju: "섬 이야기 뒤의 바다 노동, 거리와 화산 해안.", Busan: "항구의 스케일과 산복도로, 서울 밖의 화면 여행." },
   editionsKicker: "TRIP EDITION",
   editionsTitle: "완성된 서울의 하루를 그대로 들고 가세요.",
-  editionsIntro: "Trip Edition 01은 에디터가 완성한 고정형 10쪽 PDF입니다. 시간·이동·한국어 주소·지도 QR·상황별 대안을 제공합니다.",
+  editionsIntro: "이동 순서와 한국어 주소 카드, 지도 QR 코드, 일정이 달라질 때 쓸 대안을 오프라인에서도 볼 수 있어요.",
   editionLabel: "유료 · 에디터 구성",
   openEdition: "Edition 열기",
   finalTitle: "시청 목록이 이미 시작점을 알고 있습니다.",
@@ -172,9 +171,9 @@ const KO: HomeCopy = {
 const COPY: Record<Locale, HomeCopy> = {
   en: EN,
   ko: KO,
-  ja: { ...EN, searchPlaceholder: "作品・気分・都市から検索", searchLabel: "作品と地域を検索", emptyLabel: "一致する項目がありません。作品名、韓国語名、地域を入力するか、下の旅から選んでください。", popularLabel: "まず見る", primary: "Korea Lensを見る", secondary: "My Korea Lensを作る" },
-  zh: { ...EN, searchPlaceholder: "按作品、感受或城市搜索", searchLabel: "搜索作品和地区", emptyLabel: "暂未找到匹配项。请尝试作品名、韩文名或地区，也可以浏览下方行程。", popularLabel: "从这里开始", primary: "浏览 Korea Lens", secondary: "创建我的 Korea Lens" }, "zh-hant": taiwanCopy({ ...EN, searchPlaceholder: "按作品、感受或城市搜索", searchLabel: "搜索作品和地区", emptyLabel: "暂未找到匹配项。请尝试作品名、韩文名或地区，也可以浏览下方行程。", popularLabel: "从这里开始", primary: "浏览 Korea Lens", secondary: "创建我的 Korea Lens" }),
-  es: { ...EN, searchPlaceholder: "Busca por título, emoción o ciudad", searchLabel: "Buscar títulos y regiones", emptyLabel: "No hay coincidencias. Prueba con un título, nombre coreano o región, o explora los viajes de abajo.", popularLabel: "Empieza con", primary: "Explorar Korea Lens", secondary: "Crear mi Korea Lens" },
+  ja: { ...EN, searchPlaceholder: "作品・気分・都市から検索", searchLabel: "作品と地域を検索", emptyLabel: "一致する項目がありません。作品名、韓国語名、地域を入力するか、下の旅から選んでください。", popularLabel: "まず見る", primary: "済州の無料ルートを見る" },
+  zh: { ...EN, searchPlaceholder: "按作品、感受或城市搜索", searchLabel: "搜索作品和地区", emptyLabel: "暂未找到匹配项。请尝试作品名、韩文名或地区，也可以浏览下方行程。", popularLabel: "从这里开始", primary: "查看济州免费一日路线" }, "zh-hant": taiwanCopy({ ...EN, searchPlaceholder: "按作品、感受或城市搜索", searchLabel: "搜索作品和地区", emptyLabel: "暂未找到匹配项。请尝试作品名、韩文名或地区，也可以浏览下方行程。", popularLabel: "从这里开始", primary: "查看济州免费一日行程" }),
+  es: { ...EN, searchPlaceholder: "Busca por título, emoción o ciudad", searchLabel: "Buscar títulos y regiones", emptyLabel: "No hay coincidencias. Prueba con un título, nombre coreano o región, o explora los viajes de abajo.", popularLabel: "Empieza con", primary: "Ver ruta gratuita de Jeju" },
 };
 
 const CITIES = [
@@ -183,9 +182,7 @@ const CITIES = [
   { name: "Busan" as const, image: "taejongdae", query: "busan" },
 ];
 
-const EDITIONS = [
-  { title: "Old Seoul on Screen", days: "1 DAY · $4.90", text: "Palace stone, hanok lanes, market steam and Vincenzo's concrete arcade in one field-ready day.", href: "/editions/old-seoul-on-screen" },
-];
+const jejuDay = lensVisitHref("when-life-gives-you-tangerines", "east-jeju");
 
 export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
   const { locale: raw } = await params;
@@ -223,20 +220,20 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             <p className={styles.kicker}>{copy.kicker}</p>
             <h1>{copy.title}</h1>
             <p>{copy.intro}</p>
-            <HomeDiscovery items={searchItems} placeholder={copy.searchPlaceholder} searchLabel={copy.searchLabel} emptyLabel={copy.emptyLabel} popularLabel={copy.popularLabel} searchHref={localPath("/shows")} />
             <div className={styles.heroActions}>
-              <Link className={styles.primaryAction} href={localPath("/shows")}>{discovery.titleEntry}<Icon name="arrow" size={16} /></Link>
-              <Link className={styles.secondaryAction} href={localPath("/spots")}>{discovery.placeEntry}</Link>
+              <Link className={styles.primaryAction} href={localPath(jejuDay)}>{copy.primary}<Icon name="arrow" size={16} /></Link>
+              <Link className={styles.secondaryAction} href={localPath("/shows")}>{copy.viewAll}</Link>
             </div>
-            <p className={styles.plannerEntry}>{discovery.unsure} <Link href={localPath("/planner")}>My Korea Lens →</Link></p>
+            <HomeDiscovery items={searchItems} placeholder={copy.searchPlaceholder} searchLabel={copy.searchLabel} emptyLabel={copy.emptyLabel} popularLabel={copy.popularLabel} searchHref={localPath("/shows")} />
+            <p className={styles.plannerEntry}><Link href={localPath("/spots")}>{discovery.placeEntry}</Link> · {discovery.unsure} <Link href={localPath("/planner")}>My Korea Lens →</Link></p>
           </div>
-          <div className={styles.heroVisual} aria-label="Featured Jeju Korea Lens">
+          <div className={styles.heroVisual}>
             <div className={styles.paperBack} /><div className={styles.paperMap} /><div className={styles.paperInk} aria-hidden="true" /><div className={styles.paperSun} /><div className={styles.paperBlue} />
-            <div className={styles.heroPhoto}><span className={styles.photoTape} aria-hidden="true" /><SourcedImage slug="seongsan-ilchulbong" alt="Hydrangeas and Seongsan Ilchulbong at blue hour" ratio="aspect-[4/3]" sizes="(min-width: 980px) 45vw, 90vw" priority /></div>
+            <div className={styles.heroPhoto}><span className={styles.photoTape} aria-hidden="true" /><SourcedImage slug="seongsan-ilchulbong" alt={copy.routeMeta} ratio="aspect-[4/3]" sizes="(min-width: 980px) 45vw, 90vw" priority /><Link className={styles.photoLink} href={localPath(jejuDay)} aria-label={copy.primary} /></div>
             <div className={styles.heroPhotoSecondary}><span className={styles.photoCorner} aria-hidden="true" /><SourcedImage slug="seopjikoji" alt="The coastal path at Seopjikoji on Jeju Island" ratio="aspect-[4/3]" sizes="(min-width: 980px) 20vw, 48vw" /></div>
             <div className={styles.heroPhotoAccent}><SourcedImage slug="namsan-seoul-tower" alt="A photographic Seoul detail from N Seoul Tower" ratio="aspect-[3/4]" sizes="(min-width: 980px) 10vw, 24vw" /></div>
             <div className={styles.fieldNote}><span>{copy.noteEyebrow}</span><strong>{copy.noteTitle}</strong></div>
-            <div className={styles.routeSlip}><span>{copy.routeEyebrow}</span><strong>{copy.routeTitle}</strong><small>{copy.routeMeta}</small></div>
+            <Link className={styles.routeSlip} href={localPath(jejuDay)} aria-label={copy.primary}><span>{copy.routeEyebrow}</span><strong>{copy.routeTitle}</strong><small>{copy.routeMeta} →</small></Link>
             <div className={styles.passportStampRound} aria-hidden="true"><span>K-SPOT JOURNEY</span><strong>JEJU</strong><small>KOREA LENS 01</small></div>
             <div className={styles.passportStampAngle} aria-hidden="true"><span>SCREEN<br />TO COAST</span><small>FIELD CUT</small></div>
           </div>
@@ -270,7 +267,14 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
 
       <section id="trip-editions" className={styles.section}>
         <div className={styles.sectionHead}><div><p className={styles.sectionKicker}>{copy.editionsKicker}</p><h2>{copy.editionsTitle}</h2></div><p>{copy.editionsIntro}</p></div>
-        <div className={styles.editionGrid}>{EDITIONS.map((edition) => <Link className={styles.editionCard} key={edition.title} href={localPath(edition.href)}><span>{copy.editionLabel} · {locale === "en" ? edition.days : EDITION_PURCHASE_COPY[locale].format + " · $4.90"}</span><h3>{edition.title}</h3><p>{locale === "en" ? edition.text : EDITION_PURCHASE_COPY[locale].promise}</p><strong>{copy.openEdition} →</strong></Link>)}</div>
+        <div className={styles.editionGrid}>
+          <Link className={styles.editionCard} href={localPath("/editions/old-seoul-on-screen")}>
+            <span>{copy.editionLabel} · {EDITION_PURCHASE_COPY[locale].format} · {oldSeoulEdition.product.price}</span>
+            <h3>{oldSeoulEdition.product.shortName}</h3>
+            <p>{EDITION_PURCHASE_COPY[locale].promise}</p>
+            <strong>{copy.openEdition} →</strong>
+          </Link>
+        </div>
       </section>
 
       <section className={styles.finalCta}><div><h2>{copy.finalTitle}</h2><p>{copy.finalText}</p></div><Link href={localPath("/planner")}>{copy.finalCta}</Link></section>

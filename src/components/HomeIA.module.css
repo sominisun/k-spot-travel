@@ -49,6 +49,10 @@
   text-transform: uppercase;
 }
 
+.heroCopy { min-width: 0; }
+.photoLink { position: absolute; inset: 0 0 30px; }
+.photoLink:focus-visible, .routeSlip:focus-visible { outline: 3px solid var(--cobalt); outline-offset: 3px; }
+
 .heroCopy h1 {
   max-width: 680px;
   margin: 14px 0 0;
@@ -84,7 +88,8 @@
   justify-content: center;
   gap: 8px;
   border-radius: 6px;
-  padding: 0 18px;
+  padding: 8px 18px;
+  text-align: center;
   font-size: 13px;
   font-weight: 750;
   transition: transform .18s ease, background .18s ease, color .18s ease;
@@ -126,6 +131,8 @@
 .searchForm button { display: grid; width: 44px; height: 44px; place-items: center; border: 0; border-radius: 6px; background: var(--orange); color: var(--ink); cursor: pointer; }
 
 .searchResults {
+  max-height: min(46dvh, 400px);
+  overflow-y: auto;
   position: absolute;
   z-index: 12;
   top: 66px;

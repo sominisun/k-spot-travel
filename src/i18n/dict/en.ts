@@ -114,7 +114,7 @@ export const en = {
   },
   routes: {
     title: "Curated routes",
-    sub: "Geographically sane, subway-first itineraries built around the shows — budgets included, guesswork excluded.",
+    sub: "Pick a day inspired by a show. See the first stop, where to head back from and how to check each leg. Meals, admission and transport depend on your choices.",
     budget: "Budget",
     perPerson: "per person, excl. flights & hotel",
     bestFor: "Best for",

@@ -9,6 +9,14 @@ export function routesWithRestaurant(slug: string) {
   return allRoutes.filter(route => route.dayPlans.some(day => day.stops.some(stop => stop.restaurantSlug === slug)));
 }
 
+// Places that share a route day with the restaurant, in route order.
+export function placesForRestaurant(slug: string) {
+  if (slug === 'gwangjang-bindaetteok-alley') return ['gwangjang-market', 'sewoon-cheonggye'];
+  return [...new Set(allRoutes.flatMap(route => route.dayPlans
+    .filter(day => day.stops.some(stop => stop.restaurantSlug === slug))
+    .flatMap(day => day.stops.flatMap(stop => stop.spotSlug && placeDirectionsAvailable(stop.spotSlug) && getSpot(stop.spotSlug) ? [stop.spotSlug] : []))))].slice(0, 4);
+}
+
 export function diningForSpot(slug: string, region: string) {
   const sameDay = new Set(allRoutes.flatMap(route => route.dayPlans
     .filter(day => day.stops.some(stop => stop.spotSlug === slug))

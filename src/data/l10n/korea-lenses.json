@@ -881,7 +881,7 @@
           "badge": "확인됨 스크린 앵커",
           "contextLabel": "SPECTACLE · 야간 뷰",
           "whyHere": "영화는 서울에서 가장 가독성 있는 랜드마크를 공연, 유혹, 규모로 활용합니다.",
-          "screenContext": "서울 공식 안내서는 N서울타워를 사자 보이즈의 공연장으로 지정하며, 주변 경기장은 허구임을 언급합니다.",
+          "screenContext": "넷플릭스에 따르면 사자보이즈의 공연은 N서울타워 아래에서 열립니다. 경기장은 영화 속 가상 공간입니다.",
           "travelerDecision": "무료로 플라자 전경과 도시의 불빛을 즐기고 싶다면 유료 전망대를 방문하지 않고도 황혼 전에 도착하세요.",
           "visitDecisions": [
             "플라자는 무료이며, 전망대는 선택 사항으로 티켓이 필요합니다.",
@@ -905,7 +905,7 @@
           "badge": "서울 공식 문맥",
           "contextLabel": "한옥 · 살아 있는 동네",
           "whyHere": "북촌은 영화의 환상을 실제 주거 지역에 연결시키는 기와 지붕과 공예적 언어를 제공합니다.",
-          "screenContext": "서울 공식 여행 코스는 북촌을 영화 속 서울 이미지와 연결하며, 마을은 여전히 보호된 주거 지역으로 남아 있습니다.",
+          "screenContext": "넷플릭스는 루미와 진우가 만나는 배경으로 북촌을 소개합니다. 주민의 사생활을 존중하고 공공 골목으로만 다니세요.",
           "travelerDecision": "공개된 방문 시간에만 방문하고, 공예 상점이나 공공 문화 공간에서 경험을 누리세요.",
           "visitDecisions": [
             "출입 제한 구역 방문 시간은 10:00–17:00입니다.",
@@ -937,7 +937,7 @@
           "operationalFacts": [
             {
               "label": "공원 출입",
-              "value": "24시간 개방; 낙산 전시관 09:00–18:00 (겨울 09:00–17:00)"
+              "value": "공원 24시간 개방 · 낙산전시관 09:00–17:00"
             },
             {
               "label": "입장료",
@@ -1023,7 +1023,7 @@
       "realityChecks": [
         {
           "label": "N서울타워 공연 설정",
-          "status": "서울관광재단 확인; 경기장은 허구이다"
+          "status": "넷플릭스 확인 · 경기장은 가상 공간"
         },
         {
           "label": "낙산공원 장면 연결",
@@ -2248,7 +2248,7 @@
         "editionLabel": "스크린을 통한 한국 · 서울 05",
         "placeLabel": "이태원 + 남산",
         "proposition": "거리를 선택할지, 야망을 담은 오르막을 선택할지.",
-        "heroIntro": "공식 서울 루트는 밤문화 업소, 보행자 육교, 남산의 높이를 연결합니다. 도시가 계속해서 캐릭터들을 오르게 만들기 때문에 이야기는 진정성 있게 느껴집니다.",
+        "heroIntro": "이태원 가게들을 지나 녹사평 육교와 남산 비탈길을 따라가 보세요. 오르막마다 새로이가 버텨 온 시간이 떠오릅니다.",
         "heroAlt": "이태원 + 남산에서의 이태원 클래스 Korea Lens",
         "secondaryAlt": "이태원 + 남산 루트 배경",
         "fieldNote": "Korea Lens 현장 노트",
@@ -2321,7 +2321,7 @@
           "badge": "공식 코스 지역",
           "contextLabel": "단밤 콘텍스트 · 일하는 거리",
           "whyHere": "이태원의 변화하는 음식 및 밤문화 경제는 이 비즈니스 이야기를 가능하게 하는 사회적 조건입니다.",
-          "screenContext": "서울관광 공식 촬영 코스에는 녹사평 이후 G 게스트하우스, ALUU 등 이태원 상점들이 포함됩니다.",
+          "screenContext": "한국관광공사는 새로이와 이서가 처음 만나는 장면의 촬영지로 G 게스트하우스를 소개합니다.",
           "travelerDecision": "독립적인 식당이나 장소 중 하나를 선택하고, 매장이 드라마와는 달리 변할 수 있음을 인정하세요.",
           "visitDecisions": [
             "공공 거리는 항상 접근 가능하며, 영업 시간은 다를 수 있습니다.",
@@ -2333,7 +2333,7 @@
           "badge": "경로 안내",
           "contextLabel": "백범광장 · 남산 아크",
           "whyHere": "타워는 언덕 지형의 중심 역할을 하며, 확인된 촬영 경로는 백범광장과 녹사평 육교를 중심으로 합니다.",
-          "screenContext": "공식 서울 투어는 남산 백범광장과 녹사평 육교를 따라가며, 이 Lens는 타워를 정확한 촬영 장소가 아닌 방향 지표로 사용합니다.",
+          "screenContext": "녹사평 육교와 백범광장은 촬영지입니다. N서울타워는 방향을 잡는 기준으로 활용하세요.",
           "travelerDecision": "백범광장에서 마치거나 시간과 체력이 허락할 경우에만 타워까지 계속 진행하세요.",
           "visitDecisions": [
             "백범광장은 확인된 촬영 경로의 정류장입니다.",
@@ -2426,7 +2426,7 @@
       "realityChecks": [
         {
           "label": "녹사평 육교와 백범광장",
-          "status": "서울관광에서 확인됨"
+          "status": "서울시와 한국관광공사 확인"
         },
         {
           "label": "이태원 상권",
@@ -4553,7 +4553,7 @@
           "badge": "確認されたスクリーンアンカー",
           "contextLabel": "スペクタクル · 夜景",
           "whyHere": "映画はソウルで最も判読しやすいランドマークをパフォーマンス、誘惑、スケールとして使用している。",
-          "screenContext": "ソウルの公式ガイドはNソウルタワーをサジャボーイズのパフォーマンス場所として特定し、周囲のスタジアムは架空であると記している。",
+          "screenContext": "Netflixによると、サジャ・ボーイズの公演の舞台はNソウルタワーの下です。スタジアムは架空の施設です。",
           "travelerDecision": "有料展望台を訪問全体で利用せずに、無料の広場からの眺めと街の灯りを楽しみたい場合は、夕暮れ前に到着しましょう。",
           "visitDecisions": [
             "広場は無料です；展望台は任意で、有料です。",
@@ -4577,7 +4577,7 @@
           "badge": "公式ソウルの文脈",
           "contextLabel": "韓屋 · 生活地域",
           "whyHere": "北村は、映画のファンタジーを現実の住宅街に根付かせる瓦屋根と工芸の言葉を提供しています。",
-          "screenContext": "公式のソウル観光ルートは、北村を映画のソウルのイメージと結びつけています。村は依然として保護された住宅地域です。",
+          "screenContext": "Netflixはルミとジヌが出会う場所として北村を紹介しています。住民のプライバシーを守り、公道を歩きましょう。",
           "travelerDecision": "掲示された訪問時間内にのみ訪れ、工芸店や公共の文化施設で体験を楽しんでください。",
           "visitDecisions": [
             "制限された赤ゾーンの訪問時間は10:00～17:00です。",
@@ -4609,7 +4609,7 @@
           "operationalFacts": [
             {
               "label": "公園アクセス",
-              "value": "24時間開放；ナクサン展示館 09:00–18:00（冬季 09:00–17:00）"
+              "value": "公園は24時間開放。駱山展示館は09:00–17:00。"
             },
             {
               "label": "入場料",
@@ -4695,7 +4695,7 @@
       "realityChecks": [
         {
           "label": "Nソウルタワーのパフォーマンス設定",
-          "status": "ソウル観光公社によって確認済み；スタジアムは架空です"
+          "status": "Netflixで確認・スタジアムは架空"
         },
         {
           "label": "駱山公園のシーンのつながり",
@@ -5920,7 +5920,7 @@
         "editionLabel": "画面を通して見る韓国・ソウル05",
         "placeLabel": "梨泰院 + 南山",
         "proposition": "ストリートの活気か、大志を形作った登りかを選んでください。",
-        "heroIntro": "公式のソウルルートは、ナイトライフの店舗、歩道橋、そして南山の高さを結びます。街が登る人物を絶えず生み出すので、物語は説得力があります。",
+        "heroIntro": "梨泰院の店先から緑莎坪歩道橋、南山の坂道へ。坂を上るたびにセロイが歩んだ道が重なります。",
         "heroAlt": "梨泰院 + 南山のKorea Lensで見る梨泰院クラス",
         "secondaryAlt": "梨泰院 + 南山ルートの文脈",
         "fieldNote": "Korea Lens・フィールドノート",
@@ -5993,7 +5993,7 @@
           "badge": "公式ルートエリア",
           "contextLabel": "ダンバムコンテクスト · 働く街路",
           "whyHere": "イテウォンの変化する飲食・ナイトライフ経済は、このビジネスストーリーを可能にする社会的条件です。",
-          "screenContext": "ソウル観光の公式撮影ルートには、ノクサピョンの後にGゲストハウスやALUUなどのイテウォンの店舗が含まれています。",
+          "screenContext": "韓国観光公社はセロイとイソが初めて出会うシーンのロケ地としてGゲストハウスを紹介しています。",
           "travelerDecision": "独立した食事処や会場を一つ選び、その店舗がドラマを超えて進化することを受け入れてください。",
           "visitDecisions": [
             "公共の通りは常にアクセス可能です。営業時間は異なります。",
@@ -6005,7 +6005,7 @@
           "badge": "ルート案内",
           "contextLabel": "ペクボム広場・南山アーク",
           "whyHere": "タワーは坂の地形の中心を成し、確認済みの撮影ルートはペクボム広場とノクサピョン高架橋を中心としています。",
-          "screenContext": "公式のソウルツアーは南山のペクボム広場とノクサピョン高架橋に従います。このLensではタワーを目印として使用しており、正確な撮影シーンとはしていません。",
+          "screenContext": "ロケ地は緑莎坪歩道橋と白凡広場です。Nソウルタワーは方角の目印にしてください。",
           "travelerDecision": "ペクボム広場で終了するか、時間と足の余裕があればタワーまで続けてください。",
           "visitDecisions": [
             "ペクボム広場は撮影ルート上の確認済みの立ち寄りスポットです。",
@@ -6098,7 +6098,7 @@
       "realityChecks": [
         {
           "label": "ノクサピョン陸橋と白凡広場",
-          "status": "ソウル観光によって確認済み"
+          "status": "ソウル市と韓国観光公社で確認"
         },
         {
           "label": "梨泰院ビジネス地区",
@@ -8225,7 +8225,7 @@
           "badge": "确认的屏幕锚点",
           "contextLabel": "景观 · 夜景",
           "whyHere": "电影将首尔最易识别的地标用作表演、诱惑和规模。",
-          "screenContext": "首尔官方指南将N首尔塔标识为四子男孩的表演地点，并指出周边的体育场是虚构的。",
+          "screenContext": "据 Netflix 介绍，Saja Boys 在 N 首尔塔下演出，体育场是虚构的。",
           "travelerDecision": "如果你想免费欣赏广场景观和城市灯光，而又不把付费的观景台作为整个行程的话，请在黄昏前到达。",
           "visitDecisions": [
             "广场是免费的；观景台是可选且需购票的。",
@@ -8249,7 +8249,7 @@
           "badge": "首尔官方背景",
           "contextLabel": "韩屋 · 居住社区",
           "whyHere": "北村提供了瓦屋顶和手工语言，这让电影的幻想植根于真实的住宅区。",
-          "screenContext": "首尔官方行程将北村与电影中的首尔影像相连；该村仍然是受保护的住宅区。",
+          "screenContext": "Netflix 介绍了鲁米和真宇在北村见面的场景。请走公共街巷，尊重住户隐私。",
           "travelerDecision": "请仅在公布的参观时间前往，并让手工艺店或公共文化空间承载体验。",
           "visitDecisions": [
             "限制性红区参观时间为10:00–17:00。",
@@ -8281,7 +8281,7 @@
           "operationalFacts": [
             {
               "label": "公园通道",
-              "value": "全天开放；骆山展览馆 09:00–18:00（冬季 09:00–17:00）"
+              "value": "公园全天24小时开放，骆山展示馆09:00–17:00。"
             },
             {
               "label": "门票",
@@ -8367,7 +8367,7 @@
       "realityChecks": [
         {
           "label": "首尔N塔表演场景",
-          "status": "已由首尔旅游确认；体育场为虚构"
+          "status": "Netflix 确认 · 体育场为虚构"
         },
         {
           "label": "骆山公园场景连接",
@@ -9592,7 +9592,7 @@
         "editionLabel": "穿越屏幕看韩国 · 首尔 05",
         "placeLabel": "梨泰院 + 南山",
         "proposition": "选择街道的活力，或塑造野心的攀登。",
-        "heroIntro": "首尔官方路线连接夜生活场所、人行天桥和南山高地。故事显得真实，因为这座城市不断让角色们攀登。",
+        "heroIntro": "从梨泰院的店铺走向绿莎坪天桥和南山坡道。每一段上坡都让人想起世路的坚持。",
         "heroAlt": "梨泰院班 Korea Lens在梨泰院 + 南山",
         "secondaryAlt": "梨泰院 + 南山路线背景",
         "fieldNote": "Korea Lens实地笔记",
@@ -9665,7 +9665,7 @@
           "badge": "官方路线区",
           "contextLabel": "丹班情境 · 工作街道",
           "whyHere": "梨泰院不断变化的餐饮和夜生活经济是使这个商业故事成为可能的社会条件。",
-          "screenContext": "首尔旅游局的官方拍摄路线包括梨泰院的商家，如G旅馆和ALUU，继绿莎坪之后。",
+          "screenContext": "韩国旅游发展局介绍，世路与以瑞初次见面的场景在 G Guesthouse 拍摄。",
           "travelerDecision": "选择一个独立的餐饮或场所，并接受店面会随着剧情之外的发展而变化。",
           "visitDecisions": [
             "公共街道始终可通行；营业时间各不相同。",
@@ -9677,7 +9677,7 @@
           "badge": "路线方向",
           "contextLabel": "白凡广场 · 南山拱门",
           "whyHere": "这座塔坐落在上坡地形上，而确认的拍摄路线以白凡广场和绿莎坪天桥为中心。",
-          "screenContext": "官方首尔旅游路线经过南山的白凡广场和绿莎坪天桥；这个Lens使用塔作为方向参考，而不是作为精确的拍摄场景声明。",
+          "screenContext": "绿莎坪天桥和白凡广场是取景地。N 首尔塔可用来辨别方向。",
           "travelerDecision": "在白凡广场结束，或者仅在时间和体力允许的情况下继续前往塔楼。",
           "visitDecisions": [
             "白凡广场是确认的拍摄路线停靠点。",
@@ -9770,7 +9770,7 @@
       "realityChecks": [
         {
           "label": "绿莎坪天桥和白凡广场",
-          "status": "由首尔旅游确认"
+          "status": "首尔市与韩国旅游发展局确认"
         },
         {
           "label": "梨泰院商业区",
@@ -11897,7 +11897,7 @@
           "badge": "Ancla de pantalla confirmada",
           "contextLabel": "ESPECTÁCULO · VISTA NOCTURNA",
           "whyHere": "La película utiliza el punto de referencia más legible de Seúl como actuación, tentación y escala.",
-          "screenContext": "La guía oficial de Seúl identifica la N Seoul Tower como el sitio de la actuación de los chicos Saja y señala que el estadio circundante es ficticio.",
+          "screenContext": "Netflix sitúa el concierto de Saja Boys al pie de la N Seoul Tower. El estadio es ficticio.",
           "travelerDecision": "Llega antes del anochecer si quieres la vista gratuita de la plaza y las luces de la ciudad sin hacer que la visita sea solo al observatorio de pago.",
           "visitDecisions": [
             "La plaza es gratuita; el observatorio es opcional y requiere entrada.",
@@ -11921,7 +11921,7 @@
           "badge": "Contexto oficial de Seúl",
           "contextLabel": "HANOK · BARRIO HABITADO",
           "whyHere": "Bukchon proporciona los techos de tejas y el lenguaje artesanal que fundamentan la fantasía de la película en un barrio residencial real.",
-          "screenContext": "Los itinerarios oficiales de Seúl conectan Bukchon con las imágenes de Seúl de la película; el pueblo sigue siendo un área residencial protegida.",
+          "screenContext": "Netflix sitúa un encuentro de Rumi y Jinu en Bukchon. Usa las calles públicas y respeta la privacidad de los vecinos.",
           "travelerDecision": "Vaya solo durante el horario de visita indicado y deje que las tiendas de artesanía o los espacios culturales públicos lleven la experiencia.",
           "visitDecisions": [
             "El horario de visita a la zona roja restringida es de 10:00 a 17:00.",
@@ -11953,7 +11953,7 @@
           "operationalFacts": [
             {
               "label": "Acceso al parque",
-              "value": "Abierto 24 horas; Salón de Exposiciones Naksan 09:00–18:00 (invierno 09:00–17:00)"
+              "value": "Parque abierto las 24 horas. Sala de exposiciones de Naksan de 09:00 a 17:00."
             },
             {
               "label": "Entrada",
@@ -12039,7 +12039,7 @@
       "realityChecks": [
         {
           "label": "Escenario de actuación de N Seoul Tower",
-          "status": "Confirmado por Turismo de Seúl; el estadio es ficticio"
+          "status": "Netflix confirma el lugar. El estadio es ficticio."
         },
         {
           "label": "Conexión de la escena del Parque Naksan",
@@ -13264,7 +13264,7 @@
         "editionLabel": "COREA A TRAVÉS DE LA PANTALLA · SEÚL 05",
         "placeLabel": "Itaewon + Namsan",
         "proposition": "Elige la energía de la calle o la subida que enmarcó la ambición.",
-        "heroIntro": "La ruta oficial de Seúl conecta negocios nocturnos, un paso peatonal elevado y la altura de Namsan. La historia se siente merecida porque la ciudad sigue haciendo que sus personajes escalen.",
+        "heroIntro": "Recorre las calles de Itaewon hasta el paso elevado de Noksapyeong y las cuestas de Namsan. Cada subida recuerda la perseverancia de Sae-ro-yi.",
         "heroAlt": "Clase Itaewon Korea Lens en Itaewon + Namsan",
         "secondaryAlt": "Contexto de la ruta Itaewon + Namsan",
         "fieldNote": "LA NOTA DE CAMPO DE LA Korea Lens",
@@ -13337,7 +13337,7 @@
           "badge": "Distrito de ruta oficial",
           "contextLabel": "CONTEXTO DANBAM · CALLES LABORALES",
           "whyHere": "La cambiante economía de comida y vida nocturna de Itaewon es la condición social que hace posible la historia del negocio.",
-          "screenContext": "La ruta de filmación oficial de Turismo de Seúl incluye negocios de Itaewon como G Guesthouse y ALUU después de Noksapyeong.",
+          "screenContext": "La Organización de Turismo de Corea identifica G Guesthouse como el lugar del primer encuentro entre Sae-ro-yi e Yi-seo.",
           "travelerDecision": "Elige una comida o lugar independiente y acepta que los escaparates evolucionen más allá del drama.",
           "visitDecisions": [
             "Las calles públicas siempre son accesibles; los horarios de los negocios varían.",
@@ -13349,7 +13349,7 @@
           "badge": "Orientación de la ruta",
           "contextLabel": "PLAZA BAEKBEOM · ARCO DE NAMSAN",
           "whyHere": "La torre ancla la geografía en pendiente, mientras que la ruta de escena confirmada se centra en la Plaza Baekbeom y el Paso Elevado Noksapyeong.",
-          "screenContext": "El tour oficial de Seúl sigue la Plaza Baekbeom en Namsan y el Paso Elevado Noksapyeong; este Lens usa la torre como orientación, no como una afirmación de escena exacta.",
+          "screenContext": "El paso elevado de Noksapyeong y la plaza Baekbeom son lugares de rodaje. Usa la torre para orientarte.",
           "travelerDecision": "Termina en la Plaza Baekbeom o continúa hasta la torre solo si el tiempo y las fuerzas lo permiten.",
           "visitDecisions": [
             "La Plaza Baekbeom es la parada confirmada de la ruta de filmación.",
@@ -13442,7 +13442,7 @@
       "realityChecks": [
         {
           "label": "Paso elevado Noksapyeong y Plaza Baekbeom",
-          "status": "Confirmado por Turismo de Seúl"
+          "status": "Confirmado por el Ayuntamiento de Seúl y la Organización de Turismo de Corea"
         },
         {
           "label": "Distrito de negocios de Itaewon",
@@ -15569,7 +15569,7 @@
           "badge": "確認的螢幕錨點",
           "contextLabel": "景觀 · 夜景",
           "whyHere": "電影將首爾最易識別的地標用作表演、誘惑和規模。",
-          "screenContext": "首爾官方指南將N首爾塔標識為四子男孩的表演地點，並指出周邊的體育場是虛構的。",
+          "screenContext": "Netflix 介紹，Saja Boys 在 N 首爾塔下演出，體育場是虛構的。",
           "travelerDecision": "如果你想免費欣賞廣場景觀和城市燈光，而又不把付費的觀景臺作為整個行程的話，請在黃昏前到達。",
           "visitDecisions": [
             "廣場是免費的；觀景臺是可選且需購票的。",
@@ -15593,7 +15593,7 @@
           "badge": "首爾官方背景",
           "contextLabel": "韓屋 · 居住社群",
           "whyHere": "北村提供了瓦屋頂和手工語言，這讓電影的幻想植根於真實的住宅區。",
-          "screenContext": "首爾官方行程將北村與電影中的首爾影像相連；該村仍然是受保護的住宅區。",
+          "screenContext": "Netflix 介紹了魯米和真宇在北村見面的場景。請走公共巷道，尊重住戶隱私。",
           "travelerDecision": "請僅在公佈的參觀時間前往，並讓手工藝店或公共文化空間承載體驗。",
           "visitDecisions": [
             "限制性紅區參觀時間為10:00–17:00。",
@@ -15625,7 +15625,7 @@
           "operationalFacts": [
             {
               "label": "公園通道",
-              "value": "全天開放；駱山展覽館 09:00–18:00（冬季 09:00–17:00）"
+              "value": "公園全天24小時開放，駱山展示館09:00–17:00。"
             },
             {
               "label": "門票",
@@ -15711,7 +15711,7 @@
       "realityChecks": [
         {
           "label": "首爾N塔表演場景",
-          "status": "已由首爾旅遊確認；體育場為虛構"
+          "status": "Netflix 證實 · 體育場為虛構"
         },
         {
           "label": "駱山公園場景連線",
@@ -16936,7 +16936,7 @@
         "editionLabel": "穿越螢幕看韓國 · 首爾 05",
         "placeLabel": "梨泰院 + 南山",
         "proposition": "選擇街道的活力，或塑造野心的攀登。",
-        "heroIntro": "首爾官方路線連線夜生活場所、人行天橋和南山高地。故事顯得真實，因為這座城市不斷讓角色們攀登。",
+        "heroIntro": "從梨泰院的店家走向綠莎坪天橋和南山坡道。每一段上坡都讓人想起世路的堅持。",
         "heroAlt": "梨泰院班 Korea Lens在梨泰院 + 南山",
         "secondaryAlt": "梨泰院 + 南山路線背景",
         "fieldNote": "Korea Lens實地筆記",
@@ -17009,7 +17009,7 @@
           "badge": "官方路線區",
           "contextLabel": "丹班情境 · 工作街道",
           "whyHere": "梨泰院不斷變化的餐飲和夜生活經濟是使這個商業故事成為可能的社會條件。",
-          "screenContext": "首爾旅遊局的官方拍攝路線包括梨泰院的商家，如G旅館和ALUU，繼綠莎坪之後。",
+          "screenContext": "韓國觀光公社介紹，世路與以瑞初次見面的場景在 G Guesthouse 拍攝。",
           "travelerDecision": "選擇一個獨立的餐飲或場所，並接受店面會隨著劇情之外的發展而變化。",
           "visitDecisions": [
             "公共街道始終可通行；營業時間各不相同。",
@@ -17021,7 +17021,7 @@
           "badge": "路線方向",
           "contextLabel": "白凡廣場 · 南山拱門",
           "whyHere": "這座塔坐落在上坡地形上，而確認的拍攝路線以白凡廣場和綠莎坪天橋為中心。",
-          "screenContext": "官方首爾旅遊路線經過南山的白凡廣場和綠莎坪天橋；這個Lens使用塔作為方向參考，而不是作為精確的拍攝場景宣告。",
+          "screenContext": "綠莎坪天橋和白凡廣場是取景地。N 首爾塔可用來辨別方向。",
           "travelerDecision": "在白凡廣場結束，或者僅在時間和體力允許的情況下繼續前往塔樓。",
           "visitDecisions": [
             "白凡廣場是確認的拍攝路線停靠點。",
@@ -17114,7 +17114,7 @@
       "realityChecks": [
         {
           "label": "綠莎坪天橋和白凡廣場",
-          "status": "由首爾旅遊確認"
+          "status": "首爾市與韓國觀光公社確認"
         },
         {
           "label": "梨泰院商業區",

@@ -35,12 +35,12 @@ export const screenConfig = {
     addresses: ["전북특별자치도 완주군 소양면 송광수만로 516-7", "전북특별자치도 완주군 소양면 송광수만로 472-23"],
     choices: ["awon-and-village", "awon-only"], minutes: ["120–150", "60–90"],
     region: "jeolla", stamp: "WANJU", related: "twenty-five-twenty-one",
+    evidenceByPlace: [["crown-filming", "awon", "crown", "summer"], ["awon"]],
     evidence: [
       source("crown-filming", "아시아경제", "완주 아원고택 촬영 보도", "https://view.asiae.co.kr/article/2026051819091120703", "filming"),
-      source("awon", "아원", "갤러리·고택 관람 및 입장료", "https://www.awon.kr/2022/inner.php?sMenu=B5000", "place-operations"),
+      source("awon", "한국농어촌공사 웰촌", "오성한옥마을 · 아원 촬영 배경과 관람 안내", "https://www.welchon.com/web/lay1/program/S1T23C24/travelHistory/view.do?bbs_idx=2214029", "place-operations"),
       source("crown", "Disney+", "21세기 대군부인", "https://www.disneyplus.com/ko-kr/browse/entity-5599fd38-0dda-4ffc-95c1-37610b17e878", "official-title"),
-      source("summer", "VisitKorea", "BTS · Wanju, 2019", "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=77&menuSn=229&vcontsId=138124", "culture", "en"),
-      source("oseong", "한국관광공사", "오성한옥마을", "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=becaebbf-c984-4ecd-9142-d84ec520e914", "culture"),
+      source("summer", "VisitKorea", "BTS · Wanju, 2019", "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=371745", "culture", "en"),
     ],
   },
   "the-kings-warden": {

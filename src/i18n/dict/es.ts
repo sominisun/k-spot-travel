@@ -116,7 +116,7 @@ export const es: Dict = {
   },
   routes: {
     title: "Rutas seleccionadas",
-    sub: "Itinerarios geográficamente sensatos, en metro primero — con presupuesto incluido y cero improvisación.",
+    sub: "Elige un día inspirado en una serie. Consulta la primera parada, desde dónde volver y cómo ir de un lugar a otro. El coste depende de las comidas, las entradas y el transporte que elijas.",
     budget: "Presupuesto",
     perPerson: "por persona, sin vuelos ni hotel",
     bestFor: "Ideal para",

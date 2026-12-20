@@ -703,58 +703,58 @@
     }
   },
   "deoksugung-stonewall-path": {
-    "status": "confirmed-context",
-    "checkedAt": "2026-09-21",
+    "status": "editorial-pairing",
+    "checkedAt": "2026-12-20",
     "sources": [
       {
-        "publisher": "Seoul Tourism Organization",
-        "url": "https://english.visitseoul.net/pyeongchang-recommend/finding-%E2%80%9Cgoblin%E2%80%9D_/22493",
-        "title": "Goblin · Deoksugung Doldam-gil"
+        "publisher": "Visit Seoul",
+        "url": "https://english.visitseoul.net/attractions/Deoksugung-Stone-Wall-Path/ENP023563",
+        "title": "Deoksugung Stonewall Walkway"
       },
       {
-        "publisher": "Korea Heritage Service",
-        "url": "https://royal.khs.go.kr/",
-        "title": "Palace admission and current notices"
+        "publisher": "Korea Tourism Organization",
+        "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=110650",
+        "title": "Deoksugung Palace · admission and hours"
       }
     ],
     "copy": {
       "en": {
-        "claim": "Visit Seoul links Deoksugung Doldam-gil with Goblin. The public wall-side walk and the ticketed palace interior are different visits.",
+        "claim": "For a walk inspired by Goblin, follow the public wall outside Deoksugung. The exact scene remains unverified. Palace entry requires a separate ticket.",
         "visit": "Choose a short central-Seoul walk if you are already near City Hall; add the palace only after checking its separate opening and admission.",
         "travel": "Start at the wall beside Daehanmun near City Hall Station, Lines 1/2. Save the return station; do not assume the whole perimeter has identical access hours.",
         "budget": "Budget city transport and optional palace or museum admission. Do not rely on the old observatory claim without confirming that facility separately.",
         "weather": "With rain or icy paving, shorten the walk and choose an open museum or café nearby rather than forcing the full wall circuit."
       },
       "ko": {
-        "claim": "서울관광재단은 덕수궁 돌담길을 도깨비와 연결합니다. 공공 돌담길과 유료 궁궐 내부는 다른 방문입니다.",
+        "claim": "〈도깨비〉의 분위기를 따라 걷고 싶다면 덕수궁 바깥 돌담길을 추천합니다. 특정 장면의 촬영 지점은 확인되지 않았습니다. 궁궐 내부는 별도 입장권이 필요합니다.",
         "visit": "시청 근처에 있을 때 짧은 도심 산책으로 선택하고 궁궐은 별도 운영·입장 조건을 확인한 뒤 추가하세요.",
         "travel": "1·2호선 시청역 인근 대한문 옆 돌담에서 시작하고 귀환 역을 저장하세요. 전체 외곽길의 출입 시간이 같다고 가정하지 마세요.",
         "budget": "시내 교통과 선택한 궁궐·미술관 입장료를 계산하세요. 예전 전망대 안내는 해당 시설을 따로 확인하지 않고 사용하지 마세요.",
         "weather": "비나 결빙에는 산책을 줄여 영업 중 인근 미술관·카페로 바꾸고 돌담 전체를 억지로 돌지 마세요."
       },
       "ja": {
-        "claim": "ソウル観光財団は徳寿宮の石垣道をトッケビと関連付けています。公共の道と有料の宮殿内部は別の訪問です。",
+        "claim": "『トッケビ』の余韻を楽しむなら、徳寿宮の外側の石垣道へ。特定の場面の撮影地点は未確認です。宮殿内の見学には別途入場券が必要です。",
         "visit": "市庁近くなら短い散歩へ。宮殿は別の開館・入場条件を確認して追加します。",
         "travel": "1・2号線市庁駅近くの大漢門横から始め、帰りの駅を保存。外周全てが同じ時間に通れるとは限りません。",
         "budget": "市内交通と任意の宮殿・美術館代を計上。旧展望台案内は個別確認なしで頼らないでください。",
         "weather": "雨や凍結なら短くして近くの営業中の美術館やカフェへ。全周を無理に歩かないでください。"
       },
       "zh": {
-        "claim": "首尔旅游机构将德寿宫石墙路与《孤单又灿烂的神—鬼怪》关联。公共步道与付费宫内参观不同。",
+        "claim": "想感受《鬼怪》的氛围，可以沿德寿宫外的石墙路散步。具体取景点尚未核实，进入宫内需另购门票。",
         "visit": "已经在市厅附近可选短途散步，宫内另查开放及入场条件再加入。",
         "travel": "从1、2号线市厅站附近大汉门旁起步，保存返程站；不要假定整圈通行时间一致。",
         "budget": "计算市内交通及自选宫殿、美术馆门票。旧观景台建议须先单独核实设施。",
         "weather": "下雨或结冰就缩短步行，改去附近开放的美术馆或咖啡馆，不强行走完一圈。"
       },
       "es": {
-        "claim": "Visit Seoul relaciona el paseo de Deoksugung con Goblin. El camino público y el interior de pago del palacio son visitas diferentes.",
+        "claim": "Para revivir el ambiente de Goblin, pasea junto al muro exterior de Deoksugung. No se ha verificado el punto exacto de rodaje. El acceso al palacio requiere una entrada aparte.",
         "visit": "Elige un paseo breve si ya estás cerca de City Hall; añade el palacio tras comprobar acceso y horario propios.",
         "travel": "Empieza junto a Daehanmun cerca de City Hall, líneas 1/2, y guarda estación de vuelta. No todo el perímetro comparte horario.",
         "budget": "Suma transporte y palacio o museo opcionales. No uses la antigua recomendación del observatorio sin verificarlo aparte.",
         "weather": "Con lluvia o hielo, acorta y elige museo o café abierto, sin forzar la vuelta completa."
       },
       "zh-hant": {
-        "claim": "首爾旅遊機構將德壽宮石牆路與《孤單又燦爛的神—鬼怪》關聯。公共步道與付費宮內參觀不同。",
+        "claim": "想感受《鬼怪》的氛圍，可以沿德壽宮外的石牆路散步。確切取景點尚未查證，入宮參觀須另購門票。",
         "visit": "已經在市廳附近可選短途散步，宮內另查開放及入場條件再加入。",
         "travel": "從1、2號線市廳站附近大漢門旁起步，儲存返程站；不要假定整圈通行時間一致。",
         "budget": "計算市內交通及自選宮殿、美術館門票。舊觀景臺建議須先單獨核實設施。",
@@ -773,7 +773,7 @@
       },
       {
         "publisher": "Hahoe Village",
-        "url": "https://www.hahoe.or.kr/coding/sub6/sub1.asp?aseq=2622&bseq=2&cat=-1&mode=view&page=6&sk=&sv=",
+        "url": "http://www.hahoe.or.kr/coding/sub6/sub1.asp?aseq=2622&bseq=2&cat=-1&mode=view&page=6&sk=&sv=",
         "title": "2026 mask-dance notice · temporary venue restrictions"
       }
     ],
@@ -934,11 +934,11 @@
   },
   "sewoon-sangga": {
     "status": "scene-correction",
-    "checkedAt": "2026-09-21",
+    "checkedAt": "2026-12-20",
     "sources": [
       {
         "publisher": "Seoul Tourism Organization",
-        "url": "https://english.visitseoul.net/PalaceArea/Sewoon-Cheonggye-Shopping-Center/ENP037890",
+        "url": "https://english.visitseoul.net/entertainment/Sewoon-Cheonggye-Shopping-Center/ENP037890",
         "title": "Vincenzo · separate Sewoon Cheonggye building"
       }
     ],
@@ -989,57 +989,57 @@
   },
   "ssangmun-dong-neighborhood": {
     "status": "neighborhood-context",
-    "checkedAt": "2026-09-21",
+    "checkedAt": "2026-12-20",
     "sources": [
       {
-        "publisher": "Seoul Tourism Organization",
-        "url": "https://english.visitseoul.net/hallyu/Squid-Game-Locations-in-Seoul/ENN039403",
-        "title": "Squid Game · Ssangmun district and individual locations"
+        "publisher": "Netflix Tudum",
+        "url": "https://www.netflix.com/tudum/articles/squid-game-locations-guide",
+        "title": "Squid Game · Ssangmun-dong and the film sets"
       },
       {
-        "publisher": "Netflix Tudum",
-        "url": "https://cdn.nflxext.com/tudum/articles/squid-game-locations-guide",
-        "title": "Squid Game · real locations and sets"
+        "publisher": "Visit Seoul",
+        "url": "https://english.visitseoul.net/shopping/Ssangnidangil/ENP041787",
+        "title": "Ssangnidan-gil · district and subway access"
       }
     ],
     "copy": {
       "en": {
-        "claim": "Official Seoul and Netflix material connects Ssangmun-dong with Squid Game. A neighborhood pin is not an exact house or proof that an old shop still operates.",
+        "claim": "Netflix names Ssangmun-dong as a Squid Game location. The pin marks the neighborhood. Check shops before you go and respect private homes.",
         "visit": "Choose local streets and a currently open business if northern Seoul fits your day. Do not search private homes for a character’s doorway.",
         "travel": "Start with Ssangmun Station on Line 4, then check the named business rather than treating the whole district as a walkable single point. Save the station return.",
         "budget": "Budget the round-trip fare and a meal you actually want; there is no neighborhood-wide screen-tour admission ticket established here.",
         "weather": "For rain, choose an open café or restaurant after checking its location. Do not use apartment lobbies as visitor shelters."
       },
       "ko": {
-        "claim": "서울 공식 관광 자료와 넷플릭스가 쌍문동을 오징어 게임과 연결합니다. 동네 좌표는 정확한 집이나 오래된 가게의 현재 영업을 증명하지 않습니다.",
+        "claim": "넷플릭스는 쌍문동을 〈오징어 게임〉 촬영 지역으로 소개합니다. 지도 핀은 동네 기준입니다. 가게는 영업 여부를 확인하고 개인 주택 방문은 피하세요.",
         "visit": "서울 북부가 하루 동선에 맞으면 공공 거리와 현재 영업 중인 상점을 선택하세요. 인물의 대문을 찾겠다며 사유 주택을 뒤지지 마세요.",
         "travel": "4호선 쌍문역을 기준으로 실제 상호를 확인하고 넓은 동네 전체를 한 지점처럼 걷지 마세요. 역 귀환을 저장하세요.",
         "budget": "왕복 운임과 실제 먹고 싶은 식사를 계산하세요. 확인된 동네 전체 촬영 투어 입장권은 없습니다.",
         "weather": "비에는 위치와 영업을 확인한 카페·식당을 선택하고 아파트 로비를 방문객 대피소처럼 쓰지 마세요."
       },
       "ja": {
-        "claim": "ソウル公式観光資料とNetflixは双門洞をイカゲームに結び付けています。地域ピンは正確な家や昔の店の現在営業を証明しません。",
+        "claim": "Netflixは双門洞を『イカゲーム』のロケ地として紹介しています。ピンは地区の目安です。店舗の営業を確認し、個人宅への訪問は控えてください。",
         "visit": "ソウル北部が旅程に合えば公共の通りと営業中の店へ。登場人物の門を探して私有住宅を巡らないでください。",
         "travel": "4号線双門駅を起点に実際の店名を確認し、広い地域を一地点と考えないでください。駅への帰路を保存します。",
         "budget": "往復運賃と本当に食べたい食事を計上。地域全体の撮影地入場券は確認されていません。",
         "weather": "雨なら位置と営業確認済みのカフェ・食堂へ。集合住宅ロビーを避難所にしないでください。"
       },
       "zh": {
-        "claim": "首尔官方旅游资料和Netflix将双门洞与《鱿鱼游戏》关联。区域坐标不证明某栋房屋或旧商店仍在营业。",
+        "claim": "Netflix 将双门洞列为《鱿鱼游戏》的取景地区。地图标记只表示街区，出发前请确认店铺是否营业，避免打扰民宅。",
         "visit": "若首尔北部符合当天路线，选公共街道及仍营业商店，不为找角色家门探访私人住宅。",
         "travel": "以4号线双门站为起点，再查具体商号；别把整片街区当作一个步行点。保存回车站路线。",
         "budget": "预算往返车费及真正想吃的一餐，未确认存在全街区片场通票。",
         "weather": "雨天选核实位置与营业的咖啡馆或餐馆，不把公寓大厅当游客避雨处。"
       },
       "es": {
-        "claim": "Seúl y Netflix vinculan Ssangmun-dong con Squid Game. Un pin de barrio no confirma una casa exacta ni que siga abierto un negocio antiguo.",
+        "claim": "Netflix identifica Ssangmun-dong como zona de rodaje de El juego del calamar. El mapa indica el barrio. Comprueba si los locales siguen abiertos y respeta las viviendas privadas.",
         "visit": "Elige calles públicas y un comercio abierto si el norte de Seúl encaja. No busques puertas de personajes en viviendas privadas.",
         "travel": "Parte de Ssangmun, línea 4, y verifica el negocio concreto; todo el barrio no es un solo punto caminable. Guarda regreso a la estación.",
         "budget": "Presupuesta ida y vuelta y una comida deseada; no hay entrada general de recorrido de rodaje verificada aquí.",
         "weather": "Con lluvia, elige café o restaurante abierto tras ubicarlo; no uses vestíbulos residenciales como refugio turístico."
       },
       "zh-hant": {
-        "claim": "首爾官方旅遊資料和Netflix將雙門洞與《魷魚遊戲》關聯。區域座標不證明某棟房屋或舊商店仍在營業。",
+        "claim": "Netflix 將雙門洞列為《魷魚遊戲》的取景街區。地圖標記僅供定位，出發前請確認店家是否營業，避免打擾住戶。",
         "visit": "若首爾北部符合當天路線，選公共街道及仍營業商店，不為找角色家門探訪私人住宅。",
         "travel": "以4號線雙門站為起點，再查具體商號；別把整片街區當作一個步行點。儲存回車站路線。",
         "budget": "預算往返車費及真正想吃的一餐，未確認存在全街區片場通票。",
@@ -1108,53 +1108,53 @@
     }
   },
   "yongnidan-gil": {
-    "status": "neighborhood-context",
-    "checkedAt": "2026-09-21",
+    "status": "editorial-pairing",
+    "checkedAt": "2026-12-20",
     "sources": [
       {
-        "publisher": "Seoul Tourism Organization",
-        "url": "https://english.visitseoul.net/hallyu/movingseoul_/44795",
-        "title": "Moving · Wonhyo Apartment and recommended Yongsan neighborhoods"
+        "publisher": "Korea Tourism Organization",
+        "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=182556",
+        "title": "Yongnidan Street · restaurants and neighborhood"
       }
     ],
     "copy": {
       "en": {
-        "claim": "Visit Seoul recommends this Yongsan food neighborhood in its Moving feature. It is not the separate Wonhyo Apartment filming location.",
+        "claim": "Yongnidan-gil is our pick for a meal in Yongsan. We have no verified Moving scene on this street.",
         "visit": "Choose a meal that fits your route and reservation; skip a queue that would remove the actual screen-linked visit.",
         "travel": "Sinyongsan serves Line 4; Samgakji serves Lines 4/6. Choose the station by your restaurant’s address and save the walk back after dinner.",
         "budget": "Budget the menu, minimum order, deposit conditions and return transport. Neither the neighborhood nor a reservation app guarantees walk-in seating.",
         "weather": "During rain, use the restaurant you have confirmed or another open indoor option; do not assume narrow alley queues are sheltered."
       },
       "ko": {
-        "claim": "서울관광재단은 무빙 소개에서 용산의 이 식사 동네를 추천합니다. 별도 촬영지인 원효아파트 자체는 아닙니다.",
+        "claim": "용리단길은 용산에서 식사할 때 추천하는 거리입니다. 이 거리에서 촬영한 〈무빙〉 장면은 확인되지 않았습니다.",
         "visit": "동선과 예약에 맞는 식사를 고르고 대기 때문에 실제 작품 연결 방문을 놓치면 제외하세요.",
         "travel": "신용산은 4호선, 삼각지는 4·6호선입니다. 식당 주소에 맞는 역을 골라 식사 후 역까지 도보를 저장하세요.",
         "budget": "메뉴·최소 주문·예약금 조건·귀환 교통을 계산하세요. 동네나 예약 앱이 현장 좌석을 보장하지 않습니다.",
         "weather": "비에는 확인한 식당이나 다른 영업 중 실내 대안을 이용하세요. 좁은 골목 대기줄에 지붕이 있다고 가정하지 마세요."
       },
       "ja": {
-        "claim": "ソウル観光財団はムービング特集で龍山のこの飲食街を推薦しています。別の撮影地・元暁アパートそのものではありません。",
+        "claim": "龍理団通りは龍山で食事をする際のおすすめです。この通りで撮影された『ムービング』の場面は未確認です。",
         "visit": "経路と予約に合う食事を選び、行列で作品関連の訪問を失うなら外します。",
         "travel": "新龍山は4号線、三角地は4・6号線。店の住所で駅を選び食後の徒歩帰路を保存します。",
         "budget": "メニュー・最低注文・予約金条件・帰りの交通を計算。街や予約アプリが飛び込みの席を保証しません。",
         "weather": "雨なら確認した店か営業中の屋内代案へ。細い路地の待機列に屋根があるとは限りません。"
       },
       "zh": {
-        "claim": "首尔旅游机构在《Moving／超异能族》专题推荐这一龙山餐饮街区。它不是另一个取景点元晓公寓本身。",
+        "claim": "龙理团路是我们推荐的龙山用餐街区。尚未核实《超异能族》是否在这条街取景。",
         "visit": "按路线与预约选一餐；排队会错过真正作品关联游览时就放弃。",
         "travel": "新龙山为4号线，三角地为4、6号线。按餐厅地址选站并保存餐后回站步行。",
         "budget": "计算菜单、最低点单、订金条件和返程。街区或预约应用都不保证现场有座。",
         "weather": "雨天用已确认餐厅或其他营业中室内备选，不假定狭窄巷道排队处有遮雨。"
       },
       "es": {
-        "claim": "Visit Seoul recomienda este barrio gastronómico de Yongsan en su reportaje de Moving. No es la localización separada de Wonhyo Apartment.",
+        "claim": "Recomendamos Yongnidan-gil para comer en Yongsan. No hemos verificado ninguna escena de Moving en esta calle.",
         "visit": "Elige una comida compatible con ruta y reserva; descarta una cola que elimine la visita vinculada a la obra.",
         "travel": "Sinyongsan sirve línea 4 y Samgakji líneas 4/6. Elige estación por dirección del restaurante y guarda la vuelta a pie tras cenar.",
         "budget": "Suma menú, pedido mínimo, depósito y transporte. Ni barrio ni aplicación garantizan mesa sin reserva.",
         "weather": "Con lluvia usa el restaurante confirmado u otro interior abierto; las colas de callejones no están necesariamente cubiertas."
       },
       "zh-hant": {
-        "claim": "首爾旅遊機構在《Moving／超異能族》專題推薦這一龍山餐飲街區。它不是另一個取景點元曉公寓本身。",
+        "claim": "龍理團路是我們推薦的龍山用餐街區。尚未查證《MOVING 異能》是否在這條街取景。",
         "visit": "按路線與預約選一餐；排隊會錯過真正作品關聯遊覽時就放棄。",
         "travel": "新龍山為4號線，三角地為4、6號線。按餐廳地址選站並儲存餐後回站步行。",
         "budget": "計算選單、最低點單、訂金條件和返程。街區或預約應用都不保證現場有座。",

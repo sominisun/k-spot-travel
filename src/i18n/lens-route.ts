@@ -39,7 +39,7 @@ export const LENS_ROUTE_COPY: Record<Locale, RouteCopy> = {
     story: "왜 이 작품에 이 하루인가", storyHelp: "촬영 근거, 한국 문화와 선택 뒤에 있는 장면을 더 알아보세요.",
     editionTitle: "이 장소를 중심으로 하루를 더 보내고 싶나요?", editionHelp: "Old Seoul on Screen에 포함된 장소:", editionAsk: "별도의 하루 코스도 비교할게요", editionCta: "코스와 실제 샘플 비교 · $4.90",
     editionScope: "화~토 기준 09:00~17:00, 약 5km를 걷는 별도 코스입니다. 현재 선택한 장소 전체를 다루는 상품은 아닙니다.",
-    editionValue: "영문 PDF 10쪽 · 이동 단계 · 한국어 주소 · 대안 일정. 현재 가이드·지도·Lens 저장은 무료로 이용합니다.", source: "운영 정보 출처 확인",
+    editionValue: "6개 언어로 제공되는 10쪽 PDF · 이동 단계 · 한국어 주소 · 대안 일정. 현재 가이드·지도·Lens 저장은 무료로 이용합니다.", source: "운영 정보 출처 확인",
   },
   ja: {
     explore: "地図を操作", done: "地図操作を終了",

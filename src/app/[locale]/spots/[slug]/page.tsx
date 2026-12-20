@@ -25,18 +25,19 @@ import {
   lRestaurant,
   lRoute,
   lShowsAtSpot,
+  lSpotsOfShow,
   lSpot,
   regionLabel,
   typeLabel,
 } from "@/lib/localize";
-import { googleMapsUrl, naverMapUrl, PARTNERS, SITE } from "@/lib/site";
+import { googleMapsUrl, naverMapUrl, SITE } from "@/lib/site";
 import { sceneGuide } from "@/data/scene-guides";
 import { spotDeepDive } from "@/data/spot-deep-dives";
 import { SourcedImage } from "@/components/SourcedImage";
 import { LeafletMap } from "@/components/LeafletMap";
 import { StampButton } from "@/components/StampButton";
 import { WishHeart } from "@/components/WishHeart";
-import { FactRow, Icon, Pill, Rule, TipBox } from "@/components/ui";
+import { FactRow, Icon, Pill, Rule } from "@/components/ui";
 import { JsonLd } from "@/components/JsonLd";
 import {
   EditorialDetailHeader,
@@ -85,6 +86,16 @@ export default async function SpotPage({
   if (pairedVisit && !shows.some(({ show }) => show.slug === pairedVisit)) {
     shows.push({ show: screenShow(pairedVisit, locale), sceneNote: spot.description });
   }
+  const restricted = review?.status === "reservation-required" || review?.status === "permission-required";
+  const seenAlternatives = new Set([spot.slug]);
+  const alternatives = shows.flatMap(({ show }) =>
+    lSpotsOfShow(show, locale).flatMap(({ spot: other, sceneNote }) => {
+      const status = placeDecisionReview(other.slug)?.status;
+      if (seenAlternatives.has(other.slug) || !placeDirectionsAvailable(other.slug) || status === "reservation-required" || status === "overseas") return [];
+      seenAlternatives.add(other.slug);
+      return [{ show, spot: other, note: placeDecisionReview(other.slug) ? other.description : sceneNote || other.description }];
+    }),
+  ).slice(0, 4);
   const routes = routesWithSpot(spot.slug).map((r) => lRoute(r, locale));
   const nearby = diningForSpot(spot.slug, spot.region)
     .map((r) => lRestaurant(r, locale));
@@ -198,7 +209,7 @@ export default async function SpotPage({
                     {guide.episode}
                   </span>
                 ) : null}
-                {experience && lens ? <SpotDecisionContext lens={lens} placeSlug={spot.slug} locale={locale} /> : <p className="mt-1 text-sm text-ink-soft italic">“{sceneNote}”</p>}
+                {experience && lens ? <SpotDecisionContext lens={lens} placeSlug={spot.slug} locale={locale} /> : sceneNote && sceneNote !== spot.description ? <p className="mt-1 text-sm text-ink-soft italic">“{sceneNote}”</p> : null}
                 {!experience && guide?.shotTip ? (
                   <p className="mt-2.5 text-sm leading-relaxed text-ink-soft">
                     <span className="font-bold text-indigo">{dict.common.shotTip}: </span>
@@ -217,6 +228,24 @@ export default async function SpotPage({
         </div>
       </section> : null}
 
+      {alternatives.length > 0 ? (
+        <section className="mt-8">
+          <h2 className="font-display text-xl font-bold">{(restricted
+            ? { en: "If you cannot get in: places from the same title you can visit", ko: "들어가지 못할 때: 같은 작품에서 방문할 수 있는 곳", ja: "入れないときは：同じ作品で訪問できる場所", zh: "无法进入时：同一作品中可以游览的地点", "zh-hant": taiwanCopy("无法进入时：同一作品中可以游览的地点"), es: "Si no puedes entrar: lugares de la misma obra que sí puedes visitar" }
+            : { en: "Where to go next from the same title", ko: "같은 작품에서 이어 갈 곳", ja: "同じ作品で次に行く場所", zh: "同一作品的下一站", "zh-hant": taiwanCopy("同一作品的下一站"), es: "Siguiente parada de la misma obra" })[locale]}</h2>
+          <p className="mt-2 text-sm text-ink-soft">{{ en: "These places are in different areas. Open each one for access, cost and travel time before you add it to the day.", ko: "서로 다른 지역에 있습니다. 일정에 넣기 전에 각 장소의 방문 조건과 비용, 이동 시간을 확인하세요.", ja: "それぞれ別のエリアにあります。日程に入れる前に、各ページで訪問条件・費用・移動時間をご確認ください。", zh: "这些地点位于不同区域。加入行程前，请先查看各地点的游览条件、费用和交通时间。", "zh-hant": taiwanCopy("这些地点位于不同区域。加入行程前，请先查看各地点的游览条件、费用和交通时间。"), es: "Estos lugares están en zonas distintas. Antes de sumarlos al día, revisa en cada uno el acceso, el coste y el tiempo de traslado." }[locale]}</p>
+          <div className="mt-3 grid gap-4 sm:grid-cols-2">
+            {alternatives.map(({ show, spot: other, note }) => (
+              <Link key={other.slug} href={l(locale, `/spots/${other.slug}`)} className="rounded-[8px] border border-line p-4 hover:border-indigo">
+                <p className="text-xs text-ink-faint">{show.title} · {regionLabel(other.region, locale)}</p>
+                <p className="mt-0.5 font-display font-bold">{other.name} →</p>
+                <p className="mt-1 text-sm leading-relaxed text-ink-soft">{note}</p>
+              </Link>
+            ))}
+          </div>
+        </section>
+      ) : null}
+
       {/* Facts */}
       <section className="mt-8 grid gap-8 sm:grid-cols-2">
         <div>
@@ -229,7 +258,7 @@ export default async function SpotPage({
               <FactRow label={dict.common.admission}>{spot.admission}</FactRow>
             ) : null}
           </dl>
-          {directionsAvailable && !overseas && source.koreanName && locale !== "ko" ? (
+          {directionsAvailable && !restricted && !overseas && source.koreanName && locale !== "ko" ? (
             <div className="mt-4 rounded-[8px] border-2 border-indigo/25 bg-band p-4">
               <p className="text-[10px] font-bold tracking-[0.18em] text-indigo uppercase">
                 {dict.common.taxiCard}
@@ -284,29 +313,6 @@ export default async function SpotPage({
           ) : null}
         </section>
       ) : null}
-
-      {/* Guided tour partner CTA */}
-      {!review ? <div className="mt-8">
-        <TipBox label={dict.shows.tourCta}>
-          <a
-            href={PARTNERS.klookSearch(spot.name)}
-            target="_blank"
-            rel="noopener noreferrer sponsored"
-            className="font-bold text-indigo underline underline-offset-2"
-          >
-            Klook
-          </a>
-          {" · "}
-          <a
-            href={PARTNERS.trazySearch(spot.name)}
-            target="_blank"
-            rel="noopener noreferrer sponsored"
-            className="font-bold text-indigo underline underline-offset-2"
-          >
-            Trazy
-          </a>
-        </TipBox>
-      </div> : null}
 
       {nearby.length > 0 ? (
         <section className="mt-8">

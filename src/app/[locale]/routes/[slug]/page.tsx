@@ -1,3 +1,4 @@
+import { naverMapUrl } from "@/lib/site";
 import { JourneyNextSteps } from "@/components/JourneyNextSteps";
 import { routeNavigationStops } from "@/lib/journey-navigation";
 import { getLensRouteCopy } from "@/i18n/lens-route";
@@ -109,6 +110,13 @@ export default async function RoutePage({
       <section className="mt-9 space-y-8">
         {route.dayPlans.map((day) => {
           const navigationStops = routeNavigationStops(day, locale);
+          const first = navigationStops[0];
+          const last = navigationStops.at(-1);
+          const endpoints = first && last
+            ? first.query === last.query
+              ? [{ label: routeCopy("singleStop", locale), stop: first }]
+              : [{ label: routeCopy("firstStop", locale), stop: first }, { label: routeCopy("returnFrom", locale), stop: last }]
+            : [];
           const dayMarkers: (MapMarker & { query: string })[] = [];
           let n = 0;
           for (const stop of day.stops) {
@@ -138,6 +146,24 @@ export default async function RoutePage({
                 </span>
                 <span className="text-base font-semibold text-ink-soft">{day.theme}</span>
               </h2>
+              {endpoints.length > 0 && (
+                <div className="mt-3 rounded-[8px] border border-line px-4 py-3 text-sm">
+                  <dl className="grid gap-2 sm:grid-cols-2">
+                    {endpoints.map(({ label, stop }) => (
+                      <div key={stop.href}>
+                        <dt className="text-xs font-semibold text-ink-soft">{label}</dt>
+                        <dd>
+                          <a href={naverMapUrl(stop.query)} target="_blank" rel="noopener noreferrer"
+                            className="inline-block py-2 font-bold text-indigo underline underline-offset-4">
+                            {stop.label} <span className="sr-only">{routeCopy("openMap", locale)}</span> ↗
+                          </a>
+                        </dd>
+                      </div>
+                    ))}
+                  </dl>
+                  <p className="leading-relaxed text-ink-soft">{routeCopy("returnHelp", locale)}</p>
+                </div>
+              )}
               <ol className="mt-4 space-y-4 border-l border-line pl-5">
                 {day.stops.map((stop, i) => {
                   const raw = stop.spotSlug ? getSpot(stop.spotSlug) : undefined;
@@ -168,7 +194,7 @@ export default async function RoutePage({
                           {spot.tips?.[0] ? <p>{spot.tips[0]}</p> : null}
                           <div className="flex flex-wrap gap-3">
                             <Link href={l(locale, `/spots/${spot.slug}`)} className="font-semibold text-indigo underline">{routeCopy("facts", locale)}</Link>
-                            {placeDirectionsAvailable(spot.slug) ? <a href={`https://map.naver.com/p/search/${encodeURIComponent(spot.mapQuery)}`} target="_blank" rel="noopener noreferrer" className="font-semibold text-indigo underline">{routeCopy("search", locale)} <Icon name="external" size={12} /></a> : null}
+                            {placeDirectionsAvailable(spot.slug) ? <a href={naverMapUrl(spot.mapQuery)} target="_blank" rel="noopener noreferrer" className="font-semibold text-indigo underline">{routeCopy("search", locale)} <Icon name="external" size={12} /></a> : null}
                           </div>
                         </div>
                       ) : null}
@@ -178,7 +204,7 @@ export default async function RoutePage({
               </ol>
               {dayMarkers.length > 0 ? (
                 <div className="mt-4">
-                  <LeafletMap markers={dayMarkers} polyline height="h-[260px]" approximateLabel={mapCopy.approximate} failureLabel={mapCopy.mapFailure} exploreLabel={mapCopy.explore} doneLabel={mapCopy.done} ariaLabel={`${route.title} · ${dict.routes.dayPlan} ${day.day}`} />
+                  <LeafletMap markers={dayMarkers} polyline={dayMarkers.length === navigationStops.length} height="h-[260px]" approximateLabel={mapCopy.approximate} failureLabel={mapCopy.mapFailure} exploreLabel={mapCopy.explore} doneLabel={mapCopy.done} ariaLabel={`${route.title} · ${dict.routes.dayPlan} ${day.day}`} />
                   <p className="mt-2 text-xs leading-relaxed text-ink-soft">{routeCopy("mapNote", locale)}</p>
                   <ul className="mt-3 flex flex-wrap gap-3">
                     {navigationStops.slice(1).map((destination, index) => {

@@ -78,7 +78,7 @@ const DEEP_DIVES: Record<string, Partial<Record<Locale, SpotDeepDive>>> = {
       sources: [
         { title: "Aston House meeting and banquet space", url: "https://www.walkerhill.com/en/convention/Meeting", publisher: "Walkerhill Hotels & Resorts" },
         { title: "Aston House facilities (Korean)", url: "https://www.walkerhill.com/kr/convention/Meeting", publisher: "Walkerhill Hotels & Resorts" },
-        { title: "Grand Walkerhill Seoul weddings", url: "https://www.walkerhill.com/grandwalkerhillseoul/m/en/convention/Wedding", publisher: "Grand Walkerhill" },
+        { title: "Grand Walkerhill Seoul weddings", url: "https://www.walkerhill.com/en/convention/Wedding", publisher: "Grand Walkerhill" },
         { title: "Family banquets: Aston House", url: "https://www.walkerhill.com/en/convention/Family", publisher: "Walkerhill Hotels & Resorts" },
         { title: "K-drama filming locations at Walkerhill (21 July 2026, Korean)", url: "https://www.walkerhillstory.com/26kdramawalkerhill/", publisher: "Walkerhill Newsroom" },
         { title: "Location, subway and complimentary shuttle", url: "https://www.walkerhill.com/grandwalkerhillseoul/m/en/Map", publisher: "Grand Walkerhill" },

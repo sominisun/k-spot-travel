@@ -20,7 +20,7 @@ export const restaurantFacts: Record<string, RestaurantFacts> = {
   'deepin': {name:'Deepin Dining & Wine — Sindang',koreanName:'디핀 신당',address:'411 Toegye-ro, Jung-gu, Seoul',area:'Sindang, Jung-gu',mapQuery:'디핀 신당 서울 중구 퇴계로 411',mode:'global',bookingUrl:global('deepin'),sources:[source('CATCHTABLE · conditions / address',global('deepin')+'/info'),source('CATCHTABLE · prices',global('deepin'))]},
   'mosu-seoul': {name:'Mosu Seoul',koreanName:'모수 서울',address:'4 Hoenamu-ro 41-gil, Yongsan-gu, Seoul',area:'Yongsan-gu',mapQuery:'모수 서울 용산구 회나무로41길 4',mode:'global',bookingUrl:global('tempmosuseoul'),sources:[source('MOSU · official reservation / address','https://mosuseoul.com'),source('CATCHTABLE · menu',global('tempmosuseoul')+'/menus')]},
   'myeongdong-kyoja': {name:'Myeongdong Kyoja — Main Branch',koreanName:'명동교자 본점',address:'129 Toegye-ro, Jung-gu, Seoul',area:'Myeongdong, Jung-gu',mapQuery:'명동교자 본점 서울 중구 퇴계로 129',mode:'onsite',sources:[source('MICHELIN · listing / contact (still shows the former address; the restaurant’s own site, mdkj.co.kr, gives 129 Toegye-ro)','https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/myeongdong-kyoja')]},
-  'tosokchon-samgyetang': {name:'Tosokchon Samgyetang',koreanName:'토속촌 삼계탕',address:'5 Jahamun-ro 5-gil, Jongno-gu, Seoul',area:'Seochon, Jongno-gu',mapQuery:'토속촌 삼계탕 서울 종로구 자하문로5길 5',mode:'onsite',sources:[source('Seoul Tourism · contact / menu languages','https://english.visitseoul.net/PalaceArea/TosokchonSamgyetang/ENPywjsmm')]},
+  'tosokchon-samgyetang': {name:'Tosokchon Samgyetang',koreanName:'토속촌 삼계탕',address:'5 Jahamun-ro 5-gil, Jongno-gu, Seoul',area:'Seochon, Jongno-gu',mapQuery:'토속촌 삼계탕 서울 종로구 자하문로5길 5',mode:'onsite',sources:[source('Seoul Tourism · contact / menu languages','https://english.visitseoul.net/area/TosokchonSamgyetang/ENPywjsmm')]},
   'haenyeo-kitchen': {name:"Haenyeo Kitchen — Jongdal",koreanName:'해녀의부엌 종달점',address:'2265 Haemajihaean-ro, Gujwa-eup, Jeju-si, Jeju-do',area:'Jongdal, east Jeju',mapQuery:'해녀의부엌 종달점 제주 제주시 구좌읍 해맞이해안로 2265',mode:'global',bookingUrl:global('haenyeo_kitchen_jongdal'),sources:[source('Haenyeo Kitchen · official Jongdal programme','https://en.haenyeokitchen.com/branch/jongdal'),source('CATCHTABLE · calendar',global('haenyeo_kitchen_jongdal'))]},
   'gwangjang-bindaetteok-alley': {name:'Gwangjang Market Food Alley',koreanName:'광장시장 먹자골목',address:'88 Changgyeonggung-ro, Jongno-gu, Seoul',area:'Jongno-gu',mapQuery:'광장시장 서울 종로구 창경궁로 88',mode:'onsite',sources:[source('Korea Tourism Organization · food street','https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=106345'),source('Seoul Tourism · market and food alley hours, subway exit','https://english.visitseoul.net/shopping/Gwangjang-Market/ENP000286'),source('Seoul Metropolitan Government · 2026 market inspection and stall measures','https://www.seoul.go.kr/news/news_report.do?nttNo=458310&srchCtgry=464')]},
 };
@@ -30,9 +30,7 @@ function traditionalRestaurant(text: string) {
 export function restaurantReview(slug: string, locale: Locale) {
   const item = copy[slug as keyof typeof copy];
   if (!item) throw new Error(`Missing restaurant review: ${slug}`);
-  const text = locale === 'zh-hant'
-    ? Object.fromEntries(Object.entries(item.zh).map(([k,v]) => [k,traditionalRestaurant(v)])) as typeof item.en
-    : item[locale];
+  const text = item[locale];
   return {...restaurantFacts[slug], ...text, checkedAt: RECHECKED_2026_12.includes(slug) ? '2026-12-20' : RESTAURANT_CHECKED_AT};
 }
 const labels = {

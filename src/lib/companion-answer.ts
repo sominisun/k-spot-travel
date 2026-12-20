@@ -7,7 +7,7 @@ import { lShow, lSpot, lRoute, lRestaurant } from "@/lib/localize";
 import { getGuideDecision } from "@/data/guide-decisions";
 import { getKoreaLens, KOREA_LENSES } from "@/data/korea-lens";
 import { localizeKoreaLens } from "@/lib/localize-korea-lens";
-import { getCoursePractical, practicalHubName } from "@/data/course-practical";
+import { getCoursePractical } from "@/data/course-practical";
 import { getBasicTravel } from "@/data/basic-visit-travel";
 import { placeDecisionReview } from "@/data/place-decision-review";
 import { EDITION_OPERATIONS } from "@/data/edition-operations-copy";
@@ -167,7 +167,7 @@ export function companionAnswer(query: string, locale: Locale, context: Companio
           }
           if (practical) {
             if (flags.budget) details.push(practical.copy.cost, practical.weather === "booking" ? practical.copy.booking : practical.copy.food, ...practical.admissions.map(f => `${f.place}: ${f.value}`));
-            if (flags.travel) details.push(`${practical.start.label} → ${practical.finish.label} → ${practicalHubName(practical.returnHub, locale)}`, practical.accessNote?.text ?? practical.copy.return);
+            if (flags.travel) details.push(practical.outbound, practical.inbound, practical.accessNote?.text ?? practical.backNote);
             if (flags.rain) details.push(practical.copy.weatherCopy[practical.weather]);
           } else if (flags.rain) {
             details.push(...choice.experienceIds.flatMap(id => lens.experiences.find(e => e.id === id)?.visitDecisions ?? []).slice(-2));

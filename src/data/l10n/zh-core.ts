@@ -179,7 +179,7 @@ export const zhShows: Record<string, ShowL10n> = {
   "singles-inferno": {
     title: "单身即地狱",
     genres: ["恋爱综艺", "真人秀"],
-    synopsis: "俊男美女被困清苦孤岛，只有配对成功才能逃往『天堂岛』的奢华一夜。Netflix首个韩国恋综爆款，四季长青。",
+    synopsis: "俊男美女被困清苦孤岛，只有配对成功才能逃往『天堂岛』的奢华一夜。Netflix首个韩国恋综爆款。各季拍摄地不同，请确认地点对应的季数。",
     whyVisit: "那个『天堂』真的可以预订：承载情侣脱出之夜的度假村就在仁川 — 泳池、艺术、SPA俱全，是回国前最后一晚的完美挥霍。",
     scenes: {
       "paradise-city-incheon": "『天堂』本堂 — 配对成功的情侣度过奖励之夜的艺术度假村。",

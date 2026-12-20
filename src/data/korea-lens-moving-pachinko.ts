@@ -1,7 +1,7 @@
 import visits from "./moving-pachinko-visits.json";
 import audit from "./basic-guide-review.json";
 import { makeLens } from "./korea-lens-expanded";
-import type { EvidenceRecord, LensConnectionType } from "./korea-lens";
+import type { EvidenceRecord } from "./korea-lens";
 
 const CONFIG = {
   moving: {
@@ -45,7 +45,7 @@ export const MOVING_PACHINKO_LENSES = (["moving", "pachinko"] as const).map(slug
     })),
     experiences: config.places.map((placeSlug, i) => ({
       id: placeSlug, placeSlug,
-      connectionType: (placeSlug === "dongdaemun-market" ? "cultural-context" : "exact") as LensConnectionType,
+      connectionType: slug === "moving" ? "cultural-context" : "exact",
       evidenceIds: config.sources[i], badge: t.placeCopy[i].badge, contextLabel: t.place,
       whyHere: t.placeCopy[i].why, screenContext: t.placeCopy[i].screen, travelerDecision: t.placeCopy[i].decision,
       visitDecisions: [t.placeCopy[i].hours, t.cost, t.planB], isOptional: false, imageSlug: placeSlug,
@@ -62,7 +62,7 @@ export const MOVING_PACHINKO_LENSES = (["moving", "pachinko"] as const).map(slug
     tripCuts: Object.fromEntries(config.choices.map((id, i) => [id, t.plans[i].map(([timeLabel, title, note]) => ({ timeLabel, title, note }))])),
     culturalActions: [{ title: "Follow the public visitor route", context: t.limit, action: "Respect signs, staff directions and people at work. A screen connection does not grant private access." }],
     realityChecks: [
-      { label: "Screen connection", status: "Specific evidence and unresolved locations are distinguished above", state: "confirmed" },
+      { label: "Screen connection", status: slug === "moving" ? "Reported areas only. Exact scene locations remain unverified." : "Specific evidence and unresolved locations are distinguished above", state: slug === "moving" ? "not-confirmed" : "confirmed" },
       { label: "Travel allowances", status: "Official base fares; editorial transfer and food allowances; actual date required", state: "editorial" },
       { label: "Field visit", status: "Not inspected; no exact entrance or indoor passage promised", state: "not-confirmed" },
     ],

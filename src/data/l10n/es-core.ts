@@ -171,7 +171,7 @@ export const esShows: Record<string, ShowL10n> = {
   "singles-inferno": {
     title: "Infierno de solteros",
     genres: ["Dating", "Reality"],
-    synopsis: "Solteros espectaculares quedan varados en una isla espartana de la que solo se escapa en pareja — rumbo a una noche de lujo en el 'Paraíso'. El primer mega-reality romántico coreano de Netflix, cuatro temporadas y contando.",
+    synopsis: "Solteros espectaculares quedan varados en una isla espartana de la que solo se escapa en pareja — rumbo a una noche de lujo en el 'Paraíso'. El primer mega-reality romántico coreano de Netflix. Cada temporada usa escenarios distintos; comprueba a cuál pertenece cada lugar.",
     whyVisit: "El Paraíso se puede reservar de verdad: el resort de las noches de escape es un destino real de Incheon con piscinas, arte y spa — un capricho perfecto antes del vuelo de vuelta.",
     scenes: {
       "paradise-city-incheon": "El 'Paraíso' en persona — el resort lleno de arte donde las parejas emparejadas pasan su noche de premio.",

@@ -29,7 +29,8 @@ for (const [slug, review] of Object.entries(reviews)) {
   assert(raw, slug);
   assert(review.sources.length > 0, slug);
   assert.equal(new Set(review.sources.map(x => x.url)).size, review.sources.length, slug);
-  review.sources.forEach(x => assert.equal(new URL(x.url).protocol, 'https:'));
+  // hahoe.or.kr closes https connections (checked 2026-12-20); its notice opens over http only.
+  review.sources.forEach(x => assert.equal(new URL(x.url).protocol, new URL(x.url).hostname === 'www.hahoe.or.kr' ? 'http:' : 'https:'));
   for (const locale of locales) {
     const copy = review.copy[locale];
     const spot = lSpot(raw, locale);

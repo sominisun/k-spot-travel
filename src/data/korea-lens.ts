@@ -1034,7 +1034,7 @@ export const squidGameLens: KoreaLensRecord = {
     { id: "netflix-squid-locations", publisher: "Netflix Tudum", title: "Squid Game filming locations guide", url: "https://www.netflix.com/tudum/articles/squid-game-locations-guide", sourceTier: "A", sourceType: "filming", supports: ["Seoul Forest Station", "Ssangmun-dong", "Namsan Park", "dismantled sets", "private island"], accessedAt: "2026-09-08", language: "en" },
     { id: "visitseoul-ssangnidan", publisher: "Seoul Tourism Organization", title: "Ssangnidan-gil", url: "https://english.visitseoul.net/shopping/Ssangnidangil/ENP041787", sourceTier: "A", sourceType: "place-operations", supports: ["public commercial anchor", "transit"], accessedAt: "2026-09-08", language: "en" },
     { id: "visitseoul-forest", publisher: "Seoul Tourism Organization", title: "Seoul Forest", url: "https://english.visitseoul.net/attractions/Seoul-Forest/ENP001838", sourceTier: "A", sourceType: "place-operations", supports: ["public park continuation"], accessedAt: "2026-09-08", language: "en" },
-    { id: "visitseoul-namsan", publisher: "Seoul Tourism Organization", title: "Namsan Park", url: "https://english.visitseoul.net/City-Hall-Area/Namsan-Park_/3634", sourceTier: "A", sourceType: "place-operations", supports: ["public access", "general admission"], accessedAt: "2026-09-08", language: "en" },
+    { id: "visitseoul-namsan", publisher: "Seoul Tourism Organization", title: "Namsan Park", url: "https://english.visitseoul.net/nature/NamsanPark/ENP003631", sourceTier: "A", sourceType: "place-operations", supports: ["public access", "general admission"], accessedAt: "2026-12-20", language: "en" },
   ],
   tripCuts: {
     "transit-seoul": [

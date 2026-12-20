@@ -62,7 +62,7 @@ export function localizeBasicLens(lens: KoreaLensRecord, locale: Locale): KoreaL
       return [choice.id, plan];
     })),
     culturalActions: [{ title: c.publicTitle, context: t.limit, action: c.publicAction }],
-    realityChecks: lens.realityChecks.map((check, i) => ({ ...check, label: c.checks[i * 2], status: c.checks[i * 2 + 1] })),
+    realityChecks: lens.realityChecks.map((check, i) => ({ ...check, label: c.checks[i * 2], status: lens.slug === "moving" && i === 0 ? t.screen : c.checks[i * 2 + 1] })),
     seo: { ...lens.seo, title: t.title, description: t.why },
   };
 }

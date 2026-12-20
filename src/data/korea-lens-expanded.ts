@@ -222,9 +222,9 @@ const kpopDemonHunters = makeLens({
     { id: "old-walls", number: "02", label: "Old Walls", eyebrow: "TURN THE VOLUME DOWN", feeling: "The Seoul behind the spectacle", promise: "Walk the fortress wall, then read the hanok roofs with the restraint a residential quarter needs.", cue: "NAKSAN · BUKCHON · MORNING", signals: ["heritage", "reflection", "walking"], experienceIds: ["kpdh-bukchon", "kpdh-naksan"], durationLabel: "4–5 hours", choiceNote: "Visit Bukchon after the 10:00 visitor opening, then continue to late-afternoon Naksan.", routeSummary: "Bukchon Hanok Village → Naksan Park", isPrimary: false },
   ],
   experiences: [
-    { id: "kpdh-namsan", placeSlug: "namsan-seoul-tower", connectionType: "exact", evidenceIds: ["kpdh-namsan-source", "nseoul-ops"], badge: "Confirmed screen anchor", contextLabel: "SPECTACLE · NIGHT VIEW", whyHere: "The film uses Seoul’s most legible landmark as performance, temptation and scale.", screenContext: "Seoul’s official guide identifies N Seoul Tower as the Saja Boys’ performance site and notes that the surrounding stadium is fictional.", travelerDecision: "Arrive before dusk if you want the free plaza view and the city lights without making the paid observatory the whole visit.", visitDecisions: ["The plaza is free; the observatory is optional and ticketed.", "Use current tower hours and cable-car status before leaving.", "Expect queues around sunset and weekends."], isOptional: false, imageSlug: "namsan-seoul-tower" },
+    { id: "kpdh-namsan", placeSlug: "namsan-seoul-tower", connectionType: "exact", evidenceIds: ["kpdh-namsan-source", "nseoul-ops"], badge: "Confirmed screen anchor", contextLabel: "SPECTACLE · NIGHT VIEW", whyHere: "The film uses Seoul’s most legible landmark as performance, temptation and scale.", screenContext: "Netflix places the Saja Boys concert beneath N Seoul Tower. The stadium exists only in the film.", travelerDecision: "Arrive before dusk if you want the free plaza view and the city lights without making the paid observatory the whole visit.", visitDecisions: ["The plaza is free; the observatory is optional and ticketed.", "Use current tower hours and cable-car status before leaving.", "Expect queues around sunset and weekends."], isOptional: false, imageSlug: "namsan-seoul-tower" },
     { id: "kpdh-naksan", placeSlug: "naksan-park", connectionType: "exact", evidenceIds: ["kpdh-seoul-guide", "naksan-ops"], badge: "Confirmed screen anchor", contextLabel: "FORTRESS WALL · REFLECTION", whyHere: "Naksan carries the film’s quieter emotional register without losing the skyline.", screenContext: "Visit Seoul places Rumi and Jinu’s reflective meeting along the Naksan fortress wall.", travelerDecision: "Use the public trail as a real walk; choose sunrise or early evening for softer light and fewer conflicts on the path.", visitDecisions: ["The park is open 24 hours; the exhibition hall keeps separate hours.", "The Hyehwa approach includes an uphill walk.", "Keep the wall path moving when others need to pass."], isOptional: false, imageSlug: "naksan-park" },
-    { id: "kpdh-bukchon", placeSlug: "bukchon-hanok-village", connectionType: "cultural-context", evidenceIds: ["kpdh-seoul-guide", "bukchon-ops"], badge: "Official Seoul context", contextLabel: "HANOK · LIVED NEIGHBORHOOD", whyHere: "Bukchon supplies the tiled roofs and craft language that ground the film’s fantasy in a real residential district.", screenContext: "Official Seoul itineraries connect Bukchon to the film’s Seoul imagery; the village remains a protected residential area.", travelerDecision: "Go only during the posted visiting window and let craft shops or public cultural spaces carry the experience.", visitDecisions: ["Restricted red-zone visiting hours are 10:00–17:00.", "Keep groups small and voices low.", "Do not film inside homes or block gates."], isOptional: false, imageSlug: "bukchon-hanok-village" },
+    { id: "kpdh-bukchon", placeSlug: "bukchon-hanok-village", connectionType: "cultural-context", evidenceIds: ["kpdh-namsan-source", "bukchon-ops"], badge: "Official Seoul context", contextLabel: "HANOK · LIVED NEIGHBORHOOD", whyHere: "Bukchon supplies the tiled roofs and craft language that ground the film’s fantasy in a real residential district.", screenContext: "Netflix places a meeting between Rumi and Jinu in Bukchon. Keep to public streets and respect residents’ privacy.", travelerDecision: "Go only during the posted visiting window and let craft shops or public cultural spaces carry the experience.", visitDecisions: ["Restricted red-zone visiting hours are 10:00–17:00.", "Keep groups small and voices low.", "Do not film inside homes or block gates."], isOptional: false, imageSlug: "bukchon-hanok-village" },
   ],
   placeSeeds: [
     { slug: "namsan-seoul-tower", sourceIds: ["kpdh-namsan-source", "nseoul-ops"], facts: [
@@ -233,21 +233,21 @@ const kpopDemonHunters = makeLens({
       { kind: "transit", label: "Public transport", value: "Chungmuro Station Exit 2, then Namsan circular bus 01", sourceId: "nseoul-ops", volatility: "medium" },
     ] },
     { slug: "naksan-park", sourceIds: ["kpdh-seoul-guide", "naksan-ops"], facts: [
-      { kind: "hours", label: "Park access", value: "Open 24 hours; Naksan Exhibition Hall 09:00–18:00 (winter 09:00–17:00)", sourceId: "naksan-ops", volatility: "medium" },
+      { kind: "hours", label: "Park access", value: "Park open 24 hours. Naksan Exhibition Hall 09:00–17:00.", sourceId: "naksan-ops", volatility: "medium" },
       { kind: "admission", label: "Admission", value: "Free", sourceId: "naksan-ops", volatility: "low" },
       { kind: "transit", label: "Approach", value: "Hyehwa Station Exit 2, then an uphill walk", sourceId: "naksan-ops", volatility: "medium" },
     ] },
-    { slug: "bukchon-hanok-village", sourceIds: ["kpdh-seoul-guide", "bukchon-ops"], visitability: "limited", facts: [
+    { slug: "bukchon-hanok-village", sourceIds: ["kpdh-namsan-source", "bukchon-ops"], visitability: "limited", facts: [
       { kind: "hours", label: "Restricted visiting window", value: "10:00–17:00 in the Special Management Area red zone", sourceId: "bukchon-ops", volatility: "high" },
       { kind: "closure", label: "Resident protection", value: "Entry to restricted areas is prohibited from 17:00 to 10:00", sourceId: "bukchon-ops", volatility: "high" },
       { kind: "transit", label: "Public transport", value: "Anguk Station Exit 3, then walk toward Gyedong-gil", sourceId: "bukchon-ops", volatility: "medium" },
     ] },
   ],
   evidence: [
-    { id: "kpdh-namsan-source", publisher: "Seoul Tourism Organization", title: "Saja Boys’ Soulspot, Namsan Seoul Tower", url: "https://english.visitseoul.net/hallyu/kpdh-namsantower/ENNy8v4ba", sourceTier: "A", sourceType: "filming", supports: ["N Seoul Tower screen role", "fictional stadium distinction"], accessedAt: CHECKED_AT, language: "en" },
-    { id: "kpdh-seoul-guide", publisher: "Seoul Tourism Organization", title: "K-POP DEMON HUNTERS: Discovering Seoul Through the Movie’s Real-Life Locations", url: "https://english.visitseoul.net/editorspicks/K-POP-DEMON-HUNTERS-Discovering-Seoul-Through-the-Movie%E2%80%99s-Real-Life-Locations_/49848", sourceTier: "A", sourceType: "filming", supports: ["Naksan Park scene", "N Seoul Tower", "Seoul route context"], accessedAt: CHECKED_AT, language: "en" },
-    { id: "nseoul-ops", publisher: "Seoul Tourism Organization", title: "N Seoul Tower", url: "https://english.visitseoul.net/attractions/namsan-seoul-tower/ENP000036", sourceTier: "A", sourceType: "place-operations", supports: ["hours", "transit", "admission model"], accessedAt: CHECKED_AT, language: "en" },
-    { id: "naksan-ops", publisher: "Seoul Tourism Organization", title: "Naksan Park", url: "https://english.visitseoul.net/dongdaemunarea/Naksan-Park_/3702", sourceTier: "A", sourceType: "place-operations", supports: ["24-hour park access", "free admission", "transit"], accessedAt: CHECKED_AT, language: "en" },
+    { id: "kpdh-namsan-source", publisher: "Netflix Tudum", title: "KPop Demon Hunters · N Seoul Tower, Naksan and Bukchon", url: "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide", sourceTier: "A", sourceType: "filming", supports: ["Saja Boys concert, fictional stadium and Bukchon meeting"], accessedAt: "2026-12-20", language: "en" },
+    { id: "kpdh-seoul-guide", publisher: "Seoul Tourism Organization", title: "K-POP DEMON HUNTERS: Discovering Seoul Through the Movie’s Real-Life Locations", url: "https://english.visitseoul.net/editorspicks/k-pop-demon-hunters-yeonghwa-sog-silje-baegyeongjireul-ddara-ddeonaneun-seoulyeohaeng/ENN1s2oyv", sourceTier: "A", sourceType: "filming", supports: ["Naksan Park scene", "N Seoul Tower", "Seoul route context"], accessedAt: "2026-12-20", language: "en" },
+    { id: "nseoul-ops", publisher: "Seoul Tourism Organization", title: "N Seoul Tower", url: "https://english.visitseoul.net/attractions/Namsan-Seoul-Tower/ENP000036", sourceTier: "A", sourceType: "place-operations", supports: ["hours", "transit", "admission model"], accessedAt: "2026-12-20", language: "en" },
+    { id: "naksan-ops", publisher: "Seoul Tourism Organization", title: "Naksan Park", url: "https://english.visitseoul.net/nature/Naksan-Park/ENP003700", sourceTier: "A", sourceType: "place-operations", supports: ["24-hour park access", "free admission", "transit"], accessedAt: "2026-12-20", language: "en" },
     { id: "bukchon-ops", publisher: "Seoul Tourism Organization", title: "Bukchon Hanok Village", url: "https://english.visitseoul.net/attractions/Bukchon-Hanok-Village/ENP000261", sourceTier: "A", sourceType: "place-operations", supports: ["restricted hours", "resident etiquette", "transit"], accessedAt: CHECKED_AT, language: "en" },
   ],
   tripCuts: {
@@ -268,7 +268,7 @@ const kpopDemonHunters = makeLens({
     { title: "Old walls still move people", context: "Naksan is a public route used for exercise, commuting and night walks.", action: "Pause only where the path has room." },
   ],
   realityChecks: [
-    { label: "N Seoul Tower performance setting", status: "Confirmed by Seoul Tourism; stadium is fictional", state: "confirmed" },
+    { label: "N Seoul Tower performance setting", status: "Netflix confirms the setting. The stadium is fictional.", state: "confirmed" },
     { label: "Naksan Park scene connection", status: "Confirmed by Seoul Tourism", state: "confirmed" },
     { label: "Bukchon route", status: "Official film context; strict resident-protection hours apply", state: "confirmed" },
     { label: "K-SPOT on-site visit", status: "Not yet conducted", state: "editorial" },
@@ -315,7 +315,7 @@ const queenOfTears = makeLens({
   ],
   experiences: [
     { id: "qot-hyundai", placeSlug: "the-hyundai-seoul", connectionType: "exact", evidenceIds: ["qot-soulspot", "hyundai-ops"], badge: "Confirmed filming location", contextLabel: "QUEENS DEPARTMENT STORE", whyHere: "The atrium, indoor garden and waterfall make corporate luxury publicly walkable.", screenContext: "Official tourism sources identify The Hyundai Seoul as the drama’s Queens Department Store.", travelerDecision: "Go for the architecture and public interiors; let current shops and exhibitions be part of the real visit.", visitDecisions: ["Retail hours differ from restaurant hours.", "Pop-ups and photo zones rotate; do not promise a specific display.", "Yeouido and Yeouinaru stations both provide useful approaches."], isOptional: false },
-    { id: "qot-stone", placeSlug: "korean-stone-art-museum", connectionType: "exact", evidenceIds: ["qot-soulspot", "qot-stone-ops"], badge: "Confirmed filming location", contextLabel: "QUEENS FAMILY RESIDENCE", whyHere: "The museum’s stone collection, garden and city outlook supply the family estate’s guarded calm.", screenContext: "Seoul Tourism identifies the museum as the Queens family residence in the drama.", travelerDecision: "Visit it as a museum first. Check the current exhibition, ticket and opening day before climbing Seongbuk-dong.", visitDecisions: ["The institution is now presented as Museum Wave in current listings.", "Hours and exhibition access can change; confirm on the museum channel.", "Use the bus or taxi for the steep final approach."], isOptional: false },
+    { id: "qot-stone", placeSlug: "korean-stone-art-museum", connectionType: "exact", evidenceIds: ["qot-stone-screen", "qot-stone-ops"], badge: "Confirmed filming location", contextLabel: "QUEENS FAMILY RESIDENCE", whyHere: "The museum’s stone collection, garden and city outlook supply the family estate’s guarded calm.", screenContext: "Seoul Tourism identifies the museum as the Queens family residence in the drama.", travelerDecision: "Visit it as a museum first. Check the current exhibition, ticket and opening day before climbing Seongbuk-dong.", visitDecisions: ["The institution is now presented as Museum Wave in current listings.", "Hours and exhibition access can change; confirm on the museum channel.", "Use the bus or taxi for the steep final approach."], isOptional: false },
   ],
   placeSeeds: [
     { slug: "the-hyundai-seoul", sourceIds: ["qot-soulspot", "hyundai-ops"], facts: [
@@ -323,14 +323,15 @@ const queenOfTears = makeLens({
       { kind: "hours", label: "Restaurant hours", value: "Listed separately to 22:00", sourceId: "hyundai-ops", volatility: "high" },
       { kind: "transit", label: "Public transport", value: "Yeouinaru Station Exit 1 (about 312 m); underground links also connect from Yeouido", sourceId: "hyundai-ops", volatility: "medium" },
     ] },
-    { slug: "korean-stone-art-museum", sourceIds: ["qot-soulspot", "qot-stone-ops"], visitability: "dynamic", facts: [
+    { slug: "korean-stone-art-museum", sourceIds: ["qot-stone-screen", "qot-stone-ops"], visitability: "dynamic", facts: [
       { kind: "hours", label: "Visit planning", value: "Current exhibitions and hours change; confirm with Museum Wave before travel", sourceId: "qot-stone-ops", volatility: "high" },
       { kind: "admission", label: "Admission", value: "Ticketed; price depends on the current exhibition", sourceId: "qot-stone-ops", volatility: "high" },
       { kind: "transit", label: "Public transport", value: "Hansung University Station Exit 6, then Seongbuk Bus 02", sourceId: "qot-stone-ops", volatility: "medium" },
     ] },
   ],
   evidence: [
-    { id: "qot-soulspot", publisher: "Seoul Tourism Organization", title: "A Special K-Content Seoul Journey to SOUL SPOT", url: "https://english.visitseoul.net/hallyu/K-SoulSpot_/47001", sourceTier: "A", sourceType: "filming", supports: ["The Hyundai Seoul", "Korean Stone Art Museum", "Queen of Tears connections"], accessedAt: CHECKED_AT, language: "en" },
+    { id: "qot-soulspot", publisher: "Seoul Metropolitan Government", title: "SOUL SPOT · The Hyundai Seoul", url: "https://soulspot.co.kr/en/hyundai-seoul/", sourceTier: "A", sourceType: "filming", supports: ["Queen of Tears department store"], accessedAt: "2026-12-20", language: "en" },
+    { id: "qot-stone-screen", publisher: "Seoul Metropolitan Government", title: "SOUL SPOT · Korean Stone Art Museum", url: "https://soulspot.co.kr/en/stone-museum/", sourceTier: "A", sourceType: "filming", supports: ["Queen of Tears museum location"], accessedAt: "2026-12-20", language: "en" },
     { id: "hyundai-ops", publisher: "Seoul Tourism Organization", title: "The Hyundai Seoul", url: "https://english.visitseoul.net/shopping/The-Hyundai-Seoul/ENP037170", sourceTier: "A", sourceType: "place-operations", supports: ["hours", "address", "transit"], accessedAt: CHECKED_AT, language: "en" },
     { id: "qot-stone-ops", publisher: "Seoul Tourism Organization", title: "Korean Stone Art Museum / Museum Wave", url: "https://english.visitseoul.net/partners-en/goSeoulNewsletter/13961/ENB013961?curPage=2", sourceTier: "A", sourceType: "place-operations", supports: ["residence connection", "museum context", "hours subject to current listing"], accessedAt: CHECKED_AT, language: "en" },
   ],
@@ -650,21 +651,22 @@ const goblin = makeLens({
   ],
   experiences: [
     { id: "goblin-breakwater", placeSlug: "jumunjin-breakwater", connectionType: "exact", evidenceIds: ["goblin-breakwater-source"], badge: "Confirmed filming location", contextLabel: "SUMMONING SCENE · GANGNEUNG", whyHere: "The unadorned concrete structure proves how little a memorable frame can need.", screenContext: "KTO identifies the Yeongjin Beach breakwater at 1609 Haean-ro as the place where the Goblin gives flowers to his bride.", travelerDecision: "Go only when the surface and waves look safe; use the harbor as the day’s real continuation.", visitDecisions: ["Official listing: open 24 hours and free.", "Do not step onto the breakwater during wave overtopping or warnings.", "From Jumunjin Bus Terminal, walk about 20 minutes or take a short taxi."], isOptional: false },
-    { id: "goblin-woljeongsa", placeSlug: "woljeongsa-fir-forest", connectionType: "exact", evidenceIds: ["goblin-woljeongsa-source"], badge: "Confirmed filming location", contextLabel: "LOVE SCENE · PYEONGCHANG", whyHere: "The long fir avenue makes duration, not spectacle, the emotional effect.", screenContext: "KTO confirms that the snowy forest scene where the couple affirm their love was filmed on this trail.", travelerDecision: "Walk the full avenue and visit the temple; treat snow as weather, not an operating promise.", visitDecisions: ["Official listing: trail open 24 hours, all year.", "Parking is available; public transport needs more planning.", "Winter footwear matters after snow or ice."], isOptional: false, imageSlug: "woljeongsa-fir-forest" },
+    { id: "goblin-woljeongsa", placeSlug: "woljeongsa-fir-forest", connectionType: "exact", evidenceIds: ["goblin-woljeongsa-source", "woljeongsa-trail"], badge: "Confirmed filming location", contextLabel: "LOVE SCENE · PYEONGCHANG", whyHere: "The long fir avenue makes duration, not spectacle, the emotional effect.", screenContext: "KTO confirms that the snowy forest scene where the couple affirm their love was filmed on this trail.", travelerDecision: "Walk the full avenue and visit the temple; treat snow as weather, not an operating promise.", visitDecisions: ["Official listing: trail open 24 hours, all year.", "Parking is available; public transport needs more planning.", "Winter footwear matters after snow or ice."], isOptional: false, imageSlug: "woljeongsa-fir-forest" },
   ],
   placeSeeds: [
     { slug: "jumunjin-breakwater", sourceIds: ["goblin-breakwater-source"], visitability: "dynamic", facts: [
       { kind: "hours", label: "Access", value: "Open 24 hours, all year", sourceId: "goblin-breakwater-source", volatility: "medium" },
       { kind: "admission", label: "Admission", value: "Free", sourceId: "goblin-breakwater-source", volatility: "low" },
     ] },
-    { slug: "woljeongsa-fir-forest", sourceIds: ["goblin-woljeongsa-source"], facts: [
-      { kind: "hours", label: "Trail access", value: "Open 24 hours, all year", sourceId: "goblin-woljeongsa-source", volatility: "medium" },
-      { kind: "transit", label: "Address", value: "374-8 Odaesan-ro, Jinbu-myeon, Pyeongchang-gun", sourceId: "goblin-woljeongsa-source", volatility: "low" },
+    { slug: "woljeongsa-fir-forest", sourceIds: ["goblin-woljeongsa-source", "woljeongsa-trail"], facts: [
+      { kind: "hours", label: "Trail access", value: "Open 24 hours, all year", sourceId: "woljeongsa-trail", volatility: "medium" },
+      { kind: "transit", label: "Address", value: "374-8 Odaesan-ro, Jinbu-myeon, Pyeongchang-gun", sourceId: "woljeongsa-trail", volatility: "low" },
     ] },
   ],
   evidence: [
     { id: "goblin-breakwater-source", publisher: "Korea Tourism Organization", title: "Jumunjin Breakwater", url: "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=174269", sourceTier: "A", sourceType: "filming", supports: ["Guardian filming location", "address", "24-hour access", "year-round access", "parking"], accessedAt: CHECKED_AT, language: "en" },
-    { id: "goblin-woljeongsa-source", publisher: "Korea Tourism Organization", title: "Odaesan Woljeongsa Needle Fir Forest Trail", url: "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=174088", sourceTier: "A", sourceType: "filming", supports: ["Goblin love scene", "24-hour access", "address", "parking"], accessedAt: CHECKED_AT, language: "en" },
+    { id: "goblin-woljeongsa-source", publisher: "Korea Tourism Organization", title: "Guardian · Episode 9, Woljeongsa fir trail", url: "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=219&vcontsId=1597928", sourceTier: "A", sourceType: "filming", supports: ["Snowy forest walk and address"], accessedAt: "2026-12-20", language: "en" },
+    { id: "woljeongsa-trail", publisher: "Korea Tourism Organization", title: "Woljeongsa · Goblin scene and trail access", url: "https://spanish.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=174343", sourceTier: "A", sourceType: "place-operations", supports: ["Love scene, trail access, parking and address"], accessedAt: "2026-12-20", language: "es" },
   ],
   tripCuts: {
     "summoning-sea": [
@@ -699,7 +701,7 @@ const itaewonClass = makeLens({
   placeLabel: "Itaewon + Namsan",
   editionLabel: "KOREA THROUGH THE SCREEN · SEOUL 05",
   proposition: "Choose the street energy or the climb that framed the ambition.",
-  heroIntro: "The official Seoul route links nightlife businesses, a pedestrian overpass and Namsan’s height. The story feels earned because the city keeps making its characters climb.",
+  heroIntro: "Follow Itaewon’s shopfronts to Noksapyeong Overpass and the slopes of Namsan. The story feels earned because the city keeps making its characters climb.",
   heroMediaId: "itaewon-street",
   secondaryMediaId: "namsan-seoul-tower",
   mediaFocus: { hero: "50% 52%", secondary: "50% 44%" },
@@ -730,22 +732,24 @@ const itaewonClass = makeLens({
     { id: "earn-the-view", number: "02", label: "Earn the View", eyebrow: "FOLLOW THE CLIMB", feeling: "The skyline after the hard part", promise: "Use Noksapyeong and Namsan’s slope to turn the drama’s ambition into a real walk.", cue: "OVERPASS · HILL · SKYLINE", signals: ["youth", "hope", "walking"], experienceIds: ["ic-namsan"], durationLabel: "3–5 hours", choiceNote: "A hill route; choose daylight and comfortable footwear.", routeSummary: "Noksapyeong → Haebangchon edge → Baekbeom Plaza", isPrimary: false },
   ],
   experiences: [
-    { id: "ic-itaewon", placeSlug: "itaewon-street", connectionType: "cultural-context", evidenceIds: ["ic-visitseoul"], badge: "Official route district", contextLabel: "DANBAM CONTEXT · WORKING STREETS", whyHere: "Itaewon’s changing food and nightlife economy is the social condition that makes the business story possible.", screenContext: "Seoul Tourism’s official filming route includes Itaewon businesses such as G Guesthouse and ALUU after Noksapyeong.", travelerDecision: "Choose one independent meal or venue and accept that storefronts evolve beyond the drama.", visitDecisions: ["Public streets are always accessible; business hours vary.", "Evening and weekends are crowded.", "Photograph active businesses only from public space and without blocking doors."], isOptional: false, imageSlug: "itaewon-street" },
-    { id: "ic-namsan", placeSlug: "namsan-seoul-tower", connectionType: "editorial-pairing", evidenceIds: ["ic-visitseoul", "nseoul-ops"], badge: "Route orientation", contextLabel: "BAEKBEOM PLAZA · NAMSAN ARC", whyHere: "The tower anchors the uphill geography, while the confirmed scene route centers on Baekbeom Plaza and the Noksapyeong Overpass.", screenContext: "The official Seoul tour follows Baekbeom Plaza at Namsan and Noksapyeong Overpass; this Lens uses the tower as orientation, not as an exact-scene claim.", travelerDecision: "Finish at Baekbeom Plaza or continue to the tower only if time and legs allow.", visitDecisions: ["Baekbeom Plaza is the confirmed filming-route stop.", "The tower observatory is optional and ticketed.", "Use daylight for the uphill pedestrian route."], isOptional: false, imageSlug: "namsan-seoul-tower" },
+    { id: "ic-itaewon", placeSlug: "itaewon-street", connectionType: "cultural-context", evidenceIds: ["ic-kto"], badge: "Official route district", contextLabel: "DANBAM CONTEXT · WORKING STREETS", whyHere: "Itaewon’s changing food and nightlife economy is the social condition that makes the business story possible.", screenContext: "Korea Tourism Organization lists G Guesthouse as the setting for Sae-ro-yi and Yi-seo’s first meeting.", travelerDecision: "Choose one independent meal or venue and accept that storefronts evolve beyond the drama.", visitDecisions: ["Public streets are always accessible; business hours vary.", "Evening and weekends are crowded.", "Photograph active businesses only from public space and without blocking doors."], isOptional: false, imageSlug: "itaewon-street" },
+    { id: "ic-namsan", placeSlug: "namsan-seoul-tower", connectionType: "editorial-pairing", evidenceIds: ["ic-kto", "ic-baekbeom", "ic-overpass", "nseoul-ops"], badge: "Route orientation", contextLabel: "BAEKBEOM PLAZA · NAMSAN ARC", whyHere: "The tower anchors the uphill geography, while the confirmed scene route centers on Baekbeom Plaza and the Noksapyeong Overpass.", screenContext: "The filmed stops are Noksapyeong Overpass and Baekbeom Plaza. Use the tower to orient yourself.", travelerDecision: "Finish at Baekbeom Plaza or continue to the tower only if time and legs allow.", visitDecisions: ["Baekbeom Plaza is the confirmed filming-route stop.", "The tower observatory is optional and ticketed.", "Use daylight for the uphill pedestrian route."], isOptional: false, imageSlug: "namsan-seoul-tower" },
   ],
   placeSeeds: [
-    { slug: "itaewon-street", sourceIds: ["ic-visitseoul"], facts: [
-      { kind: "hours", label: "Street access", value: "Public streets open; individual venues set their own hours and holidays", sourceId: "ic-visitseoul", volatility: "high" },
-      { kind: "transit", label: "Starting point", value: "Itaewon Station or Noksapyeong Station on Subway Line 6", sourceId: "ic-visitseoul", volatility: "medium" },
+    { slug: "itaewon-street", sourceIds: ["ic-kto"], facts: [
+      { kind: "hours", label: "Street access", value: "Public streets open; individual venues set their own hours and holidays", sourceId: "ic-kto", volatility: "high" },
+      { kind: "transit", label: "Starting point", value: "Itaewon Station or Noksapyeong Station on Subway Line 6", sourceId: "ic-kto", volatility: "medium" },
     ] },
-    { slug: "namsan-seoul-tower", sourceIds: ["ic-visitseoul", "nseoul-ops"], facts: [
+    { slug: "namsan-seoul-tower", sourceIds: ["ic-kto", "ic-baekbeom", "ic-overpass", "nseoul-ops"], facts: [
       { kind: "hours", label: "Tower hours", value: "Weekdays 10:00–22:30; weekends 10:00–23:00; last entry 30 minutes before close", sourceId: "nseoul-ops", volatility: "high" },
       { kind: "admission", label: "Route choice", value: "Baekbeom Plaza and park route free; observatory ticketed", sourceId: "nseoul-ops", volatility: "high" },
     ] },
   ],
   evidence: [
-    { id: "ic-visitseoul", publisher: "Seoul Tourism Organization", title: "Another Level of Popular! Diving into Itaewon Class", url: "https://english.visitseoul.net/hallyu/Diving-into-Itaewon-Class_/34831", sourceTier: "A", sourceType: "filming", supports: ["Baekbeom Plaza", "Noksapyeong Overpass", "Itaewon businesses", "official route order"], accessedAt: CHECKED_AT, language: "en" },
-    { id: "nseoul-ops", publisher: "Seoul Tourism Organization", title: "N Seoul Tower", url: "https://english.visitseoul.net/attractions/namsan-seoul-tower/ENP000036", sourceTier: "A", sourceType: "place-operations", supports: ["hours", "admission model", "transit"], accessedAt: CHECKED_AT, language: "en" },
+    { id: "ic-kto", publisher: "Korea Tourism Organization", title: "Itaewon Class · G Guesthouse, Noksapyeong Overpass and Baekbeom Plaza", url: "https://english.visitkorea.or.kr/svc/sp/HallyuNew/contentsView.do?dataSetId=70&vcontsId=200508", sourceTier: "A", sourceType: "filming", supports: ["Itaewon locations and elevated scenes"], accessedAt: "2026-12-20", language: "en" },
+    { id: "ic-baekbeom", publisher: "Seoul Metropolitan Government", title: "SOUL SPOT · Namsan Park Baekbeom Square", url: "https://soulspot.co.kr/en/namsan-park-baekbeom-square/", sourceTier: "A", sourceType: "filming", supports: ["Itaewon Class filming site"], accessedAt: "2026-12-20", language: "en" },
+    { id: "ic-overpass", publisher: "Seoul Metropolitan Government", title: "SOUL SPOT · Noksapyeong Overpass", url: "https://soulspot.co.kr/en/noksapyeong-overpass/", sourceTier: "A", sourceType: "filming", supports: ["Itaewon Class filming site"], accessedAt: "2026-12-20", language: "en" },
+    { id: "nseoul-ops", publisher: "Seoul Tourism Organization", title: "N Seoul Tower", url: "https://english.visitseoul.net/attractions/Namsan-Seoul-Tower/ENP000036", sourceTier: "A", sourceType: "place-operations", supports: ["hours", "admission model", "transit"], accessedAt: "2026-12-20", language: "en" },
   ],
   tripCuts: {
     "build-the-room": [
@@ -765,7 +769,7 @@ const itaewonClass = makeLens({
     { title: "Separate anchor from claim", context: "N Seoul Tower explains the geography, while Baekbeom Plaza is the confirmed route stop.", action: "Label the tower as orientation, not an exact scene." },
   ],
   realityChecks: [
-    { label: "Noksapyeong Overpass and Baekbeom Plaza", status: "Confirmed by Seoul Tourism", state: "confirmed" },
+    { label: "Noksapyeong Overpass and Baekbeom Plaza", status: "Confirmed by Seoul City and Korea Tourism Organization", state: "confirmed" },
     { label: "Itaewon business district", status: "Confirmed official route context; individual businesses change", state: "confirmed" },
     { label: "N Seoul Tower exact scene", status: "Not claimed; used only as route orientation", state: "editorial" },
     { label: "K-SPOT on-site visit", status: "Not yet conducted", state: "editorial" },

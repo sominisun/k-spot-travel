@@ -4,8 +4,8 @@
       "title": "Moving — The Ordinary Seoul Worth Protecting",
       "place": "Seoul · choose one neighborhood",
       "hook": "The family feeling stays with you. Choose a working market or a quiet stream.",
-      "why": "Find the everyday Seoul behind the superpowers: a market district with people at work, or the stream Visit Seoul connects to Doo-sik’s flight. Each choice returns to its own station.",
-      "limit": "The official Moving article’s market name, address and website do not fully agree. This market route uses the independently verified Dongdaemun Shopping Complex as a neighborhood visit, not a confirmed stall. Yongnidan-gil and private apartments are not part of either route.",
+      "why": "Follow the everyday lives behind the superpowers. Explore the market district or walk along Bulgwangcheon, then return to your starting station.",
+      "limit": "The map marks public areas. The specific stall and camera position remain unverified. Skip private apartments and plan Yongnidan-gil separately.",
       "mediaFlag": "REAL SEOUL PLACES · NOT EXACT SCENE POSITIONS",
       "fieldTitle": "THE ORDINARY LIFE WORTH PROTECTING",
       "moment": "A parent waiting; a city seen from above",
@@ -20,7 +20,7 @@
         "Bulgwangcheon Stream"
       ],
       "area": "Seoul",
-      "screen": "Official Seoul context with the exact camera position unconfirmed.",
+      "screen": "Independent guide · exact scene positions unverified",
       "choiceTitle": "Which ordinary Seoul stayed with you?",
       "choiceHelp": "Two separate neighborhoods, two clear returns. Choose the market’s working life or a stream walk; do not join their pins into a walking route.",
       "outbound": "Accommodation → Dongdaemun Station, Lines 1/4 → Dongdaemun Shopping Complex, 266 Jong-ro. KTO lists Exit 9 as the approach. Follow current pedestrian signs; the complex is an independently checked visitor anchor, not the confirmed filming stall.",
@@ -91,17 +91,17 @@
       "placeCopy": [
         {
           "why": "The Shopping Complex makes the market district usable as a real visit, even when the precise scene location cannot be resolved.",
-          "screen": "Visit Seoul connects the wider Dongdaemun market with Jae-man. Its address and linked complex do not match; this pin is a neighborhood anchor, not a verified scene.",
+          "screen": "An independent guide links Jae-man to the Dongdaemun market district. Use the Shopping Complex as a meeting point. No specific stall has been verified.",
           "decision": "Browse public trading areas, then return to Dongdaemun Station.",
           "hours": "Business hours and Sunday/holiday closures vary by shop; confirm the business you intend to enter.",
           "badge": "Market neighborhood · exact scene unresolved"
         },
         {
           "why": "A short out-and-back walk lets you enjoy the neighborhood without committing to the whole stream.",
-          "screen": "Visit Seoul names Bulgwangcheon for Doo-sik’s flight. The exact scene position is not established here.",
+          "screen": "An independent location guide links Doo-sik’s flight to Bulgwangcheon. The map marks the stream. The exact camera position is unknown.",
           "decision": "Start and finish at Eungam; allow time for the walk back.",
           "hours": "Use open public paths only. Weather and flood controls can restrict access.",
-          "badge": "Official stream connection · scene position unconfirmed"
+          "badge": "Independent guide · exact scene positions unverified"
         }
       ],
       "return": "Return to Dongdaemun Station, Lines 1/4 → your accommodation. Save that destination before browsing; do not use Dongdaemun History & Culture Park Station by mistake."
@@ -204,8 +204,8 @@
       "title": "무빙 — 지키고 싶은 평범한 서울",
       "place": "서울 · 한 동네를 선택하세요",
       "hook": "초능력보다 오래 남은 가족의 마음. 일하는 시장 또는 조용한 하천을 골라보세요.",
-      "why": "재만의 일상과 두식의 비행이 떠오르는 서울을 실제 방문으로 연결합니다. 시장의 생활을 살피거나 불광천을 짧게 걷고, 출발했던 역으로 돌아오는 두 동네 코스입니다.",
-      "limit": "무빙 공식 관광 기사의 시장 명칭·주소·연결 사이트가 일치하지 않습니다. 시장 코스는 별도로 위치를 확인한 동대문종합시장 일대를 방문하며, 특정 촬영 점포를 확정하지 않습니다. 용리단길과 사유 아파트는 포함하지 않습니다.",
+      "why": "초능력 뒤의 평범한 일상을 따라가 보세요. 동대문 시장 골목과 불광천 산책 중 하나를 고르고 출발한 역으로 돌아옵니다.",
+      "limit": "지도는 공개된 방문 구역을 표시합니다. 정확한 점포와 카메라 위치는 미확인입니다. 주거지 방문은 피하고 용리단길은 별도 일정으로 잡으세요.",
       "mediaFlag": "실제 서울 장소 사진 · 정확한 장면 위치 아님",
       "fieldTitle": "지키고 싶은 평범한 일상",
       "moment": "아들을 기다리는 마음, 하늘에서 바라본 도시",
@@ -220,7 +220,7 @@
         "불광천"
       ],
       "area": "서울",
-      "screen": "공식 서울 관광 자료의 작품 연결이며 정확한 카메라 위치는 미확정입니다.",
+      "screen": "민간 가이드 참고 · 정확한 촬영 지점 미확인",
       "choiceTitle": "어떤 평범한 서울이 마음에 남았나요?",
       "choiceHelp": "시장의 생활 또는 하천 산책 중 하나를 고르세요. 두 핀을 잇는 도보 코스가 아닙니다.",
       "outbound": "숙소 → 동대문역 1·4호선 → 종로 266 동대문종합시장. 관광공사는 9번 출구를 접근 기준으로 안내합니다. 현행 보행 안내를 따르세요. 이곳은 위치를 확인한 방문 기준점이며 특정 촬영 점포는 아닙니다.",
@@ -291,17 +291,17 @@
       "placeCopy": [
         {
           "why": "정확한 장면 위치와 별개로 실제 방문 가능한 시장 생활을 경험합니다.",
-          "screen": "서울 관광 기사는 재만과 동대문시장을 연결하지만 주소와 연결 상가가 일치하지 않습니다. 이 핀은 동네 방문 기준점이며 특정 장면 위치가 아닙니다.",
+          "screen": "민간 촬영지 가이드는 재만과 동대문시장을 연결합니다. 동대문종합시장은 방문 기준점입니다. 정확한 촬영 점포는 확인되지 않았습니다.",
           "decision": "공개 영업 구간을 둘러본 뒤 동대문역으로 돌아오세요.",
           "hours": "점포마다 영업시간과 일요일·공휴일 휴무가 다릅니다. 방문할 점포를 확인하세요.",
           "badge": "시장 동네 맥락 · 정확한 촬영점 미확정"
         },
         {
           "why": "하천 전체를 걷지 않아도 짧은 왕복 산책으로 동네를 느낄 수 있습니다.",
-          "screen": "서울 관광 안내는 두식의 비행과 불광천을 연결합니다. 정확한 장면 위치는 확정하지 않았습니다.",
+          "screen": "민간 촬영지 가이드에는 두식의 비행 장면 배경으로 불광천이 소개됩니다. 지도는 하천을 표시하며 정확한 촬영 지점은 미확인입니다.",
           "decision": "응암역에서 시작하고 마무리하며 돌아오는 시간을 남기세요.",
           "hours": "개방된 공공 산책로만 이용하세요. 날씨·수위에 따라 통제될 수 있습니다.",
-          "badge": "공식 작품 연결 · 장면 위치 미확정"
+          "badge": "민간 가이드 참고 · 정확한 촬영 지점 미확인"
         }
       ],
       "return": "동대문역 1·4호선 → 숙소로 돌아갑니다. 둘러보기 전에 숙소까지의 귀환 경로를 저장하세요. 동대문역사문화공원역과 혼동하지 마세요."
@@ -404,8 +404,8 @@
       "title": "ムービング — 守りたい日常のソウル",
       "place": "ソウル · 一つの街を選ぶ",
       "hook": "超能力より心に残った家族の思い。働く市場か、静かな川辺へ。",
-      "why": "ジェマンの日常を思わせる市場地区、またはドゥシクの飛行と公式観光案内が結びつける仏光川へ。どちらも出発した駅に戻る独立した訪問です。",
-      "limit": "公式作品記事の市場名・住所・リンク先には不一致があります。市場コースは別途所在地を確認した東大門総合市場周辺を訪ねるもので、特定の撮影店舗ではありません。ヨンリダンギルや私有アパートは含みません。",
+      "why": "超能力の陰にある日常をたどります。東大門の市場か仏光川の散歩道を選び、出発した駅に戻ります。",
+      "limit": "地図は一般に立ち入れる区域の目安です。店舗と撮影位置は未確認です。個人宅への訪問は控え、龍理団通りは別の日程で。",
       "mediaFlag": "実際のソウルの写真 · 正確な撮影位置ではありません",
       "fieldTitle": "守りたい普通の暮らし",
       "moment": "子を待つ親と、空から見た街",
@@ -420,7 +420,7 @@
         "仏光川"
       ],
       "area": "ソウル",
-      "screen": "公式観光案内との作品上のつながり。正確なカメラ位置は未確認です。",
+      "screen": "民間ガイドを参照・撮影位置は未確認",
       "choiceTitle": "心に残ったのはどんな日常のソウル？",
       "choiceHelp": "働く市場か川辺の散歩を選びます。二つのピンを徒歩でつなぐ計画ではありません。",
       "outbound": "宿泊先 → 東大門駅1・4号線 → 鍾路266の東大門総合市場。韓国観光公社は9番出口を案内しています。現在の歩行案内に従ってください。ここは所在地を確認した訪問拠点で、特定の撮影店舗ではありません。",
@@ -491,17 +491,17 @@
       "placeCopy": [
         {
           "why": "正確な撮影位置が分からなくても、実際に訪ねられる市場の暮らしを体験できます。",
-          "screen": "公式記事はジェマンと東大門市場を結びますが、住所とリンク先が一致しません。このピンは地区訪問の拠点です。",
+          "screen": "民間のロケ地ガイドはジェマンと東大門市場を結び付けています。東大門総合市場は集合の目安です。撮影店舗は未確認です。",
           "decision": "公共の営業エリアを見たら東大門駅へ戻ります。",
           "hours": "営業時間、日曜・祝日の休業は店舗によって異なります。訪問する店を確認してください。",
           "badge": "市場地区の文脈 · 撮影点未確認"
         },
         {
           "why": "川全体を歩かなくても短い往復で街を楽しめます。",
-          "screen": "公式案内はドゥシクの飛行と仏光川を結びます。正確な場面位置は未確定です。",
+          "screen": "民間のロケ地ガイドではドゥシクが飛ぶ場面に仏光川が登場します。地図は川の目安で、撮影位置は未確認です。",
           "decision": "鷹岩駅を起終点に、戻る時間も残しましょう。",
           "hours": "開放中の公共歩道のみ利用。天候や増水による規制があります。",
-          "badge": "公式の作品接点 · 場面位置未確認"
+          "badge": "民間ガイドを参照・撮影位置は未確認"
         }
       ],
       "return": "東大門駅1・4号線 → 宿泊先。散策前に帰路を保存してください。東大門歴史文化公園駅と混同しないようにしましょう。"
@@ -604,8 +604,8 @@
       "title": "超异能族 — 值得守护的平凡首尔",
       "place": "首尔 · 选择一个街区",
       "hook": "比超能力更难忘的是家人的牵挂。去忙碌的市场，或安静的河边。",
-      "why": "把在满的日常与斗植的飞行记忆变成一次真实访问：选择市场街区，或官方旅游指南关联的不光川。两条路线各自返回出发车站。",
-      "limit": "官方作品文章的市场名称、地址与链接不完全一致。市场路线以另行核实位置的东大门综合市场为街区参观点，并不确认具体拍摄商铺。龙理团路和私人公寓不在这两条路线内。",
+      "why": "探寻超能力背后的日常。逛东大门市场街区或漫步佛光川，最后回到出发的车站。",
+      "limit": "地图仅标注公共区域。具体摊位和机位尚未核实。请勿探访民宅，龙理团路需另行安排。",
       "mediaFlag": "真实首尔地点照片 · 非精确镜头位置",
       "fieldTitle": "值得守护的普通生活",
       "moment": "等候孩子的父亲，与空中俯瞰的城市",
@@ -620,7 +620,7 @@
         "不光川"
       ],
       "area": "首尔",
-      "screen": "官方首尔旅游资料中的作品关联，精确机位尚未确认。",
+      "screen": "参考民间指南 · 具体取景点未核实",
       "choiceTitle": "哪种平凡的首尔让你难忘？",
       "choiceHelp": "选择市场生活或河边散步。两个地图点不代表可以连续步行的行程。",
       "outbound": "住宿 → 东大门站1/4号线 → 钟路266号东大门综合市场。韩国旅游发展局列出9号出口为接近方向。以现行步行指示为准；这是已核实位置的参观点，不是已确认的拍摄商铺。",
@@ -691,17 +691,17 @@
       "placeCopy": [
         {
           "why": "即使精确拍摄点未能确定，也能体验可实际访问的市场生活。",
-          "screen": "官方文章把在满与东大门市场关联，但地址与链接商场不一致。此点仅为街区参照，不是已确认镜头位置。",
+          "screen": "民间取景指南将宰满与东大门市场联系起来。东大门综合市场可作集合点，具体拍摄摊位尚未核实。",
           "decision": "参观公共营业区域后返回东大门站。",
           "hours": "各商铺营业时间及周日、节假日休息不同，请确认要访问的店铺。",
           "badge": "市场街区背景 · 精确拍摄点待确认"
         },
         {
           "why": "无需走完整条河，短程往返也能感受街区。",
-          "screen": "官方旅游指南把斗植飞行与不光川关联，具体镜头位置尚未确定。",
+          "screen": "民间取景指南将斗植飞行的场景与佛光川联系起来。地图仅标注河道，具体拍摄位置尚未核实。",
           "decision": "从鹰岩站出发并返回，预留折返时间。",
           "hours": "只走开放的公共步道，天气及防洪可能限制通行。",
-          "badge": "官方作品关联 · 具体镜头位置待确认"
+          "badge": "参考民间指南 · 具体取景点未核实"
         }
       ],
       "return": "东大门站1/4号线 → 住宿。逛街前先保存回程。不要与东大门历史文化公园站混淆。"
@@ -804,8 +804,8 @@
       "title": "Moving — El Seúl cotidiano que merece protección",
       "place": "Seúl · elige un barrio",
       "hook": "Lo que permanece es el cariño de la familia. Elige un mercado activo o un paseo junto al agua.",
-      "why": "Acércate al Seúl cotidiano tras los superpoderes: un barrio comercial o el arroyo que Visit Seoul vincula con el vuelo de Doo-sik. Cada opción vuelve a su propia estación.",
-      "limit": "El nombre, la dirección y la web del mercado en el artículo oficial no coinciden plenamente. Esta visita usa el Complejo Comercial de Dongdaemun, cuya ubicación se comprobó aparte, como referencia del barrio; no como puesto de rodaje confirmado. No incluye Yongnidan-gil ni apartamentos privados.",
+      "why": "Descubre la vida cotidiana detrás de los superpoderes. Recorre el mercado de Dongdaemun o pasea junto al arroyo Bulgwangcheon y vuelve a tu estación de partida.",
+      "limit": "El mapa señala zonas públicas. El puesto y el punto de rodaje siguen sin verificar. Evita las viviendas privadas y visita Yongnidan-gil en otra ocasión.",
       "mediaFlag": "LUGARES REALES · NO POSICIONES EXACTAS DE ESCENAS",
       "fieldTitle": "LA VIDA COTIDIANA QUE QUEREMOS PROTEGER",
       "moment": "Un padre que espera; una ciudad vista desde arriba",
@@ -820,7 +820,7 @@
         "Arroyo Bulgwangcheon"
       ],
       "area": "Seúl",
-      "screen": "Vínculo oficial con la obra; posición exacta de cámara no confirmada.",
+      "screen": "Guía independiente · puntos de rodaje sin verificar",
       "choiceTitle": "¿Qué Seúl cotidiano se quedó contigo?",
       "choiceHelp": "Dos barrios independientes: la vida del mercado o un paseo junto al agua. No unas los dos puntos como ruta a pie.",
       "outbound": "Alojamiento → estación Dongdaemun, líneas 1/4 → Complejo Comercial, 266 Jong-ro. KTO indica la salida 9 como acceso de referencia. Sigue las indicaciones peatonales actuales; es una referencia de visita, no el puesto de rodaje confirmado.",
@@ -891,17 +891,17 @@
       "placeCopy": [
         {
           "why": "El barrio permite una visita real aunque no se resuelva el lugar exacto de rodaje.",
-          "screen": "Visit Seoul relaciona a Jae-man con Dongdaemun, pero su dirección y el complejo enlazado no coinciden. Este punto es una referencia del barrio.",
+          "screen": "Una guía independiente vincula a Jae-man con el mercado de Dongdaemun. Usa el complejo comercial como punto de encuentro. No se ha verificado el puesto de rodaje.",
           "decision": "Explora zonas comerciales públicas y vuelve a Dongdaemun.",
           "hours": "Los horarios y cierres dominicales o festivos varían por negocio. Confirma el que quieras visitar.",
           "badge": "Contexto del barrio · rodaje exacto sin resolver"
         },
         {
           "why": "Un paseo corto de ida y vuelta evita comprometerte con todo el arroyo.",
-          "screen": "Visit Seoul vincula Bulgwangcheon al vuelo de Doo-sik. La posición exacta de la escena no está establecida.",
+          "screen": "Una guía independiente relaciona el vuelo de Doo-sik con el arroyo Bulgwangcheon. El mapa indica el arroyo. Se desconoce el punto exacto de rodaje.",
           "decision": "Empieza y termina en Eungam, reservando tiempo para volver.",
           "hours": "Solo caminos públicos abiertos. El tiempo y el control de crecidas pueden limitar el acceso.",
-          "badge": "Vínculo oficial · posición de escena sin confirmar"
+          "badge": "Guía independiente · puntos de rodaje sin verificar"
         }
       ],
       "return": "Vuelve a Dongdaemun, líneas 1/4 → alojamiento. Guarda la ruta antes de explorar. No la confundas con la estación Dongdaemun History & Culture Park."
@@ -1004,8 +1004,8 @@
       "title": "超異能族 — 值得守護的平凡首爾",
       "place": "首爾 · 選擇一個街區",
       "hook": "比超能力更難忘的是家人的牽掛。去忙碌的市場，或安靜的河邊。",
-      "why": "把在滿的日常與鬥植的飛行記憶變成一次真實訪問：選擇市場街區，或官方旅遊指南關聯的不光川。兩條路線各自返回出發車站。",
-      "limit": "官方作品文章的市場名稱、地址與連結不完全一致。市場路線以另行核實位置的東大門綜合市場為街區參觀點，並不確認具體拍攝商鋪。龍理團路和私人公寓不在這兩條路線內。",
+      "why": "走進超能力背後的日常。逛東大門市場街區或沿佛光川散步，最後回到出發的車站。",
+      "limit": "地圖僅標示公共區域。確切攤位與拍攝位置尚未查證。請勿探訪民宅，龍理團路請另外安排。",
       "mediaFlag": "真實首爾地點照片 · 非精確鏡頭位置",
       "fieldTitle": "值得守護的普通生活",
       "moment": "等候孩子的父親，與空中俯瞰的城市",
@@ -1020,7 +1020,7 @@
         "不光川"
       ],
       "area": "首爾",
-      "screen": "官方首爾旅遊資料中的作品關聯，精確機位尚未確認。",
+      "screen": "參考民間指南 · 確切取景點尚未查證",
       "choiceTitle": "哪種平凡的首爾讓你難忘？",
       "choiceHelp": "選擇市場生活或河邊散步。兩個地圖點不代表可以連續步行的行程。",
       "outbound": "住宿 → 東大門站1/4號線 → 鍾路266號東大門綜合市場。韓國旅遊發展局列出9號出口為接近方向。以現行步行指示為準；這是已核實位置的參觀點，不是已確認的拍攝商鋪。",
@@ -1091,17 +1091,17 @@
       "placeCopy": [
         {
           "why": "即使精確拍攝點未能確定，也能體驗可實際訪問的市場生活。",
-          "screen": "官方文章把在滿與東大門市場關聯，但地址與連結商場不一致。此點僅為街區參照，不是已確認鏡頭位置。",
+          "screen": "民間取景指南將宰滿與東大門市場連結。東大門綜合市場可當作集合點，確切拍攝攤位尚未查證。",
           "decision": "參觀公共營業區域後返回東大門站。",
           "hours": "各商鋪營業時間及週日、節假日休息不同，請確認要訪問的店鋪。",
           "badge": "市場街區背景 · 精確拍攝點待確認"
         },
         {
           "why": "無需走完整條河，短程往返也能感受街區。",
-          "screen": "官方旅遊指南把鬥植飛行與不光川關聯，具體鏡頭位置尚未確定。",
+          "screen": "民間取景指南將斗植飛行的場景與佛光川連結。地圖僅標示河道，確切拍攝位置尚未查證。",
           "decision": "從鷹巖站出發並返回，預留折返時間。",
           "hours": "只走開放的公共步道，天氣及防洪可能限制通行。",
-          "badge": "官方作品關聯 · 具體鏡頭位置待確認"
+          "badge": "參考民間指南 · 確切取景點尚未查證"
         }
       ],
       "return": "東大門站1/4號線 → 住宿。逛街前先儲存回程。不要與東大門歷史文化公園站混淆。"

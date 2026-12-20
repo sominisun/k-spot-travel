@@ -1,3 +1,4 @@
+import routeText from "./l10n/route-review.json";
 import { isScreenVisit } from "./screen-visits";
 import { lensRestaurantSlug } from "@/lib/lens-links";
 import { restaurantFacts } from "./restaurant-review";
@@ -108,7 +109,7 @@ export function practicalHubName(query: string, locale: Locale) {
 }
 const ACCESS_NOTES = {
 "paju-garden": {
-  "url": "https://www.bcj.co.kr/map.html",
+  "url": "http://www.bcj.co.kr/map.html",
   "label": "Byukchoji Gardens",
   "en": "The garden’s desktop access guide lists Geumchon Station → local bus 061. Its older mobile guide lists other connections. Check live routing and the return service for your date; do not rely on an archived bus number or taxi price.",
   "ko": "정원 PC용 접근 안내는 금촌역 → 마을버스 061번입니다. 이전 모바일 안내에는 다른 연결편이 있어 방문일의 실시간 경로와 귀환편을 확인하세요. 과거 버스번호·택시요금을 확정값으로 쓰지 마세요.",
@@ -294,5 +295,16 @@ export function getCoursePractical(lens: KoreaLensRecord, choice: LensChoice, lo
   const finish = resolve(course.end, places[places.length - 1]);
   finish.label = practicalHubName(finish.label, locale);
   const accessNote = ACCESS_NOTES[(choice.id === "hocheon-early-evening" ? "hocheon-daylight" : choice.id) as keyof typeof ACCESS_NOTES];
-  return { ...course, start, finish, accessNote: accessNote ? { text: accessNote[locale], url: accessNote.url, label: accessNote.label, checkedAt: "2026-09-20" } : undefined, copy: PRACTICAL_COPY[locale], admissions: places.flatMap(p => p.operationalFacts.filter(f => f.kind === "admission").map(f => ({ ...f, place: p.name }))), sources: lens.evidence.filter(e => places.some(p => p.officialSourceIds.includes(e.id))) };
+  const copy = PRACTICAL_COPY[locale];
+  const lodging = course.returnHub.endsWith("숙소");
+  const atStart = course.hub === start.query;
+  const atEnd = course.returnHub === finish.query;
+  const outward = course.hub.endsWith("숙소") || atStart ? copy.accommodation : practicalHubName(course.hub, locale);
+  const homeward = lodging || atEnd ? copy.accommodation : practicalHubName(course.returnHub, locale);
+  const outbound = `${outward} → ${start.label}`;
+  const inbound = `${finish.label} → ${homeward}`;
+  const returnQuery = lodging || atEnd ? finish.query : course.returnHub;
+  const goNote = atStart || course.hub.endsWith("숙소") ? routeText.viaHub[locale] : copy.go;
+  const backNote = atEnd || lodging ? routeText.fromHub[locale] : copy.return;
+  return { ...course, start, finish, outbound, inbound, returnQuery, goNote, backNote, accessNote: accessNote ? { text: accessNote[locale], url: accessNote.url, label: accessNote.label, checkedAt: "2026-09-20" } : undefined, copy: PRACTICAL_COPY[locale], admissions: places.flatMap(p => p.operationalFacts.filter(f => f.kind === "admission").map(f => ({ ...f, place: p.name }))), sources: lens.evidence.filter(e => places.some(p => p.officialSourceIds.includes(e.id))) };
 }
