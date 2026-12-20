@@ -2,25 +2,25 @@ import type { LegalL10n } from "./en";
 
 export const es: LegalL10n = {
   about: {
-    p1: "K-SPOT Travel es una revista de viajes y herramienta de planificación independiente, hecha por fans. Convertimos los K-dramas, películas y programas que la gente ama en Netflix, Disney+ y Apple TV+ en itinerarios reales y caminables por Corea — {shows} títulos y {spots} localizaciones verificadas, y subiendo.",
-    p2: "El sitio lo lleva un equipo editorial pequeño (actualmente: una editora muy comprometida). My Korea Lens es gratis; la Trip Edition de pago único y las alianzas de afiliados financian la verificación editorial.",
+    p1: "K-SPOT Travel es una guía independiente para quienes se interesaron por Corea a través de una serie, película o programa. Explora {shows} títulos y {spots} lugares y compara visitas por tiempo, presupuesto, transporte y clima. No todos los lugares del catálogo son localizaciones de rodaje confirmadas.",
+    p2: "Una persona edita y gestiona el sitio. My Korea Lens permite elegir y guardar un viaje gratis. Trip Edition es un PDF de pago único para consulta sin conexión; no es una reserva ni un itinerario personalizado. Los productos de pago y los enlaces de afiliados pueden apoyar este trabajo.",
     policyTitle: "Nuestra política de verificación",
     bullets: [
-      { b: "Localizaciones:", t: "solo publicamos lugares de rodaje confirmados por organismos oficiales de turismo (KTO, Visit Seoul, páginas municipales) o prensa relevante. Sin rumores ni sets cerrados presentados como visitables." },
-      { b: "Frescura:", t: "cada lugar, restaurante y guía lleva fecha de «última verificación» y se revisa trimestralmente. Si encuentras algo desactualizado, el enlace de aviso de cada página llega directo a la editora." },
-      { b: "Imágenes:", t: "nunca usamos fotogramas ni pósteres con copyright. La fotografía procede de fuentes con licencia abierta (Wikimedia Commons bajo CC BY / CC BY-SA / CC0 / dominio público) con atribución en cada imagen, o de nuestras propias cámaras y aportes de la comunidad usados con permiso." },
+      { b: "Localizaciones:", t: "Korea Lens distingue localizaciones de rodaje respaldadas por fuentes, lugares vinculados al contexto de la obra y combinaciones editoriales de ruta. Revisa las pruebas y las notas de acceso de cada guía. Consultar fuentes en línea no equivale a una visita de campo; las entradas, los tiempos a pie y los accesos marcados como no confirmados siguen sin verificar." },
+      { b: "Frescura:", t: "La fecha de revisión indica cuándo se consultó la información, no una comprobación en directo. No prometemos revisar todas las páginas cada trimestre. Antes de viajar, consulta la fuente oficial enlazada para horarios, cierres y reservas. Envía correcciones por Contacto junto con la URL." },
+      { b: "Imágenes:", t: "Las fotos proceden de fuentes como Wikimedia Commons y materiales de la Organización de Turismo de Corea con condiciones de reutilización indicadas. Consulta el crédito y el enlace de cada imagen para conocer autoría y licencia. Una foto autorizada no demuestra una visita de K-SPOT y puede mostrar el recinto en vez de su entrada exacta." },
       { b: "Independencia:", t: "no estamos afiliados a ninguna plataforma de streaming ni productora. Los enlaces de afiliado jamás cambian lo que recomendamos — la selección es editorial primero y monetizada después." },
     ],
     contactLead: "Preguntas, correcciones, alianzas:",
   },
   contact: {
     rows: [
-      { title: "Escribe a la editora", note: "Correcciones, alianzas, prensa — respuesta en 2 días hábiles." },
+      { title: "Escribe a la editora", note: "Correcciones, ayuda con compras, colaboraciones y prensa. Una persona revisa los mensajes; el plazo de respuesta varía. Para visitas o reservas del mismo día, contacta directamente con el lugar." },
       { title: "Comunidad", body: "Invitación de Discord", note: "Se muestra solo cuando hay una invitación activa configurada." },
-      { title: "K-SPOT Companion", body: "La barra de búsqueda de guías, abajo a la derecha", note: "Responde desde guías verificadas; para soporte, contacta aparte con el equipo editorial." },
+      { title: "K-SPOT Companion", body: "La barra de búsqueda de guías, abajo a la derecha", note: "Busca en nuestras guías publicadas, con ayuda de IA cuando está habilitada. No consulta disponibilidad en directo ni envía solicitudes de soporte al editor." },
     ],
-    outro1: "¿Encontraste información desactualizada? Cada lugar, restaurante y guía tiene un enlace",
-    outro2: "al pie — aterriza directo en la bandeja de la editora con la página adjunta.",
+    outro1: "Para corregir información, utiliza el enlace",
+    outro2: "si aparece en la página, o envíanos la URL, el cambio y una fuente o fecha de visita por email. Abrir un enlace de correo no envía el mensaje: debes enviarlo desde tu aplicación de correo.",
     outroLinkLabel: "Nuestra política de verificación →",
   },
   effectiveLabel: "Vigente desde",
@@ -28,9 +28,9 @@ export const es: LegalL10n = {
     {
       h: "Qué recopilamos",
       ps: [
-        "Datos de navegación: datos analíticos opcionales (páginas visitadas, referente y tipo de dispositivo) usados para mejorar el sitio tras tu consentimiento.",
-        "Registros del chatbot: las preguntas al asistente «Pregunta al editor» se guardan de forma anónima (sin cuenta, por sesión) para mejorar respuestas y escribir las guías que la gente de verdad necesita. No incluyas datos personales en los mensajes.",
-        "Almacenamiento local: tus favoritos, sellos, elección de cookies y resultado de My Korea Lens se guardan SOLO en tu navegador.",
+        "Analítica: tras tu consentimiento, Google Analytics recibe visitas y eventos de selección, guardado, apertura de mapas o confirmación de compra, con los identificadores pertinentes de página, elemento o transacción. El alojamiento también procesa datos técnicos de las solicitudes para servir y proteger el sitio.",
+        "K-SPOT Companion: al enviar una pregunta, se transmiten al servidor los mensajes recientes, la página actual, los identificadores guardados y la selección y resultado de My Korea Lens. Las preguntas, respuestas y valoraciones enviadas pueden registrarse para soporte y revisión, y enviarse al canal de avisos del operador cuando está configurado. No hace falta una cuenta, pero no se garantiza el anonimato. No introduzcas datos personales ni de pago.",
+        "El almacenamiento local conserva tus lugares, sellos, elección de cookies y resultado de My Korea Lens en este navegador, sin sincronización automática con una cuenta u otro dispositivo. Al usar Companion se envía el contexto guardado descrito arriba; el consentimiento analítico permite enviar eventos de uso. Borrar el navegador no elimina los registros ya enviados al servidor.",
         "Direcciones de email: solo cuando usas un formulario configurado o completas una compra de Trip Edition. Se usan únicamente para responder, suscribirte o gestionar ese pedido.",
         "Pagos: los procesa íntegramente nuestro merchant of record (Creem). Nunca vemos ni guardamos números de tarjeta; solo recibimos la confirmación del pedido y el email necesario para entregar tu compra.",
       ],
@@ -38,14 +38,14 @@ export const es: LegalL10n = {
     {
       h: "Cookies y publicidad",
       ps: [
-        "Las cookies de analítica o publicidad se cargan solo después de que des tu consentimiento. Puedes retirarlo en cualquier momento desde Configuración de cookies en el pie de página.",
+        "Las cookies de analítica se cargan tras tu consentimiento en Configuración de cookies. La publicidad utiliza un mensaje de consentimiento de Google separado cuando esté configurado; puedes revisar o retirar esa elección en Privacidad publicitaria, en el pie de página. Sin consentimiento publicitario confirmado, este sitio no solicita anuncios.",
         "Tras la aprobación de Google AdSense, Google y sus socios podrán usar cookies publicitarias en contenidos editoriales gratuitos aptos. No mostramos anuncios en la cabecera de inicio, My Korea Lens, Trip Edition, el pago, la entrega de compras ni la información esencial de seguridad. También puedes gestionar los anuncios personalizados en adssettings.google.com.",
       ],
     },
     {
       h: "Con quién compartimos",
       ps: [
-        "No vendemos datos personales. Proveedores que usamos cuando están configurados: hosting (Vercel), pagos (Creem), email (Resend) y avisos al operador (webhook de Discord), solo cuando están configurados. Los enlaces de afiliados salientes (Klook, Trazy, Olive Young Global, StyleKorean, YesStyle, Agoda y similares) se rigen por las políticas de esos sitios una vez sales del nuestro.",
+        "No vendemos datos personales. Según la función utilizada, los proveedores incluyen Vercel (alojamiento), Creem (pagos), Resend (formularios y correo configurados), Discord (avisos configurados) y Google (analítica consentida y anuncios habilitados). Cuando Companion con IA está habilitado, Anthropic procesa los mensajes recientes y el contexto de la página y del Lens guardado para responder. Al abrir enlaces externos de mapas, reservas o afiliados se aplican las políticas del destino.",
       ],
     },
     {
@@ -58,7 +58,7 @@ export const es: LegalL10n = {
     {
       h: "Retención y menores",
       ps: [
-        "Los registros de chat se conservan hasta 12 meses para mejorar el producto y luego se eliminan. Los registros de compra los conserva nuestro merchant of record según exige la ley fiscal.",
+        "Los registros de chat y contacto pueden permanecer en los registros del servidor y en los servicios de avisos o correo configurados. Actualmente no hay un calendario fijo de eliminación automática; no prometemos borrarlos a los 12 meses. Para solicitar la eliminación de un mensaje que conservemos, escribe a {email} con la fecha aproximada y los datos necesarios para localizarlo. Los registros de proveedores y de compras se sujetan a los requisitos de conservación de esos proveedores.",
         "El sitio no está dirigido a menores de 13 años y no recopilamos sus datos a sabiendas.",
       ],
     },
@@ -74,7 +74,7 @@ export const es: LegalL10n = {
     {
       h: "2. Exactitud — máximo esfuerzo, sin garantía",
       ps: [
-        "La información de viajes cambia: los sitios cierran, los precios se mueven, los sistemas de reserva cambian sus reglas. Verificamos contra fuentes oficiales y revisamos trimestralmente (cada página muestra su fecha de última verificación), pero confirmar los detalles importantes para tu viaje antes de confiar en ellos es tu responsabilidad. En la máxima medida permitida por la ley, no respondemos por pérdidas derivadas de información desactualizada o inexacta.",
+        "La información de viaje cambia. Las fuentes y fechas de revisión, cuando se muestran, describen una consulta en línea, no una visita de campo ni disponibilidad en directo. No garantizamos un calendario fijo de revisión. Confirma apertura, acceso, precios y reservas con el lugar antes de viajar; las rutas y los tiempos son orientativos, no una garantía. En la máxima medida permitida por la ley, no respondemos por pérdidas derivadas de información desactualizada o inexacta.",
       ],
     },
     {
@@ -101,7 +101,7 @@ export const es: LegalL10n = {
       h: "6. Uso aceptable y propiedad intelectual",
       ps: [
         "No hagas scraping masivo del sitio, no lo presentes como propio ni lo uses con fines ilícitos. Nuestro texto original, la curaduría de la base de datos y el diseño están protegidos; las citas breves con enlace siempre son bienvenidas.",
-        "Las fotografías con licencia abierta permanecen bajo sus licencias originales (CC BY / CC BY-SA / CC0 / dominio público) con la atribución mostrada en cada imagen — esas licencias, y no estos términos, rigen su reutilización.",
+        "Las fotos conservan los derechos y condiciones de reutilización indicados en sus créditos, incluidos Creative Commons, dominio público y KOGL cuando corresponda. Esas condiciones, y no las de este sitio, rigen su reutilización.",
       ],
     },
     {

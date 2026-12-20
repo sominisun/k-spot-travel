@@ -1,0 +1,24 @@
+.root { margin-top: 36px; color: #17243d; }
+.root h2 { margin: 0 0 18px; font-family: var(--fd); font-size: clamp(23px, 3vw, 32px); line-height: 1.2; }
+.choices { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.choices button { min-height: 44px; padding: 10px 16px; border: 1px solid #dce4e9; border-radius: 8px; color: #176482; background: white; font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
+.choices button[aria-pressed=true] { background: #3158e7; border-color: #3158e7; color: white; }
+.root :is(button,a):focus-visible { outline: 3px solid #3158e7; outline-offset: 4px; }
+.layout { display: grid; grid-template-columns: minmax(0,1.35fr) minmax(0,1fr); gap: 28px; align-items: start; }
+.layout svg { display: block; width: 100%; border: 1px solid #dce4e9; border-radius: 8px; overflow: hidden; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 12px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { display: inline-block; width: 18px; height: 5px; }
+.mapNote, .attribution { font-size: 12px; line-height: 1.55; color: #5c6b78; }
+.attribution { text-decoration: underline; }
+.decision h3 { margin: 0 0 12px; font-family: var(--fd); font-size: 23px; line-height: 1.2; }
+.decision strong { display: block; color: #176482; font-size: 16px; }
+.decision p { font-size: 14px; line-height: 1.6; }
+.handoff { margin: 18px 0; border-block: 1px solid #dce4e9; }
+.handoff div { display: grid; grid-template-columns: 85px minmax(0,1fr); gap: 12px; padding: 10px 0; font-size: 14px; line-height: 1.5; }
+.handoff dt { color: #176482; font-weight: 700; }
+.handoff dd { margin: 0; }
+.switchPlan { background: transparent; border: 0; color: #3158e7; font: inherit; font-size: 14px; text-align: left; text-decoration: underline; cursor: pointer; min-height: 44px; padding: 8px 0; }
+.decision a { display: block; width: fit-content; padding: 12px 0; min-height: 44px; color: #3158e7; font-weight: 700; text-decoration: underline; }
+@media (max-width: 680px) { .layout { grid-template-columns: 1fr; gap: 22px; } .choices button { flex: 1; padding-inline: 8px; } }
+.root { scroll-margin-top: 100px; }

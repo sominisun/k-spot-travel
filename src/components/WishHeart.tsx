@@ -1,10 +1,23 @@
 "use client";
+import { taiwanCopy } from "@/i18n/traditional";
 
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
+import { isLocale } from "@/i18n/config";
 import { isWished, toggleWish, WISH_EVENT } from "@/lib/client-store";
 
-export function WishHeart({ id, size = 16 }: { id: string; size?: number }) {
+const ACTIONS = {
+  en: ["Save", "Remove from saved"],
+  ko: ["저장", "저장 목록에서 삭제"],
+  ja: ["保存", "保存リストから削除"],
+  zh: ["保存", "从已保存列表中移除"], "zh-hant": taiwanCopy(["保存", "从已保存列表中移除"]),
+  es: ["Guardar", "Quitar de guardados"],
+};
+
+export function WishHeart({ id, size = 16, label }: { id: string; size?: number; label?: string }) {
   const [on, setOn] = useState(false);
+  const language = usePathname().split("/")[1];
+  const actions = ACTIONS[isLocale(language) ? language : "en"];
 
   useEffect(() => {
     const sync = () => setOn(isWished(id));
@@ -16,7 +29,7 @@ export function WishHeart({ id, size = 16 }: { id: string; size?: number }) {
   return (
     <button
       type="button"
-      aria-label="Save"
+      aria-label={`${actions[on ? 1 : 0]}${label ? `: ${label}` : ""}`}
       aria-pressed={on}
       onClick={(e) => {
         e.preventDefault();

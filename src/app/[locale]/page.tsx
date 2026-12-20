@@ -1,9 +1,21 @@
+import { taiwanCopy } from "@/i18n/traditional";
+import { HOME_INTRO_COPY } from "@/data/home-intro-copy";
+import { EDITION_PURCHASE_COPY } from "@/data/edition-purchase-copy";
+import { HOME_CITY_COPY } from "@/data/home-city-copy";
+import { allShows, allSpots } from "@/lib/data";
+import { lShow, regionLabel } from "@/lib/localize";
+import { KOREA_LENS_PROFILES } from "@/data/korea-lens-profiles";
+import { KOREA_LENSES } from "@/data/korea-lens";
+import { localizeKoreaLens } from "@/lib/localize-korea-lens";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { HomeDiscovery, type HomeSearchItem } from "@/components/HomeDiscovery";
 import { SourcedImage } from "@/components/SourcedImage";
 import { Icon } from "@/components/ui";
 import { isLocale, l, type Locale } from "@/i18n/config";
+import { showSearchText } from "@/lib/discovery";
+import { DISCOVERY_COPY, discoveryCount } from "@/lib/discovery-copy";
+import { DISCOVERY_LABELS } from "@/lib/navigation";
 import styles from "@/components/HomeIA.module.css";
 
 type HomeCopy = {
@@ -61,8 +73,8 @@ const EN: HomeCopy = {
   primary: "Explore Korea Lens",
   secondary: "Build My Korea Lens",
   searchPlaceholder: "Search a title, feeling, or city",
-  searchLabel: "Matching Korea Lens",
-  emptyLabel: "No close match yet. Browse the three editorial pilots below.",
+  searchLabel: "Search titles and regions",
+  emptyLabel: "No match yet. Try a title, Korean name or region, or browse the trips below.",
   popularLabel: "Start with",
   noteEyebrow: "KOREA LENS 01 · JEJU",
   noteTitle: "Choose a coast. Keep the feeling.",
@@ -113,8 +125,8 @@ const KO: HomeCopy = {
   primary: "Korea Lens 둘러보기",
   secondary: "나의 Korea Lens 만들기",
   searchPlaceholder: "작품·감정·도시로 검색",
-  searchLabel: "연결되는 Korea Lens",
-  emptyLabel: "가까운 결과가 없습니다. 아래 대표 Lens 3편부터 살펴보세요.",
+  searchLabel: "작품·지역 검색",
+  emptyLabel: "검색 결과가 없습니다. 작품명이나 지역을 짧게 입력하거나 지역으로 장소를 찾아보세요.",
   popularLabel: "먼저 보기",
   noteEyebrow: "KOREA LENS 01 · 제주",
   noteTitle: "한쪽 해안을 고르고, 감정은 간직하세요.",
@@ -160,15 +172,15 @@ const KO: HomeCopy = {
 const COPY: Record<Locale, HomeCopy> = {
   en: EN,
   ko: KO,
-  ja: { ...EN, searchPlaceholder: "作品・気分・都市から検索", popularLabel: "まず見る", primary: "Korea Lensを見る", secondary: "My Korea Lensを作る" },
-  zh: { ...EN, searchPlaceholder: "按作品、感受或城市搜索", popularLabel: "从这里开始", primary: "浏览 Korea Lens", secondary: "创建我的 Korea Lens" },
-  es: { ...EN, searchPlaceholder: "Busca por título, emoción o ciudad", popularLabel: "Empieza con", primary: "Explorar Korea Lens", secondary: "Crear mi Korea Lens" },
+  ja: { ...EN, searchPlaceholder: "作品・気分・都市から検索", searchLabel: "作品と地域を検索", emptyLabel: "一致する項目がありません。作品名、韓国語名、地域を入力するか、下の旅から選んでください。", popularLabel: "まず見る", primary: "Korea Lensを見る", secondary: "My Korea Lensを作る" },
+  zh: { ...EN, searchPlaceholder: "按作品、感受或城市搜索", searchLabel: "搜索作品和地区", emptyLabel: "暂未找到匹配项。请尝试作品名、韩文名或地区，也可以浏览下方行程。", popularLabel: "从这里开始", primary: "浏览 Korea Lens", secondary: "创建我的 Korea Lens" }, "zh-hant": taiwanCopy({ ...EN, searchPlaceholder: "按作品、感受或城市搜索", searchLabel: "搜索作品和地区", emptyLabel: "暂未找到匹配项。请尝试作品名、韩文名或地区，也可以浏览下方行程。", popularLabel: "从这里开始", primary: "浏览 Korea Lens", secondary: "创建我的 Korea Lens" }),
+  es: { ...EN, searchPlaceholder: "Busca por título, emoción o ciudad", searchLabel: "Buscar títulos y regiones", emptyLabel: "No hay coincidencias. Prueba con un título, nombre coreano o región, o explora los viajes de abajo.", popularLabel: "Empieza con", primary: "Explorar Korea Lens", secondary: "Crear mi Korea Lens" },
 };
 
 const CITIES = [
-  { name: "Seoul" as const, image: "hero-seoul", meta: "12 LENSES · SUBWAY-FIRST", query: "seoul" },
-  { name: "Jeju" as const, image: "hero-jeju", meta: "5 LENSES · ONE COAST AT A TIME", query: "jeju" },
-  { name: "Busan" as const, image: "taejongdae", meta: "3 LENSES · HARBOR TO HILLSIDE", query: "busan" },
+  { name: "Seoul" as const, image: "hero-seoul", query: "seoul" },
+  { name: "Jeju" as const, image: "hero-jeju", query: "jeju" },
+  { name: "Busan" as const, image: "taejongdae", query: "busan" },
 ];
 
 const EDITIONS = [
@@ -179,11 +191,28 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const { locale: raw } = await params;
   if (!isLocale(raw)) notFound();
   const locale: Locale = raw;
-  const copy = COPY[locale];
+  const copy: HomeCopy = { ...COPY[locale], ...(locale === "ja" || locale === "zh" || locale === "zh-hant" || locale === "es" ? HOME_INTRO_COPY[locale] : {}), ...HOME_CITY_COPY[locale] };
+  if (locale !== "en") copy.lenses = copy.lenses.map((card) => {
+    const slug = card.href.split("/").pop();
+    const source = KOREA_LENSES.find(lens => lens.slug === slug);
+    const show = allShows.find(show => show.slug === slug);
+    if (!source || !show) return card;
+    const lens = localizeKoreaLens(source, locale);
+    return { ...card, title: lShow(show, locale).title, eyebrow: lens.presentation.fieldNoteTitle,
+      meta: [lens.presentation.placeLabel, lens.durationLabel], text: lens.dek,
+      decision: lens.choices.map(choice => choice.label).join(" / ") };
+  });
+  const discovery = DISCOVERY_COPY[locale];
   const localPath = (path: string) => l(locale, path);
   const searchItems: HomeSearchItem[] = [
-    ...copy.lenses.map((lens) => ({ title: lens.title, eyebrow: lens.eyebrow, description: lens.decision, href: localPath(lens.href), keywords: lens.keywords })),
-    ...CITIES.map((city) => ({ title: city.name, eyebrow: copy.citiesKicker, description: copy.cityDescriptions[city.name], href: localPath(`/spots?region=${city.query}`), keywords: `${city.name} city 도시 城市 ciudad` })),
+    ...allShows.map((show) => {
+      const profile = KOREA_LENS_PROFILES.find((item) => item.slug === show.slug);
+      const localized = lShow(show, locale);
+      const sourceLens = profile ? KOREA_LENSES.find((item) => item.slug === show.slug) : undefined;
+      const lens = sourceLens ? localizeKoreaLens(sourceLens, locale) : undefined;
+      return { title: localized.title, eyebrow: profile ? "Korea Lens" : discovery.guides, description: lens?.dek ?? localized.whyVisit, href: localPath(`/shows/${show.slug}`), keywords: showSearchText(show, locale) };
+    }),
+    ...CITIES.map((city) => ({ title: regionLabel(city.query, locale), eyebrow: copy.citiesKicker, description: copy.cityDescriptions[city.name], href: localPath(`/spots?region=${city.query}`), keywords: `${city.name} ${regionLabel(city.query, "ko")} ${regionLabel(city.query, locale)} city 도시 城市 ciudad` })),
   ];
 
   return (
@@ -194,44 +223,15 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             <p className={styles.kicker}>{copy.kicker}</p>
             <h1>{copy.title}</h1>
             <p>{copy.intro}</p>
-            <HomeDiscovery items={searchItems} placeholder={copy.searchPlaceholder} searchLabel={copy.searchLabel} emptyLabel={copy.emptyLabel} popularLabel={copy.popularLabel} />
+            <HomeDiscovery items={searchItems} placeholder={copy.searchPlaceholder} searchLabel={copy.searchLabel} emptyLabel={copy.emptyLabel} popularLabel={copy.popularLabel} searchHref={localPath("/shows")} />
             <div className={styles.heroActions}>
-              <a className={styles.primaryAction} href="#featured-lenses">{copy.primary}<Icon name="arrow" size={16} /></a>
-              <Link className={styles.secondaryAction} href={localPath("/planner")}>{copy.secondary}</Link>
+              <Link className={styles.primaryAction} href={localPath("/shows")}>{discovery.titleEntry}<Icon name="arrow" size={16} /></Link>
+              <Link className={styles.secondaryAction} href={localPath("/spots")}>{discovery.placeEntry}</Link>
             </div>
+            <p className={styles.plannerEntry}>{discovery.unsure} <Link href={localPath("/planner")}>My Korea Lens →</Link></p>
           </div>
           <div className={styles.heroVisual} aria-label="Featured Jeju Korea Lens">
             <div className={styles.paperBack} /><div className={styles.paperMap} /><div className={styles.paperInk} aria-hidden="true" /><div className={styles.paperSun} /><div className={styles.paperBlue} />
-            <svg className={styles.flightRoute} viewBox="0 0 540 540" aria-hidden="true">
-              <defs>
-                <path id="home-flight-path" d="M18 494C80 470 142 434 185 383C219 343 220 298 193 274C167 251 126 262 116 300C104 343 146 376 190 360C248 340 278 282 321 224C370 158 431 103 518 56" />
-                <filter id="home-brush-edge" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency=".015 .09" numOctaves="1" seed="8" result="noise" /><feDisplacementMap in="SourceGraphic" in2="noise" scale="1.35" /></filter>
-                <mask id="home-flight-reveal"><path className={styles.routeMask} pathLength="1" d="M18 494C80 470 142 434 185 383C219 343 220 298 193 274C167 251 126 262 116 300C104 343 146 376 190 360C248 340 278 282 321 224C370 158 431 103 518 56" /></mask>
-              </defs>
-              <g className={styles.flightUnderlay} mask="url(#home-flight-reveal)">
-                <path className={`${styles.flightLineShadow} ${styles.brush1}`} d="M18 494C55 480 89 460 119 438" />
-                <path className={`${styles.flightLineShadow} ${styles.brush2}`} d="M119 438C151 415 174 394 185 383" />
-                <path className={`${styles.flightLineShadow} ${styles.brush3}`} d="M185 383C219 343 220 298 193 274" />
-                <path className={`${styles.flightLineShadow} ${styles.brush4}`} d="M193 274C167 251 126 262 116 300C104 343 146 376 190 360" />
-                <path className={`${styles.flightLineShadow} ${styles.brush5}`} d="M190 360C248 340 278 282 321 224" />
-                <path className={`${styles.flightLineShadow} ${styles.brush6}`} d="M321 224C370 158 431 103 518 56" />
-              </g>
-              <g className={styles.flightBrush} mask="url(#home-flight-reveal)" filter="url(#home-brush-edge)">
-                <path className={`${styles.flightLine} ${styles.brush1}`} d="M18 494C55 480 89 460 119 438" />
-                <path className={`${styles.flightLine} ${styles.brush2}`} d="M119 438C151 415 174 394 185 383" />
-                <path className={`${styles.flightLine} ${styles.brush3}`} d="M185 383C219 343 220 298 193 274" />
-                <path className={`${styles.flightLine} ${styles.brush4}`} d="M193 274C167 251 126 262 116 300C104 343 146 376 190 360" />
-                <path className={`${styles.flightLine} ${styles.brush5}`} d="M190 360C248 340 278 282 321 224" />
-                <path className={`${styles.flightLine} ${styles.brush6}`} d="M321 224C370 158 431 103 518 56" />
-              </g>
-              <g className={styles.movingPlane} visibility="hidden">
-                <image className={styles.aircraftImage} href="/illustrations/kspot-airplane-topview-v1.png" x="-41" y="-27" width="82" height="54" preserveAspectRatio="xMidYMid meet" />
-                <animateMotion dur="3.7s" begin="1.15s" fill="freeze" rotate="auto"><mpath href="#home-flight-path" /></animateMotion>
-              </g>
-              <g className={styles.restingPlane} transform="translate(518 56) rotate(-32)">
-                <image className={styles.aircraftImage} href="/illustrations/kspot-airplane-topview-v1.png" x="-41" y="-27" width="82" height="54" preserveAspectRatio="xMidYMid meet" />
-              </g>
-            </svg>
             <div className={styles.heroPhoto}><span className={styles.photoTape} aria-hidden="true" /><SourcedImage slug="seongsan-ilchulbong" alt="Hydrangeas and Seongsan Ilchulbong at blue hour" ratio="aspect-[4/3]" sizes="(min-width: 980px) 45vw, 90vw" priority /></div>
             <div className={styles.heroPhotoSecondary}><span className={styles.photoCorner} aria-hidden="true" /><SourcedImage slug="seopjikoji" alt="The coastal path at Seopjikoji on Jeju Island" ratio="aspect-[4/3]" sizes="(min-width: 980px) 20vw, 48vw" /></div>
             <div className={styles.heroPhotoAccent}><SourcedImage slug="namsan-seoul-tower" alt="A photographic Seoul detail from N Seoul Tower" ratio="aspect-[3/4]" sizes="(min-width: 980px) 10vw, 24vw" /></div>
@@ -258,19 +258,19 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <div className="mt-7"><Link className={styles.textLink} href={localPath("/shows")}>{copy.viewAll}<Icon name="arrow" size={15} /></Link></div>
       </section>
 
+      <section id="cities" className={styles.citiesSection}><div className={styles.section}>
+        <div className={styles.sectionHead}><div><p className={styles.sectionKicker}>{DISCOVERY_LABELS[locale].places}</p><h2>{discovery.placeEntry}</h2></div><p>{discovery.regionIntro}</p></div>
+        <div className={styles.cityGrid}>{CITIES.map((city) => <Link className={styles.cityCard} key={city.name} href={localPath(`/spots?region=${city.query}`)}><SourcedImage slug={city.image} alt={city.name} ratio="aspect-[4/3]" sizes="(min-width: 720px) 33vw, 92vw" captionLink={false} /><div className={styles.cityCopy}><span>{discoveryCount(locale, "places", allSpots.filter((spot) => spot.region === city.query).length)}</span><h3>{regionLabel(city.query, locale)}</h3><p>{copy.cityDescriptions[city.name]}</p></div></Link>)}</div>
+      </div></section>
+
       <section id="screen-connections" className={styles.connectionBand}><div className={styles.section}>
         <div className={styles.sectionHead}><div><p className={styles.sectionKicker}>{copy.connectionsKicker}</p><h2>{copy.connectionsTitle}</h2></div><p>{copy.connectionsIntro}</p></div>
         <div className={styles.connectionGrid}>{copy.connections.map((connection) => <article className={styles.connectionCard} key={connection.badge}><span>{connection.badge}</span><h3>{connection.title}</h3><p>{connection.text}</p><strong>{connection.example}</strong></article>)}</div>
       </div></section>
 
-      <section id="cities" className={styles.citiesSection}><div className={styles.section}>
-        <div className={styles.sectionHead}><div><p className={styles.sectionKicker}>{copy.citiesKicker}</p><h2>{copy.citiesTitle}</h2></div><p>{copy.citiesIntro}</p></div>
-        <div className={styles.cityGrid}>{CITIES.map((city) => <Link className={styles.cityCard} key={city.name} href={localPath(`/spots?region=${city.query}`)}><SourcedImage slug={city.image} alt={city.name} ratio="aspect-[4/3]" sizes="(min-width: 720px) 33vw, 92vw" captionLink={false} /><div className={styles.cityCopy}><span>{city.meta}</span><h3>{city.name}</h3><p>{copy.cityDescriptions[city.name]}</p></div></Link>)}</div>
-      </div></section>
-
       <section id="trip-editions" className={styles.section}>
         <div className={styles.sectionHead}><div><p className={styles.sectionKicker}>{copy.editionsKicker}</p><h2>{copy.editionsTitle}</h2></div><p>{copy.editionsIntro}</p></div>
-        <div className={styles.editionGrid}>{EDITIONS.map((edition) => <Link className={styles.editionCard} key={edition.title} href={localPath(edition.href)}><span>{copy.editionLabel} · {edition.days}</span><h3>{edition.title}</h3><p>{edition.text}</p><strong>{copy.openEdition} →</strong></Link>)}</div>
+        <div className={styles.editionGrid}>{EDITIONS.map((edition) => <Link className={styles.editionCard} key={edition.title} href={localPath(edition.href)}><span>{copy.editionLabel} · {locale === "en" ? edition.days : EDITION_PURCHASE_COPY[locale].format + " · $4.90"}</span><h3>{edition.title}</h3><p>{locale === "en" ? edition.text : EDITION_PURCHASE_COPY[locale].promise}</p><strong>{copy.openEdition} →</strong></Link>)}</div>
       </section>
 
       <section className={styles.finalCta}><div><h2>{copy.finalTitle}</h2><p>{copy.finalText}</p></div><Link href={localPath("/planner")}>{copy.finalCta}</Link></section>

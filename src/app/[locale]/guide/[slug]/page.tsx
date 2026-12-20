@@ -1,3 +1,5 @@
+import { CORE_GUIDE_SLUGS, getGuideDecision } from "@/data/guide-decisions";
+import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -27,7 +29,7 @@ export async function generateMetadata({
   const source = getArticle(slug);
   if (!source) return {};
   const a = isLocale(locale) ? lArticle(source, locale) : source;
-  return { title: a.title, description: a.excerpt };
+  return pageMetadata(locale, `/guide/${slug}`, { title: a.title, description: a.excerpt });
 }
 
 export default async function ArticlePage({
@@ -40,6 +42,7 @@ export default async function ArticlePage({
   const source = getArticle(slug);
   if (!source) notFound();
   const article = lArticle(source, locale);
+  const decision = getGuideDecision(slug, locale);
   const translated = locale === "en" || hasArticleL10n(slug, locale);
 
   // One clearly-disclosed affiliate callout on the pages where it answers
@@ -80,11 +83,14 @@ export default async function ArticlePage({
         ) : null}
       </EditorialDetailHeader>
 
+      {decision && <nav className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-indigo" aria-label={decision.labels.steps}>
+        {(CORE_GUIDE_SLUGS.includes(slug) || decision.copy.headings ? [0, 3, 5] : [2, 3, 4]).map(index => <a key={index} href={`#guide-section-${index}`} className="py-2 underline underline-offset-4">{article.sections[index].heading} ↓</a>)}
+      </nav>}
       <AdSlot slot={ADSENSE.slotArticle} className="mt-6" />
 
       <div className="mt-8 space-y-9">
         {article.sections.map((section, i) => (
-          <section key={i}>
+          <section key={i} id={`guide-section-${i}`} className="scroll-mt-28">
             {section.heading ? (
               <h2 className="font-display text-2xl leading-snug font-bold">
                 {section.heading}
@@ -95,7 +101,7 @@ export default async function ArticlePage({
                 <p
                   key={j}
                   className={`leading-relaxed text-ink-soft ${
-                    i === 0 && j === 0
+                    !decision && i === 0 && j === 0
                       ? "first-letter:float-left first-letter:mr-2 first-letter:font-display first-letter:text-5xl first-letter:leading-[0.9] first-letter:font-bold first-letter:text-indigo"
                       : ""
                   }`}
@@ -127,6 +133,16 @@ export default async function ArticlePage({
           </section>
         ))}
       </div>
+
+      {decision && <section className="mt-8 rounded-[8px] border border-line p-5" data-guide-sources>
+        <h2 className="font-display text-xl font-bold">{decision.labels.sources}</h2>
+        <p className="mt-3 text-sm leading-relaxed text-ink-soft">{decision.labels.note}</p>
+        <p className="mt-2 text-xs text-ink-faint">{decision.labels.checked}: {decision.checkedAt}</p>
+        <ul className="mt-3 space-y-2">{decision.sources.map(item => <li key={item.id} className="text-sm leading-relaxed">
+          <a href={item.url} target="_blank" rel="noopener noreferrer" className="inline-block py-2 font-semibold text-indigo underline underline-offset-4">{item.title} ↗</a>
+          <span className="block text-xs text-ink-faint">{item.publisher}</span>
+        </li>)}</ul>
+      </section>}
 
       {ctaSpec ? (
         <AffiliateCta

@@ -1,12 +1,16 @@
+import { restaurantReview, restaurantLabel } from "@/data/restaurant-review";
+import { routeCopy } from "@/lib/route-review";
+import { taiwanCopy } from "@/i18n/traditional";
 import Link from "next/link";
 import { l, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/dict";
-import { OTT_LABELS } from "@/lib/data";
+import { imageSlugForShow, OTT_LABELS } from "@/lib/data";
 import { categoryLabel, regionLabel, typeLabel } from "@/lib/localize";
 import type { Article, Restaurant, Show, Spot, TravelRoute } from "@/lib/types";
 import { SourcedImage } from "./SourcedImage";
 import { Icon, Pill } from "./ui";
 import { WishHeart } from "./WishHeart";
+import { resortCardContext } from "@/data/resort-card-context";
 
 export function ShowCard({
   show,
@@ -19,15 +23,24 @@ export function ShowCard({
   dict: Dict;
   heroSpot?: string;
 }) {
+  const context = resortCardContext(show.slug, locale);
   return (
     <article className="group relative">
       <Link href={l(locale, `/shows/${show.slug}`)} className="block">
         <SourcedImage
-          slug={heroSpot ?? show.filmingSpots[0]?.spotSlug ?? show.slug}
+          slug={heroSpot ?? imageSlugForShow(show)}
           alt={show.title}
           ratio="aspect-[3/2]"
+          sizes="(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw"
           fallbackTitle={show.title}
           captionLink={false}
+          photoNote={context ? {
+            en: "Shared resort overview, not a scene still. Facilities require separate access.",
+            ko: "두 작품에 공통인 리조트 전경입니다. 시설별 이용 조건은 별도입니다.",
+            ja: "両作品に共通するリゾートの全景です。施設ごとに利用条件が異なります。",
+            zh: "两部作品共用的度假村全景，非剧照。各设施的使用条件不同。", "zh-hant": taiwanCopy("两部作品共用的度假村全景，非剧照。各设施的使用条件不同。"),
+            es: "Vista del resort compartido, no un fotograma. El acceso depende de cada instalación.",
+          }[locale] : undefined}
         />
         <div className="mt-2.5 flex flex-wrap items-center gap-1.5">
           {show.status === "trending" ? (
@@ -36,15 +49,16 @@ export function ShowCard({
             <Pill tone="celadon">{dict.common.evergreen}</Pill>
           )}
           {show.ott.slice(0, 2).map((o) => (
-            <Pill key={o}>{OTT_LABELS[o]}</Pill>
+            <Pill key={o}>{show.ottLabel ?? OTT_LABELS[o]}</Pill>
           ))}
         </div>
         <h3 className="mt-1.5 font-display text-lg leading-snug font-bold group-hover:text-indigo">
           {show.title}
         </h3>
+        {context ? <p className="mt-1 text-xs font-semibold text-indigo">{context}</p> : null}
         <p className="mt-1 line-clamp-2 text-sm text-ink-soft">{show.whyVisit}</p>
         <p className="mt-1.5 text-xs font-semibold text-ink-faint">
-          {show.filmingSpots.length} {dict.shows.filmingSpots.toLowerCase()} · {show.years}
+          {show.spotsLabel ?? `${show.filmingSpots.length} ${dict.shows.filmingSpots.toLowerCase()}`} · {show.years}
         </p>
       </Link>
     </article>
@@ -121,7 +135,7 @@ export function RouteCard({
           </Pill>
           <span>{route.city}</span>
           <span>
-            ${route.budgetUSD[0]}–{route.budgetUSD[1]}
+            {routeCopy("cost", locale)}
           </span>
         </div>
         <h3 className="mt-1.5 font-display text-lg leading-snug font-bold group-hover:text-indigo">
@@ -148,9 +162,9 @@ export function RestaurantCard({
         <WishHeart id={`food:${r.slug}`} />
       </div>
       <Link href={l(locale, `/food/${r.slug}`)} className="block">
-        <div className="flex items-center gap-1.5">
+        <div className="flex flex-wrap items-center gap-1.5 pr-6">
           {r.sourceShow ? <Pill tone="indigo">{r.sourceShow}</Pill> : null}
-          <Pill>{r.priceRange}</Pill>
+          <Pill>{restaurantLabel(restaurantReview(r.slug, locale).mode, locale)}</Pill>
         </div>
         <h3 className="mt-2 font-display text-lg leading-snug font-bold group-hover:text-indigo">
           {r.name}

@@ -20,12 +20,12 @@ export async function notifyOperator(opts: {
   const webhook = process.env.DISCORD_WEBHOOK_URL;
   if (webhook) {
     try {
-      await fetch(webhook, {
+      const response = await fetch(webhook, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ content: `**[${opts.kind}]** ${opts.text.slice(0, 1800)}` }),
       });
-      delivered = true;
+      if (response.ok) delivered = true;
     } catch {
       /* best-effort */
     }

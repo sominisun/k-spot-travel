@@ -1,3 +1,12 @@
+import { isScreenVisit, screenConfig, screenShow, screenSpot, screenVisitForPlace } from "@/data/screen-visits";
+import { restaurantReview, restaurantLabel } from "@/data/restaurant-review";
+import { reviewRoute } from "./route-review";
+import { taiwanCopy } from "@/i18n/traditional";
+import { spotDecisionFacts, showConnectionFacts } from "./spot-decision-facts";
+import { placeDecisionReview } from "@/data/place-decision-review";
+import { applyGuideDecision } from "@/data/guide-decisions";
+import { placeDisplayName } from "@/data/place-names";
+import { localizeBasicShow, localizeBasicSpot } from "./localize-basic-visit";
 // Merges locale content-overlays onto English source data. Every field falls
 // back to English, so a missing translation degrades gracefully, never breaks.
 import type { Locale } from "@/i18n/config";
@@ -8,13 +17,21 @@ import { ko } from "@/data/l10n/ko";
 import { ja } from "@/data/l10n/ja";
 import { zh } from "@/data/l10n/zh";
 import { es } from "@/data/l10n/es";
-import { REGION_LABELS, spotsOfShow, showsAtSpot } from "./data";
+import { REGION_LABELS, spotsOfShow, showsAtSpot, getSpot } from "./data";
+import { reviewedShow, reviewedSpot } from "@/data/basic-guide-reviewed";
+import reviewedCorrectionsJson from "@/data/l10n/reviewed-corrections.json";
+
+type ReviewedCorrection = {
+  spots: Record<string, Partial<Pick<Spot, "description" | "howToGet" | "hours" | "admission" | "tips" | "area">>>;
+  shows: Record<string, { synopsis: string; whyVisit: string; scenes: Record<string, string> }>;
+};
+const REVIEWED_CORRECTIONS = reviewedCorrectionsJson as Record<Exclude<Locale, "en">, ReviewedCorrection>;
 
 const OVERLAYS: Record<Locale, ContentOverlay> = {
   en: EMPTY_OVERLAY,
   ko,
   ja,
-  zh,
+  zh, "zh-hant": taiwanCopy(zh),
   es,
 };
 
@@ -36,8 +53,8 @@ export function hasArticleL10n(slug: string, locale: Locale): boolean {
 
 export function lArticle(article: Article, locale: Locale): Article {
   const o = OVERLAYS[locale].articles[article.slug];
-  if (!o) return article;
-  return {
+  if (!o) return applyGuideDecision(article, locale);
+  return applyGuideDecision({
     ...article,
     title: o.title ?? article.title,
     excerpt: o.excerpt ?? article.excerpt,
@@ -52,73 +69,88 @@ export function lArticle(article: Article, locale: Locale): Article {
       ...r,
       label: o.relatedLabels?.[i] ?? r.label,
     })),
-  };
+  }, locale);
 }
 
 export function lShow(show: Show, locale: Locale): Show {
+  if (isScreenVisit(show.slug)) return screenShow(show.slug, locale);
+  const reviewed = reviewedShow(show);
   const o = OVERLAYS[locale].shows[show.slug];
-  if (!o && locale !== "ko") return show;
-  return {
-    ...show,
-    title: o?.title ?? (locale === "ko" ? show.koreanTitle : show.title),
-    koreanTitle: locale === "ko" ? show.title : show.koreanTitle,
-    synopsis: o?.synopsis ?? show.synopsis,
-    whyVisit: o?.whyVisit ?? show.whyVisit,
-    genres: o?.genres ?? show.genres,
-    filmingSpots: show.filmingSpots.map((f) => ({
+  const basic = localizeBasicShow({
+    ...reviewed,
+    title: o?.title ?? (locale === "ko" ? reviewed.koreanTitle : reviewed.title),
+    koreanTitle: locale === "ko" ? reviewed.title : reviewed.koreanTitle,
+    synopsis: o?.synopsis ?? reviewed.synopsis,
+    whyVisit: o?.whyVisit ?? reviewed.whyVisit,
+    genres: o?.genres ?? reviewed.genres,
+    filmingSpots: reviewed.filmingSpots.map((f) => ({
       ...f,
-      sceneNote: o?.scenes?.[f.spotSlug] ?? f.sceneNote,
+      sceneNote: placeDecisionReview(f.spotSlug)?.copy[locale].claim ?? o?.scenes?.[f.spotSlug] ?? f.sceneNote,
     })),
-  };
+  }, locale);
+  const localized = { ...basic, filmingSpots: basic.filmingSpots.map(spot => ({ ...spot, sceneNote: placeDecisionReview(spot.spotSlug)?.copy[locale].claim ?? spot.sceneNote })) };
+  if (locale === "en") return showConnectionFacts(localized, locale);
+  const correction = REVIEWED_CORRECTIONS[locale].shows[show.slug];
+  if (!correction) return showConnectionFacts(localized, locale);
+  return showConnectionFacts({
+    ...localized,
+    synopsis: correction.synopsis,
+    whyVisit: correction.whyVisit,
+    filmingSpots: localized.filmingSpots.map((spot) => ({
+      ...spot,
+      sceneNote: placeDecisionReview(spot.spotSlug)?.copy[locale].claim ?? correction.scenes[spot.spotSlug] ?? spot.sceneNote,
+    })),
+  }, locale);
 }
 
 export function lSpot(spot: Spot, locale: Locale): Spot {
+  const visit = screenVisitForPlace(spot.slug);
+  if (visit) return screenSpot(visit, screenConfig[visit].places.findIndex(id => id === spot.slug), locale);
+  const reviewed = reviewedSpot(spot);
   const o = OVERLAYS[locale].spots[spot.slug];
-  const koName = locale === "ko" ? spot.koreanName : undefined;
-  if (!o && !koName) return spot;
-  return {
-    ...spot,
-    name: o?.name ?? koName ?? spot.name,
-    description: o?.description ?? spot.description,
-    howToGet: o?.howToGet ?? spot.howToGet,
-    hours: o?.hours ?? spot.hours,
-    admission: o?.admission ?? spot.admission,
-    tips: o?.tips ?? spot.tips,
-    area: o?.area ?? spot.area,
-  };
+  const koName = locale === "ko" ? reviewed.koreanName : undefined;
+  const localized = localizeBasicSpot({
+    ...reviewed,
+    name: placeDisplayName(spot.slug, locale, o?.name ?? koName ?? reviewed.name),
+    description: o?.description ?? reviewed.description,
+    howToGet: o?.howToGet ?? reviewed.howToGet,
+    hours: o?.hours ?? reviewed.hours,
+    admission: o?.admission ?? reviewed.admission,
+    tips: o?.tips ?? reviewed.tips,
+    area: o?.area ?? reviewed.area,
+  }, locale);
+  if (locale === "en") return spotDecisionFacts(localized, locale);
+  const correction = REVIEWED_CORRECTIONS[locale].spots[spot.slug];
+  return spotDecisionFacts(correction ? { ...localized, ...correction } : localized, locale);
 }
 
 export function lRoute(route: TravelRoute, locale: Locale): TravelRoute {
   const o = OVERLAYS[locale].routes[route.slug];
-  if (!o) return route;
-  return {
+  const localized = {
     ...route,
-    title: o.title ?? route.title,
-    tagline: o.tagline ?? route.tagline,
-    bestFor: o.bestFor ?? route.bestFor,
-    tips: o.tips ?? route.tips,
+    title: o?.title ?? route.title,
+    bestFor: o?.bestFor ?? route.bestFor,
     dayPlans: route.dayPlans.map((day, di) => ({
-      ...day,
-      theme: o.themes?.[di] ?? day.theme,
-      stops: day.stops.map((stop, si) => ({
-        ...stop,
-        note: o.notes?.[di]?.[si] ?? stop.note,
-        title: o.stopTitles?.[`${di}-${si}`] ?? stop.title,
-      })),
+      ...day, theme: o?.themes?.[di] ?? day.theme,
     })),
   };
+  return reviewRoute(localized, locale, slug => {
+    const spot = getSpot(slug);
+    return spot ? lSpot(spot, locale) : undefined;
+  });
 }
 
 export function lRestaurant(r: Restaurant, locale: Locale): Restaurant {
   const o = OVERLAYS[locale].restaurants[r.slug];
-  if (!o) return r;
+  const review = restaurantReview(r.slug, locale);
   return {
     ...r,
-    description: o.description ?? r.description,
-    bookingMethod: o.bookingMethod ?? r.bookingMethod,
-    signature: o.signature ?? r.signature,
-    tips: o.tips ?? r.tips,
-    cuisine: o.cuisine ?? r.cuisine,
+    name: review.name, koreanName: review.koreanName,
+    address: review.address, area: review.area, mapQuery: review.mapQuery,
+    bookingUrl: review.bookingUrl,
+    description: review.description, bookingMethod: review.bookingMethod,
+    signature: [], tips: [review.price, review.alternative],
+    cuisine: r.slug === "deepin" ? restaurantLabel("deepinCuisine", locale) : r.slug === "fabri-kitchen" ? restaurantLabel("italian", locale) : o?.cuisine ?? r.cuisine,
   };
 }
 

@@ -1,0 +1,1182 @@
+{
+  "ko": {
+    "common": {
+      "editionLabel": "KOREA LENS · 무료 자유 방문",
+      "fieldNote": "작품에서 시작한 여행 노트",
+      "fieldNoteTags": "작품의 기억 · 나의 속도",
+      "collageNote": "화면의 기억 / 실제 장소",
+      "collageNoteTags": "분명한 출발 · 편안한 귀환",
+      "stampRoute": "화면에서 현장으로",
+      "choiceEyebrow": "내 하루에 맞게 선택",
+      "choiceTitle": "오늘은 어디까지 둘러볼까요?",
+      "choiceHelp": "여유 있는 방문과 짧은 방문 중 고르세요. 표시 시간은 편집상 권장 여유이며 숙소 왕복 시간은 별도입니다.",
+      "thesisTitle": "이곳에 시간을 쓸 만한 이유",
+      "thesisCta": "방문 장소 살펴보기",
+      "experienceTitle": "작품 속 장소에서 나의 여행으로",
+      "experienceHelp": "실제 촬영 근거와 문화 체험으로 제안한 장소를 구분했습니다.",
+      "tripCutTitle": "출발부터 돌아오는 길까지",
+      "actionTitle": "화면 뒤의 일상에 손님으로 머물기",
+      "realityTitle": "확인한 사실과 현장에서 확인할 것",
+      "realityIntro": "촬영 근거와 운영 정보는 별도로 확인합니다. 사진이나 지도 핀은 출입 허가를 뜻하지 않습니다.",
+      "nextTitle": "다른 한국 여행의 기억과 함께 저장하세요",
+      "free": "무료 자유 방문 가이드입니다. 입장권·식사·교통은 별도이며 가까운 유료 상품이 이 코스와 일치하는 것은 아닙니다.",
+      "spoiler": "가벼운 작품 맥락",
+      "pace": "내 속도로 선택",
+      "cue": "현지 체류 기준 · 숙소 왕복 별도",
+      "confirmed": "공식 자료로 확인한 작품 관련 장소",
+      "marketBadge": "촬영지가 아닌 식사 제안",
+      "marketContext": "문화 체험을 위한 편집 제안으로, 빈센조 촬영 장면이라는 뜻은 아닙니다.",
+      "marketWhy": "멀리 있는 촬영지를 하나 더 쫓기보다, 실제 시장에서 한 끼로 하루를 마무리합니다.",
+      "marketDecision": "광장시장 식사는 긴 방문에만 포함됩니다. 짧은 방문에서는 생략하세요.",
+      "publicTitle": "공개된 방문 동선을 따르세요",
+      "publicAction": "안내판과 직원의 지시를 따르세요. 작품 관련 장소여도 주민·상인의 일상보다 방문이 우선하지 않습니다.",
+      "checks": [
+        "작품 연결",
+        "공식 출처 연결 · 문화 체험 별도 표시",
+        "시간 안내",
+        "편집상 여유 시간 · 실제 운행과 대기 변동",
+        "현장 답사",
+        "미실시 · 정확한 문이나 내부 통로 미확정"
+      ],
+      "next": [
+        "내 취향 비교",
+        "My Korea Lens 찾기",
+        "계속 탐색",
+        "전체 Korea Lens 보기"
+      ],
+      "admission": "입장료",
+      "travelLabels": [
+        "가는 길",
+        "돌아오는 길",
+        "왕복 이동 시간",
+        "비용 계산 · 성인 1명",
+        "길찾기와 예매"
+      ],
+      "travelLinks": [
+        "출발역 찾기",
+        "귀환역 찾기",
+        "육지 선착장 찾기",
+        "철도 예매·시간표"
+      ],
+      "hoursNami": "관광공사 안내 08:00–21:00. 계절·날씨에 따라 운항이 달라집니다. 도착하면 돌아올 배편을 확인하세요.",
+      "hoursPlaza": "공개 외부 공간의 현장 안내를 따르세요. 내부 점포와 테라스의 운영시간은 각각 다릅니다."
+    },
+    "guides": {
+      "vincenzo": {
+        "title": "빈센조 — 금가프라자와 일하는 도시",
+        "place": "서울 도심",
+        "hook": "진짜 금가프라자를 만나고, 그 주변의 살아 있는 도시에서 한 끼를 즐기세요.",
+        "why": "확인된 금가프라자 외관을 중심으로 짧은 서울 방문을 구성했습니다. 광장시장은 작품의 공동체 감정을 이어가는 식사 제안이며 촬영지로 소개하지 않습니다.",
+        "limit": "금가프라자는 청계천로 160의 세운청계상가입니다. 세운상가 전체나 다른 옥상과 혼동하지 마세요. 내부·옥상 출입과 정확한 출입문은 확인되지 않았습니다.",
+        "mediaFlag": "세운상가 일대 사진 · 금가프라자는 세운청계상가",
+        "fieldTitle": "사람들이 함께 살아가는 광장",
+        "moment": "공동체로 기억되는 금가프라자",
+        "journey": "을지로4가 → 세운청계상가 → 광장시장 → 종로5가",
+        "shortJourney": "을지로4가 → 금가프라자 외관 → 을지로4가",
+        "time": "현지 2–3시간 · 숙소 왕복 별도",
+        "cost": "공개 외관 방문 중심. 성인 교통카드 기본요금 1,550원 × 왕복 2회 = 3,100원부터(각 10km 이내). 거리 추가요금·카드 구입·식비 별도. 내부 관람권이 포함된 상품이 아닙니다.",
+        "planB": "늦거나 피곤하면 광장시장을 빼고 을지로4가로 돌아오세요. 강한 비에는 외관 방문을 미룹니다.",
+        "decision": "공개 외관을 기준점으로 삼고, 위에서 선택한 동선대로 시장 또는 귀환역으로 이동하세요.",
+        "names": [
+          "세운청계상가 (금가프라자)",
+          "광장시장"
+        ],
+        "area": "서울 도심",
+        "outbound": "숙소 → 지하철 2·5호선 을지로4가역 → 세운청계상가(서울 중구 청계천로 160). 공식 관광 안내의 3번 출구·약 320m를 참고하되 현재 도보 길찾기를 확인하세요.",
+        "return": "시장 포함: 종로5가역 1호선 → 숙소. 짧은 방문: 을지로4가역 2·5호선 → 숙소. 출발 전에 숙소를 도착지로 한 귀환 경로를 저장하세요.",
+        "allowance": "2–3시간 또는 45–60분은 현지 체류 시간입니다. 숙소→을지로4가와 귀환역→숙소는 각각 조회해 더하세요.",
+        "budget": "기본운임 2회 3,100원 + 식사·음료 10,000–20,000원 = 13,100–23,100원부터. 식비는 편집상 예산 예시로 실제 메뉴 가격이 아닙니다. 거리 추가요금·카드 구입·쇼핑은 별도입니다.",
+        "options": [
+          [
+            "금가프라자와 시장 한 끼",
+            "현지 2–3시간",
+            "작품 속 공동체를 떠올리며 서울 도심과 시장을 함께 걷는 반나절.",
+            "시장이 닫았거나 걷기 부담스러우면 외관만 보는 짧은 방문으로 바꾸세요."
+          ],
+          [
+            "금가프라자 외관만 가볍게",
+            "현지 45–60분",
+            "늦게 출발했거나 다른 일정 사이에 한 장소만 만나고 싶을 때.",
+            "강한 비에는 미루세요. 닫힌 테라스의 다른 진입로를 찾지 않습니다."
+          ]
+        ],
+        "plans": [
+          [
+            [
+              "출발 · 을지로4가",
+              "세운청계상가로 이동",
+              "공식 안내는 3번 출구 기준입니다. 청계천로 160까지 현재 도보 경로를 확인하세요. 건물 핀은 확인된 출입문이 아닙니다."
+            ],
+            [
+              "30–45분 여유",
+              "실제 금가프라자 외관 보기",
+              "허용된 공개 공간에서 보세요. 실제 영업 건물이며 내부 촬영 공간이나 옥상이 개방됐다고 가정하지 않습니다."
+            ],
+            [
+              "도보 · 실시간 경로 확인",
+              "광장시장으로 이어가기",
+              "현재 길찾기로 지상 보행로를 이용하세요. 지도 연결선은 방향 참고용이며 내부나 공중 연결 통로를 확인한 경로가 아닙니다."
+            ],
+            [
+              "45–60분 여유",
+              "열린 점포에서 한 끼",
+              "가격·재료·좌석을 확인한 뒤 주문하세요. 촬영지 주장이 아닌 식사 제안이며 점포에 직접 결제합니다."
+            ],
+            [
+              "마무리 · 종로5가",
+              "지하철로 숙소 귀환",
+              "1호선 종로5가역에서 숙소까지 확인하세요. 2–3시간에는 현지 식사·산책만 포함되고 숙소 왕복과 긴 대기는 별도입니다."
+            ]
+          ],
+          [
+            [
+              "출발",
+              "정확한 건물 목적지 열기",
+              "세운청계상가, 서울 중구 청계천로 160을 선택하세요. 세운상가의 다른 건물과 구분합니다."
+            ],
+            [
+              "유지",
+              "금가프라자 외관",
+              "공개 공간에서 잠시 머물고 상점 출입구를 비워두세요. 내부·옥상 방문은 추가하지 않습니다."
+            ],
+            [
+              "생략 → 마무리",
+              "시장을 빼고 을지로4가로",
+              "2·5호선 을지로4가역에서 숙소로 돌아가세요. 귀환 시각은 실제 도착과 교통에 따라 달라집니다."
+            ]
+          ]
+        ],
+        "screen": "Visit Seoul은 세운청계상가를 빈센조의 금가프라자로 소개합니다. 허용된 공개 공간에서 외관을 보고 내부·옥상 개방은 별도로 확인하세요."
+      },
+      "winter-sonata": {
+        "title": "겨울연가 — 남이섬에 하루를 내어주기",
+        "place": "남이섬",
+        "hook": "나무 사이로 이어지는 첫사랑의 기억. 섬 하나에 충분한 시간을 주세요.",
+        "why": "남이섬 한 곳에서 나무길을 걷고 식사한 뒤 여유 있게 배로 돌아오는 겨울연가 여행입니다. 먼 관광지를 급하게 묶지 않습니다.",
+        "limit": "용평리조트는 평창의 별도 여행입니다. 남이섬 입장료와 섬 체류 시간에는 서울 왕복 교통이 포함되지 않습니다.",
+        "mediaFlag": "남이섬 실제 풍경 · 드라마 스틸이 아닙니다",
+        "fieldTitle": "첫사랑을 기억하는 풍경",
+        "moment": "첫사랑의 감정을 품은 나무길",
+        "journey": "청량리 → 가평역 → 육지 선착장 → 남이섬 → 선착장 → 가평역 → 청량리",
+        "shortJourney": "청량리 → 가평역 → 남이섬 왕복 → 청량리",
+        "time": "섬에서 3–4시간 · 서울 왕복 별도",
+        "cost": "성인 일반 입장 19,000원(일반선박 왕복 포함) + ITX 청량리↔가평 5,700원 × 2 = 30,400원. 용산 출발은 6,900원 × 2로 합계 32,800원. 역↔선착장·숙소↔서울 출발역 이동·식사·체험은 별도입니다.",
+        "planB": "늦거나 피곤하면 나무길 하나와 휴식만 남기고 일찍 배로 돌아오세요. 왕복 배·열차가 맞지 않거나 운항이 중단되면 방문을 미룹니다.",
+        "decision": "위에서 섬 체류 시간을 선택하세요. 두 선택 모두 배편과 육지 귀환 교통이 필요합니다.",
+        "names": [
+          "남이섬"
+        ],
+        "area": "춘천 · 가평 선착장 경유",
+        "outbound": "청량리역 → ITX-청춘 가평역(운영사 안내 약 42분) → 버스·택시로 남이섬 육지 선착장(주행 약 5분, 대기 별도) → 배(약 5분). 길찾기는 섬 주소가 아닌 「남이섬 매표소/선착장」으로 하세요.",
+        "return": "섬 선착장 → 일반선박 → 가평의 육지 선착장 → 버스·택시 → 가평역 → 예약한 ITX로 청량리. 입도 전 배의 귀환편과 열차를 함께 확인하고, 귀환 열차보다 최소 60분 전에 섬 선착장으로 향하는 것을 계획상 여유로 잡으세요. 혼잡·기상에는 더 필요합니다.",
+        "allowance": "청량리 기준 왕복 이동·환승·대기에 총 3–4시간을 편집상 여유로 잡습니다. 섬 체류 3–4시간을 더해 약 6–8시간, 짧은 방문은 약 4½–6시간. 숙소↔청량리는 별도이며 연결이 늦으면 더 걸립니다.",
+        "budget": "청량리 기준 입장+왕복 ITX 30,400원 + 역↔선착장 왕복 10,000–20,000원 + 식사·음료 15,000–25,000원 = 55,400–75,400원. 뒤의 두 항목은 1인이 택시 등을 이용할 때 잡는 편집상 예산이며 고정 운임·메뉴 가격이 아닙니다. 숙소 이동·체험은 별도, 용산 출발은 2,400원 추가. 예약 화면에서 최종 운임을 확인하세요.",
+        "options": [
+          [
+            "나무길·점심·여유로운 섬 산책",
+            "섬에서 3–4시간",
+            "첫사랑의 풍경을 떠올리며 실제 섬도 충분히 즐기고 싶을 때.",
+            "나머지 시간은 왕복 이동에 남겨두세요. 용평을 같은 날 끼워 넣지 않습니다."
+          ],
+          [
+            "나무길과 조금 이른 귀환",
+            "섬에서 1½–2시간",
+            "늦게 도착했거나 걷는 양을 줄이고 싶은 날.",
+            "귀환 배편과 열차가 맞을 때만 입도하세요. 짧은 방문도 서울 왕복 시간은 줄지 않습니다."
+          ]
+        ],
+        "plans": [
+          [
+            [
+              "출발 전",
+              "청량리→가평 왕복 열차부터",
+              "ITX-청춘 왕복 표와 가평역↔육지 선착장 이동을 준비하세요. 약 42분은 열차 구간만의 안내이며 배·대기는 별도입니다."
+            ],
+            [
+              "육지 선착장",
+              "입장권과 귀환편 확인",
+              "일반 19,000원은 일반선박 왕복 포함입니다. 열차 시각에 맞는 귀환 배편과 오늘의 운항을 확인하세요."
+            ],
+            [
+              "첫 산책",
+              "안내 지도로 나무길 찾기",
+              "현장 최신 지도로 겨울연가 관련 산책길을 고르세요. 길과 전시·사진 지점은 다른 방문객도 함께 쓰는 공간입니다."
+            ],
+            [
+              "점심 + 휴식",
+              "열린 식당에서 쉬어가기",
+              "식사는 별도 결제입니다. 가격과 재료를 확인하고 선착장으로 돌아갈 시간을 남기세요."
+            ],
+            [
+              "귀환",
+              "배→육지 선착장→가평→청량리",
+              "귀환 열차보다 최소 60분 전 섬 선착장으로 향하는 계획상 여유를 두고 혼잡하면 늘리세요. 운항 중단 시 직원 지시를 따르며 육로가 있다고 가정하지 않습니다."
+            ]
+          ],
+          [
+            [
+              "승선 전",
+              "가능한 귀환부터 확인",
+              "짧게 머물러도 열차·선착장 이동은 같습니다. 오늘의 배 운항과 가평 출발 열차를 함께 확인하세요."
+            ],
+            [
+              "유지",
+              "나무길 하나와 휴식",
+              "현장 지도에서 짧은 길을 고르세요. 자전거·섬 반대편 산책은 빼고 시간 여유가 있을 때만 식사합니다."
+            ],
+            [
+              "생략 → 합류",
+              "긴 산책을 빼고 배로 합류",
+              "선택한 귀환편에 맞춰 섬 선착장으로 돌아와 가평역과 청량리로 이동하세요. 고정 배 시각을 보장하지 않습니다."
+            ]
+          ]
+        ],
+        "screen": "한국관광공사가 겨울연가 관련 여행지로 소개하는 남이섬입니다. 현재 방문 지도로 나무길과 작품 관련 사진 지점을 확인하세요."
+      }
+    }
+  },
+  "ja": {
+    "common": {
+      "editionLabel": "KOREA LENS · 無料セルフガイド",
+      "fieldNote": "作品から始まる旅のノート",
+      "fieldNoteTags": "作品の記憶 · 自分のペース",
+      "collageNote": "画面の記憶 / 実在の場所",
+      "collageNoteTags": "出発から帰りまで",
+      "stampRoute": "画面から現地へ",
+      "choiceEyebrow": "一日に合わせて選ぶ",
+      "choiceTitle": "今日はどこまで歩きますか？",
+      "choiceHelp": "ゆっくり巡る訪問か、短い訪問かを選択。時間は編集上の目安で、宿からの往復は別です。",
+      "thesisTitle": "ここに時間を使いたい理由",
+      "thesisCta": "訪問先を見る",
+      "experienceTitle": "作品の場所を自分の旅に",
+      "experienceHelp": "撮影の裏付けがある場所と、文化体験として提案する場所を区別しています。",
+      "tripCutTitle": "出発から帰り道まで",
+      "actionTitle": "画面の向こうの日常にお邪魔する",
+      "realityTitle": "確認済みの情報と現地で確かめること",
+      "realityIntro": "撮影根拠と営業情報は別に確認。写真や地図のピンは立入り許可ではありません。",
+      "nextTitle": "ほかの韓国の思い出と一緒に保存",
+      "free": "無料のセルフガイドです。入場・食事・交通費は別途必要です。近くの有料商品がこの行程に合うとは限りません。",
+      "spoiler": "作品の背景を少し",
+      "pace": "自分のペースで",
+      "cue": "現地滞在の目安 · 宿からの往復は別",
+      "confirmed": "公式資料で作品との関連を確認",
+      "marketBadge": "撮影地ではなく食事の提案",
+      "marketContext": "文化体験としての編集提案であり、ヴィンチェンツォの撮影地という意味ではありません。",
+      "marketWhy": "遠くの撮影地を追う代わりに、暮らしの続く市場で食事をして締めくくります。",
+      "marketDecision": "市場の食事は長い訪問のみ。短い訪問では省きます。",
+      "publicTitle": "公開された訪問ルートを利用",
+      "publicAction": "掲示と係員の案内に従ってください。作品ゆかりの場所でも、住民や商店の日常を優先しましょう。",
+      "checks": [
+        "作品との関連",
+        "公式資料を掲載 · 文化体験は別表示",
+        "時間の目安",
+        "編集上の余裕時間 · 運行と待ち時間で変動",
+        "現地調査",
+        "未実施 · 正確な入口と屋内通路は未確認"
+      ],
+      "next": [
+        "好みを比べる",
+        "My Korea Lensを探す",
+        "もっと巡る",
+        "Korea Lens一覧"
+      ],
+      "admission": "入場料",
+      "travelLabels": [
+        "往路",
+        "復路",
+        "往復に見込む時間",
+        "予算 · 大人1人",
+        "経路検索と予約"
+      ],
+      "travelLinks": [
+        "出発駅を探す",
+        "帰りの駅を探す",
+        "陸側の船着場を探す",
+        "列車予約・時刻表"
+      ],
+      "hoursNami": "韓国観光公社の案内は08:00–21:00。季節・天候で運航は変わります。到着時に帰りの船を確認してください。",
+      "hoursPlaza": "公開外部空間は現地案内に従ってください。店内やテラスの営業時間は個別に異なります。"
+    },
+    "guides": {
+      "vincenzo": {
+        "title": "ヴィンチェンツォ — クムガ・プラザと働く街",
+        "place": "ソウル中心部",
+        "hook": "本物のクムガ・プラザへ。その周りの暮らしの中で一食を。",
+        "why": "公式に確認できるプラザの外観を中心にした短いソウル散策です。広蔵市場は作品の共同体の感覚につなげる食事の提案で、撮影地ではありません。",
+        "limit": "クムガ・プラザは清渓川路160の世運清渓商街です。世運商街全体や別の屋上と混同しないでください。内部・屋上への立入りと正確な入口は未確認です。",
+        "mediaFlag": "世運商街一帯の写真 · プラザは世運清渓商街",
+        "fieldTitle": "人々が暮らすプラザ",
+        "moment": "共同体として記憶に残る場所",
+        "journey": "乙支路4街 → 世運清渓商街 → 広蔵市場 → 鍾路5街",
+        "shortJourney": "乙支路4街 → プラザ外観 → 乙支路4街",
+        "time": "現地2–3時間 · 宿からの往復は別",
+        "cost": "公開外観の訪問が中心。大人交通カード基本運賃1,550ウォン×往復2回＝3,100ウォンから（各10km以内）。距離加算・カード購入・食事は別。内部見学券付きの商品ではありません。",
+        "planB": "遅い出発や疲れた日は市場を省き、乙支路4街へ戻ります。大雨なら外観見学を延期。",
+        "decision": "公開外観を起点に、上で選んだ行程に沿って市場または帰りの駅へ進んでください。",
+        "names": [
+          "世運清渓商街（クムガ・プラザ）",
+          "広蔵市場"
+        ],
+        "area": "ソウル中心部",
+        "outbound": "宿 → 地下鉄2・5号線乙支路4街 → 世運清渓商街（ソウル中区清渓川路160）。公式観光案内の3番出口・約320mを参考に、最新の徒歩経路を確認。",
+        "return": "市場を含む場合：1号線鍾路5街 → 宿。短い訪問：2・5号線乙支路4街 → 宿。出発前に宿を目的地にした帰りの経路を保存。",
+        "allowance": "2–3時間または45–60分は現地滞在のみ。宿→乙支路4街と帰りの駅→宿を別々に検索して加算してください。",
+        "budget": "基本運賃2回3,100ウォン＋食事・飲物10,000–20,000ウォン＝13,100–23,100ウォンから。食費は編集上の予算例で実際のメニュー価格ではありません。距離加算・カード購入・買物は別。",
+        "options": [
+          [
+            "プラザと市場で一食",
+            "現地2–3時間",
+            "作品の共同体を思い出しながら都心と市場を歩く半日。",
+            "市場が休み、または歩くのが負担なら外観だけの短い訪問へ。"
+          ],
+          [
+            "プラザの外観だけ",
+            "現地45–60分",
+            "遅い出発や別の予定の合間に、一つの場所を楽しむ。",
+            "大雨なら延期。閉鎖されたテラスの別の入口を探さないでください。"
+          ]
+        ],
+        "plans": [
+          [
+            [
+              "出発 · 乙支路4街",
+              "世運清渓商街へ",
+              "公式案内は3番出口。清渓川路160への最新徒歩経路を確認。建物ピンは確認済みの入口ではありません。"
+            ],
+            [
+              "30–45分の目安",
+              "本物のプラザの外観を見る",
+              "許可された公開空間から見学。営業中の建物であり、室内セットや屋上の公開は保証されません。"
+            ],
+            [
+              "徒歩 · 最新経路を確認",
+              "広蔵市場へ",
+              "地上の公開歩道を利用。地図の線は位置関係の参考で、屋内・連絡橋の通行を確認した経路ではありません。"
+            ],
+            [
+              "45–60分の目安",
+              "営業中の店で食事",
+              "価格・食材・席を確認して注文。撮影地ではなく食事の提案です。店に直接支払います。"
+            ],
+            [
+              "終了 · 鍾路5街",
+              "地下鉄で宿へ",
+              "1号線鍾路5街から宿へ。2–3時間は現地の食事と散策のみで、宿往復や長い待ち時間は別。"
+            ]
+          ],
+          [
+            [
+              "出発",
+              "正しい建物を目的地に",
+              "세운청계상가、清渓川路160を選択。世運商街のほかの建物と区別してください。"
+            ],
+            [
+              "残す",
+              "プラザの外観",
+              "公開空間で立ち止まり、店の入口をふさがないように。内部・屋上見学は追加しません。"
+            ],
+            [
+              "省く → 終了",
+              "市場を省いて乙支路4街へ",
+              "2・5号線で宿へ。帰着時刻は訪問時刻と交通状況によって変わります。"
+            ]
+          ]
+        ],
+        "screen": "Visit Seoulは世運清渓商街をヴィンチェンツォのクムガ・プラザとして紹介しています。公開空間から外観を見学し、内部・屋上の公開は別に確認してください。"
+      },
+      "winter-sonata": {
+        "title": "冬のソナタ — 南怡島に一日を",
+        "place": "南怡島",
+        "hook": "並木道に残る初恋の記憶。一つの島に、十分な時間を。",
+        "why": "南怡島で並木道と食事を楽しみ、余裕を持って船で戻る冬のソナタの旅。遠い観光地を慌ただしく詰め込みません。",
+        "limit": "龍平リゾートは平昌への別旅行です。南怡島の入場料や島の滞在時間にソウル往復の交通は含まれません。",
+        "mediaFlag": "南怡島の実景 · ドラマの場面写真ではありません",
+        "fieldTitle": "初恋を思い出す風景",
+        "moment": "初恋を宿す並木道",
+        "journey": "清凉里 → 加平駅 → 陸側船着場 → 南怡島 → 船着場 → 加平駅 → 清凉里",
+        "shortJourney": "清凉里 → 加平駅 → 南怡島往復 → 清凉里",
+        "time": "島で3–4時間 · ソウル往復は別",
+        "cost": "大人一般入場19,000ウォン（一般船往復込み）＋ITX清凉里↔加平5,700ウォン×2＝30,400ウォン。龍山発は6,900ウォン×2で合計32,800ウォン。駅↔船着場・宿↔ソウル側駅・食事・体験は別。",
+        "planB": "遅れや疲れには並木道一本と休憩だけにして早めの船へ。船と列車が合わない場合や運休時は延期。",
+        "decision": "島で過ごす時間を上で選んでください。どちらも船と陸側の帰りの交通が必要です。",
+        "names": [
+          "南怡島"
+        ],
+        "area": "春川 · 加平の船着場経由",
+        "outbound": "清凉里 → ITX-青春で加平（運営者案内約42分）→ バス・タクシーで陸側船着場（走行約5分、待ち時間別）→ 船約5分。経路検索は島の住所ではなく「남이섬 매표소/선착장」へ。",
+        "return": "島の船着場 → 一般船 → 加平の陸側船着場 → バス・タクシー → 加平駅 → 予約したITXで清凉里。入島前に船と列車を合わせて確認。計画上は列車の少なくとも60分前に島の船着場へ向かい、混雑・天候に応じてさらに余裕を。",
+        "allowance": "清凉里から往復移動・乗換・待ち時間に編集上3–4時間。島3–4時間を足して約6–8時間、短い訪問は約4½–6時間。宿↔清凉里は別で、接続次第で長くなります。",
+        "budget": "清凉里発：入場＋往復ITX30,400ウォン＋駅↔船着場往復10,000–20,000ウォン＋食事・飲物15,000–25,000ウォン＝55,400–75,400ウォン。後の2項目は1人でタクシー等を使う編集上の予算で、固定運賃・メニュー価格ではありません。宿の移動・体験は別、龍山発は2,400ウォン加算。予約画面で最終運賃を確認。",
+        "options": [
+          [
+            "並木道と昼食、ゆっくり島歩き",
+            "島で3–4時間",
+            "初恋の風景と実際の島の両方を楽しみたい日に。",
+            "残りの時間は往復に確保。龍平を同日に追加しないでください。"
+          ],
+          [
+            "並木道と早めの帰り",
+            "島で1½–2時間",
+            "遅い到着や歩く量を減らしたい日に。",
+            "帰りの船と列車がつながる場合のみ入島。滞在を短くしてもソウル往復は短くなりません。"
+          ]
+        ],
+        "plans": [
+          [
+            [
+              "出発前",
+              "清凉里↔加平の往復列車を確保",
+              "ITX往復券と加平駅↔陸側船着場の移動を準備。約42分は列車区間のみで、船・待ち時間は別。"
+            ],
+            [
+              "陸側船着場",
+              "入場券と帰りの船を確認",
+              "一般19,000ウォンは一般船往復込み。帰りの列車に間に合う船と本日の運航を確認。"
+            ],
+            [
+              "最初の散策",
+              "案内図で並木道へ",
+              "最新の島内図で冬のソナタゆかりの道を選択。他の来訪者と道や展示・撮影スポットを共有します。"
+            ],
+            [
+              "昼食 + 休憩",
+              "営業中のレストランで休む",
+              "食事は別料金。価格・食材を確認し、船着場へ戻る時間を残します。"
+            ],
+            [
+              "復路",
+              "船→陸側船着場→加平→清凉里",
+              "計画上、列車の少なくとも60分前に島の船着場へ向かい、混雑時は延長。運休時は係員の案内に従い、陸路があると想定しないでください。"
+            ]
+          ],
+          [
+            [
+              "乗船前",
+              "帰れることを先に確認",
+              "短い訪問でも列車と船着場の移動は同じ。本日の運航と加平発列車を確認。"
+            ],
+            [
+              "残す",
+              "並木道一本と休憩",
+              "案内図で短い道を選択。自転車や島の反対側は省き、帰りに余裕がある場合のみ食事。"
+            ],
+            [
+              "省く → 合流",
+              "長い周遊を省き船へ",
+              "選んだ帰りの船に合わせて島の船着場へ戻り、加平と清凉里へ。固定の船時刻は保証しません。"
+            ]
+          ]
+        ],
+        "screen": "韓国観光公社が冬のソナタゆかりの目的地として紹介する南怡島です。最新の案内図で並木道や作品関連の撮影スポットを確認してください。"
+      }
+    }
+  },
+  "zh": {
+    "common": {
+      "editionLabel": "KOREA LENS · 免费自助游指南",
+      "fieldNote": "从作品出发的旅行笔记",
+      "fieldNoteTags": "作品记忆 · 自己的节奏",
+      "collageNote": "画面记忆 / 真实地点",
+      "collageNoteTags": "明确出发 · 安心返回",
+      "stampRoute": "从画面走向现场",
+      "choiceEyebrow": "按当天安排选择",
+      "choiceTitle": "今天想逛多久？",
+      "choiceHelp": "选择完整或精简参观。时间为编辑建议的预留时间，不含住宿地往返。",
+      "thesisTitle": "值得为这里留出时间的理由",
+      "thesisCta": "查看参观地点",
+      "experienceTitle": "把作品中的地点变成自己的旅程",
+      "experienceHelp": "区分有拍摄依据的地点与作为文化体验推荐的地点。",
+      "tripCutTitle": "从出发到返程",
+      "actionTitle": "做真实日常中的客人",
+      "realityTitle": "已核实与需现场确认的信息",
+      "realityIntro": "拍摄依据与运营信息分别核查。照片和地图标记并不代表允许进入。",
+      "nextTitle": "与其他韩国旅行记忆一起保存",
+      "free": "这是免费自助游指南。门票、餐饮、交通另付。附近的付费产品不一定适合本路线。",
+      "spoiler": "少量作品背景",
+      "pace": "按自己的节奏选择",
+      "cue": "当地停留时间 · 住宿地往返另计",
+      "confirmed": "官方资料确认的作品关联地点",
+      "marketBadge": "餐饮推荐，并非拍摄声明",
+      "marketContext": "这是文化体验的编辑推荐，并非《文森佐》的拍摄场景。",
+      "marketWhy": "不用再赶往远处的拍摄地，在仍有日常生活的市场吃一餐，为行程收尾。",
+      "marketDecision": "市场用餐只属于完整路线。精简路线请跳过。",
+      "publicTitle": "遵循开放的参观路线",
+      "publicAction": "遵守标志与工作人员指引。与作品有关并不代表有权进入，或能优先于居民和商户的日常。",
+      "checks": [
+        "作品关联",
+        "附官方来源 · 文化体验单独标注",
+        "时间安排",
+        "编辑建议的预留时间 · 运营与排队可能变化",
+        "实地核查",
+        "尚未进行 · 具体入口与室内通道未确认"
+      ],
+      "next": [
+        "比较喜好",
+        "寻找 My Korea Lens",
+        "继续探索",
+        "查看全部 Korea Lens"
+      ],
+      "admission": "门票",
+      "travelLabels": [
+        "去程",
+        "返程",
+        "往返预留时间",
+        "预算 · 每名成人",
+        "导航与预订"
+      ],
+      "travelLinks": [
+        "查找出发站",
+        "查找返程站",
+        "查找陆地码头",
+        "列车预订与时刻表"
+      ],
+      "hoursNami": "韩国旅游发展局公布08:00–21:00。航班随季节、天气调整，到达后确认返程船班。",
+      "hoursPlaza": "公共外部空间以现场指示为准。内部商户和露台各有开放时间。"
+    },
+    "guides": {
+      "vincenzo": {
+        "title": "文森佐 — 锦加大厦与城市日常",
+        "place": "首尔市中心",
+        "hook": "看看真正的锦加大厦，再在周围鲜活的城市里吃一餐。",
+        "why": "以有官方依据的锦加大厦外观为核心，安排一次紧凑的首尔散步。广藏市场是延续作品社区氛围的餐饮推荐，并非拍摄地。",
+        "limit": "锦加大厦是清溪川路160号的世运清溪商街，不是整个世运商街或其他楼顶。内部、屋顶准入和具体入口未确认。",
+        "mediaFlag": "世运商街片区照片 · 锦加大厦位于世运清溪商街",
+        "fieldTitle": "人们共同生活的广场",
+        "moment": "作为社区留在记忆中的锦加大厦",
+        "journey": "乙支路4街 → 世运清溪商街 → 广藏市场 → 钟路5街",
+        "shortJourney": "乙支路4街 → 锦加大厦外观 → 乙支路4街",
+        "time": "当地2–3小时 · 住宿地往返另计",
+        "cost": "以参观公共外观为主。成人交通卡基本票价1,550韩元×往返2次＝3,100韩元起（每次10公里内）。里程加价、购卡、餐饮另计。本指南不包含内部参观票。",
+        "planB": "出发晚或累了，就跳过市场返回乙支路4街。大雨时推迟外观参观。",
+        "decision": "以公共外观为核心，按上方选定路线前往市场或返程车站。",
+        "names": [
+          "世运清溪商街（锦加大厦）",
+          "广藏市场"
+        ],
+        "area": "首尔市中心",
+        "outbound": "住宿地 → 地铁2、5号线乙支路4街站 → 世运清溪商街（首尔中区清溪川路160号）。参考官方旅游指引的3号出口、约320米，并确认实时步行路线。",
+        "return": "含市场：1号线钟路5街站 → 住宿地。精简游：2、5号线乙支路4街站 → 住宿地。出发前保存以住宿地为终点的返程路线。",
+        "allowance": "2–3小时或45–60分钟仅为当地停留时间。另行查询住宿地→乙支路4街、返程站→住宿地并加上。",
+        "budget": "两次基本票价3,100韩元＋餐饮10,000–20,000韩元＝13,100–23,100韩元起。餐饮为编辑预算示例，并非菜单实价。里程加价、购卡、购物另计。",
+        "options": [
+          [
+            "锦加大厦与市场一餐",
+            "当地2–3小时",
+            "想起作品中的社区，一起走走市中心和市场的半日游。",
+            "市场关闭或不想多走时，改选只看外观。"
+          ],
+          [
+            "只看锦加大厦外观",
+            "当地45–60分钟",
+            "适合晚出发，或在其他安排之间留出一个记忆点。",
+            "大雨时推迟。不要寻找进入关闭露台的其他通道。"
+          ]
+        ],
+        "plans": [
+          [
+            [
+              "出发 · 乙支路4街",
+              "前往世运清溪商街",
+              "官方指引以3号出口为参考。查清溪川路160号的实时步行路线；建筑标记不代表已核实的门。"
+            ],
+            [
+              "预留30–45分钟",
+              "看真正的锦加大厦外观",
+              "从允许进入的公共区域观看。这是营业中的商用楼，不保证室内拍摄空间或屋顶开放。"
+            ],
+            [
+              "步行 · 确认实时路线",
+              "继续去广藏市场",
+              "走地面公共步道。地图连线仅帮助理解方位，不代表已核实的室内或连桥通路。"
+            ],
+            [
+              "预留45–60分钟",
+              "在营业摊位吃一餐",
+              "先确认价格、食材、座位，直接向商家付款。这是餐饮推荐而非拍摄地声明。"
+            ],
+            [
+              "结束 · 钟路5街",
+              "乘地铁回住宿地",
+              "从1号线钟路5街查返程。2–3小时仅含当地餐饮和散步，不含住宿地往返或长时间排队。"
+            ]
+          ],
+          [
+            [
+              "出发",
+              "打开正确建筑目的地",
+              "选择세운청계상가、清溪川路160号，区别于世运商街的其他建筑。"
+            ],
+            [
+              "保留",
+              "锦加大厦外观",
+              "在公共空间短暂停留，不挡住商铺出入口。不加上内部或屋顶参观。"
+            ],
+            [
+              "跳过 → 结束",
+              "跳过市场回乙支路4街",
+              "乘2、5号线回住宿地。返回时间取决于抵达时刻及交通情况。"
+            ]
+          ]
+        ],
+        "screen": "Visit Seoul将世运清溪商街确认为《文森佐》的锦加大厦。在允许的公共区域看外观；内部和屋顶是否开放需另行确认。"
+      },
+      "winter-sonata": {
+        "title": "冬季恋歌 — 给南怡岛完整的一天",
+        "place": "南怡岛",
+        "hook": "树荫下的初恋记忆。给这一座岛留够时间。",
+        "why": "在南怡岛走树径、吃午餐，再从容乘船返回。一次实用的《冬季恋歌》出游，不匆忙拼凑远处景点。",
+        "limit": "龙平度假村是平昌的另一趟旅行。南怡岛门票和岛内停留时间不含首尔往返交通。",
+        "mediaFlag": "南怡岛真实景观 · 非影视剧照",
+        "fieldTitle": "让人想起初恋的风景",
+        "moment": "留住初恋情绪的树径",
+        "journey": "清凉里 → 加平站 → 陆地码头 → 南怡岛 → 码头 → 加平站 → 清凉里",
+        "shortJourney": "清凉里 → 加平站 → 南怡岛往返 → 清凉里",
+        "time": "岛内3–4小时 · 首尔往返另计",
+        "cost": "成人普通门票19,000韩元（含普通船往返）＋ITX清凉里↔加平5,700韩元×2＝30,400韩元。龙山出发为6,900韩元×2，合计32,800韩元。车站↔码头、住宿地↔首尔出发站、餐饮和体验另计。",
+        "planB": "出发晚或累了，仅保留一段树径和休息，提早乘船。船与列车无法衔接或停航时，推迟出游。",
+        "decision": "在上方选择岛内停留时间。两种方案都需要船班和陆地返程交通。",
+        "names": [
+          "南怡岛"
+        ],
+        "area": "春川 · 经加平码头",
+        "outbound": "清凉里 → ITX-青春至加平（运营方参考约42分钟）→ 公交或出租车到陆地码头（行车约5分钟，不含等候）→ 船约5分钟。导航请搜「남이섬 매표소/선착장」，不要用岛内地址作陆地终点。",
+        "return": "岛内码头 → 普通船 → 加平陆地码头 → 公交或出租车 → 加平站 → 已预订ITX回清凉里。上岛前同时确认船班和列车。计划至少在列车发车60分钟前向岛内码头出发；拥挤或天气不好时留更多时间。",
+        "allowance": "以清凉里为起点，编辑建议为往返、换乘及等候预留3–4小时，加岛内3–4小时共约6–8小时。精简游共约4½–6小时。住宿地↔清凉里另计，衔接慢会更久。",
+        "budget": "清凉里出发：门票＋ITX往返30,400韩元＋车站↔码头往返10,000–20,000韩元＋餐饮15,000–25,000韩元＝55,400–75,400韩元。后两项是单人使用出租车等的编辑预算，并非固定运价或菜单价。住宿地交通、体验另计；龙山出发多2,400韩元。最终票价以预订页面为准。",
+        "options": [
+          [
+            "树径、午餐和慢慢逛岛",
+            "岛内3–4小时",
+            "既想回味初恋风景，也想好好看看真实岛屿。",
+            "把剩余时间留给往返，不把龙平塞进同一天。"
+          ],
+          [
+            "树径与较早返程",
+            "岛内1½–2小时",
+            "适合晚到或想减少步行的一天。",
+            "只有船与列车能衔接才上岛。停留缩短不会缩短首尔往返。"
+          ]
+        ],
+        "plans": [
+          [
+            [
+              "出发前",
+              "先订清凉里↔加平往返列车",
+              "准备ITX往返票和加平站↔陆地码头交通。约42分钟仅是火车段，不含船和等候。"
+            ],
+            [
+              "陆地码头",
+              "买票并确认返程船",
+              "普通票19,000韩元含普通船往返。确认今日运营和能赶上列车的船班。"
+            ],
+            [
+              "第一段散步",
+              "按游客地图找树径",
+              "用最新岛内地图挑选《冬季恋歌》相关步道。道路、展览、拍照点与其他游客共享。"
+            ],
+            [
+              "午餐 + 休息",
+              "在营业餐厅休息",
+              "餐饮另付。先看价格和食材，留出走回码头的时间。"
+            ],
+            [
+              "返程",
+              "船→陆地码头→加平→清凉里",
+              "计划至少在列车发车60分钟前向岛内码头出发，拥挤时再提早。停航听从工作人员安排，不假设有陆路可走。"
+            ]
+          ],
+          [
+            [
+              "乘船前",
+              "先确保能返回",
+              "短游也要同样的列车和码头接驳。核对当日船班与加平出发列车。"
+            ],
+            [
+              "保留",
+              "一段树径与休息",
+              "在游客地图上选短线。略去骑车和岛另一端漫步，返程有余量再用餐。"
+            ],
+            [
+              "跳过 → 汇合",
+              "省去长环线，回码头",
+              "按选定返程船班回岛内码头，再经加平回清凉里。本指南不保证固定船班时间。"
+            ]
+          ]
+        ],
+        "screen": "韩国旅游发展局将南怡岛列为《冬季恋歌》相关旅行地。请按最新游客地图确认树径与作品相关拍照点。"
+      }
+    }
+  },
+  "es": {
+    "common": {
+      "editionLabel": "KOREA LENS · VISITA AUTOGUIADA GRATUITA",
+      "fieldNote": "NOTAS DE UN VIAJE DESDE LA PANTALLA",
+      "fieldNoteTags": "RECUERDOS · A TU RITMO",
+      "collageNote": "RECUERDO EN PANTALLA / LUGAR REAL",
+      "collageNoteTags": "SALIDA Y REGRESO CLAROS",
+      "stampRoute": "DE LA PANTALLA AL LUGAR",
+      "choiceEyebrow": "ELIGE LO QUE CABE EN TU DÍA",
+      "choiceTitle": "¿Cuánto quieres recorrer hoy?",
+      "choiceHelp": "Elige una visita pausada o una breve. Los tiempos son márgenes editoriales; el trayecto desde tu alojamiento es adicional.",
+      "thesisTitle": "Por qué dedicarle tiempo a este lugar",
+      "thesisCta": "Ver los lugares de la visita",
+      "experienceTitle": "Del lugar de la serie a tu propio viaje",
+      "experienceHelp": "Distinguimos los lugares de rodaje documentados de las propuestas de contexto cultural.",
+      "tripCutTitle": "Desde la salida hasta el regreso",
+      "actionTitle": "Visita como invitado de la vida cotidiana",
+      "realityTitle": "Lo confirmado y lo que debes comprobar allí",
+      "realityIntro": "El vínculo con la obra y las condiciones de visita se verifican por separado. Una foto o un pin no autorizan el acceso.",
+      "nextTitle": "Guárdalo junto a tus otros recuerdos de Corea",
+      "free": "Guía autoguiada gratuita. Entradas, comidas y transporte se pagan aparte. Un producto de pago cercano no implica que encaje en esta ruta.",
+      "spoiler": "Un poco de contexto",
+      "pace": "ELIGE TU RITMO",
+      "cue": "Tiempo en el lugar; traslado desde el alojamiento aparte.",
+      "confirmed": "Vínculo con la obra documentado por fuentes oficiales",
+      "marketBadge": "Una comida local, no una afirmación de rodaje",
+      "marketContext": "Propuesta cultural de la edición; no se presenta como una escena de Vincenzo.",
+      "marketWhy": "Termina comiendo en un mercado vivo en vez de perseguir otro lugar de rodaje lejano.",
+      "marketDecision": "Añade el mercado solo en la visita completa; omítelo en la breve.",
+      "publicTitle": "Sigue el recorrido abierto al público",
+      "publicAction": "Respeta carteles e indicaciones del personal. El vínculo con una serie no concede entrada ni prioridad sobre residentes y comerciantes.",
+      "checks": [
+        "Vínculo con la obra",
+        "Fuentes oficiales enlazadas; propuestas culturales diferenciadas",
+        "Tiempos",
+        "Márgenes editoriales; servicios y colas variables",
+        "Visita de campo",
+        "Pendiente; puerta exacta y pasillos interiores sin confirmar"
+      ],
+      "next": [
+        "COMPARA TUS PREFERENCIAS",
+        "Encontrar My Korea Lens",
+        "SIGUE EXPLORANDO",
+        "Ver todos los Korea Lens"
+      ],
+      "admission": "Entrada",
+      "travelLabels": [
+        "Ida",
+        "Vuelta",
+        "Tiempo de ida y vuelta",
+        "Presupuesto · un adulto",
+        "Rutas y reservas"
+      ],
+      "travelLinks": [
+        "Buscar estación de salida",
+        "Buscar estación de regreso",
+        "Buscar embarcadero en tierra firme",
+        "Reservar tren y consultar horarios"
+      ],
+      "hoursNami": "KTO indica 08:00–21:00. La navegación cambia según temporada y tiempo; confirma el barco de vuelta al llegar.",
+      "hoursPlaza": "Sigue la señalización de las zonas exteriores públicas. Los comercios y terrazas tienen horarios propios."
+    },
+    "guides": {
+      "vincenzo": {
+        "title": "Vincenzo — La plaza y la ciudad que trabaja",
+        "place": "Centro de Seúl",
+        "hook": "Encuentra la verdadera Geumga Plaza y come en la ciudad que vive a su alrededor.",
+        "why": "Una visita compacta por Seúl con el exterior documentado de Geumga Plaza como eje. Gwangjang es una propuesta gastronómica que prolonga la sensación de comunidad, no una localización de rodaje.",
+        "limit": "Geumga Plaza es Sewoon Cheonggye, en 160 Cheonggyecheon-ro. No equivale a todo el complejo Sewoon ni a otras azoteas. No se han confirmado la puerta exacta ni el acceso al interior o la cubierta.",
+        "mediaFlag": "FOTO DEL COMPLEJO SEWOON · GEUMGA ES EL EDIFICIO CHEONGGYE",
+        "fieldTitle": "UNA PLAZA LLENA DE VIDA",
+        "moment": "La plaza como comunidad",
+        "journey": "Euljiro 4-ga → Sewoon Cheonggye → Gwangjang → Jongno 5-ga",
+        "shortJourney": "Euljiro 4-ga → exterior de Geumga → Euljiro 4-ga",
+        "time": "2–3 horas en la zona; traslado desde el alojamiento aparte",
+        "cost": "Visita del exterior público. Tarifa base adulta con tarjeta: 1.550 KRW × 2 viajes = desde 3.100 KRW (hasta 10 km cada uno). Distancia adicional, compra de tarjeta y comida aparte. No incluye una entrada al interior.",
+        "planB": "Si llegas tarde o estás cansado, omite el mercado y vuelve a Euljiro 4-ga. Con lluvia intensa, aplaza la visita exterior.",
+        "decision": "Toma el exterior público como punto de referencia y sigue la opción elegida hacia el mercado o la estación de regreso.",
+        "names": [
+          "Sewoon Cheonggye (Geumga Plaza)",
+          "Mercado Gwangjang"
+        ],
+        "area": "Centro de Seúl",
+        "outbound": "Alojamiento → Euljiro 4-ga, líneas 2 y 5 → Sewoon Cheonggye, 160 Cheonggyecheon-ro. La guía oficial señala la salida 3 y unos 320 m; confirma el recorrido a pie actual.",
+        "return": "Con mercado: Jongno 5-ga, línea 1 → alojamiento. Visita breve: Euljiro 4-ga, líneas 2 y 5 → alojamiento. Guarda antes de salir la ruta con tu alojamiento como destino.",
+        "allowance": "Las 2–3 horas o 45–60 minutos son solo de estancia local. Consulta y suma por separado alojamiento→Euljiro 4-ga y estación de regreso→alojamiento.",
+        "budget": "Dos tarifas base, 3.100 KRW + comida y bebida, 10.000–20.000 KRW = desde 13.100–23.100 KRW. La comida es una previsión editorial, no un precio de menú verificado. Distancia adicional, tarjeta y compras aparte.",
+        "options": [
+          [
+            "Geumga Plaza y una comida en el mercado",
+            "2–3 horas en la zona",
+            "Media jornada por el centro y el mercado, recordando la comunidad de la serie.",
+            "Si el mercado está cerrado o caminar resulta pesado, elige solo el exterior."
+          ],
+          [
+            "Solo el exterior de Geumga Plaza",
+            "45–60 minutos en la zona",
+            "Para salir tarde o intercalar un lugar memorable entre otros planes.",
+            "Aplaza con lluvia intensa. No busques otra entrada a una terraza cerrada."
+          ]
+        ],
+        "plans": [
+          [
+            [
+              "SALIDA · EULJIRO 4-GA",
+              "Ve a Sewoon Cheonggye",
+              "La referencia oficial es la salida 3. Consulta el recorrido a 160 Cheonggyecheon-ro; el pin del edificio no marca una puerta verificada."
+            ],
+            [
+              "RESERVA 30–45 MIN",
+              "Mira el exterior real de Geumga",
+              "Desde las zonas públicas permitidas. Es un edificio comercial en uso; no se promete acceso a interiores de rodaje ni a azoteas."
+            ],
+            [
+              "A PIE · CONSULTA LA RUTA",
+              "Continúa hacia Gwangjang",
+              "Usa caminos públicos a nivel de calle. La línea del mapa orienta, pero no verifica pasos interiores ni puentes."
+            ],
+            [
+              "RESERVA 45–60 MIN",
+              "Come en un puesto abierto",
+              "Comprueba precios, ingredientes y asientos antes de pedir. Es una propuesta gastronómica, no de rodaje. Paga al vendedor."
+            ],
+            [
+              "FINAL · JONGNO 5-GA",
+              "Regresa al alojamiento en metro",
+              "Consulta la vuelta desde Jongno 5-ga, línea 1. Las 2–3 horas cubren comida y paseo locales; alojamiento y colas largas, aparte."
+            ]
+          ],
+          [
+            [
+              "SALIDA",
+              "Abre el destino del edificio correcto",
+              "Elige 세운청계상가, 160 Cheonggyecheon-ro, no otro edificio del complejo Sewoon."
+            ],
+            [
+              "MANTÉN",
+              "El exterior de la plaza",
+              "Detente en un espacio público sin bloquear comercios. No añadas interiores ni una supuesta visita a la azotea."
+            ],
+            [
+              "OMITE → TERMINA",
+              "Sin mercado, vuelve a Euljiro 4-ga",
+              "Regresa al alojamiento por las líneas 2 o 5. La hora de llegada depende de tu visita y del transporte real."
+            ]
+          ]
+        ],
+        "screen": "Visit Seoul identifica Sewoon Cheonggye como Geumga Plaza en Vincenzo. Mira el exterior desde zonas públicas permitidas; comprueba aparte cualquier acceso interior o a la azotea."
+      },
+      "winter-sonata": {
+        "title": "Sonata de invierno — Un día para la isla",
+        "place": "Isla Nami",
+        "hook": "El recuerdo del primer amor entre árboles. Dale tiempo a una sola isla.",
+        "why": "Pasea por Nami, come sin prisas y planifica el barco de regreso. Una salida de Sonata de invierno útil, sin encadenar atracciones lejanas.",
+        "limit": "Yongpyong es otro viaje, a Pyeongchang. Ni la entrada a Nami ni el tiempo en la isla incluyen el transporte desde Seúl.",
+        "mediaFlag": "PAISAJE REAL DE NAMI · NO ES UN FOTOGRAMA",
+        "fieldTitle": "EL PAISAJE DEL PRIMER AMOR",
+        "moment": "Un sendero que guarda el primer amor",
+        "journey": "Cheongnyangni → Gapyeong → embarcadero continental → Nami → embarcadero → Gapyeong → Cheongnyangni",
+        "shortJourney": "Cheongnyangni → Gapyeong → Nami y vuelta → Cheongnyangni",
+        "time": "3–4 horas en la isla; ida y vuelta desde Seúl aparte",
+        "cost": "Entrada general adulta: 19.000 KRW con barco regular de ida y vuelta + ITX Cheongnyangni↔Gapyeong, 5.700 KRW × 2 = 30.400 KRW. Desde Yongsan: 6.900 KRW × 2, total 32.800 KRW. Traslados estación↔embarcadero y alojamiento↔estación de Seúl, comidas y actividades aparte.",
+        "planB": "Con retraso o cansancio, conserva un paseo arbolado y un descanso; vuelve antes. Aplaza si barco y tren no encajan o se suspende el servicio.",
+        "decision": "Elige arriba cuánto tiempo pasar en la isla. Ambas opciones requieren barco y transporte de vuelta por tierra.",
+        "names": [
+          "Isla Nami"
+        ],
+        "area": "Chuncheon · acceso por Gapyeong",
+        "outbound": "Cheongnyangni → ITX-Cheongchun a Gapyeong (unos 42 min según el operador de Nami) → bus o taxi al embarcadero continental (unos 5 min de trayecto, espera aparte) → barco de unos 5 min. Busca «남이섬 매표소/선착장», no la dirección dentro de la isla.",
+        "return": "Embarcadero de la isla → barco regular → embarcadero de Gapyeong → bus o taxi → estación Gapyeong → ITX reservado a Cheongnyangni. Comprueba barco y tren antes de entrar. Como margen editorial, empieza a dirigirte al embarcadero de la isla al menos 60 min antes del tren; amplíalo con colas o mal tiempo.",
+        "allowance": "Desde Cheongnyangni, prevé 3–4 horas para ida, vuelta, transbordos y esperas, como margen editorial. Con 3–4 horas en la isla: unas 6–8 horas; visita breve: unas 4½–6 horas. Alojamiento↔Cheongnyangni aparte; las conexiones pueden alargarlo.",
+        "budget": "Desde Cheongnyangni: entrada + ITX de ida y vuelta 30.400 KRW + estación↔embarcadero 10.000–20.000 KRW + comida y bebida 15.000–25.000 KRW = 55.400–75.400 KRW. Las dos últimas partidas son previsiones editoriales para una persona que use taxi u otro traslado, no tarifas fijas ni menús verificados. Alojamiento y actividades aparte; desde Yongsan suma 2.400 KRW. Confirma la tarifa final al reservar.",
+        "options": [
+          [
+            "Árboles, almuerzo y un paseo sin prisa",
+            "3–4 horas en la isla",
+            "Para recordar el primer amor y disfrutar también de la isla real.",
+            "Reserva el resto del día para ir y volver. No añadas Yongpyong."
+          ],
+          [
+            "Árboles y regreso más temprano",
+            "1½–2 horas en la isla",
+            "Para una llegada tardía o un día con menos caminata.",
+            "Entra solo si barco y tren de regreso encajan. Menos estancia no acorta el viaje desde Seúl."
+          ]
+        ],
+        "plans": [
+          [
+            [
+              "ANTES DE SALIR",
+              "Reserva Cheongnyangni↔Gapyeong",
+              "Prepara los billetes ITX de ida y vuelta y los traslados estación↔embarcadero. Los 42 min son solo de tren, sin barco ni esperas."
+            ],
+            [
+              "EN TIERRA FIRME",
+              "Entrada y barco de vuelta",
+              "Los 19.000 KRW incluyen barco regular de ida y vuelta. Confirma el servicio de hoy y una salida compatible con tu tren."
+            ],
+            [
+              "PRIMER PASEO",
+              "Busca los árboles en el plano",
+              "Usa el mapa actual para elegir los caminos ligados a la serie. Comparte senderos, exposiciones y puntos fotográficos con otros visitantes."
+            ],
+            [
+              "COMIDA + DESCANSO",
+              "Descansa en un restaurante abierto",
+              "Comida aparte. Comprueba precios e ingredientes y deja tiempo para volver al embarcadero."
+            ],
+            [
+              "REGRESO",
+              "Barco→Gapyeong→Cheongnyangni",
+              "Como margen, dirígete al embarcadero de la isla al menos 60 min antes del tren; más con colas. Si se suspende el barco, sigue al personal, sin suponer un paso terrestre."
+            ]
+          ],
+          [
+            [
+              "ANTES DE EMBARCAR",
+              "Asegura primero el regreso",
+              "Una visita corta mantiene los mismos traslados. Comprueba barco y tren de salida de Gapyeong."
+            ],
+            [
+              "MANTÉN",
+              "Un paseo arbolado y un descanso",
+              "Elige un tramo corto en el plano. Omite bicicletas y el extremo opuesto; come solo si queda margen para regresar."
+            ],
+            [
+              "OMITE → REÚNETE",
+              "Sin vuelta larga, vuelve al barco",
+              "Regresa al embarcadero para tu salida y continúa por Gapyeong a Cheongnyangni. No se promete un horario fijo de barco."
+            ]
+          ]
+        ],
+        "screen": "KTO presenta Nami como destino vinculado a Sonata de invierno. Consulta el plano actual de visitantes para los senderos arbolados y los puntos fotográficos de la serie."
+      }
+    }
+  },
+  "zh-hant": {
+    "common": {
+      "editionLabel": "KOREA LENS · 免費自助遊指南",
+      "fieldNote": "從作品出發的旅行筆記",
+      "fieldNoteTags": "作品記憶 · 自己的節奏",
+      "collageNote": "畫面記憶 / 真實地點",
+      "collageNoteTags": "明確出發 · 安心返回",
+      "stampRoute": "從畫面走向現場",
+      "choiceEyebrow": "按當天安排選擇",
+      "choiceTitle": "今天想逛多久？",
+      "choiceHelp": "選擇完整或精簡參觀。時間為編輯建議的預留時間，不含住宿地往返。",
+      "thesisTitle": "值得為這裡留出時間的理由",
+      "thesisCta": "檢視參觀地點",
+      "experienceTitle": "把作品中的地點變成自己的旅程",
+      "experienceHelp": "區分有拍攝依據的地點與作為文化體驗推薦的地點。",
+      "tripCutTitle": "從出發到返程",
+      "actionTitle": "做真實日常中的客人",
+      "realityTitle": "已核實與需現場確認的資訊",
+      "realityIntro": "拍攝依據與營運資訊分別核查。照片和地圖示記並不代表允許進入。",
+      "nextTitle": "與其他韓國旅行記憶一起儲存",
+      "free": "這是免費自助遊指南。門票、餐飲、交通另付。附近的付費產品不一定適合本路線。",
+      "spoiler": "少量作品背景",
+      "pace": "按自己的節奏選擇",
+      "cue": "當地停留時間 · 住宿地往返另計",
+      "confirmed": "官方資料確認的作品關聯地點",
+      "marketBadge": "餐飲推薦，並非拍攝宣告",
+      "marketContext": "這是文化體驗的編輯推薦，並非《黑道律師文森佐》的拍攝場景。",
+      "marketWhy": "不用再趕往遠處的拍攝地，在仍有日常生活的市場吃一餐，為行程收尾。",
+      "marketDecision": "市場用餐只屬於完整路線。精簡路線請跳過。",
+      "publicTitle": "遵循開放的參觀路線",
+      "publicAction": "遵守標誌與工作人員指引。與作品有關並不代表有權進入，或能優先於居民和商戶的日常。",
+      "checks": [
+        "作品關聯",
+        "附官方來源 · 文化體驗單獨標註",
+        "時間安排",
+        "編輯建議的預留時間 · 營運與排隊可能變化",
+        "實地核查",
+        "尚未進行 · 具體入口與室內通道未確認"
+      ],
+      "next": [
+        "比較喜好",
+        "尋找 My Korea Lens",
+        "繼續探索",
+        "檢視全部 Korea Lens"
+      ],
+      "admission": "門票",
+      "travelLabels": [
+        "去程",
+        "返程",
+        "往返預留時間",
+        "預算 · 每名成人",
+        "導航與預訂"
+      ],
+      "travelLinks": [
+        "查詢出發站",
+        "查詢返程站",
+        "查詢陸地碼頭",
+        "列車預訂與時刻表"
+      ],
+      "hoursNami": "韓國旅遊發展局公佈08:00–21:00。航班隨季節、天氣調整，到達後確認返程船班。",
+      "hoursPlaza": "公共外部空間以現場指示為準。內部商戶和露臺各有開放時間。"
+    },
+    "guides": {
+      "vincenzo": {
+        "title": "黑道律師文森佐 — 錦加大廈與城市日常",
+        "place": "首爾市中心",
+        "hook": "看看真正的錦加大廈，再在周圍鮮活的城市裡吃一餐。",
+        "why": "以有官方依據的錦加大廈外觀為核心，安排一次緊湊的首爾散步。廣藏市場是延續作品社群氛圍的餐飲推薦，並非拍攝地。",
+        "limit": "錦加大廈是清溪川路160號的世運清溪商街，不是整個世運商街或其他樓頂。內部、屋頂准入和具體入口未確認。",
+        "mediaFlag": "世運商街片區照片 · 錦加大廈位於世運清溪商街",
+        "fieldTitle": "人們共同生活的廣場",
+        "moment": "作為社群留在記憶中的錦加大廈",
+        "journey": "乙支路4街 → 世運清溪商街 → 廣藏市場 → 鍾路5街",
+        "shortJourney": "乙支路4街 → 錦加大廈外觀 → 乙支路4街",
+        "time": "當地2–3小時 · 住宿地往返另計",
+        "cost": "以參觀公共外觀為主。成人交通卡基本票價1,550韓元×往返2次＝3,100韓元起（每次10公里內）。里程加價、購卡、餐飲另計。本指南不包含內部參觀票。",
+        "planB": "出發晚或累了，就跳過市場返回乙支路4街。大雨時推遲外觀參觀。",
+        "decision": "以公共外觀為核心，按上方選定路線前往市場或返程車站。",
+        "names": [
+          "世運清溪商街（錦加大廈）",
+          "廣藏市場"
+        ],
+        "area": "首爾市中心",
+        "outbound": "住宿地 → 地鐵2、5號線乙支路4街站 → 世運清溪商街（首爾中區清溪川路160號）。參考官方旅遊指引的3號出口、約320米，並確認實時步行路線。",
+        "return": "含市場：1號線鍾路5街站 → 住宿地。精簡遊：2、5號線乙支路4街站 → 住宿地。出發前儲存以住宿地為終點的返程路線。",
+        "allowance": "2–3小時或45–60分鐘僅為當地停留時間。另行查詢住宿地→乙支路4街、返程站→住宿地並加上。",
+        "budget": "兩次基本票價3,100韓元＋餐飲10,000–20,000韓元＝13,100–23,100韓元起。餐飲為編輯預算示例，並非選單實價。里程加價、購卡、購物另計。",
+        "options": [
+          [
+            "錦加大廈與市場一餐",
+            "當地2–3小時",
+            "想起作品中的社群，一起走走市中心和市場的半日遊。",
+            "市場關閉或不想多走時，改選只看外觀。"
+          ],
+          [
+            "只看錦加大廈外觀",
+            "當地45–60分鐘",
+            "適合晚出發，或在其他安排之間留出一個記憶點。",
+            "大雨時推遲。不要尋找進入關閉露臺的其他通道。"
+          ]
+        ],
+        "plans": [
+          [
+            [
+              "出發 · 乙支路4街",
+              "前往世運清溪商街",
+              "官方指引以3號出口為參考。查清溪川路160號的實時步行路線；建築標記不代表已核實的門。"
+            ],
+            [
+              "預留30–45分鐘",
+              "看真正的錦加大廈外觀",
+              "從允許進入的公共區域觀看。這是營業中的商用樓，不保證室內拍攝空間或屋頂開放。"
+            ],
+            [
+              "步行 · 確認實時路線",
+              "繼續去廣藏市場",
+              "走地面公共步道。地圖連線僅幫助理解方位，不代表已核實的室內或連橋通路。"
+            ],
+            [
+              "預留45–60分鐘",
+              "在營業攤位吃一餐",
+              "先確認價格、食材、座位，直接向商家付款。這是餐飲推薦而非拍攝地宣告。"
+            ],
+            [
+              "結束 · 鍾路5街",
+              "乘地鐵回住宿地",
+              "從1號線鍾路5街查返程。2–3小時僅含當地餐飲和散步，不含住宿地往返或長時間排隊。"
+            ]
+          ],
+          [
+            [
+              "出發",
+              "開啟正確建築目的地",
+              "選擇세운청계상가、清溪川路160號，區別於世運商街的其他建築。"
+            ],
+            [
+              "保留",
+              "錦加大廈外觀",
+              "在公共空間短暫停留，不擋住商鋪出入口。不加上內部或屋頂參觀。"
+            ],
+            [
+              "跳過 → 結束",
+              "跳過市場回乙支路4街",
+              "乘2、5號線回住宿地。返回時間取決於抵達時刻及交通情況。"
+            ]
+          ]
+        ],
+        "screen": "Visit Seoul將世運清溪商街確認為《黑道律師文森佐》的錦加大廈。在允許的公共區域看外觀；內部和屋頂是否開放需另行確認。"
+      },
+      "winter-sonata": {
+        "title": "冬季戀歌 — 給南怡島完整的一天",
+        "place": "南怡島",
+        "hook": "樹蔭下的初戀記憶。給這一座島留夠時間。",
+        "why": "在南怡島走樹徑、吃午餐，再從容乘船返回。一次實用的《冬季戀歌》出遊，不匆忙拼湊遠處景點。",
+        "limit": "龍平度假村是平昌的另一趟旅行。南怡島門票和島內停留時間不含首爾往返交通。",
+        "mediaFlag": "南怡島真實景觀 · 非影視劇照",
+        "fieldTitle": "讓人想起初戀的風景",
+        "moment": "留住初戀情緒的樹徑",
+        "journey": "清涼裡 → 加平站 → 陸地碼頭 → 南怡島 → 碼頭 → 加平站 → 清涼裡",
+        "shortJourney": "清涼裡 → 加平站 → 南怡島往返 → 清涼裡",
+        "time": "島內3–4小時 · 首爾往返另計",
+        "cost": "成人普通門票19,000韓元（含普通船往返）＋ITX清涼裡↔加平5,700韓元×2＝30,400韓元。龍山出發為6,900韓元×2，合計32,800韓元。車站↔碼頭、住宿地↔首爾出發站、餐飲和體驗另計。",
+        "planB": "出發晚或累了，僅保留一段樹徑和休息，提早乘船。船與列車無法銜接或停航時，推遲出遊。",
+        "decision": "在上方選擇島內停留時間。兩種方案都需要船班和陸地返程交通。",
+        "names": [
+          "南怡島"
+        ],
+        "area": "春川 · 經加平碼頭",
+        "outbound": "清涼裡 → ITX-青春至加平（營運方參考約42分鐘）→ 公車或計程車到陸地碼頭（行車約5分鐘，不含等候）→ 船約5分鐘。導航請搜「남이섬 매표소/선착장」，不要用島內地址作陸地終點。",
+        "return": "島內碼頭 → 普通船 → 加平陸地碼頭 → 公車或計程車 → 加平站 → 已預訂ITX回清涼裡。上島前同時確認船班和列車。計劃至少在列車發車60分鐘前向島內碼頭出發；擁擠或天氣不好時留更多時間。",
+        "allowance": "以清涼裡為起點，編輯建議為往返、轉乘及等候預留3–4小時，加島內3–4小時共約6–8小時。精簡遊共約4½–6小時。住宿地↔清涼裡另計，銜接慢會更久。",
+        "budget": "清涼裡出發：門票＋ITX往返30,400韓元＋車站↔碼頭往返10,000–20,000韓元＋餐飲15,000–25,000韓元＝55,400–75,400韓元。後兩項是單人使用計程車等的編輯預算，並非固定運價或選單價。住宿地交通、體驗另計；龍山出發多2,400韓元。最終票價以預訂頁面為準。",
+        "options": [
+          [
+            "樹徑、午餐和慢慢逛島",
+            "島內3–4小時",
+            "既想回味初戀風景，也想好好看看真實島嶼。",
+            "把剩餘時間留給往返，不把龍平塞進同一天。"
+          ],
+          [
+            "樹徑與較早返程",
+            "島內1½–2小時",
+            "適合晚到或想減少步行的一天。",
+            "只有船與列車能銜接才上島。停留縮短不會縮短首爾往返。"
+          ]
+        ],
+        "plans": [
+          [
+            [
+              "出發前",
+              "先訂清涼裡↔加平往返列車",
+              "準備ITX往返票和加平站↔陸地碼頭交通。約42分鐘僅是火車段，不含船和等候。"
+            ],
+            [
+              "陸地碼頭",
+              "買票並確認返程船",
+              "普通票19,000韓元含普通船往返。確認今日營運和能趕上列車的船班。"
+            ],
+            [
+              "第一段散步",
+              "按遊客地圖找樹徑",
+              "用最新島內地圖挑選《冬季戀歌》相關步道。道路、展覽、拍照點與其他遊客共享。"
+            ],
+            [
+              "午餐 + 休息",
+              "在營業餐廳休息",
+              "餐飲另付。先看價格和食材，留出走回碼頭的時間。"
+            ],
+            [
+              "返程",
+              "船→陸地碼頭→加平→清涼裡",
+              "計劃至少在列車發車60分鐘前向島內碼頭出發，擁擠時再提早。停航聽從工作人員安排，不假設有陸路可走。"
+            ]
+          ],
+          [
+            [
+              "乘船前",
+              "先確保能返回",
+              "短遊也要同樣的列車和碼頭接駁。核對當日船班與加平出發列車。"
+            ],
+            [
+              "保留",
+              "一段樹徑與休息",
+              "在遊客地圖上選短線。略去騎車和島另一端漫步，返程有餘量再用餐。"
+            ],
+            [
+              "跳過 → 匯合",
+              "省去長環線，回碼頭",
+              "按選定返程船班回島內碼頭，再經加平回清涼裡。本指南不保證固定船班時間。"
+            ]
+          ]
+        ],
+        "screen": "韓國旅遊發展局將南怡島列為《冬季戀歌》相關旅行地。請按最新遊客地圖確認樹徑與作品相關拍照點。"
+      }
+    }
+  }
+}

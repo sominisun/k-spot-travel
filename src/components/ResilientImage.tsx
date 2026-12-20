@@ -21,6 +21,7 @@ export function ResilientImage({
   objectPosition?: string;
 }) {
   const [failed, setFailed] = useState(false);
+  const [useOriginal, setUseOriginal] = useState(false);
 
   if (failed) {
     return (
@@ -45,10 +46,16 @@ export function ResilientImage({
       fill
       sizes={sizes}
       priority={priority}
-      unoptimized={unoptimized}
+      unoptimized={unoptimized || useOriginal}
       className="object-cover"
       style={objectPosition ? { objectPosition } : undefined}
-      onError={() => setFailed(true)}
+      onError={() => {
+        if (!unoptimized && !useOriginal && src.startsWith("/")) {
+          setUseOriginal(true);
+        } else {
+          setFailed(true);
+        }
+      }}
     />
   );
 }

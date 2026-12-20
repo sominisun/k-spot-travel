@@ -1,3 +1,8 @@
+import { SCREEN_VISITS } from "./screen-visits";
+import { makeScreenLens } from "./korea-lens-screen-visits";
+import { MOVING_PACHINKO_LENSES } from "@/data/korea-lens-moving-pachinko";
+import { VALUE_KOREA_LENSES } from "@/data/korea-lens-value-expansion";
+import { BASIC_UPGRADE_LENSES } from "@/data/korea-lens-basic-upgrades";
 import { EXPANDED_KOREA_LENSES } from "@/data/korea-lens-expanded";
 import type { Region } from "@/lib/types";
 
@@ -33,6 +38,7 @@ export interface PlaceRecord {
   slug: string;
   name: string;
   koreanName: string;
+  navigationQuery?: string;
   region: Region;
   area: string;
   officialAddress: string;
@@ -83,6 +89,7 @@ export interface TripCutStop {
 }
 
 export interface KoreaLensRecord {
+  visitScope?: "stop";
   slug: string;
   workSlug: string;
   status: "draft" | "review" | "published" | "stale";
@@ -267,7 +274,7 @@ export const wlgYTJejuLens: KoreaLensRecord = {
       experienceIds: ["handam"],
       durationLabel: "2–3 hours",
       choiceNote: "Choose this if you want a simple coast walk without crossing the island.",
-      routeSummary: "Aewol Port → Handam coast → Gwakji",
+      routeSummary: "Handam → coast walk → return to start",
       isPrimary: false,
     },
   ],
@@ -512,9 +519,9 @@ export const wlgYTJejuLens: KoreaLensRecord = {
       { timeLabel: "If the day has room", title: "Seopjikoji", note: "Let the coast finish the day, or stop without guilt.", optional: true },
     ],
     "west-jeju": [
-      { timeLabel: "Late afternoon", title: "Aewol Port", note: "Begin when the café rush starts to soften." },
+      { timeLabel: "Late afternoon", title: "Arrive at Handam Coastal Trail", note: "Start at Handam on the map and check your return transport first." },
       { timeLabel: "Golden hour", title: "Handam Coastal Trail", note: "Walk one coast slowly; this is an editorial pairing, not a filming claim." },
-      { timeLabel: "Finish", title: "Gwakji direction", note: "Turn back whenever weather or light says the walk is complete.", optional: true },
+      { timeLabel: "Finish", title: "Optional walk toward Gwakji", note: "Return to your Handam starting point according to weather, daylight and your return buffer.", optional: true },
     ],
   },
   culturalActions: [
@@ -622,7 +629,7 @@ export const culinaryClassWarsLens: KoreaLensRecord = {
     choiceHelp: "The two cuts are alternatives. Build around the table you can actually enter.",
     thesisTitle: "See the craft after the competition.",
     thesisCta: "Take this Lens to the table",
-    experienceTitle: "Three cards. Three different kinds of truth.",
+    experienceTitle: "Places and visit conditions for your chosen day",
     experienceHelp: "A market, a cast-linked table and a practical Plan B carry different evidence and booking conditions.",
     tripCutTitle: "Give one meal the whole frame.",
     tripCutIntro: "Choose the market or the reservation. Do not cross Seoul to complete a checklist.",
@@ -645,7 +652,7 @@ export const culinaryClassWarsLens: KoreaLensRecord = {
       label: "Market Lens",
       eyebrow: "Flexible and public",
       feeling: "Access and variety",
-      promise: "Notice specialist repetition without planning the whole day around one seat.",
+      promise: "Taste several foods at Gwangjang Market without booking a restaurant table.",
       cue: "MARKET · EVERYDAY FOOD · FLEXIBILITY",
       signals: ["market", "everyday food", "flexibility"],
       experienceIds: ["gwangjang-market", "market-plan-b"],
@@ -1115,7 +1122,6 @@ function validateKoreaLensRecord(lens: KoreaLensRecord) {
 }
 
 function validateKoreaLensCatalog(records: KoreaLensRecord[]): KoreaLensRecord[] {
-  if (records.length !== 12) throw new Error(`Expected 12 Korea Lens records, received ${records.length}`);
   assertUnique(records.map((lens) => lens.slug), "Korea Lens slugs");
   records.forEach(validateKoreaLensRecord);
   return records;
@@ -1126,6 +1132,10 @@ export const KOREA_LENSES = validateKoreaLensCatalog([
   culinaryClassWarsLens,
   squidGameLens,
   ...EXPANDED_KOREA_LENSES,
+  ...VALUE_KOREA_LENSES,
+  ...BASIC_UPGRADE_LENSES,
+  ...MOVING_PACHINKO_LENSES,
+  ...SCREEN_VISITS.map(slug => makeScreenLens(slug, "en")),
 ]);
 
 export function getKoreaLens(slug: string): KoreaLensRecord | undefined {

@@ -1,3 +1,7 @@
+import { JourneyNextSteps } from "@/components/JourneyNextSteps";
+import { routesWithRestaurant } from "@/lib/journey-navigation";
+import { restaurantReview, restaurantLabel } from "@/data/restaurant-review";
+import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -5,7 +9,7 @@ import { l, LOCALES } from "@/i18n/config";
 import { resolveLocale } from "@/lib/page-utils";
 import { allRestaurants, getRestaurant } from "@/lib/data";
 import { lRestaurant, regionLabel } from "@/lib/localize";
-import { googleMapsUrl, naverMapUrl, SITE } from "@/lib/site";
+import { googleMapsUrl, naverMapUrl } from "@/lib/site";
 import { FactRow, Icon, Pill, Rule } from "@/components/ui";
 import { WishHeart } from "@/components/WishHeart";
 import { JsonLd } from "@/components/JsonLd";
@@ -27,7 +31,7 @@ export async function generateMetadata({
   const source = getRestaurant(slug);
   if (!source) return {};
   const r = lRestaurant(source, locale);
-  return { title: `${r.name} — ${dict.food.booking}`, description: r.description };
+  return pageMetadata(locale, `/food/${slug}`, { title: `${r.name} — ${dict.food.booking}`, description: r.description });
 }
 
 export default async function RestaurantPage({
@@ -40,6 +44,7 @@ export default async function RestaurantPage({
   const source = getRestaurant(slug);
   if (!source) notFound();
   const r = lRestaurant(source, locale);
+  const review = restaurantReview(slug, locale);
 
   return (
     <EditorialDetailShell category="food" width="reading">
@@ -55,7 +60,7 @@ export default async function RestaurantPage({
           <div className="flex flex-wrap items-center gap-1.5">
             {r.sourceShow ? <Pill tone="indigo">{r.sourceShow}</Pill> : null}
             <Pill>{r.cuisine}</Pill>
-            <Pill>{r.priceRange}</Pill>
+            <Pill>{restaurantLabel(review.mode, locale)}</Pill>
           </div>
           <h1 className="mt-2 font-display text-3xl leading-tight font-bold">
             {r.name}
@@ -88,39 +93,27 @@ export default async function RestaurantPage({
             rel="noopener noreferrer"
             className="mt-3 inline-flex items-center gap-1.5 rounded-[8px] bg-indigo px-4 py-2 text-sm font-bold text-white hover:bg-indigo-deep"
           >
-            {dict.food.reserve} <Icon name="external" size={14} />
+            {restaurantLabel(review.mode, locale)} <Icon name="external" size={14} />
           </a>
         ) : null}
+        {review.mode === "global" ? <p className="mt-3 text-sm leading-relaxed text-ink-soft">{restaurantLabel("globalHelp", locale)}</p> : null}
       </section>
 
       <section className="mt-7 grid gap-8 sm:grid-cols-2">
         <div>
-          <h2 className="font-display text-lg font-bold">{dict.food.signature}</h2>
-          <ul className="mt-2 space-y-1.5">
-            {r.signature.map((s) => (
-              <li key={s} className="flex gap-2 text-sm text-ink-soft">
-                <Icon name="check" size={15} className="mt-0.5 shrink-0 text-celadon" />
-                {s}
-              </li>
-            ))}
-          </ul>
-          <h2 className="mt-5 font-display text-lg font-bold">{dict.common.tips}</h2>
-          <ul className="mt-2 space-y-1.5">
-            {r.tips.map((t) => (
-              <li key={t} className="flex gap-2 text-sm text-ink-soft">
-                <Icon name="check" size={15} className="mt-0.5 shrink-0 text-celadon" />
-                {t}
-              </li>
-            ))}
-          </ul>
+          <h2 className="font-display text-lg font-bold">{restaurantLabel("price", locale)}</h2>
+          <p className="mt-2 text-sm leading-relaxed text-ink-soft">{review.price}</p>
+          <h2 className="mt-5 font-display text-lg font-bold">{restaurantLabel("alternative", locale)}</h2>
+          <p className="mt-2 text-sm leading-relaxed text-ink-soft">{review.alternative}</p>
         </div>
         <div>
           <dl>
             <FactRow label={dict.common.address}>{r.address}</FactRow>
-            <FactRow label="Area">
+            <FactRow label={restaurantLabel("area", locale)}>
               {regionLabel(r.region, locale)} · {r.area}
             </FactRow>
           </dl>
+          {review.mode === "hold" ? <p className="mt-3 text-sm font-semibold text-ink-soft">{restaurantLabel("former", locale)}</p> : (
           <div className="mt-4 flex flex-wrap gap-2">
             <a
               href={googleMapsUrl(r.mapQuery)}
@@ -131,7 +124,7 @@ export default async function RestaurantPage({
               {dict.common.openInGoogleMaps} <Icon name="external" size={13} />
             </a>
             <a
-              href={naverMapUrl(r.koreanName ?? r.name)}
+              href={naverMapUrl(r.mapQuery)}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 rounded-[8px] border border-line px-3.5 py-2 text-[13px] font-bold text-ink-soft hover:border-indigo hover:text-indigo"
@@ -139,12 +132,20 @@ export default async function RestaurantPage({
               {dict.common.openInNaverMap} <Icon name="external" size={13} />
             </a>
           </div>
+          )}
         </div>
       </section>
 
+      <section className="mt-8" aria-labelledby="restaurant-sources">
+        <h2 id="restaurant-sources" className="font-display text-lg font-bold">{restaurantLabel("sources", locale)}</h2>
+        <ul className="mt-2 space-y-2 text-sm">
+          {review.sources.map(source => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer" className="text-indigo underline underline-offset-2">{source.title} <Icon name="external" size={12} /></a></li>)}
+        </ul>
+      </section>
+      <JourneyNextSteps locale={locale} routes={routesWithRestaurant(slug).map(route => route.slug)} guides={["booking-restaurants-catchtable", "tmoney-and-subway"]} />
       <Rule className="mt-10" />
       <p className="mt-4 text-xs text-ink-faint">
-        {dict.common.lastVerified}: {SITE.lastVerified} ·{" "}
+        {restaurantLabel("checked", locale)}: {review.checkedAt} ·{" "}
         <Link
           href={l(locale, "/contact")}
           className="underline underline-offset-2 hover:text-indigo"
@@ -156,11 +157,10 @@ export default async function RestaurantPage({
       <JsonLd
         data={{
           "@context": "https://schema.org",
-          "@type": "Restaurant",
+          "@type": slug === "gwangjang-bindaetteok-alley" || review.mode === "hold" ? "Place" : "Restaurant",
           name: r.name,
           servesCuisine: r.cuisine,
           address: r.address,
-          priceRange: r.priceRange,
           description: r.description,
         }}
       />

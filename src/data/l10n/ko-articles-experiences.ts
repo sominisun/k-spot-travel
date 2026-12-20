@@ -341,7 +341,7 @@ export const koArticlesExperiences: Record<string, ArticleL10n> = {
   "seoul-after-dark": {
     title: "어두워진 서울: 노래방, 야시장, 새벽 2시의 도시",
     excerpt:
-      "드라마가 잠들지 않는 도시라 부르는 그곳의 실전판: 코인노래방 에티켓, 새벽 3시의 동대문, 포장마차, 인생네컷 — 그리고 지하철이 끊긴 뒤 집에 가는 법.",
+      "노래방·시장·사진관으로 서울의 저녁을 고르고, 지하철이 끊긴 뒤 돌아올 방법까지 살펴보세요. 현장 답사기가 아닌 편집 가이드입니다.",
     sections: [
       {
         heading: "밤이 곧 일정이다",

@@ -220,28 +220,6 @@
 .heroPhotoAccent { position: absolute; z-index: 3; top: 1%; left: 4%; width: 21%; padding: 7px 7px 20px; transform: rotate(7deg); background: #fff; box-shadow: 0 15px 34px rgba(23,36,61,.25); animation: accent-photo-in .9s cubic-bezier(.18,.8,.2,1) 1.05s both; }
 .heroPhotoAccent figure > div { border-radius: 1px; }
 .heroPhotoAccent figcaption { display: none; }
-.flightRoute { position: absolute; z-index: 8; inset: 0; width: 100%; height: 100%; overflow: visible; color: var(--ink); fill: none; pointer-events: none; }
-.flightLine,.flightLineShadow,.routeMask { fill: none; stroke-linecap: round; stroke-linejoin: round; }
-.flightUnderlay { opacity: .26; }
-.flightLineShadow { stroke: #17243d; stroke-dasharray: 2 8 11 7 4 10 14 9; }
-.flightBrush { opacity: .82; }
-.flightLine { stroke: #fff0bc; stroke-dasharray: 2 8 11 7 4 10 14 9; filter: drop-shadow(0 0 1.4px rgba(23,36,61,.58)); }
-.brush1 { stroke-width: 1.2; }
-.brush2 { stroke-width: 1.8; }
-.brush3 { stroke-width: 2.6; }
-.brush4 { stroke-width: 3.7; }
-.brush5 { stroke-width: 2.7; }
-.brush6 { stroke-width: 1.25; }
-.flightLineShadow.brush1 { stroke-width: 2.5; }
-.flightLineShadow.brush2 { stroke-width: 3.1; }
-.flightLineShadow.brush3 { stroke-width: 3.9; }
-.flightLineShadow.brush4 { stroke-width: 5; }
-.flightLineShadow.brush5 { stroke-width: 4; }
-.flightLineShadow.brush6 { stroke-width: 2.5; }
-.routeMask { stroke: #fff; stroke-width: 13; stroke-linecap: butt; stroke-dasharray: 1 1; stroke-dashoffset: 1; animation: route-follow-fade 5.35s linear 1.22s both; }
-.movingPlane { visibility: hidden; opacity: 0; filter: drop-shadow(0 4px 5px rgba(23,36,61,.35)); animation: plane-appear .01s linear 1.15s forwards; }
-.restingPlane { display: none; filter: drop-shadow(0 4px 5px rgba(23,36,61,.35)); }
-.aircraftImage { transform-box: fill-box; transform-origin: center; }
 
 .passportStampRound,
 .passportStampAngle { position: absolute; z-index: 6; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; text-transform: uppercase; mix-blend-mode: multiply; pointer-events: none; }
@@ -411,9 +389,7 @@
 @media (prefers-reduced-motion: reduce) {
   .primaryAction,
   .lensCard { transition: none; }
-  .heroCopy h1,.paperBack,.paperMap,.paperInk,.paperSun,.paperBlue,.heroPhoto,.heroPhoto figure,.heroPhotoSecondary,.heroPhotoAccent,.photoTape,.fieldNote,.routeSlip,.passportStampRound,.passportStampAngle,.movingPlane,.routeMask { animation: none; }
-  .movingPlane { display: none; }
-  .restingPlane { display: block; }
+  .heroCopy h1,.paperBack,.paperMap,.paperInk,.paperSun,.paperBlue,.heroPhoto,.heroPhoto figure,.heroPhotoSecondary,.heroPhotoAccent,.photoTape,.fieldNote,.routeSlip,.passportStampRound,.passportStampAngle { animation: none; }
 }
 
 @keyframes title-rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
@@ -429,7 +405,9 @@
 @keyframes tape-drop { from { opacity: 0; transform: translateY(-14px) rotate(-7deg) scale(1.08); } to { opacity: .87; transform: translateY(0) rotate(-2deg) scale(1); } }
 @keyframes note-drop { from { opacity: 0; transform: translate(-18px,-22px) rotate(-8deg) scale(.94); } to { opacity: 1; transform: translate(0) rotate(-3deg) scale(1); } }
 @keyframes slip-in { from { opacity: 0; transform: translate(28px,22px) rotate(7deg); } to { opacity: 1; transform: translate(0) rotate(2.5deg); } }
-@keyframes plane-appear { from,to { visibility: visible; opacity: 1; } }
-@keyframes route-follow-fade { 0% { stroke-dashoffset: 1; opacity: 1; } 69% { stroke-dashoffset: .045; opacity: 1; } 74% { stroke-dashoffset: .045; opacity: 1; } 99% { stroke-dashoffset: -1; opacity: 1; } 100% { stroke-dashoffset: -1; opacity: 0; } }
 @keyframes stamp-hit { 0% { opacity: 0; transform: rotate(16deg) scale(1.42); } 68% { opacity: .9; transform: rotate(8deg) scale(.93); } 100% { opacity: 1; transform: rotate(10deg) scale(1); } }
 @keyframes stamp-hit-angle { 0% { opacity: 0; transform: rotate(-16deg) scale(1.35); } 70% { opacity: .92; transform: rotate(-7deg) scale(.95); } 100% { opacity: 1; transform: rotate(-9deg) scale(1); } }
+
+.plannerEntry a { color: var(--cobalt); font-weight: 750; text-decoration: underline; text-underline-offset: 3px; display: inline-flex; align-items: center; min-height: 44px; }
+.home :is(a,button):focus-visible { outline: 3px solid var(--cobalt); outline-offset: 4px; }
+.searchResults a:focus-visible { background: var(--cloud); }

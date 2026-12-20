@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { l, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/dict";
+import { discoveryNavigation, DISCOVERY_LABELS } from "@/lib/navigation";
 import { PARTNERS, SITE } from "@/lib/site";
 import { NewsletterForm } from "@/components/NewsletterForm";
 import { ConsentPreferencesButton } from "@/components/ConsentPreferencesButton";
@@ -18,23 +19,15 @@ export function Footer({
   const cols = [
     {
       title: f.explore,
-      links: [
-        { href: l(locale, "/shows"), label: dict.nav.shows },
-        { href: l(locale, "/spots"), label: dict.nav.spots },
-        { href: l(locale, "/food"), label: dict.nav.food },
-        { href: l(locale, "/beauty"), label: dict.nav.beauty },
-        { href: l(locale, "/guide"), label: dict.nav.guide },
-      ],
+      links: discoveryNavigation(locale).map((item) => ({ ...item, href: l(locale, item.href) })),
     },
     {
       title: f.plan,
       links: [
         { href: l(locale, "/planner"), label: dict.nav.planner },
         { href: l(locale, "/pricing"), label: f.pricing },
-        { href: l(locale, "/routes"), label: dict.nav.routes },
+        { href: l(locale, "/routes"), label: DISCOVERY_LABELS[locale].freeRoutes },
         { href: l(locale, "/map"), label: dict.nav.map },
-        { href: l(locale, "/quiz"), label: dict.nav.quiz },
-        { href: l(locale, "/drops"), label: dict.footer.drops },
       ],
     },
     {
@@ -59,6 +52,10 @@ export function Footer({
             </span>
           </p>
           <p className="mt-2 max-w-sm text-sm text-ink-soft">{f.tagline}</p>
+          {locale === "zh-hant" ? <details className="mt-4 max-w-sm text-sm leading-relaxed text-ink-soft">
+            <summary className="cursor-pointer font-semibold">繁體中文用語・台灣與香港</summary>
+            <p className="mt-2">以台灣常用詞彙為主：計程車（香港：的士）、公車（巴士）、飯店（酒店）。韓國地鐵統一稱「地鐵」。地圖及地址保留韓文，方便現場辨識。入境規定請依持有的護照確認。</p>
+          </details> : null}
           {newsletterEnabled ? <div className="mt-4 max-w-sm">
             <p className="text-[11px] font-bold tracking-[0.18em] text-ink-faint uppercase">
               {dict.newsletter.title}
@@ -114,19 +111,19 @@ export function Footer({
             <ul className="mt-3 space-y-2">
               {col.links.map((link) => (
                 <li key={link.href}>
-                  <Link
+                  {link.href.endsWith("/privacy-policy") || link.href.endsWith("/terms") ? <a href={link.href} className="text-sm text-ink-soft transition-colors hover:text-indigo">{link.label}</a> : <Link
                     href={link.href}
                     className="text-sm text-ink-soft transition-colors hover:text-indigo"
                   >
                     {link.label}
-                  </Link>
+                  </Link>}
                 </li>
               ))}
             </ul>
           </div>
         ))}
       </div>
-      <div className="border-t border-line py-5 text-center text-xs text-ink-faint">
+      <div className="border-t border-line pb-24 pt-5 text-center text-xs md:py-5 text-ink-faint">
         © {new Date().getFullYear()} {SITE.name}. {f.madeWith} · <ConsentPreferencesButton locale={locale} />
       </div>
     </footer>

@@ -3,8 +3,7 @@ import { ResilientImage } from "@/components/ResilientImage";
 
 /**
  * The only way images render on this site: photo + visible credit.
- * All sources are Wikimedia Commons files under CC BY / CC BY-SA / CC0 / PD —
- * attribution is a license requirement and we render it always.
+ * Attribution follows the individual source, including Commons and KOGL photos.
  */
 export function SourcedImage({
   slug,
@@ -18,6 +17,7 @@ export function SourcedImage({
   fallbackNote,
   captionLink = true,
   objectPosition,
+  photoNote,
 }: {
   slug: string;
   alt: string;
@@ -34,6 +34,7 @@ export function SourcedImage({
   captionLink?: boolean;
   /** Per-record crop focus, e.g. "50% 35%". */
   objectPosition?: string;
+  photoNote?: string;
 }) {
   const img = imageOf(slug);
 
@@ -58,13 +59,14 @@ export function SourcedImage({
     <figure className={className}>
       <div className={`relative ${ratio} overflow-hidden rounded-[4px] bg-band`}>
         <ResilientImage
+          key={img.url}
           src={img.url}
-          alt={alt}
+          alt={img.alt ?? alt}
           sizes={sizes}
           priority={priority}
           unoptimized={unoptimized}
           fallbackLabel={fallbackTitle ?? alt}
-          objectPosition={objectPosition}
+          objectPosition={objectPosition ?? img.objectPosition}
         />
       </div>
       <figcaption className="mt-1.5 text-[11px] leading-tight text-ink-faint">
@@ -74,14 +76,20 @@ export function SourcedImage({
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-indigo"
+            title={img.title}
           >
-            {img.artist} · Wikimedia Commons · {img.license}
+            {img.artist} · {img.provider ?? "Wikimedia Commons"}
           </a>
         ) : (
           <span>
-            {img.artist} · Wikimedia Commons · {img.license}
+            {img.artist} · {img.provider ?? "Wikimedia Commons"}
           </span>
         )}
+        {" · "}
+        {captionLink && img.licenseUrl ? (
+          <a href={img.licenseUrl} target="_blank" rel="noopener noreferrer" className="hover:text-indigo">{img.license}</a>
+        ) : img.license}
+        {(photoNote ?? img.photoNote) ? <span className="mt-1 block">{photoNote ?? img.photoNote}</span> : null}
       </figcaption>
     </figure>
   );

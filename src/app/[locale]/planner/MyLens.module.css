@@ -396,20 +396,28 @@
 
 .resultHero {
   position: relative;
-  overflow: hidden;
+  isolation: isolate;
   display: grid;
   min-height: 390px;
   grid-template-columns: minmax(0, 1fr) minmax(360px, .75fr);
   align-items: center;
   gap: 28px;
-  background: linear-gradient(rgba(247,244,235,.9),rgba(247,244,235,.9)),url("/textures/kspot-handmade-paper-v1.jpg") center/cover;
-  background-blend-mode: normal,soft-light;
   padding: 48px 54px;
   color: var(--lens-ink);
-  box-shadow: 0 18px 45px rgba(23,36,61,.12);
+}
+.resultHero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(rgba(247,244,235,.9),rgba(247,244,235,.9)),url("/textures/kspot-handmade-paper-v1.jpg") center/cover;
   -webkit-mask: url("/textures/kspot-torn-paper-mask-v1.png") center/100% 100% no-repeat;
   mask: url("/textures/kspot-torn-paper-mask-v1.png") center/100% 100% no-repeat;
 }
+.timePreference { display: grid; gap: 10px; margin-top: 20px; font-size: 14px; font-weight: 650; }
+.timePreference select { width: 100%; max-width: 360px; min-height: 48px; padding: 10px 12px; border: 1px solid #a6b2c1; border-radius: 6px; background: #fff; color: var(--lens-ink); }
+.matchNote { margin-top: 20px; padding: 20px; border-left: 3px solid var(--lens-sky); background: #fff; color: var(--lens-muted); font-size: 15px; line-height: 1.6; }
 
 .resultHero::after {
   position: absolute;
@@ -450,7 +458,7 @@
   color: rgba(23,100,130,.82);
   background: url("/stamps/kspot-ink-ring-v1.png") center/100% 100% no-repeat;
   font-family: var(--fd);
-  font-size: 36px;
+  font-size: 18px;
   font-weight: 700;
   line-height: 1;
   transform: rotate(8deg);
@@ -475,7 +483,7 @@
 
 .actions { display: flex; flex-direction: column; gap: 9px; }
 .actions button { display: flex; min-height: 47px; align-items: center; justify-content: center; gap: 9px; border: 1px solid #cfd7e1; border-radius: 6px; background: #fff; color: var(--lens-ink); font-size: 12px; font-weight: 850; }
-.actions button:first-child { border-color: var(--lens-blue); background: var(--lens-blue); color: #fff; }
+.actions button:first-child { border-color: var(--lens-blue); color: var(--lens-blue); }
 .actions .savedButton { border-color: var(--lens-sky); background: var(--lens-sky); }
 .actions small { margin-top: 8px; color: var(--lens-muted); font-size: 10px; line-height: 1.55; }
 

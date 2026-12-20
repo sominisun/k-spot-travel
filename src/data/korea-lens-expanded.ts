@@ -21,7 +21,10 @@ type PlaceSeed = {
   override?: Partial<Omit<PlaceRecord, "slug" | "officialSourceIds" | "operationalFacts">>;
 };
 
-type LensFrame = {
+export type LensFrame = {
+  visitScope?: "stop";
+  checkedAt?: string;
+  exactMediaOnly?: boolean;
   slug: string;
   title: string;
   originalTitle: string;
@@ -65,7 +68,7 @@ type LensFrame = {
   seo: KoreaLensRecord["seo"];
 };
 
-function placeFromSeed(seed: PlaceSeed): PlaceRecord {
+function placeFromSeed(seed: PlaceSeed, checkedAt = CHECKED_AT): PlaceRecord {
   const spot = getSpot(seed.slug);
   const geo = geoOf(seed.slug);
   if (!spot && !seed.override) throw new Error(`Missing expanded Korea Lens place: ${seed.slug}`);
@@ -74,6 +77,7 @@ function placeFromSeed(seed: PlaceSeed): PlaceRecord {
     slug: seed.slug,
     name: seed.override?.name ?? spot?.name ?? seed.slug,
     koreanName: seed.override?.koreanName ?? spot?.koreanName ?? "",
+    navigationQuery: seed.override?.navigationQuery,
     region: seed.override?.region ?? spot?.region ?? "seoul",
     area: seed.override?.area ?? spot?.area ?? "",
     officialAddress: seed.override?.officialAddress ?? spot?.address ?? "",
@@ -82,11 +86,12 @@ function placeFromSeed(seed: PlaceSeed): PlaceRecord {
     coordinateType: seed.override?.coordinateType ?? (geo?.approx ? "approximate" : geo ? "entrance" : "approximate"),
     visitability: seed.visitability ?? seed.override?.visitability ?? "public",
     officialSourceIds: seed.sourceIds,
-    operationalFacts: (seed.facts ?? []).map((fact) => ({ ...fact, checkedAt: CHECKED_AT })),
+    operationalFacts: (seed.facts ?? []).map((fact) => ({ ...fact, checkedAt })),
   };
 }
 
 function heroMediaFor(frame: LensFrame) {
+  if (frame.exactMediaOnly) return frame.heroMediaId;
   const region = frame.placeSeeds
     .map((seed) => seed.override?.region ?? getSpot(seed.slug)?.region)
     .find(Boolean);
@@ -100,7 +105,7 @@ function heroMediaFor(frame: LensFrame) {
   return candidates.find((slug): slug is string => Boolean(slug && imageOf(slug))) ?? regionalFallback;
 }
 
-function makeLens(frame: LensFrame): KoreaLensRecord {
+export function makeLens(frame: LensFrame): KoreaLensRecord {
   const heroMediaId = heroMediaFor(frame);
   const secondaryMediaId = frame.secondaryMediaId
     && frame.secondaryMediaId !== heroMediaId
@@ -109,6 +114,7 @@ function makeLens(frame: LensFrame): KoreaLensRecord {
     : undefined;
 
   return {
+    visitScope: frame.visitScope,
     slug: frame.slug,
     workSlug: frame.slug,
     status: "review",
@@ -161,11 +167,11 @@ function makeLens(frame: LensFrame): KoreaLensRecord {
         { eyebrow: "KEEP EXPLORING", label: "See all Korea Lens stories", href: "/shows", destination: "shows" },
       ],
     },
-    lastEditorialReview: CHECKED_AT,
+    lastEditorialReview: frame.checkedAt ?? CHECKED_AT,
     fieldChecked: false,
     choices: frame.choices,
     experiences: frame.experiences,
-    places: frame.placeSeeds.map(placeFromSeed),
+    places: frame.placeSeeds.map((seed) => placeFromSeed(seed, frame.checkedAt)),
     evidence: frame.evidence,
     tripCuts: frame.tripCuts,
     culturalActions: frame.culturalActions,
@@ -213,7 +219,7 @@ const kpopDemonHunters = makeLens({
   ],
   choices: [
     { id: "stage-light", number: "01", label: "Stage Light", eyebrow: "GO BIG", feeling: "The city that performs", promise: "Follow the tower and city light that make Seoul feel like one enormous stage.", cue: "NAMSAN · SKYLINE · NIGHT", signals: ["music", "city", "energy"], experienceIds: ["kpdh-namsan"], durationLabel: "3–4 hours", choiceNote: "A concentrated dusk-to-night route.", routeSummary: "Namsan Park → N Seoul Tower plaza", isPrimary: true },
-    { id: "old-walls", number: "02", label: "Old Walls", eyebrow: "TURN THE VOLUME DOWN", feeling: "The Seoul behind the spectacle", promise: "Walk the fortress wall, then read the hanok roofs with the restraint a residential quarter needs.", cue: "NAKSAN · BUKCHON · MORNING", signals: ["heritage", "reflection", "walking"], experienceIds: ["kpdh-naksan", "kpdh-bukchon"], durationLabel: "4–5 hours", choiceNote: "Best split between early Bukchon and late-afternoon Naksan.", routeSummary: "Bukchon Hanok Village → Naksan Park", isPrimary: false },
+    { id: "old-walls", number: "02", label: "Old Walls", eyebrow: "TURN THE VOLUME DOWN", feeling: "The Seoul behind the spectacle", promise: "Walk the fortress wall, then read the hanok roofs with the restraint a residential quarter needs.", cue: "NAKSAN · BUKCHON · MORNING", signals: ["heritage", "reflection", "walking"], experienceIds: ["kpdh-bukchon", "kpdh-naksan"], durationLabel: "4–5 hours", choiceNote: "Visit Bukchon after the 10:00 visitor opening, then continue to late-afternoon Naksan.", routeSummary: "Bukchon Hanok Village → Naksan Park", isPrimary: false },
   ],
   experiences: [
     { id: "kpdh-namsan", placeSlug: "namsan-seoul-tower", connectionType: "exact", evidenceIds: ["kpdh-namsan-source", "nseoul-ops"], badge: "Confirmed screen anchor", contextLabel: "SPECTACLE · NIGHT VIEW", whyHere: "The film uses Seoul’s most legible landmark as performance, temptation and scale.", screenContext: "Seoul’s official guide identifies N Seoul Tower as the Saja Boys’ performance site and notes that the surrounding stadium is fictional.", travelerDecision: "Arrive before dusk if you want the free plaza view and the city lights without making the paid observatory the whole visit.", visitDecisions: ["The plaza is free; the observatory is optional and ticketed.", "Use current tower hours and cable-car status before leaving.", "Expect queues around sunset and weekends."], isOptional: false, imageSlug: "namsan-seoul-tower" },
@@ -800,7 +806,7 @@ const hometownChaChaCha = makeLens({
     { title: "A boat above the sea", spoilerLabel: "Light context", context: "Sabang Memorial Park holds Chief Hong’s boat-on-the-hill hideout.", whyItStays: "The unlikely image gives private reflection a public horizon.", reality: "It is a park route with a climb; conditions and set preservation can change." },
   ],
   choices: [
-    { id: "market-neighbors", number: "01", label: "Market Neighbors", eyebrow: "JOIN THE ROUTINE", feeling: "Gongjin where every errand becomes a conversation", promise: "Visit Cheongha on its real five-day cycle, shop a little and let the stalls—not the props—lead.", cue: "DATES 1 & 6 · MORNING · LOCAL WORK", signals: ["community", "market", "food"], experienceIds: ["hccc-market"], durationLabel: "3–4 hours", choiceNote: "Best on the six monthly market dates.", routeSummary: "Cheongha Market → public set markers → local lunch", isPrimary: true },
+    { id: "market-neighbors", number: "01", label: "Market Neighbors", eyebrow: "JOIN THE ROUTINE", feeling: "Gongjin where every errand becomes a conversation", promise: "Visit Cheongha on its real five-day cycle, shop a little and let the stalls—not the props—lead.", cue: "DATES 1 & 6 · MORNING · LOCAL WORK", signals: ["community", "market", "food"], experienceIds: ["hccc-market"], durationLabel: "3–4 hours", choiceNote: "Best on one of the six monthly market dates ending in 1 or 6.", routeSummary: "Cheongha Market → public set markers → local lunch", isPrimary: true },
     { id: "boat-horizon", number: "02", label: "Boat Horizon", eyebrow: "CLIMB ABOVE TOWN", feeling: "The quiet place Chief Hong keeps", promise: "Walk Sabang Memorial Park to the boat and give the East Sea enough time to become more than a background.", cue: "HILL · BOAT · COAST", signals: ["coast", "reflection", "walking"], experienceIds: ["hccc-sabang"], durationLabel: "3–4 hours", choiceNote: "A weather-led coastal park route.", routeSummary: "Sabang Memorial Park → Mugeunbong → coast view", isPrimary: false },
   ],
   experiences: [
@@ -882,7 +888,7 @@ const twentyFiveTwentyOne = makeLens({
   ],
   choices: [
     { id: "one-tunnel", number: "01", label: "One Tunnel", eyebrow: "HOLD THE EMOTIONAL ANCHOR", feeling: "The place where encouragement becomes goodbye", promise: "Approach Hanbyeok Tunnel slowly along the stream and let one confirmed place carry both memories.", cue: "HANBYEOK · STREAM · GOLDEN HOUR", signals: ["nostalgia", "romance", "reflection"], experienceIds: ["2521-tunnel"], durationLabel: "2–3 hours", choiceNote: "A compact walking route from the hanok village edge.", routeSummary: "Jeonjucheon → Hanbyeokdang → Hanbyeok Tunnel", isPrimary: true },
-    { id: "whole-youth", number: "02", label: "Whole Youth", eyebrow: "LET THE CITY CONTINUE", feeling: "A season that spills beyond one scene", promise: "Use the tunnel as a hinge, then return through hanok lanes, food, craft and the present-day city.", cue: "4.2 KM · HANOK · ALL-DAY WALK", signals: ["youth", "city", "heritage"], experienceIds: ["2521-tunnel", "2521-hanok"], durationLabel: "5–6 hours", choiceNote: "An on-foot day with food and craft breaks.", routeSummary: "Hanbyeok Tunnel → Jeonju Hanok Village → evening lanes", isPrimary: false },
+    { id: "whole-youth", number: "02", label: "Whole Youth", eyebrow: "LET THE CITY CONTINUE", feeling: "A season that spills beyond one scene", promise: "Use the tunnel as a hinge, then return through hanok lanes, food, craft and the present-day city.", cue: "4.2 KM · HANOK · ALL-DAY WALK", signals: ["youth", "city", "heritage"], experienceIds: ["2521-hanok", "2521-tunnel"], durationLabel: "5–6 hours", choiceNote: "An on-foot day with food and craft breaks.", routeSummary: "Jeonju Hanok Village → Hanbyeok Tunnel → evening lanes", isPrimary: false },
   ],
   experiences: [
     { id: "2521-tunnel", placeSlug: "hanbyeok-tunnel", connectionType: "exact", evidenceIds: ["2521-tunnel-source", "2521-route-source"], badge: "Confirmed filming location", contextLabel: "ENCOURAGEMENT · BREAKUP", whyHere: "The 60-metre passage is small enough to feel personal and open enough to remain part of daily Jeonju.", screenContext: "KTO confirms the tunnel for multiple romantic and emotional scenes, including encouragement and separation.", travelerDecision: "Walk in from the hanok village edge; keep recreations brief and leave the local path clear.", visitDecisions: ["Official listing: open 24 hours, all year and free.", "No parking is available at the tunnel.", "Use daylight or golden hour and watch for cyclists and pedestrians."], isOptional: false },

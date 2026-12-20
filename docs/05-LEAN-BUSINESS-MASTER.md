@@ -1,5 +1,7 @@
 # K-SPOT Lean Business Master
 
+> **현재 실행 기준 (2026-09-17):** [44번 전체 웹 기준표](44-WEB-MASTER-AND-DISCOVERY-2026-09-17.md)를 따릅니다. 아래 내용은 작성 시점의 계획·기록이며, Gate 완료 표시가 현재 전체 웹 완성 또는 도메인 릴리즈 승인을 뜻하지 않습니다.
+
 > Status: Proposed source of truth - business and product direction  
 > Date: 2026-09-06  
 > Scope: 1인 운영형 글로벌 OTT x 한국여행 에디토리얼 비즈니스  

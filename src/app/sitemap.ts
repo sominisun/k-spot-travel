@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { LOCALES } from "@/i18n/config";
+import { LOCALES, LANGUAGE_TAGS } from "@/i18n/config";
 import { allArticles, allRestaurants, allRoutes, allShows, allSpots } from "@/lib/data";
 import { SITE } from "@/lib/site";
 
@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/spots",
     "/map",
     "/routes",
+    "/editions",
     "/editions/old-seoul-on-screen",
     "/food",
     "/beauty",
@@ -17,8 +18,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/planner",
     "/pricing",
     "/quiz",
-    "/stamps",
-    "/community",
     "/about",
     "/contact",
     "/privacy-policy",
@@ -33,14 +32,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...allArticles.map((a) => `/guide/${a.slug}`),
   ];
 
-  const now = new Date();
-  return [...staticPaths, ...dynamicPaths].map((path) => ({
-    url: `${SITE.url}/en${path}`,
-    lastModified: now,
+  return [...new Set([...staticPaths, ...dynamicPaths])].flatMap((path) => LOCALES.map((locale) => ({
+    url: `${SITE.url}/${locale}${path}`,
     alternates: {
       languages: Object.fromEntries(
-        LOCALES.map((loc) => [loc, `${SITE.url}/${loc}${path}`]),
+        LOCALES.map((loc) => [LANGUAGE_TAGS[loc], `${SITE.url}/${loc}${path}`]),
       ),
     },
-  }));
+  })));
 }

@@ -2,6 +2,40 @@ import type { ShowL10n, SpotL10n } from "./types";
 
 // 简体中文内容覆盖层 — 作品/取景地
 export const zhShows: Record<string, ShowL10n> = {
+  kingdom: {
+    title: "王国",
+    genres: ["古装惊悚", "恐怖"],
+    synopsis: "一场王室调查演变为生存之战。剧中的时代建筑与森林可作为两个不同地区的独立访问。",
+    whyVisit: "在闻庆可步行参观的片场街区与釜山竹林之间，选择已经在你行程中的地区。",
+    scenes: {
+      "mungyeongsaejae-open-set": "韩国观光公社介绍的《王国》闻庆古装片场。",
+      "ahopsan-forest": "拥有官方拍摄依据的釜山真实竹林。",
+    },
+  },
+  "hotel-del-luna": {
+    title: "德鲁纳酒店",
+    genres: ["奇幻", "爱情"],
+    synopsis: "一家收留未完故事的神秘酒店。熟悉的木浦外墙，通向的是另一段真实近代史。",
+    whyVisit: "适合已在木浦的旅客短暂停留：找对博物馆1馆，再选择只看外观或继续了解真实历史。",
+    scenes: { "mokpo-modern-history-museum-1": "剧中红砖外墙属于木浦近代历史馆1馆；奇幻酒店内部并不是可参观的布景。" },
+  },
+  "fight-for-my-way": {
+    title: "三流之路",
+    genres: ["青春", "爱情"],
+    synopsis: "朋友们追求平凡的梦想与自己的生活。釜山山坡街区承载了这份日常尺度。",
+    whyVisit: "白天或傍晚前短访虎川文化平台的公共观景区，尊重住宅区，并先安排好返程交通。",
+    scenes: { "hocheon-cultural-platform": "虎川村把《三流之路》与釜山山坡城市景观连在一起。请以前往公共文化平台为目标，不要进入私人屋顶或住宅。" },
+  },
+  "bon-appetit-your-majesty": {
+    title: "暴君的厨师",
+    genres: ["古装奇幻", "美食", "爱情"],
+    synopsis: "厨师的技艺穿越时间进入王宫。我们把画面中的美食幻想与真正可参观的庭园、制作空间分开说明。",
+    whyVisit: "在已确认料理竞赛场景的坡州庭园与陕川影视主题公园中择一。两处都不会被包装成王室用餐体验。",
+    scenes: {
+      "byukchoji-gardens": "韩国观光公社确认的料理竞赛庭园。参观内容是庭园，不含王室餐饮或烹饪表演。",
+      "hapcheon-film-park": "韩国观光公社与本作关联的大型古装制作园区；它是南部行程的独立选择，不是坡州之后的下一站。",
+    },
+  },
   "squid-game": {
     title: "鱿鱼游戏",
     genres: ["惊悚", "生存"],

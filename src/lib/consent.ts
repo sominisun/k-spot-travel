@@ -2,9 +2,18 @@ export const CONSENT_KEY = "ks2-consent";
 export const CONSENT_EVENT = "ks2:consent-change";
 
 export type ConsentChoice = "accepted" | "declined";
+let sessionChoice: ConsentChoice | null = null;
+
+export function consentChoice(): ConsentChoice | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const value = localStorage.getItem(CONSENT_KEY);
+    return value === "accepted" || value === "declined" ? value : null;
+  } catch { return sessionChoice; }
+}
 
 export function consentAccepted() {
-  return typeof window !== "undefined" && localStorage.getItem(CONSENT_KEY) === "accepted";
+  return consentChoice() === "accepted";
 }
 
 export function subscribeToConsent(onStoreChange: () => void) {
@@ -17,11 +26,13 @@ export function subscribeToConsent(onStoreChange: () => void) {
 }
 
 export function setConsent(choice: ConsentChoice) {
-  localStorage.setItem(CONSENT_KEY, choice);
+  sessionChoice = choice;
+  try { localStorage.setItem(CONSENT_KEY, choice); } catch { /* Choice lasts for this page when storage is unavailable. */ }
   window.dispatchEvent(new CustomEvent(CONSENT_EVENT, { detail: { state: choice } }));
 }
 
 export function reopenConsent() {
-  localStorage.removeItem(CONSENT_KEY);
+  sessionChoice = null;
+  try { localStorage.removeItem(CONSENT_KEY); } catch { /* The banner can still reopen without storage. */ }
   window.dispatchEvent(new CustomEvent(CONSENT_EVENT, { detail: { state: "unset" } }));
 }

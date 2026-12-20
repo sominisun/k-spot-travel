@@ -2,6 +2,40 @@ import type { ShowL10n, SpotL10n } from "./types";
 
 // Overlay de contenido en español — series y localizaciones
 export const esShows: Record<string, ShowL10n> = {
+  kingdom: {
+    title: "Kingdom",
+    genres: ["Thriller histórico", "Terror"],
+    synopsis: "Una investigación real se convierte en una lucha por sobrevivir. La arquitectura de época y los bosques de la serie se visitan como dos excursiones regionales distintas.",
+    whyVisit: "Elige entre las calles de plató transitables de Mungyeong y un bosque de bambú de Busan según la región que ya esté en tu viaje.",
+    scenes: {
+      "mungyeongsaejae-open-set": "Un plató histórico de Mungyeong que la Organización de Turismo de Corea identifica como localización de Kingdom.",
+      "ahopsan-forest": "Un bosque de bambú real de Busan con vínculo de rodaje oficial.",
+    },
+  },
+  "hotel-del-luna": {
+    title: "Hotel del Luna",
+    genres: ["Fantasía", "Romance"],
+    synopsis: "Un hotel sobrenatural guarda historias sin terminar. En Mokpo, su fachada familiar conduce a una historia moderna real y muy distinta.",
+    whyVisit: "Una parada breve para quien ya visita Mokpo: encuentra el Edificio 1 y elige entre ver la fachada o entrar en la historia real del museo.",
+    scenes: { "mokpo-modern-history-museum-1": "La fachada de ladrillo rojo pertenece al Museo de Historia Moderna de Mokpo 1. Los interiores del hotel fantástico no son una atracción visitable." },
+  },
+  "fight-for-my-way": {
+    title: "Fight for My Way",
+    genres: ["Juventud", "Romance"],
+    synopsis: "Un grupo de amigos persigue ambiciones corrientes y una vida propia. Las laderas de Busan aportan la escala cotidiana de la historia.",
+    whyVisit: "Haz una visita breve al mirador público de Hocheon de día o a primera hora de la tarde, respeta el barrio residencial y decide antes cómo volver.",
+    scenes: { "hocheon-cultural-platform": "Hocheon vincula la serie con el paisaje en pendiente de Busan. Usa la plataforma cultural pública como destino, no azoteas ni casas privadas." },
+  },
+  "bon-appetit-your-majesty": {
+    title: "Bon Appétit, Your Majesty",
+    genres: ["Fantasía histórica", "Gastronomía", "Romance"],
+    synopsis: "La técnica de una chef llega a una corte real a través del tiempo. Separamos la fantasía gastronómica de los jardines y espacios de producción que sí pueden visitarse.",
+    whyVisit: "Elige el jardín de Paju confirmado para el concurso culinario o el parque de rodaje de Hapcheon. Ninguno se vende como experiencia de banquete real.",
+    scenes: {
+      "byukchoji-gardens": "La Organización de Turismo de Corea identifica este jardín como escenario del concurso. La visita no incluye comida real ni espectáculo culinario.",
+      "hapcheon-film-park": "Un gran parque de producción histórica vinculado por la Organización de Turismo de Corea con la serie; es una alternativa del sur, no una parada después de Paju.",
+    },
+  },
   "squid-game": {
     title: "El juego del calamar",
     genres: ["Thriller", "Supervivencia"],

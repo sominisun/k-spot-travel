@@ -1,6 +1,8 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import { l } from "@/i18n/config";
 import Link from "next/link";
+import { redirect } from "next/navigation";
 import { localeParams, resolveLocale } from "@/lib/page-utils";
 import { COMMUNITY } from "@/lib/site";
 import { Icon, SectionHeading } from "@/components/ui";
@@ -14,8 +16,8 @@ export async function generateMetadata({
 }: {
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const { dict } = await resolveLocale(params);
-  return { title: dict.community.title, description: dict.community.sub };
+  const { locale, dict } = await resolveLocale(params);
+  return pageMetadata(locale, `/community`, { title: dict.community.title, description: dict.community.sub, robots: { index: false, follow: true } });
 }
 
 export default async function CommunityPage({
@@ -24,12 +26,13 @@ export default async function CommunityPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale, dict } = await resolveLocale(params);
+  if (!COMMUNITY.discordInvite) redirect(l(locale, "/contact"));
   const c = dict.community;
   const channels = [c.ch1, c.ch2, c.ch3, c.ch4];
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
-      <SectionHeading title={c.title} />
+      <SectionHeading as="h1" title={c.title} />
       <p className="mt-2 text-lg text-ink-soft">{c.sub}</p>
 
       <div className="mt-7">

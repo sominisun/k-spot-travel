@@ -4,7 +4,7 @@
 
 export type OTT = "netflix" | "disney" | "appletv" | "prime" | "viki" | "other";
 
-export type ShowCategory = "kdrama" | "variety" | "movie" | "animation" | "food";
+export type ShowCategory = "kdrama" | "variety" | "movie" | "animation" | "food" | "music";
 
 /** trending = 2024–2026 hit still charting; evergreen = consistently loved classic */
 export type ShowStatus = "trending" | "evergreen";
@@ -51,6 +51,10 @@ export interface Show {
   whyVisit: string;
   filmingSpots: FilmingSpotRef[];
   themeColor: ArtTheme;
+  /** Shown instead of the platform name when the title is not a streaming release. */
+  ottLabel?: string;
+  /** Shown instead of the filming-spot count when the places are not filming locations. */
+  spotsLabel?: string;
   /** Official promo video (YouTube embed id) — embeds only, never downloads. */
   officialVideoId?: string;
 }
@@ -87,9 +91,14 @@ export interface Spot {
   mapQuery: string;
   imageUrl?: string;
   affiliateTourUrl?: string;
+  checkedAt?: string;
+  sources?: { title: string; url: string; publisher: string }[];
 }
 
 export interface RouteStop {
+  restaurantSlug?: string;
+  noteKey?: string;
+  candidate?: string;
   time: string;
   spotSlug?: string;
   title?: string;

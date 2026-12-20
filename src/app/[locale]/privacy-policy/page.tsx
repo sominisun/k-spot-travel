@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import { getLegal } from "@/i18n/legal";
 import { localeParams, resolveLocale } from "@/lib/page-utils";
@@ -13,8 +14,8 @@ export async function generateMetadata({
 }: {
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const { dict } = await resolveLocale(params);
-  return { title: dict.legal.privacyTitle };
+  const { locale, dict } = await resolveLocale(params);
+  return pageMetadata(locale, `/privacy-policy`, { title: dict.legal.privacyTitle });
 }
 
 export default async function PrivacyPage({
@@ -27,9 +28,9 @@ export default async function PrivacyPage({
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
-      <SectionHeading title={dict.legal.privacyTitle} />
+      <SectionHeading as="h1" title={dict.legal.privacyTitle} />
       <p className="mt-2 text-sm text-ink-faint">
-        {legal.effectiveLabel}: 2026-07-09 · {SITE.name} ({SITE.url})
+        {legal.effectiveLabel}: 2026-09-21 · {SITE.name} ({SITE.url})
       </p>
       <div className="mt-6 space-y-8">
         {legal.privacy.map((s) => (

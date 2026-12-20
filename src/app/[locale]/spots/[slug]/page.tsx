@@ -1,3 +1,14 @@
+import { screenVisitForPlace, screenShow } from "@/data/screen-visits";
+import { JourneyNextSteps } from "@/components/JourneyNextSteps";
+import { diningForSpot } from "@/lib/journey-navigation";
+import { restaurantLabel, restaurantReview } from "@/data/restaurant-review";
+import { taiwanCopy } from "@/i18n/traditional";
+import { placeDecisionReview, placeDirectionsAvailable } from "@/data/place-decision-review";
+import { localizeKoreaLens } from "@/lib/localize-korea-lens";
+import { SpotDecisionContext } from "@/components/SpotDecisionContext";
+import { pageMetadata } from "@/lib/page-metadata";
+import { getKoreaLens } from "@/data/korea-lens";
+import { lensVisitHref } from "@/lib/lens-links";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -8,7 +19,6 @@ import {
   geoOf,
   imageOf,
   getSpot,
-  restaurantsInRegion,
   routesWithSpot,
 } from "@/lib/data";
 import {
@@ -49,7 +59,7 @@ export async function generateMetadata({
   const source = getSpot(slug);
   if (!source) return {};
   const spot = lSpot(source, locale);
-  return { title: `${spot.name} — ${dict.nav.spots}`, description: spot.description };
+  return pageMetadata(locale, `/spots/${slug}`, { title: `${spot.name} — ${dict.nav.spots}`, description: spot.description });
 }
 
 export default async function SpotPage({
@@ -63,13 +73,21 @@ export default async function SpotPage({
   if (!source) notFound();
   const spot = lSpot(source, locale);
 
+  const review = placeDecisionReview(spot.slug);
+  const directionsAvailable = placeDirectionsAvailable(spot.slug);
+  const overseas = ["first-cliff-walk-grindelwald", "iseltwald-pier"].includes(spot.slug);
   const shows = lShowsAtSpot(spot.slug, locale);
+  const pairedVisit = screenVisitForPlace(spot.slug);
+  if (pairedVisit && !shows.some(({ show }) => show.slug === pairedVisit)) {
+    shows.push({ show: screenShow(pairedVisit, locale), sceneNote: spot.description });
+  }
   const routes = routesWithSpot(spot.slug).map((r) => lRoute(r, locale));
-  const nearby = restaurantsInRegion(spot.region)
-    .slice(0, 2)
+  const nearby = diningForSpot(spot.slug, spot.region)
     .map((r) => lRestaurant(r, locale));
   const g = geoOf(spot.slug);
-  const hasPhoto = Boolean(imageOf(spot.slug));
+  const photo = imageOf(spot.slug);
+  const hasPhoto = Boolean(photo);
+  const morePhotosLabel = { en: "More views of this place", ko: "이 장소의 다른 모습", ja: "この場所の別の写真", zh: "查看此地更多照片", "zh-hant": taiwanCopy("查看此地更多照片"), es: "Más vistas de este lugar" };
 
   return (
     <EditorialDetailShell category="spot">
@@ -88,7 +106,7 @@ export default async function SpotPage({
           </div>
           <h1 className="mt-2 font-display text-3xl leading-tight font-bold sm:text-4xl">
             {spot.name}
-            {spot.koreanName ? (
+            {spot.koreanName && spot.koreanName !== spot.name ? (
               <span className="ml-2 text-xl font-semibold text-ink-faint">
                 {spot.koreanName}
               </span>
@@ -111,41 +129,60 @@ export default async function SpotPage({
         </EditorialPolaroid>
       ) : (
         <div className="editorial-no-photo mt-6">
-          <span>VERIFIED PLACE · FIELD NOTE</span>
+          <span>{{ en: "PLACE GUIDE · ONLINE SOURCES", ko: "장소 가이드 · 온라인 출처", ja: "場所ガイド・オンライン資料", zh: "地点指南 · 在线来源", "zh-hant": taiwanCopy("地点指南 · 在线来源"), es: "GUÍA DEL LUGAR · FUENTES EN LÍNEA" }[locale]}</span>
           <strong>{spot.name}</strong>
           <p>{dict.common.noPhotoYet}</p>
         </div>
       )}
 
+      {review && "photoNote" in review && hasPhoto ? <p className="mt-2 text-xs leading-relaxed text-ink-faint">{review.photoNote[locale]}</p> : null}
+
+      {photo?.gallery?.length ? (
+        <details className="mt-4 rounded-[8px] border border-line p-4">
+          <summary className="cursor-pointer text-sm font-semibold text-indigo">{morePhotosLabel[locale]}</summary>
+          <div className={`mt-4 grid gap-4 ${photo.gallery.length > 1 ? "sm:grid-cols-2" : ""}`}>
+            {photo.gallery.map((imageSlug) => (
+              <EditorialPolaroid key={imageSlug}>
+                <SourcedImage slug={imageSlug} alt={spot.name} ratio="aspect-[3/2]" />
+              </EditorialPolaroid>
+            ))}
+          </div>
+        </details>
+      ) : null}
+
       <p className="mt-6 text-lg leading-relaxed text-ink-soft">{spot.description}</p>
 
       {/* Appears in */}
-      <section className="mt-8">
-        <h2 className="font-display text-xl font-bold">{dict.common.appearsIn}</h2>
+      {shows.length > 0 ? <section className="mt-8">
+        <h2 className="font-display text-xl font-bold">{{ en: "The screen connection and your visit", ko: "작품 연결과 방문 판단", ja: "作品とのつながりと訪問の判断", zh: "作品关联与游览选择", "zh-hant": taiwanCopy("作品关联与游览选择"), es: "La conexión con la obra y tu visita" }[locale]}</h2>
         <div className="mt-3 space-y-3">
           {shows.map(({ show, sceneNote }) => {
-            const guide = sceneGuide(show.slug, spot.slug);
+            const guide = review ? undefined : sceneGuide(show.slug, spot.slug);
+            const lensSource = getKoreaLens(show.slug);
+            const lens = lensSource ? localizeKoreaLens(lensSource, locale) : undefined;
+            const experience = review ? undefined : lens?.experiences.find(item => item.placeSlug === spot.slug);
+            const choice = lens?.choices.find((option) => option.experienceIds.some((id) => lens.experiences.find((exp) => exp.id === id)?.placeSlug === spot.slug));
             return (
               <div key={show.slug} className="rounded-[8px] border border-line p-4">
                 <Link
-                  href={l(locale, `/shows/${show.slug}`)}
+                  href={l(locale, choice ? lensVisitHref(show.slug, choice.id, spot.slug) : `/shows/${show.slug}`)}
                   className="font-display font-bold hover:text-indigo"
                 >
                   {show.title} →
                 </Link>
-                {guide?.episode ? (
+                {!experience && guide?.episode ? (
                   <span className="ml-2 rounded-[4px] border border-celadon px-1.5 py-0.5 text-[10px] font-bold tracking-wide text-celadon uppercase">
                     {guide.episode}
                   </span>
                 ) : null}
-                <p className="mt-1 text-sm text-ink-soft italic">“{sceneNote}”</p>
-                {guide?.shotTip ? (
+                {experience && lens ? <SpotDecisionContext lens={lens} placeSlug={spot.slug} locale={locale} /> : <p className="mt-1 text-sm text-ink-soft italic">“{sceneNote}”</p>}
+                {!experience && guide?.shotTip ? (
                   <p className="mt-2.5 text-sm leading-relaxed text-ink-soft">
                     <span className="font-bold text-indigo">{dict.common.shotTip}: </span>
                     {guide.shotTip}
                   </p>
                 ) : null}
-                {guide?.nowNote ? (
+                {!experience && guide?.nowNote ? (
                   <p className="mt-2 text-sm leading-relaxed text-ink-soft">
                     <span className="font-bold text-celadon">{dict.common.nowNote}: </span>
                     {guide.nowNote}
@@ -155,7 +192,7 @@ export default async function SpotPage({
             );
           })}
         </div>
-      </section>
+      </section> : null}
 
       {/* Facts */}
       <section className="mt-8 grid gap-8 sm:grid-cols-2">
@@ -169,7 +206,7 @@ export default async function SpotPage({
               <FactRow label={dict.common.admission}>{spot.admission}</FactRow>
             ) : null}
           </dl>
-          {source.koreanName && locale !== "ko" ? (
+          {directionsAvailable && !overseas && source.koreanName && locale !== "ko" ? (
             <div className="mt-4 rounded-[8px] border-2 border-indigo/25 bg-band p-4">
               <p className="text-[10px] font-bold tracking-[0.18em] text-indigo uppercase">
                 {dict.common.taxiCard}
@@ -179,7 +216,7 @@ export default async function SpotPage({
               <p className="mt-2 text-[11px] leading-relaxed text-ink-faint">{dict.common.taxiHint}</p>
             </div>
           ) : null}
-          <div className="mt-4 flex flex-wrap gap-2">
+          {directionsAvailable ? <div className="mt-4 flex flex-wrap gap-2">
             <a
               href={googleMapsUrl(spot.mapQuery)}
               target="_blank"
@@ -188,15 +225,15 @@ export default async function SpotPage({
             >
               {dict.common.openInGoogleMaps} <Icon name="external" size={13} />
             </a>
-            <a
-              href={naverMapUrl(spot.koreanName ?? spot.name)}
+            {!overseas ? <a
+              href={naverMapUrl(spot.mapQuery)}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 rounded-[8px] border border-line px-3.5 py-2 text-[13px] font-bold text-ink-soft hover:border-indigo hover:text-indigo"
             >
               {dict.common.openInNaverMap} <Icon name="external" size={13} />
-            </a>
-          </div>
+            </a> : null}
+          </div> : null}
         </div>
         <div>
           <h2 className="font-display text-xl font-bold">{dict.common.tips}</h2>
@@ -211,7 +248,7 @@ export default async function SpotPage({
         </div>
       </section>
 
-      {g ? (
+      {g && directionsAvailable ? (
         <section className="mt-8">
           <LeafletMap
             markers={[
@@ -226,7 +263,7 @@ export default async function SpotPage({
       ) : null}
 
       {/* Guided tour partner CTA */}
-      <div className="mt-8">
+      {!review ? <div className="mt-8">
         <TipBox label={dict.shows.tourCta}>
           <a
             href={PARTNERS.klookSearch(spot.name)}
@@ -246,11 +283,12 @@ export default async function SpotPage({
             Trazy
           </a>
         </TipBox>
-      </div>
+      </div> : null}
 
       {nearby.length > 0 ? (
         <section className="mt-8">
-          <h2 className="font-display text-xl font-bold">{dict.common.nearbyFood}</h2>
+          <h2 className="font-display text-xl font-bold">{{ en: "Food elsewhere in this region", ko: "같은 지역의 식사 선택지", ja: "同じ地域の食事の選択肢", zh: "同一区域的餐饮选择", "zh-hant": taiwanCopy("同一区域的餐饮选择"), es: "Comida en la misma región" }[locale]}</h2>
+          <p className="mt-2 text-sm text-ink-soft">{{ en: "These are regional suggestions, not confirmed walkable stops. Check the transfer before adding one to this visit.", ko: "도보로 가깝다는 뜻은 아닙니다. 현재 코스에 추가하기 전에 실제 이동 경로를 확인하세요.", ja: "徒歩圏内とは限りません。この訪問に加える前に移動経路を確認してください。", zh: "不代表步行可达。加入此次行程前请确认实际交通路线。", "zh-hant": taiwanCopy("不代表步行可达。加入此次行程前请确认实际交通路线。"), es: "No se garantiza que estén a pie. Comprueba el traslado antes de añadirlos a esta visita." }[locale]}</p>
           <div className="mt-3 grid gap-4 sm:grid-cols-2">
             {nearby.map((r) => (
               <Link
@@ -260,7 +298,7 @@ export default async function SpotPage({
               >
                 <p className="font-display font-bold">{r.name}</p>
                 <p className="mt-0.5 text-xs text-ink-faint">
-                  {r.cuisine} · {r.priceRange}
+                  {r.cuisine} · {restaurantLabel(restaurantReview(r.slug, locale).mode, locale)}
                 </p>
               </Link>
             ))}
@@ -286,9 +324,18 @@ export default async function SpotPage({
         </section>
       ) : null}
 
+      <JourneyNextSteps locale={locale} guides={["how-to-plan-kdrama-trip", "best-time-to-visit-korea"]} />
       <Rule className="mt-10" />
+      {spot.sources?.length ? (
+        <section className="mt-6">
+          <h2 className="font-display text-xl font-bold">{{ en: "Sources checked online", ko: "온라인 확인 출처", ja: "オンライン確認資料", zh: "在线核实来源", "zh-hant": taiwanCopy("在线核实来源"), es: "Fuentes consultadas en línea" }[locale]}</h2>
+          <ul className="mt-3 space-y-2 text-sm">
+            {spot.sources.map(ref => <li key={ref.url}><a href={ref.url} target="_blank" rel="noopener noreferrer" className="text-indigo underline underline-offset-2">{ref.title} · {ref.publisher}</a></li>)}
+          </ul>
+        </section>
+      ) : null}
       <p className="mt-4 text-xs text-ink-faint">
-        {dict.common.lastVerified}: {SITE.lastVerified} ·{" "}
+        {dict.common.lastVerified}: {spot.checkedAt ?? SITE.lastVerified} ·{" "}
         <Link
           href={l(locale, "/contact")}
           className="underline underline-offset-2 hover:text-indigo"
@@ -300,11 +347,11 @@ export default async function SpotPage({
       <JsonLd
         data={{
           "@context": "https://schema.org",
-          "@type": "TouristAttraction",
+          "@type": directionsAvailable ? "TouristAttraction" : "Place",
           name: spot.name,
           description: spot.description,
           address: spot.address,
-          ...(g ? { geo: { "@type": "GeoCoordinates", latitude: g.lat, longitude: g.lng } } : {}),
+          ...(g && directionsAvailable ? { geo: { "@type": "GeoCoordinates", latitude: g.lat, longitude: g.lng } } : {}),
         }}
       />
     </EditorialDetailShell>

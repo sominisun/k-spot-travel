@@ -82,30 +82,21 @@ export const SCENE_GUIDES: Record<string, SceneGuide> = {
     nowNote:
       "Fans have made this Suwon's busiest re-creation point on weekends; weekday evenings you'll likely have it to yourselves. The fortress wall walk from here is worth the extra hour.",
   },
-  "vincenzo:sewoon-sangga": {
-    shotTip:
-      "Geumga Plaza's soul is the rooftop deck: Jongmyo's roofs against the towers, shot wide at golden hour. Down in the arcade, the long corridor perspectives with electronics stalls give you the interior texture.",
-    nowNote:
-      "A working arcade of real shops and a revitalized maker scene — browse, buy coffee, keep corridors clear. The rooftop is public and free; sunset draws a small, polite crowd.",
+  "vincenzo:sewoon-cheonggye": {
+    shotTip: "Use a permitted public viewpoint for the building exterior. Keep the entrance clear; this guide does not identify a verified camera position or an accessible filming interior.",
+    nowNote: "Visit Seoul identifies Sewoon Cheonggye at 160 Cheonggyecheon-ro as Geumga Plaza. Other Sewoon buildings and rooftop decks are separate destinations with their own access conditions.",
   },
   "crash-landing-on-you:iseltwald-pier": {
-    episode: "Episode 1",
-    shotTip:
-      "The piano pier shot is from the shore looking down the jetty with the lake and peaks beyond. Early morning gives you mirror water and no queue; the low rail is where everyone sits for the re-creation.",
-    nowNote:
-      "The village now manages the fan crowd with a small turnstile fee for the pier. Mornings before the tour buses (pre-9:00) feel like the scene; midday feels like a queue.",
+    shotTip: "Frame the lake from a permitted shore viewpoint. Follow local signs for pier entry and photography; do not sit on or climb barriers.",
+    nowNote: "This is a Swiss destination, separate from a Korea itinerary. Check the local visitor authority for current access, charges and crowd restrictions before travelling.",
   },
   "crash-landing-on-you:first-cliff-walk-grindelwald": {
-    shotTip:
-      "The cliff walkway's final cantilever is the frame — shoot from the platform's approach with the Eiger face behind. Clear mornings before the haze build give the drama's crystalline look.",
-    nowNote:
-      "Included with the First gondola ticket; the walkway is sturdy and family-safe despite appearances. Check webcams before committing the day — cloud kills the view.",
+    shotTip: "Take photographs only from the marked visitor walkway and keep moving where space is limited.",
+    nowNote: "This is a separate Swiss mountain outing. Check the operator’s current lift, walkway and weather notices; a drama connection does not guarantee the walkway is open or suitable for every visitor.",
   },
   "winter-sonata:nami-island": {
-    shotTip:
-      "The metasequoia lane, dead-center, one person small in the distance — that's the shot that started K-drama tourism. First ferry of the morning is the only time the lane is empty; snow days are the jackpot.",
-    nowNote:
-      "The island leans into its heritage: the couple statues, scene markers, and photo frames are all signposted. It's touristy and knows it — go early, and the charm wins anyway.",
+    shotTip: "For your own tree-lane photograph, use the current visitor map and keep the path clear. Visitor numbers and seasonal foliage vary; an early ferry does not guarantee an empty lane.",
+    nowNote: "Plan the return ferry before the walk. Use the island’s current visitor map for Winter Sonata photo points; this guide does not claim an exact drama camera position.",
   },
   "hometown-cha-cha-cha:cheongha-market": {
     shotTip:
@@ -120,10 +111,8 @@ export const SCENE_GUIDES: Record<string, SceneGuide> = {
       "Free, open, and windy; sunset is the local hour. The coastal path connecting nearby coves makes an easy hour's walk either side.",
   },
   "extraordinary-attorney-woo:changwon-hackberry-tree": {
-    shotTip:
-      "The tree owns the hilltop: shoot from the field path below with the crown against open sky — a person at the base gives the scale the finale used. Golden hour turns the canopy translucent.",
-    nowNote:
-      "It's a protected natural monument on a working village's land: admire from the path, no climbing, and keep to the edges of the fields. The village asks visitors to take memories, not shortcuts through crops.",
+    shotTip: "Photograph the tree from the designated public visitor path, respecting barriers and signs. Do not enter fields to recreate a scene.",
+    nowNote: "This is a protected tree in an inhabited village. Arrange your onward journey and respect residents; the guide does not verify a particular camera position or promise access beneath the canopy.",
   },
   "itaewon-class:itaewon-street": {
     shotTip:
@@ -149,12 +138,7 @@ export const SCENE_GUIDES: Record<string, SceneGuide> = {
     nowNote:
       "One of Seoul's best free night views and a favorite date walk; safe and lively into the late evening. The Ihwa mural village sits directly below for a combined loop.",
   },
-  "pachinko:taejongdae": {
-    shotTip:
-      "From the cliff paths, shoot the open strait with the horizon high in frame — the emptiness is the point; it's the sea the era's crossings faced. The lighthouse terraces give the vantage.",
-    nowNote:
-      "A big coastal park: the danubi trolley loops it if the walk is too long, and the cliff viewpoints are fenced and family-safe. Give it two unhurried hours.",
-  },
+
 };
 
 export function sceneGuide(showSlug: string, spotSlug: string): SceneGuide | undefined {

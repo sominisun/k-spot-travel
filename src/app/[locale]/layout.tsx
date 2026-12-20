@@ -1,20 +1,24 @@
+import { taiwanCopy } from "@/i18n/traditional";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import "../globals.css";
-import { DEFAULT_LOCALE, isLocale, LOCALES, type Locale } from "@/i18n/config";
+import { DEFAULT_LOCALE, isLocale, LOCALES, LANGUAGE_TAGS, type Locale } from "@/i18n/config";
 import { getDict } from "@/i18n/dict";
 import { FONT_VARS, localeClass } from "@/i18n/fonts";
-import { SITE } from "@/lib/site";
+import { ADSENSE, SITE } from "@/lib/site";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { ChatDock } from "@/components/ChatDock";
 import { CookieConsent } from "@/components/CookieConsent";
 import { AnalyticsBridge } from "@/components/AnalyticsBridge";
+import { GoogleCmpBridge } from "@/components/GoogleCmpBridge";
 import { AdSenseBridge } from "@/components/AdSenseBridge";
 import { SITE_CAPABILITIES } from "@/lib/capabilities";
 
 const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 const GA_CONSENT_DEFAULT = `
+window.adsbygoogle = window.adsbygoogle || [];
+window.adsbygoogle.pauseAdRequests = 1;
 window.dataLayer = window.dataLayer || [];
 window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
 window.gtag('consent', 'default', {
@@ -39,13 +43,15 @@ export async function generateMetadata({
   const dict = getDict(locale);
   return {
     metadataBase: new URL(SITE.url),
+    ...(ADSENSE.client ? { other: { "google-adsense-account": ADSENSE.client } } : {}),
     title: {
       default: dict.meta.siteTitle,
       template: `%s · ${SITE.name}`,
     },
     description: dict.meta.siteDesc,
     alternates: {
-      languages: Object.fromEntries(LOCALES.map((loc) => [loc, `/${loc}`])),
+      canonical: `/${locale}`,
+      languages: Object.fromEntries(LOCALES.map((loc) => [LANGUAGE_TAGS[loc], `/${loc}`])),
     },
     openGraph: {
       siteName: SITE.name,
@@ -69,8 +75,8 @@ export default async function LocaleLayout({
   const dict = getDict(locale);
 
   return (
-    <html lang={locale} className={`${FONT_VARS} ${localeClass(locale)}`}>
-      {GA_MEASUREMENT_ID ? (
+    <html lang={LANGUAGE_TAGS[locale]} className={`${FONT_VARS} ${localeClass(locale)}`}>
+      {GA_MEASUREMENT_ID || (ADSENSE.client && ADSENSE.cmpPublished) ? (
         <head>
           <script
             id="ks2-google-consent-default"
@@ -79,9 +85,11 @@ export default async function LocaleLayout({
         </head>
       ) : null}
       <body>
+        <a href="#main-content" className="skip-link">{{ en: "Skip to content", ko: "본문으로 바로가기", ja: "本文へスキップ", zh: "跳至正文", "zh-hant": taiwanCopy("跳至正文"), es: "Saltar al contenido" }[locale]}</a>
+        <GoogleCmpBridge />
         <AdSenseBridge />
         <Header locale={locale} dict={dict.nav} />
-        <main className="min-h-[70vh]">{children}</main>
+        <main id="main-content" tabIndex={-1} className="min-h-[70vh]">{children}</main>
         <Footer locale={locale} dict={dict} newsletterEnabled={SITE_CAPABILITIES.newsletter} />
         <ChatDock
           locale={locale}

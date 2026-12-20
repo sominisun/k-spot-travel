@@ -1,7 +1,7 @@
 import "server-only";
 
 export const SITE_CAPABILITIES = {
-  chatbotMode: process.env.ANTHROPIC_API_KEY ? "ai-assisted" : "editorial-search",
+  chatbotMode: "editorial-search" as "editorial-search" | "ai-assisted",
   chatFeedback: Boolean(process.env.DISCORD_WEBHOOK_URL),
   contactForm: Boolean(
     process.env.DISCORD_WEBHOOK_URL ||

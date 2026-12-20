@@ -8,12 +8,13 @@
     "start": "next start -p 3001",
     "lint": "eslint",
     "predev": "node scripts/clean-next-cache.mjs",
-    "prebuild": "node scripts/clean-next-cache.mjs && node scripts/subset-fonts.mjs"
+    "prebuild": "node scripts/clean-next-cache.mjs && node scripts/subset-fonts.mjs && node scripts/subset-traditional-fonts.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.57.0",
     "leaflet": "^1.9.4",
     "next": "16.3.4",
+    "opencc-js": "1.0.5",
     "react": "19.2.3",
     "react-dom": "19.2.3"
   },

@@ -69,6 +69,11 @@
   letter-spacing: -0.025em;
 }
 
+.landing[data-lens-slug="bts-arirang"]:lang(ko) .heroCopy :is(h1, h2) {
+  word-break: keep-all;
+  text-wrap: balance;
+}
+
 .landing button,
 .landing input,
 .landing summary {
@@ -1203,4 +1208,582 @@
   .saveButton,
   .heroPhotoMain,
   .heroPhotoSecondary { transition: none; }
+}
+
+/* Shared route-first hierarchy: preserve brand fonts, colors and photographic frames. */
+.hero {
+  background:#fff;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  grid-template-areas:"copy media" "chooser media" "cue media";
+  gap:22px 42px;
+  padding-top:34px;
+  padding-bottom:25px;
+}
+.heroCopy h1 {
+  font-size:clamp(36px,3.8vw,54px);
+  line-height:1.05;
+}
+.heroCopy h2 {
+  font-size:clamp(22px,2vw,29px);
+  line-height:1.22;
+}
+.heroDek {
+  margin-top:12px;
+  font-size:14px;
+}
+.heroScene {
+  grid-area:media;
+  align-self:center;
+  min-width:0;
+  padding:12px 5px;
+}
+.heroPolaroid {
+  padding:11px;
+  background:#fff;
+  box-shadow:0 12px 35px #17243d20;
+  transform:rotate(-1deg);
+  border-radius:3px;
+  position:relative;
+}
+.heroPolaroid::before {
+  content:"";
+  position:absolute;
+  right:34px;
+  top:-7px;
+  width:76px;
+  height:20px;
+  background:#e9d4a8bb;
+  transform:rotate(5deg);
+  z-index:2;
+}
+.heroPolaroid :global(figcaption) {
+  font-size:10px;
+  line-height:1.6;
+  margin-top:10px;
+}
+.photoContext {
+  font-size:11px;
+  color:var(--teal-ink);
+  margin:18px 0 0;
+  text-align:right;
+}
+.heroFacts {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px;
+  margin:18px 0 0;
+  padding:13px 0;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+.heroFacts dt {
+  font-size:10px;
+  letter-spacing:.1em;
+  color:var(--muted);
+  font-weight:700;
+}
+.heroFacts dd {
+  font-size:15px;
+  font-weight:600;
+  margin:4px 0 0;
+}
+.trustStrip {
+  margin-top:13px;
+}
+.hero .chooser {
+  padding:0;
+}
+.choiceGrid {
+  margin-top:13px;
+}
+.choiceCard {
+  border-radius:6px;
+}
+.choicePromise {
+  font-size:12px;
+}
+.choiceCue {
+  display:none;
+}
+.selectedBar {
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  gap:12px;
+  padding-top:14px;
+}
+.selectedBar>div:first-child>strong {
+  font-size:15px;
+  line-height:1.5;
+  white-space:normal;
+  overflow:visible;
+}
+.heroActions {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:8px;
+  min-width:0;
+}
+.heroActions>a {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:11px 14px;
+  border-radius:6px;
+  background:var(--sea);
+  color:white;
+  font-size:13px;
+  font-weight:700;
+  line-height:1.4;
+  min-height:46px;
+}
+.heroActions .saveButton {
+  font-size:12px;
+  background:white;
+  color:var(--teal-ink);
+  border:1px solid var(--line);
+  padding:10px;
+  min-width:0;
+  white-space:normal;
+  text-align:left;
+}
+.heroActions :is(a,button):focus-visible,.routePlaceList :is(button,a):focus-visible,.storyFold summary:focus-visible,.editionMatch :is(a,input):focus-visible {
+  outline:3px solid var(--teal-ink);
+  outline-offset:3px;
+}
+.scrollCue {
+  display:none;
+}
+.contentWrap {
+  padding-top:18px;
+}
+.dayRoute {
+  padding:26px 0 0;
+  scroll-margin-top:90px;
+}
+.dayRoute .sectionHeading h2 {
+  font-size:clamp(27px,3vw,37px);
+}
+.routeWorkspace {
+  display:grid;
+  grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);
+  gap:28px;
+  align-items:start;
+}
+.routeMapPanel {
+  min-width:0;
+}
+.routeMapHeading {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  min-height:44px;
+  margin-bottom:12px;
+}
+.routeMapHeading h3,.dayPlan>h3 {
+  font-size:17px;
+  font-weight:700;
+  margin:0;
+}
+.routeMapHeading label {
+  display:flex;
+  align-items:center;
+  gap:7px;
+  font-size:11px;
+  cursor:pointer;
+}
+.routeMapHeading input,.editionMatch input {
+  accent-color:var(--sea);
+  width:17px;
+  height:17px;
+  flex-shrink:0;
+}
+.routeMapHeight {
+  height:340px;
+  z-index:0;
+}
+.routeLegend {
+  font-size:11px;
+  color:var(--muted);
+  line-height:1.65;
+  margin:10px 0;
+}
+.routePlaceList {
+  list-style:none;
+  padding:0;
+  margin:14px 0 0;
+  display:grid;
+  gap:7px;
+}
+.routePlaceList li {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  border:1px solid var(--line);
+  border-radius:6px;
+  padding:5px 10px;
+}
+.routePlaceList button {
+  display:flex;
+  align-items:center;
+  gap:9px;
+  text-align:left;
+  min-height:44px;
+  font-size:13px;
+  flex-wrap:wrap;
+  flex:1;
+  min-width:0;
+}
+.routePlaceList button>span {
+  width:25px;
+  height:25px;
+  display:grid;
+  place-items:center;
+  background:var(--sea);
+  color:white;
+  border-radius:50%;
+  font-size:11px;
+  flex-shrink:0;
+}
+.routePlaceList button[aria-pressed=true]>span {
+  outline:3px solid var(--orange);
+}
+.routePlaceList strong {
+  font-weight:600;
+  overflow-wrap:anywhere;
+}
+.routePlaceList small {
+  display:block;
+  font-size:10px;
+  color:var(--muted);
+}
+.routePlaceList li[data-route-optional=true] button>span {
+  background:var(--muted);
+}
+.routePlaceList a {
+  color:var(--teal-ink);
+  font-size:11px;
+  text-decoration:underline;
+  min-height:44px;
+  display:flex;
+  align-items:center;
+  flex-shrink:0;
+}
+.dayPlan {
+  background:#f5f7fc;
+  border-radius:6px;
+  padding:20px;
+}
+.dayPlan>p {
+  font-size:13px;
+  color:var(--muted);
+  line-height:1.6;
+  margin:8px 0 20px;
+}
+.dayPlan ol {
+  list-style:none;
+  margin:0;
+  padding:0;
+}
+.dayPlan li {
+  border-top:1px solid var(--line);
+  padding:15px 0;
+}
+.dayPlan li>span {
+  font-size:10px;
+  letter-spacing:.08em;
+  font-weight:600;
+  color:var(--teal-ink);
+}
+.dayPlan h4 {
+  font-family:Paperlogy,Pretendard,sans-serif;
+  font-size:17px;
+  font-weight:600;
+  line-height:1.4;
+  margin:6px 0;
+}
+.dayPlan li>p {
+  font-size:13px;
+  line-height:1.65;
+  color:var(--muted);
+  margin:0;
+}
+.dayPlan .saveButton {
+  width:100%;
+  margin-top:14px;
+  white-space:normal;
+  font-size:12px;
+}
+.storyFold {
+  margin:36px 0 0;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+.storyFold>summary {
+  cursor:pointer;
+  padding:20px 0;
+  color:var(--teal-ink);
+  font-weight:600;
+}
+.storyFold>summary small {
+  display:block;
+  font-size:12px;
+  font-weight:400;
+  color:var(--muted);
+  margin-top:7px;
+}
+.storyFold .lensStatement {
+  padding-top:24px;
+}
+.storyFold .momentsSection,.storyFold .travelActions {
+  margin-top:32px;
+}
+.storyFold>div {
+  padding-bottom:28px;
+}
+.editionMatch {
+  margin-top:24px;
+  padding:20px 24px;
+  border:1px solid var(--line);
+  border-radius:6px;
+}
+.editionMatch h3 {
+  font-family:Paperlogy,Pretendard,sans-serif;
+  font-size:20px;
+  font-weight:600;
+  margin:0;
+}
+.editionMatch p {
+  font-size:13px;
+  line-height:1.65;
+  color:var(--muted);
+  margin:8px 0;
+}
+.editionMatch label {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  min-height:44px;
+  font-size:13px;
+  cursor:pointer;
+}
+.editionMatch a {
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  margin-top:8px;
+  padding:10px 15px;
+  background:var(--sea);
+  color:#fff;
+  border-radius:6px;
+  font-size:13px;
+  font-weight:600;
+}
+.placesSection {
+  margin-top:38px;
+}
+@media(max-width:999px) {
+  .hero {
+    grid-template-columns:1fr;
+    grid-template-areas:"copy" "media" "chooser";
+    gap:18px;
+    padding:24px 22px;
+  }
+  .heroScene {
+    max-width:650px;
+    width:100%;
+    justify-self:center;
+  }
+  .heroPolaroid :global(figure>div) {
+    max-height:330px;
+  }
+  .heroCopy h1 {
+    font-size:clamp(32px,5.8vw,46px);
+  }
+  .routeWorkspace {
+    grid-template-columns:1fr;
+  }
+  .routeMapHeight {
+    height:320px;
+  }
+  .dayPlan {
+    padding:20px;
+  }
+  .heroFacts {
+    margin-top:12px;
+  }
+  .trustStrip {
+    margin-top:12px;
+  }
+  .dayRoute {
+    scroll-margin-top:82px;
+  }
+  .dayRoute .sectionHeading {
+    display:block;
+  }
+  .dayRoute .sectionHeading>p {
+    margin-top:10px;
+    max-width:none;
+  }
+}
+@media(max-width:600px) {
+  .hero {
+    padding:20px 18px;
+    gap:14px;
+  }
+  .heroCopy h1 {
+    font-size:32px;
+    line-height:1.08;
+  }
+  .heroCopy h2 {
+    font-size:22px;
+  }
+  .heroDek {
+    font-size:13px;
+    line-height:1.6;
+  }
+  .heroScene {
+    padding:5px 3px;
+  }
+  .heroPolaroid {
+    padding:8px;
+  }
+  .heroPolaroid :global(figure>div) {
+    aspect-ratio:16/9;
+    max-height:220px;
+  }
+  .heroPolaroid :global(figcaption) {
+    font-size:9px;
+  }
+  .photoContext {
+    font-size:10px;
+    margin-top:10px;
+  }
+  .heroFacts dd {
+    font-size:13px;
+  }
+  .hero .chooserHeading h2 {
+    font-size:23px;
+  }
+  .choiceGrid {
+    grid-template-columns:1fr 1fr;
+    gap:8px;
+  }
+  .choiceCard {
+    padding:11px;
+  }
+  .choiceFeeling {
+    font-size:15px;
+    line-height:1.3;
+  }
+  .choicePromise {
+    font-size:12px;
+    line-height:1.5;
+  }
+  .heroActions {
+    grid-template-columns:1fr;
+  }
+  .heroActions>a {
+    font-size:14px;
+  }
+  .heroActions .saveButton {
+    justify-content:center;
+    min-height:44px;
+  }
+  .routeMapHeading {
+    align-items:flex-start;
+    flex-direction:column;
+    gap:6px;
+  }
+  .routeMapHeading label {
+    min-height:34px;
+    font-size:12px;
+  }
+  .routeMapHeight {
+    height:290px;
+  }
+  .routePlaceList li {
+    align-items:stretch;
+    flex-direction:column;
+    gap:0;
+  }
+  .routePlaceList a {
+    min-height:38px;
+    padding-left:34px;
+    font-size:12px;
+  }
+  .routePlaceList button {
+    font-size:14px;
+  }
+  .routeLegend {
+    font-size:12px;
+  }
+  .dayPlan li>p {
+    font-size:14px;
+  }
+  .editionMatch {
+    padding:18px;
+  }
+  .dayRoute .sectionHeading h2 {
+    font-size:27px;
+  }
+  .storyFold>summary {
+    font-size:17px;
+  }
+  .storyFold>summary small {
+    font-size:13px;
+  }
+  .heroCopy .trustItem {
+    padding:9px;
+  }
+  .heroCopy .trustItem strong {
+    font-size:11px;
+  }
+}
+.mobileMapShortcut {
+  display:none;
+}
+@media(max-width:999px) {
+  .mobileMapShortcut {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    min-height:44px;
+    background:var(--sea);
+    color:#fff;
+    font-weight:600;
+    font-size:14px;
+    padding:10px 14px;
+    border-radius:6px;
+    margin-top:12px;
+  }
+  .mobileMapShortcut:focus-visible {
+    outline:3px solid var(--teal-ink);
+    outline-offset:3px;
+  }
+}
+.routeChange {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-bottom: 12px;
+  color: var(--teal-ink);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.routeChange:focus-visible {
+  outline: 3px solid var(--teal-ink);
+  outline-offset: 3px;
+}
+.chooser {
+  scroll-margin-top: 82px;
+}
+@media (max-width: 360px) {
+  .choiceGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }

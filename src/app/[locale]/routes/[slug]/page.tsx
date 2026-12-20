@@ -1,3 +1,9 @@
+import { JourneyNextSteps } from "@/components/JourneyNextSteps";
+import { routeNavigationStops } from "@/lib/journey-navigation";
+import { getLensRouteCopy } from "@/i18n/lens-route";
+import { routeCopy, routeLegUrl, ROUTE_EDITED_AT } from "@/lib/route-review";
+import { placeDirectionsAvailable } from "@/data/place-decision-review";
+import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -5,7 +11,6 @@ import { l, LOCALES } from "@/i18n/config";
 import { resolveLocale } from "@/lib/page-utils";
 import { allRoutes, geoOf, getRoute, getShow, getSpot } from "@/lib/data";
 import { lRoute, lShow, lSpot } from "@/lib/localize";
-import { googleMapsUrl, SITE } from "@/lib/site";
 import { LeafletMap, type MapMarker } from "@/components/LeafletMap";
 import { SourcedImage } from "@/components/SourcedImage";
 import { Icon, Pill, Rule } from "@/components/ui";
@@ -32,7 +37,7 @@ export async function generateMetadata({
   const source = getRoute(slug);
   if (!source) return {};
   const route = lRoute(source, locale);
-  return { title: route.title, description: route.tagline };
+  return pageMetadata(locale, `/routes/${slug}`, { title: route.title, description: route.tagline });
 }
 
 export default async function RoutePage({
@@ -45,6 +50,7 @@ export default async function RoutePage({
   const source = getRoute(slug);
   if (!source) notFound();
   const route = lRoute(source, locale);
+  const mapCopy = getLensRouteCopy(locale);
 
   const heroSpot = route.dayPlans[0]?.stops.find((s) => s.spotSlug)?.spotSlug;
   const shows = route.showSlugs
@@ -68,14 +74,14 @@ export default async function RoutePage({
           </Pill>
           <Pill>{route.city}</Pill>
           <Pill>
-            {dict.routes.budget} ${route.budgetUSD[0]}–{route.budgetUSD[1]}
+            {routeCopy("cost", locale)}
           </Pill>
         </div>
         <h1 className="mt-3 font-display text-3xl leading-tight font-bold sm:text-4xl">
           {route.title}
         </h1>
         <p className="mt-3 text-lg leading-relaxed text-ink-soft">{route.tagline}</p>
-        <p className="mt-1 text-xs text-ink-faint">{dict.routes.perPerson}</p>
+        <p className="mt-1 text-xs text-ink-faint">{routeCopy("costDetail", locale)}</p>
         <div className="mt-3 flex flex-wrap gap-1.5">
           {route.bestFor.map((b) => (
             <Pill key={b} tone="celadon">
@@ -97,13 +103,16 @@ export default async function RoutePage({
         </EditorialPolaroid>
       ) : null}
 
+      <p className="mt-7 rounded-[8px] border border-line bg-band p-4 text-sm text-ink-soft">{routeCopy("schedule", locale)}</p>
+
       {/* Day-by-day timeline */}
       <section className="mt-9 space-y-8">
         {route.dayPlans.map((day) => {
-          const dayMarkers: MapMarker[] = [];
+          const navigationStops = routeNavigationStops(day, locale);
+          const dayMarkers: (MapMarker & { query: string })[] = [];
           let n = 0;
           for (const stop of day.stops) {
-            if (!stop.spotSlug) continue;
+            if (!stop.spotSlug || !placeDirectionsAvailable(stop.spotSlug)) continue;
             const g = geoOf(stop.spotSlug);
             const raw = getSpot(stop.spotSlug);
             const spot = raw ? lSpot(raw, locale) : undefined;
@@ -113,6 +122,7 @@ export default async function RoutePage({
                 lat: g.lat,
                 lng: g.lng,
                 label: spot.name,
+                query: spot.mapQuery,
                 sub: stop.time,
                 href: l(locale, `/spots/${spot.slug}`),
                 approx: g.approx,
@@ -132,6 +142,7 @@ export default async function RoutePage({
                 {day.stops.map((stop, i) => {
                   const raw = stop.spotSlug ? getSpot(stop.spotSlug) : undefined;
                   const spot = raw ? lSpot(raw, locale) : undefined;
+                  const marker = spot ? dayMarkers.find(m => m.href === l(locale, `/spots/${spot.slug}`)) : undefined;
                   return (
                     <li key={i} className="relative">
                       <span className="absolute top-1.5 -left-[26px] h-2.5 w-2.5 rounded-full border-2 border-paper bg-indigo" />
@@ -143,35 +154,50 @@ export default async function RoutePage({
                           href={l(locale, `/spots/${spot.slug}`)}
                           className="font-bold hover:text-indigo"
                         >
-                          {spot.name} →
+                          {marker ? `${marker.num}. ` : ""}{spot.name} →
                         </Link>
+                      ) : stop.restaurantSlug ? (
+                        <Link href={l(locale, `/food/${stop.restaurantSlug}`)} className="font-bold text-indigo underline underline-offset-2">{stop.title} →</Link>
                       ) : (
                         <p className="font-bold">{stop.title}</p>
                       )}
-                      <p className="text-sm text-ink-soft">{stop.note}</p>
+                      <p className="text-sm leading-relaxed text-ink-soft">{stop.note}</p>
+                      {spot ? (
+                        <div className="mt-2 space-y-1 text-xs leading-relaxed text-ink-soft">
+                          {spot.hours ? <p>{spot.hours}</p> : null}
+                          {spot.tips?.[0] ? <p>{spot.tips[0]}</p> : null}
+                          <div className="flex flex-wrap gap-3">
+                            <Link href={l(locale, `/spots/${spot.slug}`)} className="font-semibold text-indigo underline">{routeCopy("facts", locale)}</Link>
+                            {placeDirectionsAvailable(spot.slug) ? <a href={`https://map.naver.com/p/search/${encodeURIComponent(spot.mapQuery)}`} target="_blank" rel="noopener noreferrer" className="font-semibold text-indigo underline">{routeCopy("search", locale)} <Icon name="external" size={12} /></a> : null}
+                          </div>
+                        </div>
+                      ) : null}
                     </li>
                   );
                 })}
               </ol>
-              {dayMarkers.length > 1 ? (
+              {dayMarkers.length > 0 ? (
                 <div className="mt-4">
-                  <LeafletMap markers={dayMarkers} polyline height="h-[260px]" />
-                  <a
-                    href={googleMapsUrl(
-                      dayMarkers.map((m) => m.label).join(" to "),
-                    )}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-indigo hover:underline"
-                  >
-                    {dict.routes.openDayInMaps} <Icon name="external" size={12} />
-                  </a>
+                  <LeafletMap markers={dayMarkers} polyline height="h-[260px]" approximateLabel={mapCopy.approximate} failureLabel={mapCopy.mapFailure} exploreLabel={mapCopy.explore} doneLabel={mapCopy.done} ariaLabel={`${route.title} · ${dict.routes.dayPlan} ${day.day}`} />
+                  <p className="mt-2 text-xs leading-relaxed text-ink-soft">{routeCopy("mapNote", locale)}</p>
+                  <ul className="mt-3 flex flex-wrap gap-3">
+                    {navigationStops.slice(1).map((destination, index) => {
+                      const origin = navigationStops[index];
+                      return <li key={destination.href}>
+                        <a href={routeLegUrl(origin.query, destination.query)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 rounded-[8px] border border-line px-3 py-2 text-xs font-bold text-indigo hover:underline">
+                          {routeCopy("directions", locale)}: {origin.label} → {destination.label} <Icon name="external" size={12} />
+                        </a>
+                      </li>;
+                    })}
+                  </ul>
                 </div>
               ) : null}
             </div>
           );
         })}
       </section>
+
+      <JourneyNextSteps locale={locale} guides={["booking-restaurants-catchtable", "how-to-plan-kdrama-trip"]} />
 
       {/* Tips */}
       <section className="mt-10 rounded-[8px] border border-line bg-band p-5">
@@ -189,7 +215,7 @@ export default async function RoutePage({
       {shows.length > 0 ? (
         <section className="mt-8">
           <p className="text-xs font-bold tracking-[0.18em] text-ink-faint uppercase">
-            {dict.common.appearsIn}
+            {routeCopy("related", locale)}
           </p>
           <div className="mt-2 flex flex-wrap gap-2">
             {shows.map((s) => (
@@ -220,7 +246,7 @@ export default async function RoutePage({
 
       <Rule className="mt-10" />
       <p className="mt-4 text-xs text-ink-faint">
-        {dict.common.lastVerified}: {SITE.lastVerified}
+        {routeCopy("updated", locale)}: {ROUTE_EDITED_AT}
       </p>
 
       <JsonLd

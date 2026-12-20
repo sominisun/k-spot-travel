@@ -341,7 +341,7 @@ export const esArticlesExperiences: Record<string, ArticleL10n> = {
   "seoul-after-dark": {
     title: "Seúl de noche: noraebang, mercados nocturnos y la ciudad de las 2 a.m.",
     excerpt:
-      "La ciudad que los dramas llaman la que nunca duerme, verificada sobre el terreno: etiqueta del karaoke de monedas, Dongdaemun a las 3 a.m., carpas pojangmacha, fotomatones — y cómo volver a casa cuando para el metro.",
+      "Planifica una noche en Seúl con karaoke, mercados y fotomatones, y una opción de regreso tras el cierre del metro. Es una guía editorial, no el relato de una visita de K-SPOT.",
     sections: [
       {
         heading: "La noche es el itinerario",

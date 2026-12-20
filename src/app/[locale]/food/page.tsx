@@ -1,10 +1,11 @@
+import { restaurantLabel } from "@/data/restaurant-review";
+import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { l } from "@/i18n/config";
 import { localeParams, resolveLocale } from "@/lib/page-utils";
 import { allRestaurants } from "@/lib/data";
 import { lRestaurant } from "@/lib/localize";
-import { PARTNERS } from "@/lib/site";
 import { RestaurantCard } from "@/components/cards";
 import { Icon, SectionHeading, TipBox } from "@/components/ui";
 import { SourcedImage } from "@/components/SourcedImage";
@@ -18,8 +19,8 @@ export async function generateMetadata({
 }: {
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const { dict } = await resolveLocale(params);
-  return { title: dict.food.title, description: dict.food.sub };
+  const { locale, dict } = await resolveLocale(params);
+  return pageMetadata(locale, `/food`, { title: dict.food.title, description: restaurantLabel("intro", locale) });
 }
 
 export default async function FoodPage({
@@ -39,24 +40,24 @@ export default async function FoodPage({
     <div className="mx-auto max-w-6xl px-4 py-10">
       <div className="grid items-center gap-8 lg:grid-cols-[7fr_5fr]">
         <div>
-          <SectionHeading title={dict.food.title} />
-          <p className="mt-2 max-w-2xl text-ink-soft">{dict.food.sub}</p>
+          <SectionHeading as="h1" title={dict.food.title} />
+          <p className="mt-2 max-w-2xl text-ink-soft">{restaurantLabel("intro", locale)}</p>
           <div className="mt-4">
             <TipBox label={dict.food.booking}>
               <Link
                 href={l(locale, "/guide/booking-restaurants-catchtable")}
                 className="font-bold text-indigo underline underline-offset-2"
               >
-                CatchTable Global — step by step
+                CATCHTABLE Global · {restaurantLabel("guide", locale)}
               </Link>
               {" · "}
               <a
-                href={PARTNERS.catchTable}
+                href="https://www.catchtable.net"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-bold text-indigo underline underline-offset-2"
               >
-                Open the app <Icon name="external" size={12} className="inline" />
+                {restaurantLabel("global", locale)} <Icon name="external" size={12} className="inline" />
               </a>
             </TipBox>
           </div>
@@ -71,7 +72,7 @@ export default async function FoodPage({
         ))}
       </div>
 
-      <h2 className="mt-12 font-display text-2xl font-bold">Screen-famous institutions</h2>
+      <h2 className="mt-12 font-display text-2xl font-bold">{restaurantLabel("classics", locale)}</h2>
       <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {classics.map((r) => (
           <RestaurantCard key={r.slug} r={r} locale={locale} dict={dict} />

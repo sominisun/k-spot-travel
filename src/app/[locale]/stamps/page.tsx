@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import { localeParams, resolveLocale } from "@/lib/page-utils";
 import { allShows } from "@/lib/data";
@@ -14,8 +15,8 @@ export async function generateMetadata({
 }: {
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const { dict } = await resolveLocale(params);
-  return { title: dict.stamps.title, description: dict.stamps.sub };
+  const { locale, dict } = await resolveLocale(params);
+  return pageMetadata(locale, `/stamps`, { title: dict.stamps.title, description: dict.stamps.sub, robots: { index: false, follow: true } });
 }
 
 export default async function StampsPage({
@@ -36,7 +37,7 @@ export default async function StampsPage({
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
-      <SectionHeading title={dict.stamps.title} />
+      <SectionHeading as="h1" title={dict.stamps.title} />
       <p className="mt-2 text-ink-soft">{dict.stamps.sub}</p>
       <StampsClient locale={locale} dict={dict} shows={shows} />
     </div>

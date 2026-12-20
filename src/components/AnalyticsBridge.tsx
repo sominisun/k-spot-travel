@@ -1,9 +1,10 @@
 "use client";
 
 import Script from "next/script";
+import { usePathname } from "next/navigation";
 import { useEffect, useSyncExternalStore } from "react";
 import { consentAccepted, subscribeToConsent } from "@/lib/consent";
-import { ANALYTICS_EVENT } from "@/lib/analytics-events";
+import { ANALYTICS_EVENT, ANALYTICS_READY_EVENT } from "@/lib/analytics-events";
 
 const measurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 const debugSessionKey = "kspot-ga-debug";
@@ -29,13 +30,12 @@ declare global {
 function updateGoogleConsent(state: ConsentState) {
   window.gtag?.("consent", "update", {
     analytics_storage: state,
-    ad_storage: state,
-    ad_user_data: state,
-    ad_personalization: state,
   });
 }
 
 export function AnalyticsBridge() {
+  const pathname = usePathname();
+  const privatePage = /\/(privacy-policy|terms)\/?$/.test(pathname);
   const enabled = useSyncExternalStore(
     subscribeToConsent,
     consentAccepted,
@@ -43,12 +43,21 @@ export function AnalyticsBridge() {
   );
 
   useEffect(() => {
-    if (!measurementId) return;
+    if (!measurementId || privatePage) return;
 
     const debugQuery = new URLSearchParams(window.location.search).get("ga_debug");
-    if (debugQuery === "1") window.sessionStorage.setItem(debugSessionKey, "1");
-    if (debugQuery === "0") window.sessionStorage.removeItem(debugSessionKey);
-    const debugMode = debugQuery === "1" || window.sessionStorage.getItem(debugSessionKey) === "1";
+    let debugMode = debugQuery === "1";
+    try {
+      if (debugQuery === "1") window.sessionStorage.setItem(debugSessionKey, "1");
+      if (debugQuery === "0") window.sessionStorage.removeItem(debugSessionKey);
+      debugMode ||= window.sessionStorage.getItem(debugSessionKey) === "1";
+    } catch { /* Storage restrictions must not break delivery. */ }
+    const safeUrl = (input: string) => {
+      if (!input) return "";
+      const url = new URL(input);
+      ["checkout_id", "order_id", "signature", "request_id", "customer_id", "token"].forEach((key) => url.searchParams.delete(key));
+      return url.toString();
+    };
     window.dataLayer = window.dataLayer ?? [];
     window.gtag = window.gtag ?? ((...args: unknown[]) => window.dataLayer?.push(args));
     updateGoogleConsent(enabled ? "granted" : "denied");
@@ -59,6 +68,8 @@ export function AnalyticsBridge() {
       window.gtag("config", measurementId, {
         anonymize_ip: true,
         debug_mode: debugMode,
+        page_location: safeUrl(window.location.href),
+        page_referrer: safeUrl(document.referrer),
       });
       window.__ks2GaConfigured = true;
     }
@@ -75,6 +86,8 @@ export function AnalyticsBridge() {
           : "korea_lens";
       window.gtag?.("event", name, {
         ...parameters,
+        page_location: safeUrl(window.location.href),
+        page_referrer: safeUrl(document.referrer),
         event_category: category,
         ...(debugMode ? { debug_mode: true } : {}),
       });
@@ -82,9 +95,12 @@ export function AnalyticsBridge() {
       if (standardEvent) {
         window.gtag?.("event", standardEvent, {
           ...parameters,
+          page_location: safeUrl(window.location.href),
+          page_referrer: safeUrl(document.referrer),
           ...(debugMode ? { debug_mode: true } : {}),
         });
       }
+      event.preventDefault();
       if (debugMode) {
         window.__ks2AnalyticsDebug = window.__ks2AnalyticsDebug ?? [];
         window.__ks2AnalyticsDebug.push({ name, parameters });
@@ -93,12 +109,13 @@ export function AnalyticsBridge() {
     };
 
     window.addEventListener(ANALYTICS_EVENT, forwardEvent);
+    window.dispatchEvent(new Event(ANALYTICS_READY_EVENT));
     return () => {
       window.removeEventListener(ANALYTICS_EVENT, forwardEvent);
     };
-  }, [enabled]);
+  }, [enabled, privatePage]);
 
-  if (!measurementId) return null;
+  if (!measurementId || !enabled || privatePage) return null;
 
   return (
     <Script

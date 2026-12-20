@@ -1,0 +1,1202 @@
+{
+  "en": {
+    "moving": {
+      "title": "Moving — The Ordinary Seoul Worth Protecting",
+      "place": "Seoul · choose one neighborhood",
+      "hook": "The family feeling stays with you. Choose a working market or a quiet stream.",
+      "why": "Find the everyday Seoul behind the superpowers: a market district with people at work, or the stream Visit Seoul connects to Doo-sik’s flight. Each choice returns to its own station.",
+      "limit": "The official Moving article’s market name, address and website do not fully agree. This market route uses the independently verified Dongdaemun Shopping Complex as a neighborhood visit, not a confirmed stall. Yongnidan-gil and private apartments are not part of either route.",
+      "mediaFlag": "REAL SEOUL PLACES · NOT EXACT SCENE POSITIONS",
+      "fieldTitle": "THE ORDINARY LIFE WORTH PROTECTING",
+      "moment": "A parent waiting; a city seen from above",
+      "journey": "Dongdaemun Station → Shopping Complex neighborhood → Dongdaemun Station",
+      "shortJourney": "Eungam Station → Bulgwangcheon out-and-back walk → Eungam Station",
+      "time": "Market 60–90 min / stream 45–60 min locally; accommodation journeys extra",
+      "cost": "No admission for the public walk. Adult transit-card base fare KRW 1,550 each way, KRW 3,100 for two rides; distance supplements extra. With optional food/drink KRW 10,000–20,000, plan from KRW 13,100–23,100. Food is an allowance, not a menu quote; shopping and card purchase extra.",
+      "planB": "Rain or a stream closure: do not enter the lower path. Keep the market option only if shops are open; otherwise postpone or return to your station.",
+      "decision": "Choose one neighborhood. Keep a station return saved; the two options are not a continuous walking route.",
+      "names": [
+        "Dongdaemun Shopping Complex neighborhood",
+        "Bulgwangcheon Stream"
+      ],
+      "area": "Seoul",
+      "screen": "Official Seoul context with the exact camera position unconfirmed.",
+      "choiceTitle": "Which ordinary Seoul stayed with you?",
+      "choiceHelp": "Two separate neighborhoods, two clear returns. Choose the market’s working life or a stream walk; do not join their pins into a walking route.",
+      "outbound": "Accommodation → Dongdaemun Station, Lines 1/4 → Dongdaemun Shopping Complex, 266 Jong-ro. KTO lists Exit 9 as the approach. Follow current pedestrian signs; the complex is an independently checked visitor anchor, not the confirmed filming stall.",
+      "allowance": "Allow 60–90 minutes locally, plus the two accommodation↔Dongdaemun journeys shown by live navigation. The allowance is editorial, not a measured hotel-to-hotel time.",
+      "budget": "Public walk KRW 0 + two adult transit-card base fares KRW 3,100 + optional food/drink allowance KRW 10,000–20,000 = from KRW 13,100–23,100. Distance surcharges, card purchase and shopping extra.",
+      "travelByChoice": {
+        "stream-return": {
+          "outbound": "Accommodation → Eungam Station, Line 6 → Bulgwangcheon. Visit Seoul lists Exit 4, about 185 m. Follow an open, signed public access; the map is a stream reference, not a surveyed ramp or camera position.",
+          "return": "Turn back along your public walking route → Eungam Station, Line 6 → accommodation. Use the platform destination signs and your live route. Do not keep walking toward the Han River just because the path continues.",
+          "allowance": "Allow 45–60 minutes locally, including walking back. Turn around after roughly 15–20 minutes on the path, sooner if tired. Add both accommodation journeys separately."
+        }
+      },
+      "options": [
+        [
+          "A working market, then the same station",
+          "60–90 minutes locally",
+          "For the everyday family life behind the action.",
+          "Visit in business hours; closed shops are not a reason to enter private spaces."
+        ],
+        [
+          "A stream walk with an easy return",
+          "45–60 minutes locally",
+          "For Doo-sik’s city, seasonal light and a slower pace.",
+          "Skip the lower path in rain or when closed. Cherry blossom scenery is seasonal."
+        ]
+      ],
+      "plans": [
+        [
+          [
+            "START · DONGDAEMUN",
+            "Save the return station",
+            "Use Dongdaemun Station, Lines 1/4. Check the route to 266 Jong-ro and save the return to your accommodation."
+          ],
+          [
+            "BROWSE · 30–45 MIN",
+            "See a real working market district",
+            "The Shopping Complex is a visitor anchor. The exact Moving stall is not confirmed; ask before photographing people or shops."
+          ],
+          [
+            "OPTIONAL REST",
+            "Choose a drink or meal on its own merits",
+            "Read the displayed price and ingredients. This is a textile/accessories district, not a guaranteed food tour. Skip purchases if you prefer."
+          ],
+          [
+            "RETURN",
+            "Back to Dongdaemun Station",
+            "Retrace the public approach. Finish at Lines 1/4; add the live onward journey to your accommodation."
+          ]
+        ],
+        [
+          [
+            "START · EUNGAM",
+            "Find the open stream access",
+            "Line 6, Exit 4 is the official approach reference. Check signs for closures; no unverified entrance or ramp is promised."
+          ],
+          [
+            "WALK OUT · 15–20 MIN",
+            "Make room for the everyday city",
+            "Stay on the pedestrian side. Look at the real stream without chasing an exact flying-scene camera position."
+          ],
+          [
+            "TURN BACK",
+            "Keep the return shorter than the outing",
+            "Retrace your route to Eungam. In rain, rising water or fatigue, turn back earlier; do not descend through a closed access."
+          ]
+        ]
+      ],
+      "placeCopy": [
+        {
+          "why": "The Shopping Complex makes the market district usable as a real visit, even when the precise scene location cannot be resolved.",
+          "screen": "Visit Seoul connects the wider Dongdaemun market with Jae-man. Its address and linked complex do not match; this pin is a neighborhood anchor, not a verified scene.",
+          "decision": "Browse public trading areas, then return to Dongdaemun Station.",
+          "hours": "Business hours and Sunday/holiday closures vary by shop; confirm the business you intend to enter.",
+          "badge": "Market neighborhood · exact scene unresolved"
+        },
+        {
+          "why": "A short out-and-back walk lets you enjoy the neighborhood without committing to the whole stream.",
+          "screen": "Visit Seoul names Bulgwangcheon for Doo-sik’s flight. The exact scene position is not established here.",
+          "decision": "Start and finish at Eungam; allow time for the walk back.",
+          "hours": "Use open public paths only. Weather and flood controls can restrict access.",
+          "badge": "Official stream connection · scene position unconfirmed"
+        }
+      ],
+      "return": "Return to Dongdaemun Station, Lines 1/4 → your accommodation. Save that destination before browsing; do not use Dongdaemun History & Culture Park Station by mistake."
+    },
+    "pachinko": {
+      "title": "Pachinko — A Period Set, With the Return Planned",
+      "place": "Nonsan · Sunshine Studio",
+      "hook": "Follow the craft and memory of Pachinko into a real period set—and know how you will get back.",
+      "why": "Sunshine Studio’s operator identifies the Pachinko tailor shop and its recreated exhibition. Use that specific connection to explore a period streetscape; this is not Sunja’s Yeongdo village or an untouched historic town.",
+      "limit": "Opening: 10:00–18:00, last admission 17:30. Closure sources conflict: the operator FAQ says Wednesday; Nonsan City says Thursday from 1 April 2025. Confirm your date and exhibition access with the operator (+82-1811-7057) before buying transport. Filming can restrict access.",
+      "mediaFlag": "SUNSHINE STUDIO · PERIOD SET, NOT A DRAMA STILL",
+      "fieldTitle": "THE WORK BEHIND A PERIOD WORLD",
+      "moment": "The tailor shop as a point of connection",
+      "journey": "Yongsan → Nonsan Station → pre-arranged taxi → Sunshine Studio → Nonsan → Yongsan",
+      "shortJourney": "Nonsan Station → taxi → focused studio visit → Nonsan Station → booked return train",
+      "time": "1½–2 hours on site; plan 8–10 hours from/to Yongsan with transfers",
+      "cost": "Adult admission KRW 10,000 (Nonsan City). Standard ITX-Maeum/Saemaeul Yongsan–Nonsan KRW 20,200 each way; admission + return rail KRW 50,400. Taxi and food are extra; see the full budget below. This is not a package price.",
+      "planB": "Closed or restricted on your date: reschedule before traveling. Arriving late: use the focused visit only if admission and your booked return still fit; it does not shorten the rail journey.",
+      "decision": "Reserve a return train and arrange taxi collection before entering. Do not substitute the nearby free 1950 Studio for this ticketed venue.",
+      "names": [
+        "Sunshine Studio"
+      ],
+      "area": "Nonsan, Chungcheongnam-do",
+      "screen": "The operator identifies the Pachinko tailor-shop set and a recreated exhibition. Today’s accessible interior must be checked locally.",
+      "choiceTitle": "How much studio time fits your return?",
+      "choiceHelp": "Both choices use the same Nonsan arrival and return. The shorter visit saves time on site, not the intercity journey.",
+      "outbound": "Yongsan → a direct ITX-Maeum/ITX-Saemaeul stopping at Nonsan → pre-arranged taxi to 선샤인스튜디오, 90 Bonghwang-ro. Select Nonsan (논산), not a nearby high-speed station. Check the actual train and date in KORAIL; arrange both taxi legs.",
+      "allowance": "Allow an editorial 8–10 hours from/to Yongsan including 1½–2 hours on site, rail journeys, taxi transfers and waiting. The focused visit is roughly 7–9 hours overall. Accommodation↔Yongsan is extra. Confirm exact train times before committing.",
+      "budget": "One adult from Yongsan: return standard ITX KRW 40,400 + admission KRW 10,000 + round-trip taxi allowance KRW 40,000–60,000 + food/drink KRW 15,000–25,000 = KRW 105,400–135,400. Taxi/food are editorial allowances, not quoted fares; obtain a current estimate. Accommodation transfers and optional activities extra. Other train categories have different fares.",
+      "travelByChoice": {},
+      "options": [
+        [
+          "Tailor-shop exhibition and a slower set walk",
+          "1½–2 hours on site",
+          "For costume, craft and the period world behind the story.",
+          "Confirm exhibition access and your return first. Much of the visit is outdoors."
+        ],
+        [
+          "The key connection, then an earlier return",
+          "45–60 minutes on site",
+          "For a shorter visit when you already have workable Nonsan transport.",
+          "The same admission and intercity costs apply. Do not travel late just because the walk is shorter."
+        ]
+      ],
+      "plans": [
+        [
+          [
+            "BEFORE BOOKING",
+            "Confirm the date, then book both rail legs",
+            "Check the conflicting closure information with the operator. Use a direct Yongsan↔Nonsan ITX-Maeum/Saemaeul and arrange taxi pickup in both directions."
+          ],
+          [
+            "ARRIVE",
+            "Find Sunshine Studio, not the 1950 Studio",
+            "Use 봉황로 90 / 선샤인스튜디오. Check the day’s admission, accessible exhibitions and last entry at the ticket office."
+          ],
+          [
+            "KEEP · 1½–2 HOURS",
+            "Start with the Pachinko connection",
+            "Ask staff for the tailor-shop exhibition, then follow the current visitor map through open streets and displays. Other buildings also belong to other productions."
+          ],
+          [
+            "RETURN BUFFER",
+            "Leave for the reserved train",
+            "Plan taxi collection at least 60 minutes before your Nonsan train; increase the buffer if needed. Return to Nonsan Station, then Yongsan."
+          ]
+        ],
+        [
+          [
+            "CHECK FIRST",
+            "Keep the same confirmed arrival and return",
+            "This option shortens only the studio visit. If the venue or return is not workable, change the date instead."
+          ],
+          [
+            "KEEP · 45–60 MIN",
+            "Ask for the tailor-shop exhibition",
+            "Focus on the accessible Pachinko display and nearby open street. Skip café time, costume rental and the wider circuit."
+          ],
+          [
+            "SKIP → RETURN",
+            "Rejoin at your arranged taxi pickup",
+            "Use the agreed collection point and go to Nonsan Station. Keep the 60-minute pre-train departure buffer or more; no exact entrance has been field-checked."
+          ]
+        ]
+      ],
+      "placeCopy": [
+        {
+          "why": "A named Pachinko exhibit gives this long journey a concrete purpose beyond generic set photography.",
+          "screen": "The operator lists the tailor shop as a Pachinko filming location and its recreated exhibition. Confirm what is open on the day.",
+          "decision": "Save Nonsan Station as your return destination and arrange collection before the visit.",
+          "hours": "10:00–18:00; last entry 17:30. Wednesday/Thursday closure information conflicts; confirm your date with the operator before booking.",
+          "badge": "Operator-confirmed Pachinko connection"
+        }
+      ],
+      "return": "Sunshine Studio → arranged taxi collection → Nonsan Station → your reserved train to Yongsan. Plan to leave the studio at least 60 minutes before the train, earlier if pickup or traffic is uncertain. This is an editorial buffer, not a guaranteed transfer time."
+    }
+  },
+  "ko": {
+    "moving": {
+      "title": "무빙 — 지키고 싶은 평범한 서울",
+      "place": "서울 · 한 동네를 선택하세요",
+      "hook": "초능력보다 오래 남은 가족의 마음. 일하는 시장 또는 조용한 하천을 골라보세요.",
+      "why": "재만의 일상과 두식의 비행이 떠오르는 서울을 실제 방문으로 연결합니다. 시장의 생활을 살피거나 불광천을 짧게 걷고, 출발했던 역으로 돌아오는 두 동네 코스입니다.",
+      "limit": "무빙 공식 관광 기사의 시장 명칭·주소·연결 사이트가 일치하지 않습니다. 시장 코스는 별도로 위치를 확인한 동대문종합시장 일대를 방문하며, 특정 촬영 점포를 확정하지 않습니다. 용리단길과 사유 아파트는 포함하지 않습니다.",
+      "mediaFlag": "실제 서울 장소 사진 · 정확한 장면 위치 아님",
+      "fieldTitle": "지키고 싶은 평범한 일상",
+      "moment": "아들을 기다리는 마음, 하늘에서 바라본 도시",
+      "journey": "동대문역 → 동대문종합시장 일대 → 동대문역",
+      "shortJourney": "응암역 → 불광천 짧은 왕복 산책 → 응암역",
+      "time": "시장 현지 60–90분 / 하천 45–60분 · 숙소 왕복 별도",
+      "cost": "공개 산책 구간 입장료 없음. 성인 교통카드 기본요금 편도 1,550원, 2회 3,100원이며 거리 추가요금은 별도입니다. 선택 식음료 예산 10,000–20,000원을 더하면 13,100–23,100원부터. 식음료는 예상 예산이며 쇼핑·카드 구입비 별도입니다.",
+      "planB": "비가 오거나 하천이 통제되면 아래 산책로로 내려가지 마세요. 시장도 점포가 영업할 때만 선택하고, 아니면 방문을 미루거나 역으로 돌아옵니다.",
+      "decision": "두 동네 중 한 곳을 고르세요. 서로 연결되는 도보 코스가 아니며, 각 출발역으로 돌아옵니다.",
+      "names": [
+        "동대문종합시장 일대",
+        "불광천"
+      ],
+      "area": "서울",
+      "screen": "공식 서울 관광 자료의 작품 연결이며 정확한 카메라 위치는 미확정입니다.",
+      "choiceTitle": "어떤 평범한 서울이 마음에 남았나요?",
+      "choiceHelp": "시장의 생활 또는 하천 산책 중 하나를 고르세요. 두 핀을 잇는 도보 코스가 아닙니다.",
+      "outbound": "숙소 → 동대문역 1·4호선 → 종로 266 동대문종합시장. 관광공사는 9번 출구를 접근 기준으로 안내합니다. 현행 보행 안내를 따르세요. 이곳은 위치를 확인한 방문 기준점이며 특정 촬영 점포는 아닙니다.",
+      "allowance": "현지 60–90분에 숙소↔동대문역 왕복 시간을 실시간 길찾기로 각각 더하세요. 현지 시간은 편집상 권장 여유이며 숙소 기준 실측값이 아닙니다.",
+      "budget": "공개 산책 0원 + 성인 교통카드 기본요금 2회 3,100원 + 선택 식음료 예산 10,000–20,000원 = 13,100–23,100원부터. 거리 추가요금·카드 구입·쇼핑 별도.",
+      "travelByChoice": {
+        "stream-return": {
+          "outbound": "숙소 → 6호선 응암역 → 불광천. 서울 관광 안내는 4번 출구에서 약 185m를 제시합니다. 열린 공공 진입로와 현장 표지를 따르세요. 핀은 하천 위치 참고용이며 경사로나 장면 위치를 실측한 것이 아닙니다.",
+          "return": "왔던 공공 산책로를 되짚어 응암역 6호선 → 숙소로 돌아갑니다. 승강장 행선지와 실시간 경로를 확인하세요. 길이 이어진다고 한강까지 계속 걸을 필요는 없습니다.",
+          "allowance": "돌아오는 도보를 포함해 현지 45–60분. 하천에서 약 15–20분 걸은 뒤 돌아서고, 피곤하면 더 일찍 돌아옵니다. 숙소 왕복 시간은 별도로 더하세요."
+        }
+      },
+      "options": [
+        [
+          "일하는 시장, 같은 역으로 귀환",
+          "현지 60–90분",
+          "액션 뒤에 남은 가족과 생활의 풍경을 만납니다.",
+          "점포 영업시간에 방문하세요. 닫힌 사유 공간에는 들어가지 않습니다."
+        ],
+        [
+          "불광천 산책, 짧고 분명한 귀환",
+          "현지 45–60분",
+          "두식의 도시와 계절의 빛을 느리게 봅니다.",
+          "비·통제 시 아래 산책로는 생략하세요. 벚꽃은 계절에 따라 다릅니다."
+        ]
+      ],
+      "plans": [
+        [
+          [
+            "출발 · 동대문",
+            "돌아올 역을 먼저 저장",
+            "1·4호선 동대문역에서 종로 266까지의 길과 숙소 귀환 경로를 저장합니다."
+          ],
+          [
+            "둘러보기 · 30–45분",
+            "일하는 시장의 일상 보기",
+            "동대문종합시장은 방문 기준점입니다. 정확한 무빙 점포는 미확정이며 사람·점포 촬영은 먼저 동의를 구하세요."
+          ],
+          [
+            "선택 휴식",
+            "가격을 보고 식사나 음료 선택",
+            "원단·부자재 중심 상권으로 음식 투어를 보장하지 않습니다. 가격·재료를 확인하고, 구매 없이 마무리해도 됩니다."
+          ],
+          [
+            "귀환",
+            "동대문역으로 돌아오기",
+            "공공 보행로를 되짚어 1·4호선으로 돌아온 뒤 숙소까지 이동합니다."
+          ]
+        ],
+        [
+          [
+            "출발 · 응암",
+            "열려 있는 하천 진입로 찾기",
+            "6호선 4번 출구가 공식 접근 기준입니다. 현장 통제 표지를 확인하세요. 미확인 문·경사로를 약속하지 않습니다."
+          ],
+          [
+            "편도 산책 · 15–20분",
+            "평범한 도시의 여유 느끼기",
+            "보행 구간을 이용하세요. 정확한 비행 장면 위치를 쫓기보다 실제 하천을 즐깁니다."
+          ],
+          [
+            "돌아오기",
+            "나간 만큼 돌아올 시간을 남기기",
+            "같은 길로 응암역에 돌아옵니다. 비·수위 상승·피로가 있으면 일찍 돌아서며 통제 구간에 진입하지 않습니다."
+          ]
+        ]
+      ],
+      "placeCopy": [
+        {
+          "why": "정확한 장면 위치와 별개로 실제 방문 가능한 시장 생활을 경험합니다.",
+          "screen": "서울 관광 기사는 재만과 동대문시장을 연결하지만 주소와 연결 상가가 일치하지 않습니다. 이 핀은 동네 방문 기준점이며 특정 장면 위치가 아닙니다.",
+          "decision": "공개 영업 구간을 둘러본 뒤 동대문역으로 돌아오세요.",
+          "hours": "점포마다 영업시간과 일요일·공휴일 휴무가 다릅니다. 방문할 점포를 확인하세요.",
+          "badge": "시장 동네 맥락 · 정확한 촬영점 미확정"
+        },
+        {
+          "why": "하천 전체를 걷지 않아도 짧은 왕복 산책으로 동네를 느낄 수 있습니다.",
+          "screen": "서울 관광 안내는 두식의 비행과 불광천을 연결합니다. 정확한 장면 위치는 확정하지 않았습니다.",
+          "decision": "응암역에서 시작하고 마무리하며 돌아오는 시간을 남기세요.",
+          "hours": "개방된 공공 산책로만 이용하세요. 날씨·수위에 따라 통제될 수 있습니다.",
+          "badge": "공식 작품 연결 · 장면 위치 미확정"
+        }
+      ],
+      "return": "동대문역 1·4호선 → 숙소로 돌아갑니다. 둘러보기 전에 숙소까지의 귀환 경로를 저장하세요. 동대문역사문화공원역과 혼동하지 마세요."
+    },
+    "pachinko": {
+      "title": "파친코 — 돌아오는 길까지 준비한 시대극 세트 여행",
+      "place": "논산 · 선샤인스튜디오",
+      "hook": "파친코의 일과 기억을 실제 시대극 세트에서 만나고, 돌아오는 길까지 준비하세요.",
+      "why": "운영사는 파친코 양복점 촬영지와 재현 전시를 안내합니다. 이 구체적인 연결을 중심으로 시대극 거리를 살펴보세요. 선자의 영도 마을이나 원형 그대로의 역사 마을은 아닙니다.",
+      "limit": "10:00–18:00, 입장 마감 17:30. 정기휴무 안내는 운영사 FAQ 수요일 / 논산시 2025년 4월 1일부터 목요일로 불일치합니다. 교통편 구매 전 운영사(1811-7057)에 방문일과 전시 개방을 확인하세요. 촬영으로 출입이 제한될 수 있습니다.",
+      "mediaFlag": "선샤인스튜디오 실제 사진 · 드라마 스틸 아님",
+      "fieldTitle": "시대의 세계를 만드는 손길",
+      "moment": "작품과 현장을 이어주는 양복점",
+      "journey": "용산 → 논산역 → 사전 준비한 택시 → 선샤인스튜디오 → 논산역 → 용산",
+      "shortJourney": "논산역 → 택시 → 핵심 전시 짧은 방문 → 논산역 → 예약한 귀환 열차",
+      "time": "현장 1시간 30분–2시간 · 용산 왕복과 환승 포함 8–10시간 예상",
+      "cost": "성인 입장료 10,000원(논산시). 용산–논산 ITX-마음·새마을 일반실 편도 20,200원, 왕복 열차+입장료 50,400원입니다. 택시·식음료 별도이며 전체 예산은 아래에서 확인하세요. 패키지 판매가가 아닙니다.",
+      "planB": "휴무·촬영 통제라면 출발 전에 날짜를 바꾸세요. 늦게 도착한다면 입장과 귀환편이 가능한 경우에만 핵심 방문으로 줄입니다. 열차 이동 자체가 짧아지지는 않습니다.",
+      "decision": "돌아올 열차와 택시 픽업을 먼저 준비하세요. 인근 무료 1950스튜디오와 이 유료 관람 시설을 혼동하지 마세요.",
+      "names": [
+        "선샤인스튜디오"
+      ],
+      "area": "충청남도 논산",
+      "screen": "운영사가 파친코 양복점 촬영지와 재현 전시를 안내합니다. 당일 내부 관람 가능 여부는 현장에서 확인합니다.",
+      "choiceTitle": "귀환 시간에 맞춰 얼마나 둘러볼까요?",
+      "choiceHelp": "두 선택 모두 같은 논산 도착·귀환을 사용합니다. 짧은 방문은 현장 체류만 줄이며 장거리 이동은 그대로입니다.",
+      "outbound": "용산 → 논산 정차 ITX-마음·새마을 직통편 → 사전 준비한 택시로 봉황로 90 선샤인스튜디오. 인근 고속철도역 대신 논산역을 선택하세요. 코레일에서 실제 날짜·열차를 확인하고 택시 왕복을 준비합니다.",
+      "allowance": "현장 1시간 30분–2시간과 열차·택시·대기를 합해 용산 왕복 8–10시간을 권장 여유로 잡습니다. 핵심 방문은 전체 약 7–9시간. 숙소↔용산은 별도이며 예매 전 실제 열차 시간을 확인하세요.",
+      "budget": "용산 출발 성인 1명: ITX 일반실 왕복 40,400원 + 입장료 10,000원 + 왕복 택시 예상 40,000–60,000원 + 식음료 예상 15,000–25,000원 = 105,400–135,400원. 택시·식음료는 확정 요금이 아닌 편집 예산이므로 현재 견적을 확인하세요. 숙소 이동·선택 체험 별도, 다른 열차 종류는 운임이 다릅니다.",
+      "travelByChoice": {},
+      "options": [
+        [
+          "양복점 전시와 여유 있는 세트 산책",
+          "현장 1시간 30분–2시간",
+          "의상·공예·시대극의 공간을 함께 보고 싶을 때.",
+          "전시 개방과 귀환을 먼저 확인하세요. 야외 구간이 많습니다."
+        ],
+        [
+          "핵심 연결만 보고 일찍 돌아오기",
+          "현장 45–60분",
+          "논산 교통편이 확보된 상태에서 짧게 방문할 때.",
+          "입장료·장거리 교통비는 같습니다. 짧은 산책만 믿고 늦게 출발하지 마세요."
+        ]
+      ],
+      "plans": [
+        [
+          [
+            "예매 전",
+            "방문일 확인 후 열차 왕복 준비",
+            "휴무 안내가 달라 운영사에 날짜를 확인합니다. 용산↔논산 ITX-마음·새마을 직통편과 택시 왕복 픽업을 준비하세요."
+          ],
+          [
+            "도착",
+            "1950스튜디오가 아닌 선샤인스튜디오",
+            "봉황로 90 / 선샤인스튜디오를 찾습니다. 매표소에서 당일 요금·전시 개방·입장 마감을 확인하세요."
+          ],
+          [
+            "유지 · 1시간 30분–2시간",
+            "파친코 연결부터 살펴보기",
+            "직원에게 양복점 전시 위치를 확인한 뒤 당일 안내도로 열린 거리·전시를 둘러보세요. 다른 건물은 다른 작품과도 연결됩니다."
+          ],
+          [
+            "귀환 여유",
+            "예약한 열차를 향해 출발",
+            "논산역 열차 최소 60분 전 택시 픽업을 잡고 필요하면 더 늘리세요. 논산역에서 용산으로 돌아옵니다."
+          ]
+        ],
+        [
+          [
+            "먼저 확인",
+            "확보한 도착·귀환편 유지",
+            "현장 체류만 줄이는 선택입니다. 개방이나 귀환이 어렵다면 날짜를 바꾸세요."
+          ],
+          [
+            "유지 · 45–60분",
+            "양복점 전시 위치 확인",
+            "열린 파친코 전시와 인근 거리 중심으로 봅니다. 카페·의상 대여·넓은 순환 관람은 생략하세요."
+          ],
+          [
+            "생략 → 귀환",
+            "약속한 택시 픽업에서 합류",
+            "약속한 지점에서 택시로 논산역에 갑니다. 열차 60분 전 이상 출발 여유를 유지하세요. 정확한 출입문은 답사하지 않았습니다."
+          ]
+        ]
+      ],
+      "placeCopy": [
+        {
+          "why": "구체적인 파친코 전시가 긴 이동에 분명한 방문 목적을 더합니다.",
+          "screen": "운영사는 양복점을 파친코 촬영지로 소개하고 재현 전시도 안내합니다. 당일 개방을 확인하세요.",
+          "decision": "논산역을 귀환 목적지로 저장하고 관람 전에 택시를 준비하세요.",
+          "hours": "10:00–18:00, 입장 마감 17:30. 수·목요일 휴무 안내가 불일치하므로 예매 전 운영사에 방문일을 확인하세요.",
+          "badge": "운영사가 확인한 파친코 연결"
+        }
+      ],
+      "return": "선샤인스튜디오 → 약속한 택시 픽업 → 논산역 → 예약한 용산행 열차. 열차 출발 최소 60분 전 현장에서 출발하도록 여유를 잡고 배차·교통이 불확실하면 더 늘리세요. 실측 환승시간이 아닌 편집상 여유입니다."
+    }
+  },
+  "ja": {
+    "moving": {
+      "title": "ムービング — 守りたい日常のソウル",
+      "place": "ソウル · 一つの街を選ぶ",
+      "hook": "超能力より心に残った家族の思い。働く市場か、静かな川辺へ。",
+      "why": "ジェマンの日常を思わせる市場地区、またはドゥシクの飛行と公式観光案内が結びつける仏光川へ。どちらも出発した駅に戻る独立した訪問です。",
+      "limit": "公式作品記事の市場名・住所・リンク先には不一致があります。市場コースは別途所在地を確認した東大門総合市場周辺を訪ねるもので、特定の撮影店舗ではありません。ヨンリダンギルや私有アパートは含みません。",
+      "mediaFlag": "実際のソウルの写真 · 正確な撮影位置ではありません",
+      "fieldTitle": "守りたい普通の暮らし",
+      "moment": "子を待つ親と、空から見た街",
+      "journey": "東大門駅 → 東大門総合市場周辺 → 東大門駅",
+      "shortJourney": "鷹岩駅 → 仏光川を短く往復 → 鷹岩駅",
+      "time": "市場60–90分 / 川辺45–60分 · 宿泊先との往復は別",
+      "cost": "公共の散策路は入場無料。大人の交通カード基本運賃は片道1,550ウォン、2回で3,100ウォン。距離加算は別。飲食の目安10,000–20,000ウォンを加えると13,100–23,100ウォンから。飲食は見積もりで、買い物・カード購入は別です。",
+      "planB": "雨や通行止めの場合は川沿いの低い道に入らないでください。市場も営業中のみ訪問し、難しければ延期するか駅に戻ります。",
+      "decision": "どちらか一つを選び、出発駅に戻ります。二つの街をつなぐ徒歩コースではありません。",
+      "names": [
+        "東大門総合市場周辺",
+        "仏光川"
+      ],
+      "area": "ソウル",
+      "screen": "公式観光案内との作品上のつながり。正確なカメラ位置は未確認です。",
+      "choiceTitle": "心に残ったのはどんな日常のソウル？",
+      "choiceHelp": "働く市場か川辺の散歩を選びます。二つのピンを徒歩でつなぐ計画ではありません。",
+      "outbound": "宿泊先 → 東大門駅1・4号線 → 鍾路266の東大門総合市場。韓国観光公社は9番出口を案内しています。現在の歩行案内に従ってください。ここは所在地を確認した訪問拠点で、特定の撮影店舗ではありません。",
+      "allowance": "現地60–90分に、宿泊先↔東大門駅の往復時間を現在の経路検索で加えます。現地時間は編集上の目安で、ホテル発着の実測ではありません。",
+      "budget": "散策0ウォン + 大人交通カード基本運賃2回3,100ウォン + 任意の飲食予算10,000–20,000ウォン = 13,100–23,100ウォンから。距離加算・カード購入・買い物は別。",
+      "travelByChoice": {
+        "stream-return": {
+          "outbound": "宿泊先 → 6号線鷹岩駅 → 仏光川。公式観光案内は4番出口から約185m。開放中の公共アクセスと現地標識に従ってください。ピンは川の参考位置で、実測したスロープや撮影位置ではありません。",
+          "return": "来た公共歩道を戻る → 鷹岩駅6号線 → 宿泊先。ホームの行先表示と現在の経路を確認。道が続いていても漢江まで歩く必要はありません。",
+          "allowance": "戻る徒歩を含め現地45–60分。川沿いを15–20分ほど歩いたら折り返し、疲れたら早めに戻ります。宿泊先との往復は別です。"
+        }
+      },
+      "options": [
+        [
+          "働く市場を歩き、同じ駅へ",
+          "現地60–90分",
+          "アクションの背景にある家族と暮らしに触れたい方へ。",
+          "営業時間中に訪れ、閉じた私有空間には入らないでください。"
+        ],
+        [
+          "川辺を歩き、無理なく戻る",
+          "現地45–60分",
+          "ドゥシクの街と季節の光をゆっくり楽しむ。",
+          "雨や通行止めでは低い川沿い道を省略。桜は季節限定です。"
+        ]
+      ],
+      "plans": [
+        [
+          [
+            "出発 · 東大門",
+            "帰る駅を先に保存",
+            "1・4号線東大門駅から鍾路266への道と宿泊先への帰路を保存します。"
+          ],
+          [
+            "散策 · 30–45分",
+            "働く市場の日常を見る",
+            "総合市場は訪問の基準点。正確な撮影店舗は未確認です。人や店の撮影は許可を得てください。"
+          ],
+          [
+            "任意の休憩",
+            "料金を見て飲食を選ぶ",
+            "布・手芸資材の商業地区で、食べ歩きを保証するコースではありません。価格と材料を確認し、購入せず終えても構いません。"
+          ],
+          [
+            "帰路",
+            "東大門駅に戻る",
+            "公共の道を戻り1・4号線へ。宿泊先までの移動を加えます。"
+          ]
+        ],
+        [
+          [
+            "出発 · 鷹岩",
+            "開いている川へのアクセスを探す",
+            "6号線4番出口が公式の接近目安です。規制標識を確認。未確認の入口やスロープは約束しません。"
+          ],
+          [
+            "片道 · 15–20分",
+            "日常の街を味わう",
+            "歩行者側を利用し、正確な飛行シーンの位置を追うより実際の川を楽しみましょう。"
+          ],
+          [
+            "折り返し",
+            "帰る時間を残す",
+            "同じ道を鷹岩駅へ。雨・増水・疲労なら早めに戻り、閉鎖区間には入りません。"
+          ]
+        ]
+      ],
+      "placeCopy": [
+        {
+          "why": "正確な撮影位置が分からなくても、実際に訪ねられる市場の暮らしを体験できます。",
+          "screen": "公式記事はジェマンと東大門市場を結びますが、住所とリンク先が一致しません。このピンは地区訪問の拠点です。",
+          "decision": "公共の営業エリアを見たら東大門駅へ戻ります。",
+          "hours": "営業時間、日曜・祝日の休業は店舗によって異なります。訪問する店を確認してください。",
+          "badge": "市場地区の文脈 · 撮影点未確認"
+        },
+        {
+          "why": "川全体を歩かなくても短い往復で街を楽しめます。",
+          "screen": "公式案内はドゥシクの飛行と仏光川を結びます。正確な場面位置は未確定です。",
+          "decision": "鷹岩駅を起終点に、戻る時間も残しましょう。",
+          "hours": "開放中の公共歩道のみ利用。天候や増水による規制があります。",
+          "badge": "公式の作品接点 · 場面位置未確認"
+        }
+      ],
+      "return": "東大門駅1・4号線 → 宿泊先。散策前に帰路を保存してください。東大門歴史文化公園駅と混同しないようにしましょう。"
+    },
+    "pachinko": {
+      "title": "パチンコ — 帰路まで準備する時代劇セット訪問",
+      "place": "論山 · サンシャインスタジオ",
+      "hook": "作品の仕事と記憶を時代劇セットで感じ、帰る方法も先に決める。",
+      "why": "運営者はパチンコの洋服店撮影地と再現展示を紹介しています。この具体的な接点から時代劇の街並みへ。ソンジャの影島の村や、そのまま残る歴史集落ではありません。",
+      "limit": "10:00–18:00、最終入場17:30。休業日は運営者FAQの水曜と、論山市の2025年4月1日以降木曜という案内が不一致です。交通購入前に運営者(+82-1811-7057)へ訪問日と展示公開を確認。撮影で制限される場合があります。",
+      "mediaFlag": "実際のスタジオ写真 · ドラマの場面写真ではありません",
+      "fieldTitle": "時代の世界をつくる仕事",
+      "moment": "作品と現場をつなぐ洋服店",
+      "journey": "龍山 → 論山駅 → 手配したタクシー → スタジオ → 論山駅 → 龍山",
+      "shortJourney": "論山駅 → タクシー → 展示を短く訪問 → 論山駅 → 予約した帰りの列車",
+      "time": "現地1時間半–2時間 · 龍山往復と乗換を含め8–10時間の目安",
+      "cost": "大人入場10,000ウォン(論山市)。龍山–論山ITX-マウム・セマウル一般席は片道20,200ウォン、往復列車+入場50,400ウォン。タクシーと飲食は別。パッケージ価格ではありません。",
+      "planB": "休業・撮影規制なら出発前に日程変更。遅い到着は入場と帰りの便が成立する場合だけ短縮します。列車移動は短くなりません。",
+      "decision": "帰りの列車とタクシー送迎を先に手配。近くの無料1950スタジオと有料のこの施設を混同しないでください。",
+      "names": [
+        "サンシャインスタジオ"
+      ],
+      "area": "忠清南道・論山",
+      "screen": "運営者がパチンコの洋服店と再現展示を案内。当日の屋内公開は確認が必要です。",
+      "choiceTitle": "帰りの時刻に合わせ、どこまで見ますか？",
+      "choiceHelp": "どちらも同じ論山到着・帰路です。短い訪問で減るのは現地滞在のみで、都市間移動は同じです。",
+      "outbound": "龍山 → 論山に停車する直通ITX-マウム・セマウル → 手配したタクシーで鳳凰路90の선샤인스튜디오へ。近隣の高速鉄道駅ではなく논산を選択。KORAILで日付・列車を確認しタクシーも往復手配します。",
+      "allowance": "現地1時間半–2時間、鉄道・タクシー・待ち時間で龍山往復8–10時間を目安に。短縮訪問でも全体7–9時間程度。宿泊先↔龍山は別です。予約前に実際の列車時刻を確認してください。",
+      "budget": "龍山発大人1人: ITX一般席往復40,400 + 入場10,000 + 往復タクシー予算40,000–60,000 + 飲食15,000–25,000 = 105,400–135,400ウォン。タクシー・飲食は確定料金ではない編集上の予算です。現在の見積もりを確認。宿泊先移動・体験は別で他の列車種別は運賃が異なります。",
+      "travelByChoice": {},
+      "options": [
+        [
+          "洋服店展示とゆったりセット散策",
+          "現地1時間半–2時間",
+          "衣装やものづくり、時代劇空間を楽しみたい方。",
+          "展示公開と帰路を先に確認。屋外が多い訪問です。"
+        ],
+        [
+          "作品との接点に絞り、早めに戻る",
+          "現地45–60分",
+          "論山往復の手配ができていて短く見たい方。",
+          "入場・都市間交通費は同じ。短い散策だからと遅く出発しないでください。"
+        ]
+      ],
+      "plans": [
+        [
+          [
+            "予約前",
+            "訪問日を確認して往復列車を手配",
+            "休業日が不一致のため運営者に確認。龍山↔論山直通ITX-マウム・セマウルと往復タクシーを準備します。"
+          ],
+          [
+            "到着",
+            "1950スタジオではなく有料施設へ",
+            "봉황로90 / 선샤인스튜디오を検索。窓口で当日料金、展示公開、最終入場を確認。"
+          ],
+          [
+            "見学 · 1時間半–2時間",
+            "パチンコとの接点から",
+            "スタッフに洋服店展示の場所を尋ね、現行案内図で開放中の街や展示を巡ります。他作品の建物もあります。"
+          ],
+          [
+            "帰路の余裕",
+            "予約した列車へ出発",
+            "論山発列車の60分以上前にタクシー迎えを計画。論山駅から龍山へ戻ります。"
+          ]
+        ],
+        [
+          [
+            "先に確認",
+            "確保した到着便と帰路を維持",
+            "減らすのは現地滞在のみ。公開や帰路が成立しなければ日程変更。"
+          ],
+          [
+            "見学 · 45–60分",
+            "洋服店展示を尋ねる",
+            "開放中のパチンコ展示と近くの通りへ。カフェ・衣装レンタル・広い周遊は省略。"
+          ],
+          [
+            "省略 → 帰路",
+            "合意したタクシー乗車地点へ",
+            "手配した地点から論山駅へ。列車60分前以上に出発する余裕を維持。正確な入口は現地調査していません。"
+          ]
+        ]
+      ],
+      "placeCopy": [
+        {
+          "why": "具体的な作品展示が、長い移動に明確な目的を与えます。",
+          "screen": "運営者が洋服店をパチンコ撮影地として紹介し、再現展示も案内。当日の公開を確認してください。",
+          "decision": "論山駅を帰路の目的地に保存し、見学前にタクシーを準備。",
+          "hours": "10:00–18:00、最終入場17:30。水曜・木曜の休業案内が不一致。予約前に運営者へ日付を確認。",
+          "badge": "運営者が確認したパチンコとの接点"
+        }
+      ],
+      "return": "スタジオ → 予約したタクシー → 論山駅 → 予約した龍山行き。列車の少なくとも60分前に現地を出る計画とし、配車・道路状況が不確実ならさらに余裕を。実測所要時間ではなく編集上の余裕です。"
+    }
+  },
+  "zh": {
+    "moving": {
+      "title": "超异能族 — 值得守护的平凡首尔",
+      "place": "首尔 · 选择一个街区",
+      "hook": "比超能力更难忘的是家人的牵挂。去忙碌的市场，或安静的河边。",
+      "why": "把在满的日常与斗植的飞行记忆变成一次真实访问：选择市场街区，或官方旅游指南关联的不光川。两条路线各自返回出发车站。",
+      "limit": "官方作品文章的市场名称、地址与链接不完全一致。市场路线以另行核实位置的东大门综合市场为街区参观点，并不确认具体拍摄商铺。龙理团路和私人公寓不在这两条路线内。",
+      "mediaFlag": "真实首尔地点照片 · 非精确镜头位置",
+      "fieldTitle": "值得守护的普通生活",
+      "moment": "等候孩子的父亲，与空中俯瞰的城市",
+      "journey": "东大门站 → 东大门综合市场周边 → 东大门站",
+      "shortJourney": "鹰岩站 → 不光川短程往返散步 → 鹰岩站",
+      "time": "市场当地60–90分钟 / 河边45–60分钟；住宿往返另计",
+      "cost": "公共散步路段无门票。成人交通卡基本票价单程1,550韩元，两次3,100韩元，距离附加费另计。加上可选餐饮预算10,000–20,000韩元，共13,100–23,100韩元起。餐饮是预算，购物及买卡另计。",
+      "planB": "下雨或河道封闭时不要进入低处步道。市场也仅在商铺营业时前往；否则改期或返回车站。",
+      "decision": "选择一个街区并返回各自的出发站，两处并不是连续步行路线。",
+      "names": [
+        "东大门综合市场周边",
+        "不光川"
+      ],
+      "area": "首尔",
+      "screen": "官方首尔旅游资料中的作品关联，精确机位尚未确认。",
+      "choiceTitle": "哪种平凡的首尔让你难忘？",
+      "choiceHelp": "选择市场生活或河边散步。两个地图点不代表可以连续步行的行程。",
+      "outbound": "住宿 → 东大门站1/4号线 → 钟路266号东大门综合市场。韩国旅游发展局列出9号出口为接近方向。以现行步行指示为准；这是已核实位置的参观点，不是已确认的拍摄商铺。",
+      "allowance": "当地预留60–90分钟，再用实时导航分别加上住宿↔东大门站的往返时间。当地时间是编辑建议，并非酒店往返实测。",
+      "budget": "公共散步0 + 成人交通卡两次基本票价3,100 + 可选餐饮预算10,000–20,000 = 13,100–23,100韩元起。距离附加费、买卡及购物另计。",
+      "travelByChoice": {
+        "stream-return": {
+          "outbound": "住宿 → 6号线鹰岩站 → 不光川。官方指南列出4号出口约185米。沿开放的公共入口和现场标志行走；地图点为河道位置参考，并非实测坡道或镜头位置。",
+          "return": "沿来时的公共步道折返 → 鹰岩站6号线 → 住宿。查看站台目的地标志和实时路线；不必因为河道相连就继续走到汉江。",
+          "allowance": "含折返步行，当地共45–60分钟。沿河走约15–20分钟后折返，疲劳时更早返回。住宿往返另加。"
+        }
+      },
+      "options": [
+        [
+          "逛忙碌的市场，回到同一车站",
+          "当地60–90分钟",
+          "感受动作故事背后的家庭与生活。",
+          "营业时间前往，不进入关闭的私人空间。"
+        ],
+        [
+          "河边散步，轻松折返",
+          "当地45–60分钟",
+          "慢慢感受斗植的城市与季节光影。",
+          "下雨或管制时跳过低处步道，樱花景色有季节性。"
+        ]
+      ],
+      "plans": [
+        [
+          [
+            "出发 · 东大门",
+            "先保存回程车站",
+            "从1/4号线东大门站查询钟路266号路线，并保存住宿回程。"
+          ],
+          [
+            "逛街 · 30–45分钟",
+            "观察真实的市场日常",
+            "综合市场是访问参照点，具体拍摄商铺未确认。拍摄人物或店铺前先征得同意。"
+          ],
+          [
+            "可选休息",
+            "看价格后决定餐饮",
+            "这里以面料和配件为主，并非保证有特定美食的行程。确认价格与食材，也可不消费直接结束。"
+          ],
+          [
+            "返程",
+            "回到东大门站",
+            "沿公共路线回到1/4号线，再返回住宿。"
+          ]
+        ],
+        [
+          [
+            "出发 · 鹰岩",
+            "寻找开放的河道入口",
+            "6号线4号出口是官方接近参照。查看封闭标志，不承诺未核实的门或坡道。"
+          ],
+          [
+            "单程 · 15–20分钟",
+            "给平凡的城市一点时间",
+            "走行人一侧，享受真实河道，不追逐未确认的飞行镜头机位。"
+          ],
+          [
+            "折返",
+            "留下走回去的时间",
+            "原路回鹰岩站。遇雨、水位上涨或疲劳时提早返回，不穿越封闭入口。"
+          ]
+        ]
+      ],
+      "placeCopy": [
+        {
+          "why": "即使精确拍摄点未能确定，也能体验可实际访问的市场生活。",
+          "screen": "官方文章把在满与东大门市场关联，但地址与链接商场不一致。此点仅为街区参照，不是已确认镜头位置。",
+          "decision": "参观公共营业区域后返回东大门站。",
+          "hours": "各商铺营业时间及周日、节假日休息不同，请确认要访问的店铺。",
+          "badge": "市场街区背景 · 精确拍摄点待确认"
+        },
+        {
+          "why": "无需走完整条河，短程往返也能感受街区。",
+          "screen": "官方旅游指南把斗植飞行与不光川关联，具体镜头位置尚未确定。",
+          "decision": "从鹰岩站出发并返回，预留折返时间。",
+          "hours": "只走开放的公共步道，天气及防洪可能限制通行。",
+          "badge": "官方作品关联 · 具体镜头位置待确认"
+        }
+      ],
+      "return": "东大门站1/4号线 → 住宿。逛街前先保存回程。不要与东大门历史文化公园站混淆。"
+    },
+    "pachinko": {
+      "title": "弹子球游戏 — 先安排返程的年代布景之旅",
+      "place": "论山 · Sunshine Studio",
+      "hook": "在真实的年代布景里感受作品中的手艺与记忆，也明确如何返回。",
+      "why": "运营方介绍了弹子球游戏裁缝店拍摄场地及复原展览。以这个具体关联游览年代街景；这里不是善慈的影岛村庄，也不是原样保存的历史村落。",
+      "limit": "10:00–18:00，最后入场17:30。休息日资料冲突：运营方FAQ写周三，论山市写自2025年4月1日起周四。购交通票前请向运营方(+82-1811-7057)确认日期和展览开放情况。拍摄可能限制入内。",
+      "mediaFlag": "Sunshine Studio实景 · 非剧照",
+      "fieldTitle": "构建一个时代的手艺",
+      "moment": "由裁缝店连接作品与现场",
+      "journey": "龙山 → 论山站 → 事先安排的出租车 → 摄影棚 → 论山站 → 龙山",
+      "shortJourney": "论山站 → 出租车 → 精简展览参观 → 论山站 → 预订的返程列车",
+      "time": "现场1.5–2小时；龙山往返及换乘建议预留8–10小时",
+      "cost": "成人门票10,000韩元(论山市)。龙山–论山ITX-Maeum/Saemaeul普通座单程20,200韩元，往返列车+门票50,400韩元。出租车和餐饮另计，完整预算见下方，并非套餐售价。",
+      "planB": "休息或拍摄管制则在出发前改期。晚到时仅在入场和返程都可行的情况下选择精简参观，铁路旅程不会缩短。",
+      "decision": "先订返程列车并安排出租车接送，不要把附近免费1950 Studio当成这一收费场地。",
+      "names": [
+        "Sunshine Studio"
+      ],
+      "area": "忠清南道论山",
+      "screen": "运营方确认弹子球游戏裁缝店及复原展览，当天室内开放需另行确认。",
+      "choiceTitle": "返程时间允许看多久？",
+      "choiceHelp": "两个选项使用相同的论山到达和返程。精简参观只减少现场停留，不减少城际移动。",
+      "outbound": "龙山 → 停靠论山的直达ITX-Maeum/Saemaeul → 安排好的出租车前往凤皇路90号선샤인스튜디오。选논산站，不是附近高铁站。通过KORAIL核对日期、车次并安排出租车往返。",
+      "allowance": "含现场1.5–2小时、火车、出租车及等候，龙山往返建议8–10小时。精简参观全程约7–9小时。住宿↔龙山另计，确认实际列车时间后再决定。",
+      "budget": "龙山出发成人1人：ITX普通座往返40,400 + 门票10,000 + 出租车往返预算40,000–60,000 + 餐饮15,000–25,000 = 105,400–135,400韩元。出租车及餐饮为编辑预算而非报价，请查询现价。住宿交通与可选体验另计，其他列车类别票价不同。",
+      "travelByChoice": {},
+      "options": [
+        [
+          "裁缝店展览与慢游布景街",
+          "现场1.5–2小时",
+          "适合想看服装、手艺和年代空间的人。",
+          "先确认展览与返程，行程多为户外。"
+        ],
+        [
+          "聚焦作品关联，早点返回",
+          "现场45–60分钟",
+          "适合已安排好论山交通、想缩短现场停留的人。",
+          "门票与城际交通费相同，不要因散步较短就晚出发。"
+        ]
+      ],
+      "plans": [
+        [
+          [
+            "预订前",
+            "确认日期，再订往返",
+            "休息日信息冲突，请向运营方确认。准备龙山↔论山直达ITX-Maeum/Saemaeul及往返出租车。"
+          ],
+          [
+            "到达",
+            "认准Sunshine Studio，而非1950 Studio",
+            "导航봉황로90 / 선샤인스튜디오。在售票处确认当日费用、开放展览与入场截止时间。"
+          ],
+          [
+            "保留 · 1.5–2小时",
+            "先看弹子球游戏的具体关联",
+            "向工作人员询问裁缝店展览，按当天地图游览开放街道和展厅。其他建筑也与其他作品有关。"
+          ],
+          [
+            "返程缓冲",
+            "出发赶预订列车",
+            "计划至少在论山发车前60分钟安排出租车接送，必要时更早。经论山站回龙山。"
+          ]
+        ],
+        [
+          [
+            "先确认",
+            "保持已安排的到达和返程",
+            "仅缩短现场参观。开放或返程不可行时改期。"
+          ],
+          [
+            "保留 · 45–60分钟",
+            "询问裁缝店展览位置",
+            "聚焦开放的弹子球游戏展示和附近街道，略去咖啡、服装租赁及大范围环游。"
+          ],
+          [
+            "略去 → 返程",
+            "到约定出租车接送点",
+            "从约定地点乘车去论山站。保持列车前60分钟以上出发的余量，精确出入口尚未实地核查。"
+          ]
+        ]
+      ],
+      "placeCopy": [
+        {
+          "why": "具体的作品展览让长距离移动有明确目的。",
+          "screen": "运营方将裁缝店列为弹子球游戏拍摄地并介绍复原展览，请确认当天开放情况。",
+          "decision": "将论山站保存为返程目的地，并在参观前安排出租车。",
+          "hours": "10:00–18:00，17:30停止入场。周三/周四休息日资料冲突，预订前向运营方确认日期。",
+          "badge": "运营方确认的弹子球游戏关联"
+        }
+      ],
+      "return": "摄影棚 → 约定的出租车接送 → 论山站 → 已订龙山方向列车。建议至少在列车前60分钟离开摄影棚，派车或交通不确定时加大余量。这是编辑建议的缓冲，非保证的换乘时间。"
+    }
+  },
+  "es": {
+    "moving": {
+      "title": "Moving — El Seúl cotidiano que merece protección",
+      "place": "Seúl · elige un barrio",
+      "hook": "Lo que permanece es el cariño de la familia. Elige un mercado activo o un paseo junto al agua.",
+      "why": "Acércate al Seúl cotidiano tras los superpoderes: un barrio comercial o el arroyo que Visit Seoul vincula con el vuelo de Doo-sik. Cada opción vuelve a su propia estación.",
+      "limit": "El nombre, la dirección y la web del mercado en el artículo oficial no coinciden plenamente. Esta visita usa el Complejo Comercial de Dongdaemun, cuya ubicación se comprobó aparte, como referencia del barrio; no como puesto de rodaje confirmado. No incluye Yongnidan-gil ni apartamentos privados.",
+      "mediaFlag": "LUGARES REALES · NO POSICIONES EXACTAS DE ESCENAS",
+      "fieldTitle": "LA VIDA COTIDIANA QUE QUEREMOS PROTEGER",
+      "moment": "Un padre que espera; una ciudad vista desde arriba",
+      "journey": "Estación Dongdaemun → entorno del Complejo Comercial → estación Dongdaemun",
+      "shortJourney": "Estación Eungam → paseo de ida y vuelta por Bulgwangcheon → Eungam",
+      "time": "Mercado: 60–90 min / arroyo: 45–60 min; trayectos desde el alojamiento aparte",
+      "cost": "Paseo público sin entrada. Tarifa base adulta con tarjeta: 1.550 KRW por viaje, 3.100 KRW por dos; suplementos por distancia aparte. Con un presupuesto opcional de 10.000–20.000 KRW para comida/bebida: desde 13.100–23.100 KRW. No es un precio de menú; compras y tarjeta aparte.",
+      "planB": "Con lluvia o cierre del arroyo, no bajes al sendero inferior. El mercado solo si los comercios están abiertos; si no, aplaza la visita o vuelve a la estación.",
+      "decision": "Elige un barrio y guarda el regreso a su estación. No son dos paradas de un paseo continuo.",
+      "names": [
+        "Entorno del Complejo Comercial de Dongdaemun",
+        "Arroyo Bulgwangcheon"
+      ],
+      "area": "Seúl",
+      "screen": "Vínculo oficial con la obra; posición exacta de cámara no confirmada.",
+      "choiceTitle": "¿Qué Seúl cotidiano se quedó contigo?",
+      "choiceHelp": "Dos barrios independientes: la vida del mercado o un paseo junto al agua. No unas los dos puntos como ruta a pie.",
+      "outbound": "Alojamiento → estación Dongdaemun, líneas 1/4 → Complejo Comercial, 266 Jong-ro. KTO indica la salida 9 como acceso de referencia. Sigue las indicaciones peatonales actuales; es una referencia de visita, no el puesto de rodaje confirmado.",
+      "allowance": "Calcula 60–90 minutos en el barrio y añade ambos trayectos alojamiento↔Dongdaemun mediante navegación actual. Es un margen editorial, no un tiempo medido de hotel a hotel.",
+      "budget": "Paseo 0 KRW + dos tarifas base adultas 3.100 KRW + comida/bebida opcional estimada 10.000–20.000 KRW = desde 13.100–23.100 KRW. Distancia adicional, compra de tarjeta y compras aparte.",
+      "travelByChoice": {
+        "stream-return": {
+          "outbound": "Alojamiento → Eungam, línea 6 → Bulgwangcheon. Visit Seoul indica salida 4, unos 185 m. Usa accesos públicos abiertos y señales actuales; el punto es una referencia del arroyo, no una rampa inspeccionada ni un encuadre exacto.",
+          "return": "Desanda el camino público → Eungam, línea 6 → alojamiento. Comprueba el destino del andén y la ruta actual. No hace falta seguir hasta el río Han porque el sendero continúe.",
+          "allowance": "Reserva 45–60 minutos locales, incluyendo la vuelta. Gira tras unos 15–20 minutos junto al agua, antes si estás cansado. Añade ambos trayectos desde el alojamiento."
+        }
+      },
+      "options": [
+        [
+          "Un mercado activo y vuelta a la misma estación",
+          "60–90 minutos locales",
+          "Para la vida familiar cotidiana detrás de la acción.",
+          "Visita en horario comercial; un cierre no permite entrar en espacios privados."
+        ],
+        [
+          "Un paseo junto al agua con regreso sencillo",
+          "45–60 minutos locales",
+          "Para la ciudad de Doo-sik, la luz de temporada y un ritmo lento.",
+          "Omite el camino inferior con lluvia o cierre. Los cerezos son estacionales."
+        ]
+      ],
+      "plans": [
+        [
+          [
+            "SALIDA · DONGDAEMUN",
+            "Guarda primero la estación de regreso",
+            "Líneas 1/4. Consulta el camino a 266 Jong-ro y guarda la vuelta a tu alojamiento."
+          ],
+          [
+            "EXPLORA · 30–45 MIN",
+            "Observa un barrio que trabaja",
+            "El Complejo es una referencia de visita. El puesto exacto de Moving no está confirmado; pide permiso para fotografiar personas o tiendas."
+          ],
+          [
+            "DESCANSO OPCIONAL",
+            "Elige comida o bebida por lo que ofrece",
+            "Es una zona de tejidos y accesorios, no un recorrido gastronómico garantizado. Mira precios e ingredientes; también puedes terminar sin comprar."
+          ],
+          [
+            "REGRESO",
+            "Vuelve a Dongdaemun",
+            "Desanda el acceso público hasta las líneas 1/4 y continúa a tu alojamiento."
+          ]
+        ],
+        [
+          [
+            "SALIDA · EUNGAM",
+            "Busca el acceso abierto al arroyo",
+            "La salida 4 de la línea 6 es la referencia oficial. Revisa cierres; no se promete una entrada ni rampa sin verificar."
+          ],
+          [
+            "IDA · 15–20 MIN",
+            "Deja espacio a la ciudad cotidiana",
+            "Usa el lado peatonal. Disfruta del arroyo real sin perseguir la posición exacta de la escena del vuelo."
+          ],
+          [
+            "VUELTA",
+            "Reserva tiempo para desandar el paseo",
+            "Vuelve por el mismo camino a Eungam. Gira antes con lluvia, subida del agua o cansancio; no cruces accesos cerrados."
+          ]
+        ]
+      ],
+      "placeCopy": [
+        {
+          "why": "El barrio permite una visita real aunque no se resuelva el lugar exacto de rodaje.",
+          "screen": "Visit Seoul relaciona a Jae-man con Dongdaemun, pero su dirección y el complejo enlazado no coinciden. Este punto es una referencia del barrio.",
+          "decision": "Explora zonas comerciales públicas y vuelve a Dongdaemun.",
+          "hours": "Los horarios y cierres dominicales o festivos varían por negocio. Confirma el que quieras visitar.",
+          "badge": "Contexto del barrio · rodaje exacto sin resolver"
+        },
+        {
+          "why": "Un paseo corto de ida y vuelta evita comprometerte con todo el arroyo.",
+          "screen": "Visit Seoul vincula Bulgwangcheon al vuelo de Doo-sik. La posición exacta de la escena no está establecida.",
+          "decision": "Empieza y termina en Eungam, reservando tiempo para volver.",
+          "hours": "Solo caminos públicos abiertos. El tiempo y el control de crecidas pueden limitar el acceso.",
+          "badge": "Vínculo oficial · posición de escena sin confirmar"
+        }
+      ],
+      "return": "Vuelve a Dongdaemun, líneas 1/4 → alojamiento. Guarda la ruta antes de explorar. No la confundas con la estación Dongdaemun History & Culture Park."
+    },
+    "pachinko": {
+      "title": "Pachinko — Un decorado de época con el regreso resuelto",
+      "place": "Nonsan · Sunshine Studio",
+      "hook": "Acércate al oficio y la memoria de Pachinko en un decorado real, sabiendo cómo volverás.",
+      "why": "El operador identifica la sastrería de Pachinko y su exposición recreada. Usa ese vínculo concreto para recorrer calles de época; no es la aldea de Sunja en Yeongdo ni un pueblo histórico intacto.",
+      "limit": "10:00–18:00; última entrada 17:30. Hay discrepancia en el cierre: el operador indica miércoles y Nonsan City jueves desde el 1 de abril de 2025. Confirma fecha y exposición con el operador (+82-1811-7057) antes de comprar transporte. Los rodajes pueden restringir el acceso.",
+      "mediaFlag": "SUNSHINE STUDIO REAL · NO UN FOTOGRAMA",
+      "fieldTitle": "EL OFICIO DETRÁS DE UN MUNDO DE ÉPOCA",
+      "moment": "La sastrería como vínculo con la obra",
+      "journey": "Yongsan → estación Nonsan → taxi concertado → Sunshine Studio → Nonsan → Yongsan",
+      "shortJourney": "Estación Nonsan → taxi → visita esencial → Nonsan → tren de regreso reservado",
+      "time": "1½–2 horas en el recinto; calcula 8–10 horas desde/hasta Yongsan con transbordos",
+      "cost": "Entrada adulta 10.000 KRW (Nonsan City). ITX-Maeum/Saemaeul estándar Yongsan–Nonsan: 20.200 KRW por trayecto; entrada + tren ida/vuelta 50.400 KRW. Taxi y comida aparte; consulta el presupuesto completo abajo. No es el precio de un paquete.",
+      "planB": "Si hay cierre o restricción, cambia de fecha antes de viajar. Con llegada tardía, reduce la visita solo si aún encajan la entrada y el regreso. El trayecto ferroviario no se acorta.",
+      "decision": "Reserva el tren de vuelta y concierta el taxi antes de entrar. No confundas este recinto de pago con el cercano 1950 Studio gratuito.",
+      "names": [
+        "Sunshine Studio"
+      ],
+      "area": "Nonsan, Chungcheongnam-do",
+      "screen": "El operador identifica la sastrería de Pachinko y su exposición recreada. Confirma el acceso interior del día.",
+      "choiceTitle": "¿Cuánto puedes ver antes de tu regreso?",
+      "choiceHelp": "Ambas opciones comparten llegada y vuelta por Nonsan. La visita corta reduce el tiempo en el recinto, no el desplazamiento interurbano.",
+      "outbound": "Yongsan → ITX-Maeum/ITX-Saemaeul directo con parada en Nonsan → taxi concertado a 선샤인스튜디오, 90 Bonghwang-ro. Selecciona 논산, no otra estación de alta velocidad cercana. Comprueba fecha y tren en KORAIL y organiza ambos taxis.",
+      "allowance": "Margen editorial de 8–10 horas desde/hasta Yongsan, con 1½–2 horas de visita, trenes, taxis y espera. La visita esencial supone unas 7–9 horas totales. Alojamiento↔Yongsan aparte. Confirma los horarios reales antes de decidir.",
+      "budget": "Un adulto desde Yongsan: ITX estándar ida/vuelta 40.400 + entrada 10.000 + taxi ida/vuelta estimado 40.000–60.000 + comida/bebida 15.000–25.000 = 105.400–135.400 KRW. Taxi y comida son previsiones editoriales, no tarifas cotizadas; pide una estimación actual. Traslados al alojamiento y actividades aparte. Otras clases de tren tienen tarifas distintas.",
+      "travelByChoice": {},
+      "options": [
+        [
+          "Sastrería y paseo tranquilo por el decorado",
+          "1½–2 horas en el recinto",
+          "Para el vestuario, el oficio y el mundo de época.",
+          "Confirma la exposición y el regreso primero. Gran parte es al aire libre."
+        ],
+        [
+          "El vínculo esencial y una vuelta más temprana",
+          "45–60 minutos en el recinto",
+          "Para una visita breve con transporte a Nonsan ya viable.",
+          "Misma entrada y coste interurbano. No salgas tarde solo porque el paseo sea corto."
+        ]
+      ],
+      "plans": [
+        [
+          [
+            "ANTES DE RESERVAR",
+            "Confirma la fecha y ambos trenes",
+            "Consulta al operador por el cierre contradictorio. Prepara ITX-Maeum/Saemaeul directo Yongsan↔Nonsan y recogidas de taxi de ida y vuelta."
+          ],
+          [
+            "LLEGADA",
+            "Sunshine Studio, no 1950 Studio",
+            "Busca 봉황로90 / 선샤인스튜디오. En taquilla comprueba tarifa del día, exposiciones abiertas y última entrada."
+          ],
+          [
+            "CONSERVA · 1½–2 HORAS",
+            "Empieza por el vínculo con Pachinko",
+            "Pregunta por la exposición de la sastrería y sigue el plano actual por calles y salas abiertas. Otros edificios pertenecen también a otras producciones."
+          ],
+          [
+            "MARGEN DE REGRESO",
+            "Sal hacia tu tren reservado",
+            "Concierta recogida al menos 60 minutos antes de tu tren en Nonsan; amplía si hace falta. Regresa por Nonsan a Yongsan."
+          ]
+        ],
+        [
+          [
+            "COMPRUEBA PRIMERO",
+            "Mantén llegada y regreso confirmados",
+            "Solo reduces la estancia. Si el acceso o la vuelta no son viables, cambia la fecha."
+          ],
+          [
+            "CONSERVA · 45–60 MIN",
+            "Pregunta por la exposición de la sastrería",
+            "Céntrate en la muestra accesible de Pachinko y la calle cercana. Omite café, alquiler de vestuario y circuito amplio."
+          ],
+          [
+            "OMITE → REGRESA",
+            "Reúnete en la recogida acordada",
+            "Desde el punto convenido, taxi a Nonsan. Mantén 60 minutos o más antes del tren; no se ha inspeccionado la puerta exacta."
+          ]
+        ]
+      ],
+      "placeCopy": [
+        {
+          "why": "Una exposición específica da un propósito concreto al desplazamiento largo.",
+          "screen": "El operador presenta la sastrería como rodaje de Pachinko y anuncia su exposición recreada. Confirma la apertura del día.",
+          "decision": "Guarda Nonsan como destino de regreso y organiza la recogida antes de visitar.",
+          "hours": "10:00–18:00; última entrada 17:30. Información de cierre miércoles/jueves contradictoria: confirma tu fecha con el operador antes de reservar.",
+          "badge": "Vínculo con Pachinko confirmado por el operador"
+        }
+      ],
+      "return": "Sunshine Studio → taxi concertado → estación Nonsan → tren reservado a Yongsan. Planea salir del recinto al menos 60 minutos antes del tren; más si la recogida o el tráfico son inciertos. Es un margen editorial, no un tiempo de traslado garantizado."
+    }
+  },
+  "zh-hant": {
+    "moving": {
+      "title": "超異能族 — 值得守護的平凡首爾",
+      "place": "首爾 · 選擇一個街區",
+      "hook": "比超能力更難忘的是家人的牽掛。去忙碌的市場，或安靜的河邊。",
+      "why": "把在滿的日常與鬥植的飛行記憶變成一次真實訪問：選擇市場街區，或官方旅遊指南關聯的不光川。兩條路線各自返回出發車站。",
+      "limit": "官方作品文章的市場名稱、地址與連結不完全一致。市場路線以另行核實位置的東大門綜合市場為街區參觀點，並不確認具體拍攝商鋪。龍理團路和私人公寓不在這兩條路線內。",
+      "mediaFlag": "真實首爾地點照片 · 非精確鏡頭位置",
+      "fieldTitle": "值得守護的普通生活",
+      "moment": "等候孩子的父親，與空中俯瞰的城市",
+      "journey": "東大門站 → 東大門綜合市場周邊 → 東大門站",
+      "shortJourney": "鷹巖站 → 不光川短程往返散步 → 鷹巖站",
+      "time": "市場當地60–90分鐘 / 河邊45–60分鐘；住宿往返另計",
+      "cost": "公共散步路段無門票。成人交通卡基本票價單程1,550韓元，兩次3,100韓元，距離附加費另計。加上可選餐飲預算10,000–20,000韓元，共13,100–23,100韓元起。餐飲是預算，購物及買卡另計。",
+      "planB": "下雨或河道封閉時不要進入低處步道。市場也僅在商鋪營業時前往；否則改期或返回車站。",
+      "decision": "選擇一個街區並返回各自的出發站，兩處並不是連續步行路線。",
+      "names": [
+        "東大門綜合市場周邊",
+        "不光川"
+      ],
+      "area": "首爾",
+      "screen": "官方首爾旅遊資料中的作品關聯，精確機位尚未確認。",
+      "choiceTitle": "哪種平凡的首爾讓你難忘？",
+      "choiceHelp": "選擇市場生活或河邊散步。兩個地圖點不代表可以連續步行的行程。",
+      "outbound": "住宿 → 東大門站1/4號線 → 鍾路266號東大門綜合市場。韓國旅遊發展局列出9號出口為接近方向。以現行步行指示為準；這是已核實位置的參觀點，不是已確認的拍攝商鋪。",
+      "allowance": "當地預留60–90分鐘，再用實時導航分別加上住宿↔東大門站的往返時間。當地時間是編輯建議，並非酒店往返實測。",
+      "budget": "公共散步0 + 成人交通卡兩次基本票價3,100 + 可選餐飲預算10,000–20,000 = 13,100–23,100韓元起。距離附加費、買卡及購物另計。",
+      "travelByChoice": {
+        "stream-return": {
+          "outbound": "住宿 → 6號線鷹巖站 → 不光川。官方指南列出4號出口約185米。沿開放的公共入口和現場標誌行走；地圖點為河道位置參考，並非實測坡道或鏡頭位置。",
+          "return": "沿來時的公共步道折返 → 鷹巖站6號線 → 住宿。檢視站臺目的地標誌和實時路線；不必因為河道相連就繼續走到漢江。",
+          "allowance": "含折返步行，當地共45–60分鐘。沿河走約15–20分鐘後折返，疲勞時更早返回。住宿往返另加。"
+        }
+      },
+      "options": [
+        [
+          "逛忙碌的市場，回到同一車站",
+          "當地60–90分鐘",
+          "感受動作故事背後的家庭與生活。",
+          "營業時間前往，不進入關閉的私人空間。"
+        ],
+        [
+          "河邊散步，輕鬆折返",
+          "當地45–60分鐘",
+          "慢慢感受鬥植的城市與季節光影。",
+          "下雨或管制時跳過低處步道，櫻花景色有季節性。"
+        ]
+      ],
+      "plans": [
+        [
+          [
+            "出發 · 東大門",
+            "先儲存回程車站",
+            "從1/4號線東大門站查詢鍾路266號路線，並儲存住宿回程。"
+          ],
+          [
+            "逛街 · 30–45分鐘",
+            "觀察真實的市場日常",
+            "綜合市場是訪問參照點，具體拍攝商鋪未確認。拍攝人物或店鋪前先徵得同意。"
+          ],
+          [
+            "可選休息",
+            "看價格後決定餐飲",
+            "這裡以面料和配件為主，並非保證有特定美食的行程。確認價格與食材，也可不消費直接結束。"
+          ],
+          [
+            "返程",
+            "回到東大門站",
+            "沿公共路線回到1/4號線，再返回住宿。"
+          ]
+        ],
+        [
+          [
+            "出發 · 鷹巖",
+            "尋找開放的河道入口",
+            "6號線4號出口是官方接近參照。檢視封閉標誌，不承諾未核實的門或坡道。"
+          ],
+          [
+            "單程 · 15–20分鐘",
+            "給平凡的城市一點時間",
+            "走行人一側，享受真實河道，不追逐未確認的飛行鏡頭機位。"
+          ],
+          [
+            "折返",
+            "留下走回去的時間",
+            "原路回鷹巖站。遇雨、水位上漲或疲勞時提早返回，不穿越封閉入口。"
+          ]
+        ]
+      ],
+      "placeCopy": [
+        {
+          "why": "即使精確拍攝點未能確定，也能體驗可實際訪問的市場生活。",
+          "screen": "官方文章把在滿與東大門市場關聯，但地址與連結商場不一致。此點僅為街區參照，不是已確認鏡頭位置。",
+          "decision": "參觀公共營業區域後返回東大門站。",
+          "hours": "各商鋪營業時間及週日、節假日休息不同，請確認要訪問的店鋪。",
+          "badge": "市場街區背景 · 精確拍攝點待確認"
+        },
+        {
+          "why": "無需走完整條河，短程往返也能感受街區。",
+          "screen": "官方旅遊指南把鬥植飛行與不光川關聯，具體鏡頭位置尚未確定。",
+          "decision": "從鷹巖站出發並返回，預留折返時間。",
+          "hours": "只走開放的公共步道，天氣及防洪可能限制通行。",
+          "badge": "官方作品關聯 · 具體鏡頭位置待確認"
+        }
+      ],
+      "return": "東大門站1/4號線 → 住宿。逛街前先儲存回程。不要與東大門歷史文化公園站混淆。"
+    },
+    "pachinko": {
+      "title": "彈子球遊戲 — 先安排返程的年代佈景之旅",
+      "place": "論山 · Sunshine Studio",
+      "hook": "在真實的年代佈景裡感受作品中的手藝與記憶，也明確如何返回。",
+      "why": "營運方介紹了彈子球遊戲裁縫店拍攝場地及復原展覽。以這個具體關聯遊覽年代街景；這裡不是善慈的影島村莊，也不是原樣儲存的歷史村落。",
+      "limit": "10:00–18:00，最後入場17:30。休息日資料衝突：營運方FAQ寫週三，論山市寫自2025年4月1日起週四。購交通票前請向營運方(+82-1811-7057)確認日期和展覽開放情況。拍攝可能限制入內。",
+      "mediaFlag": "Sunshine Studio實景 · 非劇照",
+      "fieldTitle": "構建一個時代的手藝",
+      "moment": "由裁縫店連線作品與現場",
+      "journey": "龍山 → 論山站 → 事先安排的計程車 → 攝影棚 → 論山站 → 龍山",
+      "shortJourney": "論山站 → 計程車 → 精簡展覽參觀 → 論山站 → 預訂的返程列車",
+      "time": "現場1.5–2小時；龍山往返及轉乘建議預留8–10小時",
+      "cost": "成人門票10,000韓元(論山市)。龍山–論山ITX-Maeum/Saemaeul普通座單程20,200韓元，往返列車+門票50,400韓元。計程車和餐飲另計，完整預算見下方，並非套餐售價。",
+      "planB": "休息或拍攝管制則在出發前改期。晚到時僅在入場和返程都可行的情況下選擇精簡參觀，鐵路旅程不會縮短。",
+      "decision": "先訂返程列車並安排計程車接送，不要把附近免費1950 Studio當成這一收費場地。",
+      "names": [
+        "Sunshine Studio"
+      ],
+      "area": "忠清南道論山",
+      "screen": "營運方確認彈子球遊戲裁縫店及復原展覽，當天室內開放需另行確認。",
+      "choiceTitle": "返程時間允許看多久？",
+      "choiceHelp": "兩個選項使用相同的論山到達和返程。精簡參觀只減少現場停留，不減少城際移動。",
+      "outbound": "龍山 → 停靠論山的直達ITX-Maeum/Saemaeul → 安排好的計程車前往鳳皇路90號선샤인스튜디오。選논산站，不是附近高鐵站。透過KORAIL核對日期、車次並安排計程車往返。",
+      "allowance": "含現場1.5–2小時、火車、計程車及等候，龍山往返建議8–10小時。精簡參觀全程約7–9小時。住宿↔龍山另計，確認實際列車時間後再決定。",
+      "budget": "龍山出發成人1人：ITX普通座往返40,400 + 門票10,000 + 計程車往返預算40,000–60,000 + 餐飲15,000–25,000 = 105,400–135,400韓元。計程車及餐飲為編輯預算而非報價，請查詢現價。住宿交通與可選體驗另計，其他列車類別票價不同。",
+      "travelByChoice": {},
+      "options": [
+        [
+          "裁縫店展覽與慢遊佈景街",
+          "現場1.5–2小時",
+          "適合想看服裝、手藝和年代空間的人。",
+          "先確認展覽與返程，行程多為戶外。"
+        ],
+        [
+          "聚焦作品關聯，早點返回",
+          "現場45–60分鐘",
+          "適合已安排好論山交通、想縮短現場停留的人。",
+          "門票與城際交通費相同，不要因散步較短就晚出發。"
+        ]
+      ],
+      "plans": [
+        [
+          [
+            "預訂前",
+            "確認日期，再訂往返",
+            "休息日資訊衝突，請向營運方確認。準備龍山↔論山直達ITX-Maeum/Saemaeul及往返計程車。"
+          ],
+          [
+            "到達",
+            "認準Sunshine Studio，而非1950 Studio",
+            "導航봉황로90 / 선샤인스튜디오。在售票處確認當日費用、開放展覽與入場截止時間。"
+          ],
+          [
+            "保留 · 1.5–2小時",
+            "先看彈子球遊戲的具體關聯",
+            "向工作人員詢問裁縫店展覽，按當天地圖遊覽開放街道和展廳。其他建築也與其他作品有關。"
+          ],
+          [
+            "返程緩衝",
+            "出發趕預訂列車",
+            "計劃至少在論山發車前60分鐘安排計程車接送，必要時更早。經論山站回龍山。"
+          ]
+        ],
+        [
+          [
+            "先確認",
+            "保持已安排的到達和返程",
+            "僅縮短現場參觀。開放或返程不可行時改期。"
+          ],
+          [
+            "保留 · 45–60分鐘",
+            "詢問裁縫店展覽位置",
+            "聚焦開放的彈子球遊戲展示和附近街道，略去咖啡、服裝租賃及大範圍環遊。"
+          ],
+          [
+            "略去 → 返程",
+            "到約定計程車接送點",
+            "從約定地點乘車去論山站。保持列車前60分鐘以上出發的餘量，精確出入口尚未實地核查。"
+          ]
+        ]
+      ],
+      "placeCopy": [
+        {
+          "why": "具體的作品展覽讓長距離移動有明確目的。",
+          "screen": "營運方將裁縫店列為彈子球遊戲拍攝地並介紹復原展覽，請確認當天開放情況。",
+          "decision": "將論山站儲存為返程目的地，並在參觀前安排計程車。",
+          "hours": "10:00–18:00，17:30停止入場。週三/週四休息日資料衝突，預訂前向營運方確認日期。",
+          "badge": "營運方確認的彈子球遊戲關聯"
+        }
+      ],
+      "return": "攝影棚 → 約定的計程車接送 → 論山站 → 已訂龍山方向列車。建議至少在列車前60分鐘離開攝影棚，派車或交通不確定時加大餘量。這是編輯建議的緩衝，非保證的轉乘時間。"
+    }
+  }
+}

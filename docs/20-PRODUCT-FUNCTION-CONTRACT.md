@@ -31,6 +31,8 @@ Route Pass와 Insider는 판매하지 않습니다. 관련 과거 문구는 사�
 
 - Korea Lens: `korea_lens_viewed`, `korea_lens_choice_selected`, `korea_lens_saved`, `korea_lens_place_expanded`, `korea_lens_source_opened`, `korea_lens_trip_cut_viewed`, `korea_lens_map_toggled`, `korea_lens_next_action_opened`, `korea_lens_sources_toggled`
 - My Korea Lens: `my_korea_lens_viewed`, `my_korea_lens_started`, `my_korea_lens_title_selected`, `my_korea_lens_title_removed`, `my_korea_lens_generated`, `my_korea_lens_saved`, `my_korea_lens_shared`, `my_korea_lens_resumed`, `my_korea_lens_reset`, `my_korea_lens_recommendation_opened`
-- Trip Edition: `trip_edition_viewed`, `trip_edition_checkout_started`, `trip_edition_checkout_error`, `trip_edition_purchased`, `trip_edition_downloaded`
+- Trip Edition: `trip_edition_viewed`, `trip_edition_checkout_started`, `trip_edition_checkout_error`, `trip_edition_purchased`, `trip_edition_downloaded`, `trip_edition_download_error`
 
 GA4는 사용자가 분석 쿠키에 동의하고 `NEXT_PUBLIC_GA_MEASUREMENT_ID`가 설정된 경우에만 이 이벤트를 전송합니다.
+
+2026-09-20 결제 구분: 실결제 구매는 실제 주문 ID·세전 결제액·세금으로 `purchase`에 연결한다. 테스트는 `trip_edition_test_checkout_started` / `trip_edition_test_purchased` / `trip_edition_test_downloaded`로 분리한다. 로컬 모의 결제는 매출로 집계하지 않는다. 다운로드 완료 이벤트는 PDF 응답을 브라우저가 받은 시점이며 저장 완료 증빙이나 환불 거절 근거로 사용하지 않는다.

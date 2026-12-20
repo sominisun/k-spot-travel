@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { l } from "@/i18n/config";
@@ -15,8 +16,8 @@ export async function generateMetadata({
 }: {
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const { dict } = await resolveLocale(params);
-  return { title: dict.legal.aboutTitle };
+  const { locale, dict } = await resolveLocale(params);
+  return pageMetadata(locale, `/about`, { title: dict.legal.aboutTitle });
 }
 
 export default async function AboutPage({
@@ -34,7 +35,7 @@ export default async function AboutPage({
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
-      <SectionHeading title={dict.legal.aboutTitle} />
+      <SectionHeading as="h1" title={dict.legal.aboutTitle} />
 
       <div className="mt-6 space-y-5 leading-relaxed text-ink-soft">
         <p>

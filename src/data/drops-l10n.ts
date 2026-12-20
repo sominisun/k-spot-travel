@@ -1,3 +1,4 @@
+import { taiwanCopy } from "@/i18n/traditional";
 import type { Locale } from "@/i18n/config";
 import type { Drop } from "./drops";
 
@@ -186,7 +187,7 @@ const ES: Record<string, DropL10n> = {
 const DROP_OVERLAYS: Partial<Record<Locale, Record<string, DropL10n>>> = {
   ko: KO,
   ja: JA,
-  zh: ZH,
+  zh: ZH, "zh-hant": taiwanCopy(ZH),
   es: ES,
 };
 

@@ -1,0 +1,482 @@
+{
+  "checkedAt": "2026-09-17",
+  "sources": [
+    {
+      "id": "mungyeong-official",
+      "publisher": "Korea Tourism Organization",
+      "title": "Mungyeongsaejae Open Set",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=174799",
+      "sourceTier": "A",
+      "sourceType": "filming",
+      "supports": [
+        "See linked official description; venue-level evidence, not a surveyed entrance."
+      ],
+      "accessedAt": "2026-09-20",
+      "language": "en"
+    },
+    {
+      "id": "busan-screen",
+      "publisher": "Korea Tourism Organization",
+      "title": "Busan screen locations",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=222586",
+      "sourceTier": "A",
+      "sourceType": "filming",
+      "supports": [
+        "See linked official description; venue-level evidence, not a surveyed entrance."
+      ],
+      "accessedAt": "2026-09-17",
+      "language": "en"
+    },
+    {
+      "id": "ahopsan-official",
+      "publisher": "Busan Tourism Organization",
+      "title": "Ahopsan Forest",
+      "url": "https://www.visitbusan.net/index.do?lang_cd=en&menuCd=DOM_000000301001001000&uc_seq=260",
+      "sourceTier": "A",
+      "sourceType": "place-operations",
+      "supports": [
+        "See linked official description; venue-level evidence, not a surveyed entrance."
+      ],
+      "accessedAt": "2026-09-17",
+      "language": "en"
+    },
+    {
+      "id": "hocheon-official",
+      "publisher": "Busan Tourism Organization",
+      "title": "Hocheon Village",
+      "url": "https://www.visitbusan.net/index.do?lang_cd=en&menuCd=DOM_000000301001001000&uc_seq=358",
+      "sourceTier": "A",
+      "sourceType": "place-operations",
+      "supports": [
+        "See linked official description; venue-level evidence, not a surveyed entrance."
+      ],
+      "accessedAt": "2026-09-17",
+      "language": "en"
+    },
+    {
+      "id": "mokpo-screen",
+      "publisher": "Korea Tourism Organization",
+      "title": "Hotel del Luna in Mokpo",
+      "url": "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=357652&menuSn=217",
+      "sourceTier": "A",
+      "sourceType": "filming",
+      "supports": [
+        "See linked official description; venue-level evidence, not a surveyed entrance."
+      ],
+      "accessedAt": "2026-09-17",
+      "language": "en"
+    },
+    {
+      "id": "mokpo-official",
+      "publisher": "Korea Tourism Organization",
+      "title": "Mokpo Modern History Museum 1",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=60768",
+      "sourceTier": "A",
+      "sourceType": "place-operations",
+      "supports": [
+        "See linked official description; venue-level evidence, not a surveyed entrance."
+      ],
+      "accessedAt": "2026-09-17",
+      "language": "en"
+    },
+    {
+      "id": "paju-screen",
+      "publisher": "Korea Tourism Organization",
+      "title": "Paju Drama Road",
+      "url": "https://english.visitkorea.or.kr/svc/sp/HallyuNew/contentsView.do?dataSetId=76&vcontsId=251238",
+      "sourceTier": "A",
+      "sourceType": "filming",
+      "supports": [
+        "See linked official description; venue-level evidence, not a surveyed entrance."
+      ],
+      "accessedAt": "2026-09-17",
+      "language": "en"
+    },
+    {
+      "id": "byukchoji-official",
+      "publisher": "Korea Tourism Organization",
+      "title": "Byukchoji Gardens",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=84671",
+      "sourceTier": "A",
+      "sourceType": "place-operations",
+      "supports": [
+        "See linked official description; venue-level evidence, not a surveyed entrance."
+      ],
+      "accessedAt": "2026-09-20",
+      "language": "en"
+    },
+    {
+      "id": "hapcheon-screen",
+      "publisher": "Korea Tourism Organization",
+      "title": "K-Time Travel: Hapcheon Film Park",
+      "url": "https://english.visitkorea.or.kr/svc/sp/HallyuNew/contentsView.do?dataSetId=70&vcontsId=250745",
+      "sourceTier": "A",
+      "sourceType": "filming",
+      "supports": [
+        "See linked official description; venue-level evidence, not a surveyed entrance."
+      ],
+      "accessedAt": "2026-09-17",
+      "language": "en"
+    },
+    {
+      "id": "hapcheon-official",
+      "publisher": "Korea Tourism Organization",
+      "title": "Hapcheon Film Park",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=155648",
+      "sourceTier": "A",
+      "sourceType": "place-operations",
+      "supports": [
+        "See linked official description; venue-level evidence, not a surveyed entrance."
+      ],
+      "accessedAt": "2026-09-17",
+      "language": "en"
+    },
+    {
+      "id": "hocheon-district-address",
+      "publisher": "Busanjin-gu",
+      "title": "Busanjin tourism guide · Hocheon address",
+      "url": "https://www.medi-busanjin.kr/attachpath/86816002564980910.pdf",
+      "sourceTier": "A",
+      "sourceType": "operations",
+      "supports": [
+        "491 Eomgwang-ro venue address; not a surveyed entrance."
+      ],
+      "accessedAt": "2026-09-17",
+      "language": "en"
+    }
+  ],
+  "spots": [
+    {
+      "slug": "mungyeongsaejae-open-set",
+      "name": "Mungyeongsaejae Open Set",
+      "koreanName": "문경새재 오픈세트장",
+      "type": "studio",
+      "region": "gyeongsang",
+      "area": "Mungyeong",
+      "address": "932 Saejae-ro, Mungyeong-si, Gyeongsangbuk-do",
+      "description": "A walk-through period set identified by KTO as a Kingdom filming location. Best for travelers already planning inland Korea; this is not a quick Seoul walking stop.",
+      "howToGet": "Route to 문경새재 오픈세트장. Check the final local transfer and return connection before booking an intercity journey.",
+      "hours": "Mar–Oct 09:00–18:00; Nov–Feb 09:00–17:00. Closed January 1, Seollal day and Chuseok day, and during maintenance or filming.",
+      "admission": "KTO lists adult admission KRW 2,000; reconfirm before departure.",
+      "tips": [
+        "Set streets recreate a period world; they are not preserved Joseon streets.",
+        "Do not combine this visit with the Busan forest on one walking route.",
+        "Plan 2–3 hours on site as an editorial allowance, excluding all transfers."
+      ],
+      "lat": 36.76160346109916,
+      "lng": 128.07698910808185,
+      "sources": [
+        "mungyeong-official"
+      ],
+      "mapQuery": "문경새재 오픈세트장 932 Saejae-ro, Mungyeong-si, Gyeongsangbuk-do"
+    },
+    {
+      "slug": "ahopsan-forest",
+      "name": "Ahopsan Forest",
+      "koreanName": "아홉산숲",
+      "type": "nature",
+      "region": "busan",
+      "area": "Gijang, Busan",
+      "address": "37-1 Midong-gil, Cheolma-myeon, Gijang-gun, Busan",
+      "description": "A real bamboo forest with an official Kingdom filming connection. Choose this branch when staying in Busan and happy to devote time to an outlying forest visit.",
+      "howToGet": "Visit Busan lists Nopo Station and village bus 2-3 to Midong Village. Check the current bus route and return departure in your map app.",
+      "hours": "Visit Busan lists 09:00–18:00, last entry 17:00. Recheck the operator, especially Monday and severe weather.",
+      "admission": "Visit Busan lists KRW 8,000 for adults; reconfirm current charges.",
+      "tips": [
+        "Paths can be slippery after rain.",
+        "Arrange your return before entering the forest.",
+        "Stay on public visitor paths; the precise camera position is not verified."
+      ],
+      "lat": 35.287334,
+      "lng": 129.17046,
+      "sources": [
+        "busan-screen",
+        "ahopsan-official"
+      ],
+      "mapQuery": "아홉산숲 37-1 Midong-gil, Cheolma-myeon, Gijang-gun, Busan"
+    },
+    {
+      "slug": "mokpo-modern-history-museum-1",
+      "name": "Mokpo Modern History Museum 1",
+      "koreanName": "목포근대역사관 1관",
+      "type": "museum",
+      "region": "jeolla",
+      "area": "Old Mokpo",
+      "address": "6 Yeongsan-ro 29beon-gil, Mokpo-si",
+      "description": "The red-brick exterior seen in Hotel del Luna belongs to a museum about Mokpo’s modern history. The fantasy hotel rooms are not a visitor attraction inside.",
+      "howToGet": "Search 목포근대역사관 1관, not Building 2. Route from Mokpo Station to the museum; the final approach includes a rise and steps.",
+      "hours": "09:00–17:30; last entry 17:00. Closed Monday, with holiday substitutions.",
+      "admission": "KTO lists adult admission KRW 2,000; reconfirm ticket conditions.",
+      "tips": [
+        "Choose Building 1 for the screen exterior.",
+        "Do not assume grounds remain open when the museum is closed.",
+        "Treat the exhibits as historical interpretation, not drama scenery."
+      ],
+      "lat": 34.7875483796938,
+      "lng": 126.382082352256,
+      "sources": [
+        "mokpo-screen",
+        "mokpo-official"
+      ],
+      "mapQuery": "목포근대역사관 1관 6 Yeongsan-ro 29beon-gil, Mokpo-si"
+    },
+    {
+      "slug": "hocheon-cultural-platform",
+      "name": "Hocheon Village Cultural Platform",
+      "koreanName": "호천문화플랫폼",
+      "type": "village",
+      "region": "busan",
+      "area": "Busanjin, Busan",
+      "address": "491 Eomgwang-ro, Busanjin-gu, Busan",
+      "description": "Hocheon Village connects Fight for My Way to Busan’s hillside cityscape. Use the public cultural platform as your destination, not private rooftops or homes.",
+      "howToGet": "Search 호천문화플랫폼. Visit Busan recommends a village bus or taxi for the uphill approach; check the current connection from your starting point.",
+      "hours": "Outdoor neighborhood visit; businesses keep separate hours. No late-night access promise.",
+      "admission": "Check any indoor business or paid activity separately.",
+      "tips": [
+        "This is a residential neighborhood; keep voices low.",
+        "Do not enter private stairs or rooftops to recreate a scene.",
+        "Choose daylight if steps or finding the return stop after dark would be difficult."
+      ],
+      "lat": 35.144295,
+      "lng": 129.05106,
+      "sources": [
+        "busan-screen",
+        "hocheon-district-address",
+        "hocheon-official"
+      ],
+      "mapQuery": "호천문화플랫폼 491 Eomgwang-ro, Busanjin-gu, Busan"
+    },
+    {
+      "slug": "byukchoji-gardens",
+      "name": "Byukchoji Gardens",
+      "koreanName": "벽초지수목원",
+      "type": "nature",
+      "region": "gyeonggi",
+      "area": "Paju",
+      "address": "242 Buheung-ro, Gwangtan-myeon, Paju-si, Gyeonggi-do",
+      "description": "KTO identifies the garden as the cooking-competition setting in Bon Appétit, Your Majesty. Visit for the garden setting; a royal meal or cooking show is not included.",
+      "howToGet": "Search 벽초지수목원 and check both outbound and return journeys. Paju attractions are spread out; do not treat them as a single walk.",
+      "hours": "Hours vary by month. Confirm opening and last admission for your date on the garden’s official website; a fixed Sep–Oct schedule is not confirmed here.",
+      "admission": "KTO lists adult admission KRW 10,500; reconfirm seasonal prices.",
+      "tips": [
+        "The garden is mostly outdoors; choose another day in heavy rain.",
+        "Flower displays are seasonal.",
+        "Allow 1–2 hours on site as an editorial suggestion; travel time is extra."
+      ],
+      "lat": 37.8004525905457,
+      "lng": 126.874511025281,
+      "sources": [
+        "paju-screen",
+        "byukchoji-official"
+      ],
+      "mapQuery": "벽초지수목원 242 Buheung-ro, Gwangtan-myeon, Paju-si, Gyeonggi-do"
+    },
+    {
+      "slug": "hapcheon-film-park",
+      "name": "Hapcheon Film Park",
+      "koreanName": "합천영상테마파크",
+      "type": "studio",
+      "region": "gyeongsang",
+      "area": "Hapcheon",
+      "address": "757 Hapcheonhosu-ro, Yongju-myeon, Hapcheon-gun, Gyeongsangnam-do",
+      "description": "A large period-production park linked by KTO to Bon Appétit, Your Majesty and other screen productions. Choose it for set design while traveling in southern Korea, not as an extra stop after Paju.",
+      "howToGet": "Search 합천영상테마파크 using the Korean address. Arrange the final local transfer and return; the map pin identifies the venue, not an inspected entrance.",
+      "hours": "Mar–Oct 09:00–18:00; Nov–Feb 09:00–17:00. Last entry one hour before close. Monday closure; confirm holiday exceptions.",
+      "admission": "Paid venue. Check current admission separately from optional monorail tickets.",
+      "tips": [
+        "Active production may close sections.",
+        "A production credit does not confirm a specific accessible scene.",
+        "Paju and Hapcheon are separate regional options, not consecutive stops."
+      ],
+      "lat": 35.5666146924041,
+      "lng": 128.16578555934,
+      "sources": [
+        "hapcheon-screen",
+        "hapcheon-official"
+      ],
+      "mapQuery": "합천영상테마파크 경남 합천군 용주면 합천호수로 757"
+    }
+  ],
+  "works": [
+    {
+      "slug": "kingdom",
+      "title": "Kingdom",
+      "koreanTitle": "킹덤",
+      "ott": [
+        "netflix"
+      ],
+      "years": "2019–2020",
+      "genres": [
+        "Historical thriller",
+        "Horror"
+      ],
+      "themeColor": "forest",
+      "synopsis": "A royal investigation turns into a struggle for survival. Its period architecture and forests can be explored as two separate regional visits.",
+      "whyVisit": "Choose a walk-through screen set in Mungyeong or a bamboo-forest outing from Busan. Pick the region already in your trip.",
+      "spotSlugs": [
+        "mungyeongsaejae-open-set",
+        "ahopsan-forest"
+      ],
+      "themes": [
+        "heritage",
+        "society"
+      ],
+      "moods": [
+        "intense",
+        "curious"
+      ],
+      "pace": "balanced",
+      "regions": [
+        "gyeongsang",
+        "busan"
+      ],
+      "noteKo": "문경 세트장과 부산 숲을 별개의 지역 방문으로 선택합니다.",
+      "category": "kdrama",
+      "status": "evergreen",
+      "popularity": 70,
+      "filmingSpots": [
+        {
+          "spotSlug": "mungyeongsaejae-open-set",
+          "sceneNote": "A walk-through period set identified by KTO as a Kingdom filming location. Best for travelers already planning inland Korea; this is not a quick Seoul walking stop."
+        },
+        {
+          "spotSlug": "ahopsan-forest",
+          "sceneNote": "A real bamboo forest with an official Kingdom filming connection. Choose this branch when staying in Busan and happy to devote time to an outlying forest visit."
+        }
+      ]
+    },
+    {
+      "slug": "hotel-del-luna",
+      "title": "Hotel del Luna",
+      "koreanTitle": "호텔 델루나",
+      "ott": [
+        "other"
+      ],
+      "years": "2019",
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "themeColor": "plum",
+      "synopsis": "A supernatural hotel holds unfinished stories. In Mokpo, its familiar facade leads into a very different, real historical narrative.",
+      "whyVisit": "A compact stop for travelers already in Mokpo: find the correct museum building, then choose an exterior-focused visit or a longer historical visit.",
+      "spotSlugs": [
+        "mokpo-modern-history-museum-1"
+      ],
+      "themes": [
+        "heritage",
+        "nostalgia",
+        "romance"
+      ],
+      "moods": [
+        "reflective",
+        "romantic"
+      ],
+      "pace": "slow",
+      "regions": [
+        "jeolla"
+      ],
+      "noteKo": "목포의 익숙한 외관에서 시작해 실제 도시의 역사로 연결합니다.",
+      "category": "kdrama",
+      "status": "evergreen",
+      "popularity": 69,
+      "filmingSpots": [
+        {
+          "spotSlug": "mokpo-modern-history-museum-1",
+          "sceneNote": "The red-brick exterior seen in Hotel del Luna belongs to a museum about Mokpo’s modern history. The fantasy hotel rooms are not a visitor attraction inside."
+        }
+      ]
+    },
+    {
+      "slug": "fight-for-my-way",
+      "title": "Fight for My Way",
+      "koreanTitle": "쌈, 마이웨이",
+      "ott": [
+        "other"
+      ],
+      "years": "2017",
+      "genres": [
+        "Youth",
+        "Romance"
+      ],
+      "themeColor": "sunset",
+      "synopsis": "Friends pursue ordinary ambitions and a life of their own. Busan’s hillside streets offer a real setting for that everyday scale.",
+      "whyVisit": "Use Hocheon’s public viewpoint for a daylight visit or an early-evening skyline pause, with a return plan and respect for the neighborhood.",
+      "spotSlugs": [
+        "hocheon-cultural-platform"
+      ],
+      "themes": [
+        "youth",
+        "community",
+        "city"
+      ],
+      "moods": [
+        "hopeful",
+        "romantic"
+      ],
+      "pace": "slow",
+      "regions": [
+        "busan"
+      ],
+      "noteKo": "부산 호천마을의 공공 전망 공간과 돌아오는 길을 함께 고릅니다.",
+      "category": "kdrama",
+      "status": "evergreen",
+      "popularity": 68,
+      "filmingSpots": [
+        {
+          "spotSlug": "hocheon-cultural-platform",
+          "sceneNote": "Hocheon Village connects Fight for My Way to Busan’s hillside cityscape. Use the public cultural platform as your destination, not private rooftops or homes."
+        }
+      ]
+    },
+    {
+      "slug": "bon-appetit-your-majesty",
+      "title": "Bon Appétit, Your Majesty",
+      "koreanTitle": "폭군의 셰프",
+      "ott": [
+        "netflix"
+      ],
+      "years": "2025",
+      "genres": [
+        "Period fantasy",
+        "Food",
+        "Romance"
+      ],
+      "themeColor": "gold",
+      "synopsis": "A chef’s skills meet a royal court across time. Separate the screen’s food fantasy from the garden and production spaces you can actually visit.",
+      "whyVisit": "Choose the confirmed cooking-contest garden in Paju or a production-park visit in Hapcheon. Neither is sold here as a royal dining experience.",
+      "spotSlugs": [
+        "byukchoji-gardens",
+        "hapcheon-film-park"
+      ],
+      "themes": [
+        "food",
+        "craft",
+        "heritage"
+      ],
+      "moods": [
+        "curious",
+        "playful"
+      ],
+      "pace": "balanced",
+      "regions": [
+        "gyeonggi",
+        "gyeongsang"
+      ],
+      "noteKo": "요리 대회 장면의 파주 정원과 합천 세트장을 지역별로 구분합니다.",
+      "category": "kdrama",
+      "status": "evergreen",
+      "popularity": 67,
+      "filmingSpots": [
+        {
+          "spotSlug": "byukchoji-gardens",
+          "sceneNote": "KTO identifies the garden as the cooking-competition setting in Bon Appétit, Your Majesty. Visit for the garden setting; a royal meal or cooking show is not included."
+        },
+        {
+          "spotSlug": "hapcheon-film-park",
+          "sceneNote": "A large period-production park linked by KTO to Bon Appétit, Your Majesty and other screen productions. Choose it for set design while traveling in southern Korea, not as an extra stop after Paju."
+        }
+      ]
+    }
+  ]
+}

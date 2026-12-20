@@ -548,7 +548,7 @@ export const FAQ: FaqEntry[] = [
   {
     keywords: ["discord", "community", "ask human", "real person", "디스코드", "커뮤니티", "コミュニティ", "社区", "comunidad"],
     answer:
-      "The community is not currently part of the public product. Its page shows an external invitation only when an active channel has been configured; use Contact for support in the meantime.",
+      "A community invitation is available only when an active channel is configured. Otherwise, the community address takes you to Contact. Use Contact for corrections and purchase support.",
     links: [{ label: "Contact the editor", href: "/contact" }],
   },
   {
@@ -884,13 +884,13 @@ export const FAQ: FaqEntry[] = [
   {
     keywords: ["photo source", "why no stills", "copyright", "image credit", "스틸컷", "이미지 출처", "出典", "著作権", "图片", "版权", "derechos de autor"],
     answer:
-      "We never use copyrighted stills or posters. Every photo is openly licensed (Wikimedia Commons CC/public domain) with the photographer credited on the image, our own shots, or community submissions used with permission — that's why some newer spots show a typographic card until a real, legal photo exists.",
+      "Check each photo’s credit and source for its author and reuse terms, including Wikimedia Commons and Korea Tourism Organization material where used. A licensed photo is not evidence of a K-SPOT field visit or an exact entrance. We do not substitute an invented location photo when a usable image is unavailable.",
     links: [{ label: "Our image & verification policy", href: "/about" }],
   },
   {
     keywords: ["wrong info", "outdated", "closed down", "report", "정보가 틀", "바뀌었", "폐업", "情報が古い", "閉店", "过时", "已关闭", "información desactualizada"],
     answer:
-      "Spot something changed — a closed shop, moved entrance, new fee? Every detail page has a 'Did something change?' report link that pings the editors directly. We verify and update the page's 'last verified' date, usually within days. Readers keep this site honest.",
+      "Found a closed shop, moved entrance or changed fee? Use Contact or a page’s report link where available. Include the page URL, what changed and a source or visit date. Send the message from your mail app if a link opens it; opening the link alone does not send a report. One editor reviews corrections, so timing varies.",
     links: [{ label: "Contact the editors", href: "/contact" }],
   },
   {

@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { useRouter } from "next/navigation";
 import { Icon } from "@/components/ui";
 import styles from "./HomeIA.module.css";
 
@@ -20,40 +19,37 @@ export function HomeDiscovery({
   searchLabel,
   emptyLabel,
   popularLabel,
+  searchHref,
 }: {
   items: HomeSearchItem[];
   placeholder: string;
   searchLabel: string;
   emptyLabel: string;
   popularLabel: string;
+  searchHref: string;
 }) {
-  const router = useRouter();
   const [query, setQuery] = useState("");
   const [focused, setFocused] = useState(false);
 
   const results = useMemo(() => {
-    const needle = query.trim().toLocaleLowerCase();
+    const needle = query.trim().normalize("NFKC").toLocaleLowerCase();
     if (!needle) return items.slice(0, 3);
     return items
       .filter((item) =>
-        `${item.title} ${item.eyebrow} ${item.description} ${item.keywords}`
-          .toLocaleLowerCase()
-          .includes(needle),
+        needle.split(/\s+/).every((word) => `${item.title} ${item.eyebrow} ${item.description} ${item.keywords}`.normalize("NFKC").toLocaleLowerCase().includes(word)),
       )
       .slice(0, 4);
   }, [items, query]);
 
-  const showResults = focused || query.length > 0;
+  const showResults = focused;
 
   return (
-    <div className={styles.discovery}>
+    <div className={styles.discovery} onFocus={() => setFocused(true)} onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setFocused(false); }} onKeyDown={(event) => { if (event.key === "Escape") { event.preventDefault(); setFocused(false); } }}>
       <form
         className={styles.searchForm}
         role="search"
-        onSubmit={(event) => {
-          event.preventDefault();
-          if (results[0]) router.push(results[0].href);
-        }}
+        action={searchHref}
+        method="get"
       >
         <Icon name="search" size={21} />
         <label className="sr-only" htmlFor="home-lens-search">
@@ -61,16 +57,14 @@ export function HomeDiscovery({
         </label>
         <input
           id="home-lens-search"
-          role="combobox"
+          name="q"
+          type="search"
+          maxLength={120}
           value={query}
           placeholder={placeholder}
           autoComplete="off"
-          aria-autocomplete="list"
           aria-controls="home-lens-results"
-          aria-expanded={showResults}
-          onFocus={() => setFocused(true)}
-          onBlur={() => window.setTimeout(() => setFocused(false), 120)}
-          onChange={(event) => setQuery(event.target.value)}
+          onChange={(event) => { setQuery(event.target.value); setFocused(true); }}
         />
         <button type="submit" aria-label={searchLabel}>
           <Icon name="arrow" size={18} />
@@ -78,11 +72,11 @@ export function HomeDiscovery({
       </form>
 
       {showResults ? (
-        <div id="home-lens-results" className={styles.searchResults} role="listbox">
-          <p>{query ? searchLabel : popularLabel}</p>
+        <div id="home-lens-results" className={styles.searchResults}>
+          <p role="status">{query ? searchLabel : popularLabel}</p>
           {results.length ? (
             results.map((item) => (
-              <Link key={`${item.eyebrow}-${item.title}`} href={item.href} role="option">
+              <Link key={`${item.eyebrow}-${item.title}`} href={item.href}>
                 <span>{item.eyebrow}</span>
                 <strong>{item.title}</strong>
                 <small>{item.description}</small>

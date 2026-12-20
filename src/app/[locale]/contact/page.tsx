@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { l } from "@/i18n/config";
@@ -17,8 +18,8 @@ export async function generateMetadata({
 }: {
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const { dict } = await resolveLocale(params);
-  return { title: dict.legal.contactTitle };
+  const { locale, dict } = await resolveLocale(params);
+  return pageMetadata(locale, `/contact`, { title: dict.legal.contactTitle });
 }
 
 export default async function ContactPage({
@@ -53,7 +54,7 @@ export default async function ContactPage({
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
-      <SectionHeading title={dict.legal.contactTitle} />
+      <SectionHeading as="h1" title={dict.legal.contactTitle} />
       {SITE_CAPABILITIES.contactForm ? <div className="mt-6 rounded-[8px] border-2 border-indigo/25 p-5">
         <h2 className="font-display text-lg font-bold">{dict.contactForm.title}</h2>
         <p className="mt-1 mb-4 text-sm text-ink-soft">{dict.contactForm.sub}</p>

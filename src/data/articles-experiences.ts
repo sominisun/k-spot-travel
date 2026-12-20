@@ -471,7 +471,7 @@ export const articles: Article[] = [
     title: "Seoul After Dark: Noraebang, Night Markets and the 2am City",
     category: "culture",
     excerpt:
-      "The city dramas call the city that never sleeps, field-tested: coin karaoke etiquette, Dongdaemun at 3am, pojangmacha tents, photo booths — and how to get home when the subway stops.",
+      "Plan a Seoul evening around karaoke, markets and photo booths, with a return option for after the subway closes. This is an editorial guide, not a report of a K-SPOT field visit.",
     readMinutes: 8,
     updated: "2026-07-18",
     themeColor: "night",

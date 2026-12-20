@@ -2,691 +2,744 @@ import type { TravelRoute } from "../lib/types";
 
 export const routes: TravelRoute[] = [
   {
-    slug: "seoul-kdrama-classics",
-    title: "Seoul K-Drama Classics",
-    tagline:
-      "Three days through the scenes that built the Hallyu wave — palace walls, rooftop skylines and market smoke.",
-    city: "Seoul",
-    days: 3,
-    budgetUSD: [120, 220],
-    bestFor: ["First visit", "Classic dramas", "Walkable days"],
-    showSlugs: ["goblin", "itaewon-class", "queen-of-tears", "kpop-demon-hunters"],
-    dayPlans: [
-      {
-        day: 1,
-        theme: "Old Seoul — palaces & hanok rooftops",
-        stops: [
-          {
-            time: "09:00",
-            spotSlug: "bukchon-hanok-village",
-            note: "Beat the crowds in the hanok alleys while the light is soft.",
-          },
-          {
-            time: "11:30",
-            title: "Lunch — Tosokchon Samgyetang",
-            note: "Ginseng chicken soup in a hanok courtyard, 2 min from the palace's west gate.",
-          },
-          {
-            time: "13:30",
-            spotSlug: "deoksugung-stonewall-path",
-            note: "The Goblin stroll — slow walk, gingko trees, palace wall.",
-          },
-          {
-            time: "16:00",
-            spotSlug: "gwangjang-market",
-            note: "Bindaetteok and mayak gimbap for an early street-food dinner.",
-          },
-        ],
-      },
-      {
-        day: 2,
-        theme: "Tower views — Namsan to Itaewon",
-        stops: [
-          {
-            time: "10:00",
-            spotSlug: "namsan-seoul-tower",
-            note: "Cable car up; the free terraces already give the classic drama panorama.",
-          },
-          {
-            time: "13:00",
-            spotSlug: "myeongdong-shopping-street",
-            note: "Street food lunch + first K-beauty reconnaissance (see our Beauty guide).",
-          },
-          {
-            time: "16:30",
-            spotSlug: "itaewon-street",
-            note: "Park Saeroyi's slopes at golden hour; stay for a rooftop toast under the tower.",
-          },
-        ],
-      },
-      {
-        day: 3,
-        theme: "Hidden hillsides — Seongbuk & the fortress wall",
-        stops: [
-          {
-            time: "10:00",
-            spotSlug: "korean-stone-art-museum",
-            note: "The Queens mansion from Queen of Tears — stone guardians and garden terraces.",
-          },
-          {
-            time: "12:30",
-            title: "Lunch — Seongbuk-dong local",
-            note: "The embassy hill hides quiet kalguksu and hanjeongsik rooms.",
-          },
-          {
-            time: "14:30",
-            spotSlug: "naksan-park",
-            note: "Walk the fortress wall KPop Demon Hunters made famous; city views all the way.",
-          },
-          {
-            time: "18:00",
-            title: "Dinner — Deepin (book ahead)",
-            note: "Cooking Maniac's pasta if you snagged a CatchTable slot; Gwangjang round two otherwise.",
-          },
-        ],
-      },
+    "slug": "seoul-kdrama-classics",
+    "title": "Seoul K-Drama Classics",
+    "tagline": "Three days linking palace walls, markets and hillside views. Each place separates screen evidence from cultural context.",
+    "city": "Seoul",
+    "days": 3,
+    "budgetUSD": [
+      120,
+      220
     ],
-    tips: [
-      "Buy a T-money card on day 1 — every stop here is subway-friendly.",
-      "Bukchon enforces quiet hours; go morning, not evening.",
-      "Book Deepin/Choi Dot on CatchTable about 2 weeks out.",
+    "bestFor": [
+      "First visit",
+      "Classic dramas",
+      "Walkable days"
     ],
-    themeColor: "coral",
+    "showSlugs": [
+      "goblin",
+      "itaewon-class",
+      "queen-of-tears",
+      "kpop-demon-hunters"
+    ],
+    "dayPlans": [
+      {
+        "day": 1,
+        "theme": "Old Seoul — palaces & hanok rooftops",
+        "stops": [
+          {
+            "time": "10:00",
+            "spotSlug": "bukchon-hanok-village",
+            "note": ""
+          },
+          {
+            "time": "11:30",
+            "note": "",
+            "noteKey": "meal",
+            "restaurantSlug": "tosokchon-samgyetang"
+          },
+          {
+            "time": "13:30",
+            "spotSlug": "deoksugung-stonewall-path",
+            "note": ""
+          },
+          {
+            "time": "16:00",
+            "spotSlug": "gwangjang-market",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "theme": "Tower views — Namsan to Itaewon",
+        "stops": [
+          {
+            "time": "10:00",
+            "spotSlug": "namsan-seoul-tower",
+            "note": ""
+          },
+          {
+            "time": "13:00",
+            "spotSlug": "myeongdong-shopping-street",
+            "note": ""
+          },
+          {
+            "time": "16:30",
+            "spotSlug": "itaewon-street",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "theme": "Hidden hillsides — Seongbuk & the fortress wall",
+        "stops": [
+          {
+            "time": "10:00",
+            "spotSlug": "korean-stone-art-museum",
+            "note": ""
+          },
+          {
+            "time": "12:30",
+            "note": "",
+            "noteKey": "meal"
+          },
+          {
+            "time": "14:30",
+            "spotSlug": "naksan-park",
+            "note": ""
+          },
+          {
+            "time": "18:00",
+            "note": "",
+            "noteKey": "bookedMeal",
+            "restaurantSlug": "deepin"
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Visit Bukchon’s restricted red zone only 10:00–17:00; follow closure notices. If closed, omit it and begin with your next open stop. Museum visits and hillside walks still require separate transport checks."
+    ],
+    "themeColor": "coral"
   },
   {
-    slug: "seoul-trending-now",
-    title: "Seoul Trending Now",
-    tagline:
-      "Two days inside 2024–2026's biggest hits — Squid Game's streets, KPop Demon Hunters' skyline, Queen of Tears' luxury.",
-    city: "Seoul",
-    days: 2,
-    budgetUSD: [90, 180],
-    bestFor: ["Repeat visitors", "New releases", "Instagram"],
-    showSlugs: ["squid-game", "kpop-demon-hunters", "queen-of-tears"],
-    dayPlans: [
+    "slug": "seoul-trending-now",
+    "title": "Seoul Trending Now",
+    "tagline": "Two days connecting Seoul Forest, modern Seoul and northern neighborhoods, with transport between districts.",
+    "city": "Seoul",
+    "days": 2,
+    "budgetUSD": [
+      90,
+      180
+    ],
+    "bestFor": [
+      "Repeat visitors",
+      "New releases",
+      "Instagram"
+    ],
+    "showSlugs": [
+      "squid-game",
+      "kpop-demon-hunters",
+      "queen-of-tears"
+    ],
+    "dayPlans": [
       {
-        day: 1,
-        theme: "Gangnam gloss — screens, malls, ddakji",
-        stops: [
+        "day": 1,
+        "theme": "Gangnam gloss — screens, malls, ddakji",
+        "stops": [
           {
-            time: "10:00",
-            spotSlug: "seoul-forest-station",
-            note: "See the confirmed recruiter-scene station briefly, then continue above ground without blocking commuters.",
+            "time": "10:00",
+            "spotSlug": "seoul-forest-station",
+            "note": ""
           },
           {
-            time: "11:30",
-            spotSlug: "coex-kpop-square",
-            note: "The mega-screen from the idol montages; Starfield Library next door.",
+            "time": "11:30",
+            "spotSlug": "coex-kpop-square",
+            "note": ""
           },
           {
-            time: "13:00",
-            title: "Lunch — Tian Mi Mi (Gangnam)",
-            note: "The Queen of Dim Sum's xiao long bao — the most walk-in-able CCW stop.",
+            "time": "13:00",
+            "note": "",
+            "noteKey": "meal"
           },
           {
-            time: "15:30",
-            spotSlug: "the-hyundai-seoul",
-            note: "Queens Department Store in real life; don't miss the 5F indoor garden.",
-          },
-        ],
+            "time": "15:30",
+            "spotSlug": "the-hyundai-seoul",
+            "note": ""
+          }
+        ]
       },
       {
-        day: 2,
-        theme: "Northern Seoul — Gi-hun's lanes to the fortress wall",
-        stops: [
+        "day": 2,
+        "theme": "Northern Seoul — Gi-hun's lanes to the fortress wall",
+        "stops": [
           {
-            time: "10:00",
-            spotSlug: "ssangmun-dong-neighborhood",
-            note: "Gi-hun's real neighborhood — market browsing, respectful photos.",
+            "time": "10:00",
+            "spotSlug": "ssangmun-dong-neighborhood",
+            "note": ""
           },
           {
-            time: "12:30",
-            title: "Lunch — neighborhood chimaek",
-            note: "Fried chicken and beer, Squid Game's comfort food of choice.",
+            "time": "12:30",
+            "note": "",
+            "noteKey": "meal"
           },
           {
-            time: "14:30",
-            spotSlug: "naksan-park",
-            note: "Fortress-wall walk with the skyline KPop Demon Hunters painted.",
+            "time": "14:30",
+            "spotSlug": "naksan-park",
+            "note": ""
           },
           {
-            time: "17:30",
-            spotSlug: "myeongdong-shopping-street",
-            note: "Street food dinner + Olive Young flagship haul to finish.",
-          },
-        ],
-      },
+            "time": "17:30",
+            "spotSlug": "myeongdong-shopping-street",
+            "note": ""
+          }
+        ]
+      }
     ],
-    tips: [
-      "Both days end near great night markets — pace your appetite.",
-      "Weekday visits make Ssangmun-dong and Naksan feel like your private set.",
+    "tips": [
+      "Seoul Forest, COEX and Yeouido are separate districts, not one walking route. In rain or when late, choose one indoor stop instead of crossing the city for every stop. Ssangmun remains a lived neighborhood."
     ],
-    themeColor: "plum",
+    "themeColor": "plum"
   },
   {
-    slug: "jeju-tangerines-trail",
-    title: "Jeju: The Tangerines Trail",
-    tagline:
-      "Four days living inside When Life Gives You Tangerines — stone-walled villages, canola capes and the sea Ae-sun loved.",
-    city: "Jeju",
-    days: 4,
-    budgetUSD: [260, 420],
-    bestFor: ["Emotional journeys", "Couples", "Slow travel"],
-    showSlugs: ["when-life-gives-you-tangerines", "welcome-to-samdal-ri"],
-    dayPlans: [
-      {
-        day: 1,
-        theme: "Aewol — Ae-sun's west coast",
-        stops: [
-          {
-            time: "10:00",
-            spotSlug: "gwangnyeong-ri-village",
-            note: "Lava-stone lanes of the drama's hometown; wander softly.",
-          },
-          {
-            time: "12:30",
-            title: "Lunch — Aewol seafood",
-            note: "Grilled mackerel or abalone stone-pot along the coast road.",
-          },
-          {
-            time: "14:00",
-            spotSlug: "handam-coastal-trail",
-            note: "The seaside walk from the drama, ending in Aewol's cafe strip.",
-          },
-          {
-            time: "17:30",
-            spotSlug: "sinchang-windmill-coastal-road",
-            note: "Drive west for turbines at sunset — the island's best golden hour.",
-          },
-        ],
-      },
-      {
-        day: 2,
-        theme: "Seongsan — the sunrise peak",
-        stops: [
-          {
-            time: "06:30",
-            spotSlug: "seongsan-ilchulbong",
-            note: "Sunrise from the crater rim; the drama's most devastating scene lives here.",
-          },
-          {
-            time: "10:30",
-            spotSlug: "seopjikoji",
-            note: "Canola-field cape walk with the peak behind you (spring = gold).",
-          },
-          {
-            time: "13:00",
-            title: "Lunch/early dinner — Haenyeo's Kitchen (book ahead!)",
-            note: "The divers' story-and-seafood theater in Jongdal-ri — Jeju's most moving meal.",
-          },
-        ],
-      },
-      {
-        day: 3,
-        theme: "Inland Jeju — forests and temples",
-        stops: [
-          {
-            time: "10:00",
-            spotSlug: "andol-oreum-secret-forest",
-            note: "Cypress tunnels from Samdal-ri — soft light before noon.",
-          },
-          {
-            time: "13:00",
-            title: "Lunch — Gujwa/Songdang cafe country",
-            note: "Farm cafes among the oreum hills; tangerine everything.",
-          },
-          {
-            time: "15:00",
-            spotSlug: "gwaneumsa-temple",
-            note: "Hallasan's lantern-lined temple — the blessing scene's quiet grandeur.",
-          },
-        ],
-      },
-      {
-        day: 4,
-        theme: "South coast farewell",
-        stops: [
-          {
-            time: "10:30",
-            spotSlug: "mangjangpo-port",
-            note: "The tiny harbor heart-to-heart spot; walk a stretch of the olle trail.",
-          },
-          {
-            time: "13:00",
-            title: "Tangerine orchard stop (Nov–Jan)",
-            note: "Pick-your-own orchards line the southern belt in season — the title made real.",
-          },
-        ],
-      },
+    "slug": "jeju-tangerines-trail",
+    "title": "Jeju: The Tangerines Trail",
+    "tagline": "Four days pairing the confirmed Seongsan filming location with coastal and cultural visits. Not every stop is a Tangerines filming location.",
+    "city": "Jeju",
+    "days": 4,
+    "budgetUSD": [
+      260,
+      420
     ],
-    tips: [
-      "Rent a car — Jeju's drama spots don't cluster around bus lines.",
-      "Haenyeo's Kitchen sells out days ahead; book before you fly.",
-      "Tangerine season (Nov–Jan) doubles this route's magic.",
+    "bestFor": [
+      "Emotional journeys",
+      "Couples",
+      "Slow travel"
     ],
-    themeColor: "gold",
+    "showSlugs": [
+      "when-life-gives-you-tangerines",
+      "welcome-to-samdal-ri"
+    ],
+    "dayPlans": [
+      {
+        "day": 1,
+        "theme": "Aewol — Ae-sun's west coast",
+        "stops": [
+          {
+            "time": "10:00",
+            "spotSlug": "handam-coastal-trail",
+            "note": ""
+          },
+          {
+            "time": "12:30",
+            "note": "",
+            "noteKey": "meal"
+          },
+          {
+            "time": "17:30",
+            "spotSlug": "sinchang-windmill-coastal-road",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "theme": "Seongsan — the sunrise peak",
+        "stops": [
+          {
+            "time": "09:00",
+            "spotSlug": "seongsan-ilchulbong",
+            "note": ""
+          },
+          {
+            "time": "10:30",
+            "spotSlug": "seopjikoji",
+            "note": ""
+          },
+          {
+            "time": "12:00",
+            "note": "",
+            "noteKey": "bookedMeal",
+            "restaurantSlug": "haenyeo-kitchen"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "theme": "Inland Jeju — forests and temples",
+        "stops": [
+          {
+            "time": "10:00",
+            "spotSlug": "andol-oreum-secret-forest",
+            "note": ""
+          },
+          {
+            "time": "13:00",
+            "note": "",
+            "noteKey": "meal"
+          },
+          {
+            "time": "15:00",
+            "spotSlug": "gwaneumsa-temple",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "theme": "South coast farewell",
+        "stops": [
+          {
+            "time": "10:30",
+            "spotSlug": "mangjangpo-port",
+            "note": ""
+          },
+          {
+            "time": "13:00",
+            "note": "",
+            "noteKey": "orchard"
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "The east, west, inland and south days are separate driving/transfer plans. Confirm a vehicle or return transport for each day. In strong wind, omit the coast or summit rather than substituting an unverified trail. Gwangnyeong’s unverified village pin is excluded."
+    ],
+    "themeColor": "gold"
   },
   {
-    slug: "jeju-healing-dramas",
-    title: "Jeju Healing Dramas",
-    tagline:
-      "Three gentle days on the Samdal-ri trail — hidden forests, wind-turbine coasts and harbors built for heart-to-hearts.",
-    city: "Jeju",
-    days: 3,
-    budgetUSD: [200, 330],
-    bestFor: ["Slow travel", "Nature", "Solo recharge"],
-    showSlugs: ["welcome-to-samdal-ri", "when-life-gives-you-tangerines"],
-    dayPlans: [
-      {
-        day: 1,
-        theme: "East — forest bathing",
-        stops: [
-          {
-            time: "10:00",
-            spotSlug: "andol-oreum-secret-forest",
-            note: "The Secret Forest's cypress corridors — Samdal-ri's signature green.",
-          },
-          {
-            time: "13:00",
-            title: "Lunch — Haenyeo's Kitchen (if booked) or Gujwa noodle house",
-            note: "Divers' theater-dining nearby in Jongdal-ri when seats allow.",
-          },
-          {
-            time: "15:30",
-            spotSlug: "seongsan-ilchulbong",
-            note: "Afternoon climb — quieter than dawn, equally vast.",
-          },
-        ],
-      },
-      {
-        day: 2,
-        theme: "Mountain to south sea",
-        stops: [
-          {
-            time: "09:30",
-            spotSlug: "gwaneumsa-temple",
-            note: "Morning stillness on Hallasan's slope; cherry lane in spring.",
-          },
-          {
-            time: "12:30",
-            title: "Lunch — Seogwipo old town",
-            note: "Obangdolhareubang alleys and harbor markets.",
-          },
-          {
-            time: "14:30",
-            spotSlug: "mangjangpo-port",
-            note: "The drama's tense-talk harbor; olle-trail stroll either direction.",
-          },
-        ],
-      },
-      {
-        day: 3,
-        theme: "West wind finale",
-        stops: [
-          {
-            time: "10:30",
-            spotSlug: "handam-coastal-trail",
-            note: "Turquoise-water walk into Aewol's cafes.",
-          },
-          {
-            time: "16:00",
-            spotSlug: "sinchang-windmill-coastal-road",
-            note: "Sunset among the turbines to close the trip.",
-          },
-        ],
-      },
+    "slug": "jeju-healing-dramas",
+    "title": "Jeju Healing Dramas",
+    "tagline": "Three days through forest, temple and coast, following each place’s stated connection to the dramas and access conditions.",
+    "city": "Jeju",
+    "days": 3,
+    "budgetUSD": [
+      200,
+      330
     ],
-    tips: [
-      "This route is deliberately unhurried — resist adding stops.",
-      "West-coast sunset changes with season; check times and arrive 40 min early.",
+    "bestFor": [
+      "Slow travel",
+      "Nature",
+      "Solo recharge"
     ],
-    themeColor: "mint",
+    "showSlugs": [
+      "welcome-to-samdal-ri",
+      "when-life-gives-you-tangerines"
+    ],
+    "dayPlans": [
+      {
+        "day": 1,
+        "theme": "East — forest bathing",
+        "stops": [
+          {
+            "time": "10:00",
+            "spotSlug": "andol-oreum-secret-forest",
+            "note": ""
+          },
+          {
+            "time": "12:00",
+            "note": "",
+            "noteKey": "bookedMeal",
+            "restaurantSlug": "haenyeo-kitchen"
+          },
+          {
+            "time": "15:30",
+            "spotSlug": "seongsan-ilchulbong",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "theme": "Mountain to south sea",
+        "stops": [
+          {
+            "time": "09:30",
+            "spotSlug": "gwaneumsa-temple",
+            "note": ""
+          },
+          {
+            "time": "12:30",
+            "note": "",
+            "noteKey": "meal"
+          },
+          {
+            "time": "14:30",
+            "spotSlug": "mangjangpo-port",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "theme": "West wind finale",
+        "stops": [
+          {
+            "time": "10:30",
+            "spotSlug": "handam-coastal-trail",
+            "note": ""
+          },
+          {
+            "time": "16:00",
+            "spotSlug": "sinchang-windmill-coastal-road",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Forest, temple and coast visits are separate transfers. Confirm forest access and the summit’s seasonal hours before departure. Treat sunset as a weather-dependent option, not the fixed time printed in the itinerary."
+    ],
+    "themeColor": "mint"
   },
   {
-    slug: "foodie-seoul-culinary-class-wars",
-    title: "Foodie Seoul: Culinary Class Wars",
-    tagline:
-      "Three days eating the show — market smoke to Michelin stars, with honest booking strategy for every table.",
-    city: "Seoul",
-    days: 3,
-    budgetUSD: [180, 450],
-    bestFor: ["Food pilgrims", "CCW fans", "Date trips"],
-    showSlugs: ["culinary-class-wars", "kpop-demon-hunters"],
-    dayPlans: [
-      {
-        day: 1,
-        theme: "Street level — the flavor foundation",
-        stops: [
-          {
-            time: "10:00",
-            spotSlug: "gwangjang-market",
-            note: "Bindaetteok, mayak gimbap, yukhoe alley — the culture CCW grew from.",
-          },
-          {
-            time: "14:00",
-            spotSlug: "myeongdong-shopping-street",
-            note: "Walk it off through the street-food canyons; save room.",
-          },
-          {
-            time: "17:30",
-            title: "Dinner — Myeongdong Kyoja",
-            note: "The 1966 kalguksu institution; queue moves fast.",
-          },
-        ],
-      },
-      {
-        day: 2,
-        theme: "Gangnam — the White Spoon tier",
-        stops: [
-          {
-            time: "11:00",
-            spotSlug: "coex-kpop-square",
-            note: "Digital-art palate cleanser between meals.",
-          },
-          {
-            time: "12:30",
-            title: "Lunch — Choi Dot (CatchTable, ~2 weeks ahead)",
-            note: "Choi Hyun-seok's theatrical Dosan flagship at the friendlier lunch price.",
-          },
-          {
-            time: "16:00",
-            spotSlug: "the-hyundai-seoul",
-            note: "Basement food halls — Korea's best dessert-and-deli safari.",
-          },
-          {
-            time: "19:00",
-            title: "Dinner — Trid (if booked)",
-            note: "Triple Star's tasting course; the finale on a plate.",
-          },
-        ],
-      },
-      {
-        day: 3,
-        theme: "Mapo/Yongsan — the Black Spoon spirit",
-        stops: [
-          {
-            time: "12:00",
-            title: "Lunch — Toledo Pasta Bar (alarm-clock booking)",
-            note: "The winner's counter — set a CatchTable alarm or keep Fabri Kitchen as joyful backup.",
-          },
-          {
-            time: "15:00",
-            spotSlug: "itaewon-street",
-            note: "Digestif stroll through Itaewon's slopes and coffee rooms.",
-          },
-          {
-            time: "18:30",
-            title: "Dinner — Fabri Kitchen",
-            note: "Chef Fabri's Italian seafood — the friendliest CCW table for travelers.",
-          },
-        ],
-      },
+    "slug": "foodie-seoul-culinary-class-wars",
+    "title": "Foodie Seoul: Culinary Class Wars",
+    "tagline": "Market culture first; chef dining only with a confirmed booking. Use this three-day framework around the table you actually secure.",
+    "city": "Seoul",
+    "days": 3,
+    "budgetUSD": [
+      180,
+      450
     ],
-    tips: [
-      "Book Trid/Choi Dot 2–4 weeks ahead on CatchTable Global; Toledo drops go in minutes.",
-      "Tian Mi Mi and Myeongdong Kyoja need no reservations — your safety net.",
-      "Skip breakfast daily. Trust us.",
+    "bestFor": [
+      "Food pilgrims",
+      "CCW fans",
+      "Date trips"
     ],
-    themeColor: "sunset",
+    "showSlugs": [
+      "culinary-class-wars",
+      "kpop-demon-hunters"
+    ],
+    "dayPlans": [
+      {
+        "day": 1,
+        "theme": "Street level — the flavor foundation",
+        "stops": [
+          {
+            "time": "10:00",
+            "spotSlug": "gwangjang-market",
+            "note": ""
+          },
+          {
+            "time": "14:00",
+            "spotSlug": "myeongdong-shopping-street",
+            "note": ""
+          },
+          {
+            "time": "17:30",
+            "note": "",
+            "noteKey": "meal",
+            "restaurantSlug": "myeongdong-kyoja"
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "theme": "Gangnam — the White Spoon tier",
+        "stops": [
+          {
+            "time": "11:00",
+            "spotSlug": "coex-kpop-square",
+            "note": ""
+          },
+          {
+            "time": "12:30",
+            "note": "",
+            "noteKey": "bookedMeal",
+            "restaurantSlug": "choi-dot"
+          },
+          {
+            "time": "16:00",
+            "spotSlug": "the-hyundai-seoul",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "theme": "Mapo/Yongsan — the Black Spoon spirit",
+        "stops": [
+          {
+            "time": "12:00",
+            "note": "",
+            "noteKey": "meal"
+          },
+          {
+            "time": "15:00",
+            "spotSlug": "itaewon-street",
+            "note": ""
+          },
+          {
+            "time": "18:30",
+            "note": "",
+            "noteKey": "meal"
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Markets provide culinary context, not proof that the competition filmed there. Build the chef day around one confirmed booking, its actual branch and menu price. Do not book two tasting menus just to fill this timeline."
+    ],
+    "themeColor": "sunset"
   },
   {
-    slug: "suwon-and-gapyeong-day-trips",
-    title: "Lovely Runner & Winter Sonata Day Trips",
-    tagline:
-      "Two easy day-trips from Seoul — Suwon's fortress romance and the island lane that started K-drama tourism.",
-    city: "Gyeonggi & Gapyeong",
-    days: 2,
-    budgetUSD: [80, 150],
-    bestFor: ["Day trips", "Romance", "Fans on a budget"],
-    showSlugs: ["lovely-runner", "winter-sonata"],
-    dayPlans: [
+    "slug": "suwon-and-gapyeong-day-trips",
+    "title": "Lovely Runner & Winter Sonata Day Trips",
+    "tagline": "Separate Seoul return trips for Suwon’s streets and Nami Island. Check local connections rather than treating both as one circuit.",
+    "city": "Gyeonggi & Gapyeong",
+    "days": 2,
+    "budgetUSD": [
+      80,
+      150
+    ],
+    "bestFor": [
+      "Day trips",
+      "Romance",
+      "Fans on a budget"
+    ],
+    "showSlugs": [
+      "lovely-runner",
+      "winter-sonata"
+    ],
+    "dayPlans": [
       {
-        day: 1,
-        theme: "Suwon — run, Sol, run",
-        stops: [
+        "day": 1,
+        "theme": "Suwon — run, Sol, run",
+        "stops": [
           {
-            time: "10:00",
-            spotSlug: "haenggung-dong-streets",
-            note: "The official Lovely Runner walk through the fortress village; hanbok optional.",
+            "time": "10:00",
+            "spotSlug": "haenggung-dong-streets",
+            "note": ""
           },
           {
-            time: "12:30",
-            title: "Lunch — Suwon wang-galbi",
-            note: "The city's famous king ribs, clustered near the fortress.",
+            "time": "12:30",
+            "note": "",
+            "noteKey": "meal"
           },
           {
-            time: "14:30",
-            spotSlug: "hwahongmun-gate",
-            note: "Seven arches over the stream — the bus-chase backdrop.",
-          },
-          {
-            time: "16:30",
-            spotSlug: "hwaseomun-pedestrian-bridge",
-            note: "The confession bridge at golden hour. Bring the umbrella.",
-          },
-        ],
+            "time": "14:30",
+            "spotSlug": "hwahongmun-gate",
+            "note": ""
+          }
+        ]
       },
       {
-        day: 2,
-        theme: "Gapyeong — the original pilgrimage",
-        stops: [
+        "day": 2,
+        "theme": "Gapyeong — the original pilgrimage",
+        "stops": [
           {
-            time: "09:30",
-            spotSlug: "nami-island",
-            note: "First ferries = empty metasequoia lanes, Winter Sonata style.",
+            "time": "09:30",
+            "spotSlug": "nami-island",
+            "note": ""
           },
           {
-            time: "13:00",
-            title: "Lunch — Gapyeong dakgalbi",
-            note: "Spicy chicken stir-fry, the region's signature.",
+            "time": "13:00",
+            "note": "",
+            "noteKey": "meal"
           },
           {
-            time: "15:00",
-            title: "Optional: Petite France / Garden of Morning Calm",
-            note: "Two more drama-famous gardens on the same Gapyeong loop bus.",
-          },
-        ],
-      },
+            "time": "15:00",
+            "note": "",
+            "noteKey": "return"
+          }
+        ]
+      }
     ],
-    tips: [
-      "Suwon: Line 1 from Seoul Station (~1 hr). Gapyeong: ITX from Yongsan (~1 hr).",
-      "The Gapyeong City Tour Bus links Nami, Petite France and the gardens cheaply.",
+    "tips": [
+      "Suwon and Gapyeong are two separate return trips from Seoul. Check your actual train, local bus/taxi and ferry connections. Keep the afternoon after Nami for returning; extra gardens are not included as a verified bus loop."
     ],
-    themeColor: "ocean",
+    "themeColor": "ocean"
   },
   {
-    slug: "gangwon-goblin-coast",
-    title: "Gangwon: The Goblin Coast",
-    tagline:
-      "Two days east — the breakwater where fans summon goblins, plus fir forests and mountain slopes in drama-perfect light.",
-    city: "Gangneung & Pyeongchang",
-    days: 2,
-    budgetUSD: [140, 260],
-    bestFor: ["Winter magic", "Coast + mountains", "Photo hunters"],
-    showSlugs: ["goblin", "winter-sonata"],
-    dayPlans: [
+    "slug": "gangwon-goblin-coast",
+    "title": "Gangwon: The Goblin Coast",
+    "tagline": "A coastal day and a mountain day with regional transfers. Access depends on sea conditions, weather and facility operation.",
+    "city": "Gangneung & Pyeongchang",
+    "days": 2,
+    "budgetUSD": [
+      140,
+      260
+    ],
+    "bestFor": [
+      "Winter magic",
+      "Coast + mountains",
+      "Photo hunters"
+    ],
+    "showSlugs": [
+      "goblin",
+      "winter-sonata"
+    ],
+    "dayPlans": [
       {
-        day: 1,
-        theme: "Gangneung — sea & summons",
-        stops: [
+        "day": 1,
+        "theme": "Gangneung — sea & summons",
+        "stops": [
           {
-            time: "10:30",
-            spotSlug: "jumunjin-breakwater",
-            note: "The buckwheat-bouquet scene — props often rentable on site.",
+            "time": "10:30",
+            "spotSlug": "jumunjin-breakwater",
+            "note": ""
           },
           {
-            time: "12:30",
-            title: "Lunch — Jumunjin fish market",
-            note: "Pick-your-own sashimi upstairs; ten minutes on foot.",
+            "time": "12:30",
+            "note": "",
+            "noteKey": "meal"
           },
           {
-            time: "15:00",
-            title: "Anmok Beach coffee street",
-            note: "Gangneung's famous espresso row facing the sea.",
-          },
-        ],
+            "time": "15:00",
+            "note": "",
+            "noteKey": "coast"
+          }
+        ]
       },
       {
-        day: 2,
-        theme: "Pyeongchang — firs & slopes",
-        stops: [
+        "day": 2,
+        "theme": "Pyeongchang — firs & slopes",
+        "stops": [
           {
-            time: "10:00",
-            spotSlug: "woljeongsa-fir-forest",
-            note: "The kilometer of giant firs from Goblin's dreamiest frames.",
+            "time": "10:00",
+            "spotSlug": "woljeongsa-fir-forest",
+            "note": ""
           },
           {
-            time: "13:00",
-            title: "Lunch — Jinbu hanwoo or buckwheat",
-            note: "Pyeongchang's mountain classics near the station.",
+            "time": "13:00",
+            "note": "",
+            "noteKey": "meal"
           },
           {
-            time: "14:30",
-            spotSlug: "yongpyong-resort",
-            note: "Winter Sonata's slopes — gondola views in any season.",
-          },
-        ],
-      },
+            "time": "14:30",
+            "spotSlug": "yongpyong-resort",
+            "note": ""
+          }
+        ]
+      }
     ],
-    tips: [
-      "KTX Gangneung line makes this the easiest 'far' trip in Korea (~2 hrs).",
-      "Snow season (Dec–Feb) is the whole point — pack real boots.",
+    "tips": [
+      "Coast and mountain stops require regional transfers beyond the KTX. Arrange pickup and return before leaving the station. With high waves, ice or gondola suspension, omit the affected stop; do not enter a closed breakwater."
     ],
-    themeColor: "night",
+    "themeColor": "night"
   },
   {
-    slug: "first-timer-everything",
-    title: "First-Timer's Everything Route",
-    tagline:
-      "Five days, one site's whole thesis: dramas, food, beauty and community — the complete K-content Korea debut.",
-    city: "Seoul + day trip",
-    days: 5,
-    budgetUSD: [350, 650],
-    bestFor: ["First visit", "Doing it all", "Groups"],
-    showSlugs: [
+    "slug": "first-timer-everything",
+    "title": "First-Timer's Everything Route",
+    "tagline": "Five flexible days mixing Seoul neighborhoods with a separate Suwon day trip. Arrival and flight-day plans depend on your actual transport.",
+    "city": "Seoul + day trip",
+    "days": 5,
+    "budgetUSD": [
+      350,
+      650
+    ],
+    "bestFor": [
+      "First visit",
+      "Doing it all",
+      "Groups"
+    ],
+    "showSlugs": [
       "kpop-demon-hunters",
       "goblin",
       "squid-game",
       "culinary-class-wars",
-      "lovely-runner",
+      "lovely-runner"
     ],
-    dayPlans: [
+    "dayPlans": [
       {
-        day: 1,
-        theme: "Arrival — Myeongdong basecamp",
-        stops: [
+        "day": 1,
+        "theme": "Arrival — Myeongdong basecamp",
+        "stops": [
           {
-            time: "15:00",
-            spotSlug: "myeongdong-shopping-street",
-            note: "T-money card, SIM, street food — logistics as fun.",
+            "time": "15:00",
+            "spotSlug": "myeongdong-shopping-street",
+            "note": ""
           },
           {
-            time: "18:00",
-            spotSlug: "namsan-seoul-tower",
-            note: "Sunset cable car for the KPop Demon Hunters skyline.",
-          },
-        ],
+            "time": "18:00",
+            "spotSlug": "namsan-seoul-tower",
+            "note": ""
+          }
+        ]
       },
       {
-        day: 2,
-        theme: "Historic north",
-        stops: [
+        "day": 2,
+        "theme": "Historic north",
+        "stops": [
           {
-            time: "09:00",
-            spotSlug: "bukchon-hanok-village",
-            note: "Rooftop alleys before the crowds.",
+            "time": "10:00",
+            "spotSlug": "bukchon-hanok-village",
+            "note": ""
           },
           {
-            time: "12:00",
-            title: "Lunch — Tosokchon Samgyetang",
-            note: "The presidential ginseng chicken, post-palace.",
+            "time": "12:00",
+            "note": "",
+            "noteKey": "meal",
+            "restaurantSlug": "tosokchon-samgyetang"
           },
           {
-            time: "14:00",
-            spotSlug: "deoksugung-stonewall-path",
-            note: "Goblin's wall walk into Jeong-dong's museums.",
+            "time": "14:00",
+            "spotSlug": "deoksugung-stonewall-path",
+            "note": ""
           },
           {
-            time: "17:00",
-            spotSlug: "gwangjang-market",
-            note: "First bindaetteok. Not the last.",
-          },
-        ],
+            "time": "17:00",
+            "spotSlug": "gwangjang-market",
+            "note": ""
+          }
+        ]
       },
       {
-        day: 3,
-        theme: "Trending Seoul",
-        stops: [
+        "day": 3,
+        "theme": "Trending Seoul",
+        "stops": [
           {
-            time: "10:00",
-            spotSlug: "ssangmun-dong-neighborhood",
-            note: "Squid Game's real streets, minus the games.",
+            "time": "10:00",
+            "spotSlug": "ssangmun-dong-neighborhood",
+            "note": ""
           },
           {
-            time: "13:00",
-            title: "Lunch — Tian Mi Mi",
-            note: "CCW's most bookable chef — dim sum queue, worth it.",
+            "time": "13:00",
+            "note": "",
+            "noteKey": "meal"
           },
           {
-            time: "15:30",
-            spotSlug: "naksan-park",
-            note: "Fortress wall walk; Ihwa murals on the way up.",
+            "time": "15:30",
+            "spotSlug": "naksan-park",
+            "note": ""
           },
           {
-            time: "18:30",
-            spotSlug: "the-hyundai-seoul",
-            note: "Queens Department Store dinner in the food halls.",
-          },
-        ],
+            "time": "18:30",
+            "spotSlug": "the-hyundai-seoul",
+            "note": ""
+          }
+        ]
       },
       {
-        day: 4,
-        theme: "Suwon day trip",
-        stops: [
+        "day": 4,
+        "theme": "Suwon day trip",
+        "stops": [
           {
-            time: "09:30",
-            spotSlug: "haenggung-dong-streets",
-            note: "Lovely Runner's fortress village (Line 1, ~1 hr).",
+            "time": "09:30",
+            "spotSlug": "haenggung-dong-streets",
+            "note": ""
           },
           {
-            time: "12:30",
-            title: "Lunch — wang-galbi",
-            note: "Suwon's king ribs.",
+            "time": "12:30",
+            "note": "",
+            "noteKey": "meal"
           },
           {
-            time: "15:00",
-            spotSlug: "hwaseomun-pedestrian-bridge",
-            note: "Confession bridge; umbrella cameo mandatory.",
-          },
-        ],
+            "time": "15:00",
+            "spotSlug": "hwahongmun-gate",
+            "note": ""
+          }
+        ]
       },
       {
-        day: 5,
-        theme: "Shop, pack, promise to return",
-        stops: [
+        "day": 5,
+        "theme": "Shop, pack, promise to return",
+        "stops": [
           {
-            time: "10:00",
-            title: "Olive Young Myeongdong flagship",
-            note: "The K-beauty haul with our shopping list; tax refund at the counter.",
+            "time": "10:00",
+            "note": "",
+            "noteKey": "shopping"
           },
           {
-            time: "13:00",
-            title: "Lunch — Myeongdong Kyoja",
-            note: "Farewell kalguksu.",
+            "time": "13:00",
+            "note": "",
+            "noteKey": "meal",
+            "restaurantSlug": "myeongdong-kyoja"
           },
           {
-            time: "15:00",
-            spotSlug: "coex-kpop-square",
-            note: "One last idol-screen moment + Starfield Library.",
-          },
-        ],
-      },
+            "time": "15:00",
+            "spotSlug": "coex-kpop-square",
+            "note": ""
+          }
+        ]
+      }
     ],
-    tips: [
-      "Recheck each stop's operating information and official source before you fly.",
-      "Climate Card short-term passes cover all the Seoul transit here.",
-      "Keep day 5 luggage-light: buy the beauty haul last.",
+    "tips": [
+      "Keep the Suwon return fare separate; a Seoul pass does not automatically cover every leg. On flight day, remove COEX unless airport travel and check-in leave enough margin. Bukchon’s restricted zone starts at 10:00."
     ],
-    themeColor: "coral",
-  },
+    "themeColor": "coral"
+  }
 ];

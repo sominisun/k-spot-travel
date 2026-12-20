@@ -1,5 +1,17 @@
+import screenExpansion from "./screen-travel-expansion.json";
+
 // AUTO-GENERATED: OSM Nominatim geocoding + curated approximations.
 export const GEO: Record<string, { lat: number; lng: number; approx?: boolean }> = {
+  "gwanghwamun-square": { lat: 37.5725, lng: 126.9769, approx: true },
+  "much-seoul": { lat: 37.5738, lng: 126.978, approx: true },
+  "awon-hanok": { lat: 35.90326, lng: 127.24428, approx: true },
+  "oseong-hanok-village": { lat: 35.90695, lng: 127.23676, approx: true },
+  "cheongnyeongpo": { lat: 37.17516, lng: 128.44462, approx: true },
+  "jangneung-yeongwol": { lat: 37.19627, lng: 128.45256, approx: true },
+  "gwanpungheon": { lat: 37.18383, lng: 128.47072, approx: true },
+  "sewoon-cheonggye": { lat: 37.5679798569884, lng: 126.995365114169, approx: true },
+  "sunshine-studio": { lat: 36.1024984354419, lng: 127.10428303407, approx: true },
+  ...Object.fromEntries(screenExpansion.spots.map(({ slug, lat, lng }) => [slug, { lat, lng, approx: true }])),
   "iseltwald-pier": { lat: 46.71046, lng: 7.96346 },
   "first-cliff-walk-grindelwald": { lat: 46.66001, lng: 8.05445 },
   "jumunjin-breakwater": { lat: 37.90942, lng: 128.82121 },
@@ -21,8 +33,8 @@ export const GEO: Record<string, { lat: number; lng: number; approx?: boolean }>
   "haenggung-dong-streets": { lat: 37.28179, lng: 127.01569 },
   "andol-oreum-secret-forest": { lat: 33.45766, lng: 126.75583 },
   "gwaneumsa-temple": { lat: 33.42245, lng: 126.54977 },
-  "sinchang-windmill-coastal-road": { lat: 33.34316, lng: 126.18133 },
-  "mangjangpo-port": { lat: 33.23302, lng: 126.2496 },
+  "sinchang-windmill-coastal-road": { lat: 33.3430267, lng: 126.17217, approx: true },
+  "mangjangpo-port": { lat: 33.2590625, lng: 126.6396875, approx: true },
   "bukchon-hanok-village": { lat: 37.58239, lng: 126.98586 },
   "naksan-park": { lat: 37.58053, lng: 127.00761 },
   "coex-kpop-square": { lat: 37.51187, lng: 127.05911 },
@@ -43,9 +55,8 @@ export const GEO: Record<string, { lat: number; lng: number; approx?: boolean }>
   "changwon-hackberry-tree": { lat: 35.398, lng: 128.554, approx: true },
   "aqua-planet-ilsan": { lat: 37.6663, lng: 126.7536, approx: true },
   "cheongha-market": { lat: 36.1946, lng: 129.3379, approx: true },
-  "sewoon-sangga": { lat: 37.5697, lng: 127.0001, approx: true },
+  "sewoon-sangga": { lat: 37.5692821511, lng: 126.9952413121, approx: true },
   "handam-coastal-trail": { lat: 33.4653, lng: 126.3079 },
   "igari-anchor-observatory": { lat: 36.16, lng: 129.39, approx: true },
   "yongnidan-gil": { lat: 37.533, lng: 126.9723, approx: true },
 };
-

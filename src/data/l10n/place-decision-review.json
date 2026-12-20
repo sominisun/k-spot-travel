@@ -1,0 +1,1230 @@
+{
+  "aston-house-walkerhill": {
+    "status": "reservation-required",
+    "checkedAt": "2026-09-21",
+    "sources": [
+      {
+        "publisher": "Korea Tourism Organization",
+        "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=862&vcontsId=201097",
+        "title": "Queen of Tears · Aston House access"
+      },
+      {
+        "publisher": "Grand Walkerhill",
+        "url": "https://www.walkerhill.com/grandwalkerhillseoul/m/en/about/Walkerhill",
+        "title": "Walkerhill facilities"
+      }
+    ],
+    "copy": {
+      "en": {
+        "claim": "KTO identifies Aston House as Queen of Tears’ wedding venue, but it is a reservation-based banquet facility.",
+        "visit": "Choose it only with permission covering Aston House itself. A hotel meal or room booking does not automatically include the villa or lawn.",
+        "travel": "Confirm the permitted entrance with Walkerhill before arranging transport from Gwangnaru or Gangbyeon; arrange the return pickup at the same time.",
+        "budget": "No general sightseeing ticket is established here. Price the confirmed event or service plus both transfers; do not pay for an unconfirmed photo stop.",
+        "weather": "If outdoor access is cancelled, use only a separately booked hotel facility; otherwise remove this stop."
+      },
+      "ko": {
+        "claim": "관광공사는 아스톤하우스를 눈물의 여왕 결혼식 장소로 소개하지만 예약이 필요한 연회 시설입니다.",
+        "visit": "아스톤하우스 자체 출입이 허용된 경우에만 선택하세요. 호텔 식사·객실 예약이 별장이나 잔디밭 입장을 자동 포함하지 않습니다.",
+        "travel": "광나루·강변에서 이동하기 전에 워커힐에 허용된 입구를 확인하고 귀환 픽업도 함께 정하세요.",
+        "budget": "일반 관광 입장권은 확인되지 않았습니다. 확정한 행사·서비스와 왕복 이동 비용을 계산하고 미확인 포토 방문에 결제하지 마세요.",
+        "weather": "야외 출입이 취소되면 별도로 예약한 호텔 시설만 이용하고, 없으면 이 방문을 제외하세요."
+      },
+      "ja": {
+        "claim": "観光公社はアストンハウスを涙の女王の結婚式場と紹介していますが、予約制の宴会施設です。",
+        "visit": "アストンハウス自体の入場許可がある場合だけ選択。ホテルの食事や宿泊予約で別荘や芝生へ入れるとは限りません。",
+        "travel": "クァンナル・カンビョンから移動する前にホテルへ許可された入口を確認し、帰りの迎えも決めます。",
+        "budget": "一般観光券は確認できていません。確定した催し・サービスと往復費を計算し、未確認の撮影訪問へ支払わないでください。",
+        "weather": "屋外アクセス中止なら別途予約したホテル施設だけを利用し、なければ外します。"
+      },
+      "zh": {
+        "claim": "观光公社确认Aston House是《泪之女王》婚礼场地，但它是须预约的宴会设施。",
+        "visit": "仅在获准进入Aston House本身时选择。酒店餐饮或客房预订不自动包含别墅及草坪。",
+        "travel": "从广渡口或江边出发前，向华克山庄确认获准入口，并同时安排返程接车。",
+        "budget": "未确认有普通观光票。计算已确认活动或服务加往返交通，不为未获准的拍照访问付款。",
+        "weather": "若取消户外进入，只用另行预约的酒店设施；否则删除此站。"
+      },
+      "es": {
+        "claim": "KTO identifica Aston House como escenario de la boda de Queen of Tears, pero es un recinto de banquetes con reserva.",
+        "visit": "Elígelo solo con permiso para Aston House. Una comida o habitación de hotel no incluye automáticamente villa ni jardín.",
+        "travel": "Antes del traslado desde Gwangnaru o Gangbyeon, confirma la entrada permitida con Walkerhill y acuerda también la recogida de vuelta.",
+        "budget": "No se ha confirmado entrada turística general. Calcula servicio o evento autorizado y ambos traslados; no pagues por una foto sin acceso confirmado.",
+        "weather": "Si se cancela acceso exterior, utiliza solo otra instalación reservada del hotel o retira la parada."
+      },
+      "zh-hant": {
+        "claim": "觀光公社確認Aston House是《淚之女王》婚禮場地，但它是須預約的宴會設施。",
+        "visit": "僅在獲准進入Aston House本身時選擇。酒店餐飲或客房預訂不自動包含別墅及草坪。",
+        "travel": "從廣渡口或江邊出發前，向華克山莊確認獲准入口，並同時安排返程接車。",
+        "budget": "未確認有普通觀光票。計算已確認活動或服務加往返交通，不為未獲準的拍照訪問付款。",
+        "weather": "若取消戶外進入，只用另行預約的酒店設施；否則刪除此站。"
+      }
+    },
+    "photoNote": {
+      "en": "Photo: the Walkerhill hotel entrance, not the private Aston House entrance or wedding lawn.",
+      "ko": "사진은 워커힐 호텔 입구이며, 아스톤하우스의 전용 출입문이나 결혼식 잔디밭이 아닙니다.",
+      "ja": "写真はウォーカーヒルホテルの入口です。アストンハウス専用入口や結婚式の芝生ではありません。",
+      "zh": "照片为华克山庄酒店入口，并非Aston House私人入口或婚礼草坪。",
+      "es": "Foto: entrada del hotel Walkerhill, no el acceso privado de Aston House ni el césped de bodas.",
+      "zh-hant": "照片為華克山莊酒店入口，並非Aston House私人入口或婚禮草坪。"
+    }
+  },
+  "saseungbongdo-island": {
+    "status": "permission-required",
+    "checkedAt": "2026-09-21",
+    "sources": [
+      {
+        "publisher": "Korea Tourism Organization",
+        "url": "https://english.visitkorea.or.kr/svc/sp/HallyuNew/contentsView.do?dataSetId=70&vcontsId=249239",
+        "title": "Single’s Inferno · private island versus public Seungbongdo"
+      }
+    ],
+    "copy": {
+      "en": {
+        "claim": "KTO describes Single’s Inferno’s island near Seungbongdo as privately owned and requiring permission. This does not establish this pin for every season.",
+        "visit": "Exclude it from an ordinary self-guided day. Public Seungbongdo is a different island, not a substitute confirmed filming set.",
+        "travel": "Do not board for this pin without owner permission, a named landing arrangement and a confirmed return. No public landing itinerary is verified here.",
+        "budget": "No verified public fare or admission package. A nearby ferry ticket does not purchase access to the private island.",
+        "weather": "Sea conditions can cancel boats. Without a permitted landing and return, choose a mainland or booked Paradise City visit instead."
+      },
+      "ko": {
+        "claim": "관광공사는 솔로지옥의 승봉도 인근 섬을 허가가 필요한 사유지로 설명합니다. 이 좌표가 모든 시즌의 섬이라는 근거는 아닙니다.",
+        "visit": "일반 자유여행 하루에서는 제외하세요. 공개 방문 가능한 승봉도는 다른 섬이며 같은 촬영 세트의 대체물이 아닙니다.",
+        "travel": "소유자 허가·특정 접안 약정·확정 귀환편 없이 이 좌표로 출발하지 마세요. 공개 상륙 일정은 확인되지 않았습니다.",
+        "budget": "확인된 일반 입장·운임 상품이 없습니다. 인근 섬 배표를 사도 사유 섬 출입권이 생기지 않습니다.",
+        "weather": "해상 상황으로 배가 취소될 수 있습니다. 허가된 접안과 귀환이 없으면 육지 또는 예약한 파라다이스시티 방문을 선택하세요."
+      },
+      "ja": {
+        "claim": "観光公社は脱出おひとり島のスンボンド近隣の島を許可が必要な私有地と説明しています。この地点が全シーズン共通とは確認できません。",
+        "visit": "通常の自由旅行の一日からは除外。公開のスンボンドは別の島で、同じ撮影セットの代わりではありません。",
+        "travel": "所有者の許可、指定の上陸手配、確定した帰路なしに向かわないでください。一般向け上陸行程は未確認です。",
+        "budget": "一般運賃・入場商品は未確認。近隣島への乗船券は私有島への入場券ではありません。",
+        "weather": "海況で欠航があります。許可された上陸と帰路がなければ本土か予約済みのパラダイスシティへ変更してください。"
+      },
+      "zh": {
+        "claim": "观光公社将《单身即地狱》胜凤岛附近岛屿描述为须获准进入的私有地，不能据此确认此坐标适用于每一季。",
+        "visit": "从普通自由行中排除。可公开访问的胜凤岛是另一座岛，并非同一拍摄场景。",
+        "travel": "没有所有者许可、指定登陆安排和确定返程，不要前往此坐标；未核实公共登陆行程。",
+        "budget": "未确认普通票价或入岛套餐。邻近岛屿船票不包含私人岛屿进入权。",
+        "weather": "海况可能导致停航。未获准登陆并落实返程时，改选陆地或已预约的天堂城。"
+      },
+      "es": {
+        "claim": "KTO describe la isla de Single’s Inferno cercana a Seungbongdo como privada y sujeta a permiso. No confirma este punto para todas las temporadas.",
+        "visit": "Exclúyela de un día autoguiado normal. Seungbongdo público es otra isla, no el mismo decorado confirmado.",
+        "travel": "No salgas hacia este punto sin permiso del dueño, desembarco acordado y vuelta confirmada. No hay itinerario público de desembarco verificado.",
+        "budget": "No hay tarifa o entrada pública verificada. Un billete a una isla cercana no compra acceso a la propiedad privada.",
+        "weather": "El mar puede cancelar barcos. Sin desembarco autorizado y regreso, elige tierra firme o una visita reservada a Paradise City."
+      },
+      "zh-hant": {
+        "claim": "觀光公社將《單身即地獄》勝鳳島附近島嶼描述為須獲准進入的私有地，不能據此確認此座標適用於每一季。",
+        "visit": "從普通自由行中排除。可公開訪問的勝鳳島是另一座島，並非同一拍攝場景。",
+        "travel": "沒有所有者許可、指定登陸安排和確定返程，不要前往此座標；未核實公共登陸行程。",
+        "budget": "未確認普通票價或入島套餐。鄰近島嶼船票不包含私人島嶼進入權。",
+        "weather": "海況可能導致停航。未獲準登陸並落實返程時，改選陸地或已預約的天堂城。"
+      }
+    }
+  },
+  "first-cliff-walk-grindelwald": {
+    "status": "scene-unconfirmed",
+    "checkedAt": "2026-09-21",
+    "sources": [
+      {
+        "publisher": "Jungfrau Railways",
+        "url": "https://www.jungfrau.ch/en-gb/grindelwaldfirst/",
+        "title": "First · cable car, activities and operating information"
+      },
+      {
+        "publisher": "Jungfrau Railways",
+        "url": "https://www.jungfrau.ch/en-gb/crash-landing-on-you-filming-locations-switzerland/",
+        "title": "Crash Landing on You · Grindelwald-First area, not an exact walkway frame"
+      }
+    ],
+    "copy": {
+      "en": {
+        "claim": "This is a Swiss extension, not a Korean day trip. Jungfrau Railways confirms Crash Landing on You filming in the Grindelwald-First area; the exact Cliff Walk frame remains unconfirmed here.",
+        "visit": "Choose it for an existing Grindelwald trip and mountain views, not as a guaranteed exact drama frame. Exclude it if heights or the operating conditions do not suit you.",
+        "travel": "Start with the Grindelwald–First cable-car route; check the final descent before going up and the onward train separately.",
+        "budget": "Price the actual return cable-car ticket for your date, pass and age. A headline starting price is not a universal return fare; other adventure activities cost separately.",
+        "weather": "Check the operator’s live status and webcam. If wind, cloud or closure removes the value, keep the day in the valley instead."
+      },
+      "ko": {
+        "claim": "한국 당일 코스가 아닌 스위스 추가 여행입니다. 융프라우 철도는 그린델발트–피르스트 지역의 사랑의 불시착 촬영을 확인하지만 클리프 워크의 정확한 구도까지 여기서 확정하지 못했습니다.",
+        "visit": "이미 그린델발트 여행 중이고 산악 전망이 목적일 때 선택하세요. 정확한 드라마 구도는 보장하지 않으며 높이나 운영 조건이 맞지 않으면 제외합니다.",
+        "travel": "그린델발트–피르스트 케이블카 경로를 기준으로 올라가기 전 마지막 하행편과 이후 열차를 각각 확인하세요.",
+        "budget": "방문일·패스·연령에 맞는 실제 왕복 케이블카 요금을 조회하세요. 최저가 표시는 모두의 왕복 요금이 아니며 다른 액티비티는 별도입니다.",
+        "weather": "운영 현황과 웹캠을 확인하세요. 강풍·구름·폐쇄로 방문 가치가 없어지면 계곡 지역 일정으로 유지하세요."
+      },
+      "ja": {
+        "claim": "韓国の日帰りではなくスイス旅行の追加です。ユングフラウ鉄道はGrindelwald-First周辺の愛の不時着撮影を確認していますが、Cliff Walkの正確な構図は未確認です。",
+        "visit": "既にグリンデルワルトを旅行し山の景色を見たい場合に選択。ドラマと同じ構図は保証せず、高所や運行条件が合わなければ外します。",
+        "travel": "Grindelwald–Firstのケーブルカーを基準に、登る前に最終下山便と接続列車を別々に確認します。",
+        "budget": "日付・パス・年齢に合う実際の往復券を照会。最安表示は全員の往復運賃ではなく、他のアクティビティは別料金です。",
+        "weather": "運営状況とウェブカメラを確認。風・雲・閉鎖で価値が薄れるなら谷で過ごしましょう。"
+      },
+      "zh": {
+        "claim": "这是瑞士延伸旅行而非韩国一日游。少女峰铁路确认《爱的迫降》曾在Grindelwald-First区域拍摄，但此处未确认Cliff Walk的准确镜头。",
+        "visit": "适合已经在格林德瓦旅行且想看山景的人，不保证复刻剧中画面；若畏高或运营条件不合适就跳过。",
+        "travel": "以Grindelwald–First缆车为基础，上山前分别确认末班下行与后续火车。",
+        "budget": "按日期、通票及年龄查实际往返缆车价。起价并非人人适用的往返价，其他活动另收费。",
+        "weather": "查看实时运营与摄像头；大风、云层或关闭令游览失去价值时，留在山谷安排活动。"
+      },
+      "es": {
+        "claim": "Es una extensión suiza, no un día dentro de Corea. Jungfrau Railways confirma rodaje de Crash Landing on You en Grindelwald-First, pero no se ha confirmado aquí el plano exacto de Cliff Walk.",
+        "visit": "Elígela dentro de un viaje a Grindelwald por sus vistas, no por una escena exacta garantizada. Exclúyela si altura o condiciones no encajan.",
+        "travel": "Consulta el telecabina Grindelwald–First, la última bajada antes de subir y el tren posterior por separado.",
+        "budget": "Cotiza el billete real de ida y vuelta según fecha, pase y edad. El precio desde no es una tarifa universal de regreso; otras actividades se pagan aparte.",
+        "weather": "Mira estado y webcam del operador. Con viento, nubes o cierre que resten valor, mantén el día en el valle."
+      },
+      "zh-hant": {
+        "claim": "這是瑞士延伸旅行而非韓國一日遊。少女峰鐵路確認《愛的迫降》曾在Grindelwald-First區域拍攝，但此處未確認Cliff Walk的準確鏡頭。",
+        "visit": "適合已經在格林德瓦旅行且想看山景的人，不保證復刻劇中畫面；若畏高或營運條件不合適就跳過。",
+        "travel": "以Grindelwald–First纜車為基礎，上山前分別確認末班下行與後續火車。",
+        "budget": "按日期、通票及年齡查實際往返纜車價。起價並非人人適用的往返價，其他活動另收費。",
+        "weather": "檢視實時營運與攝像頭；大風、雲層或關閉令遊覽失去價值時，留在山谷安排活動。"
+      }
+    }
+  },
+  "iseltwald-pier": {
+    "status": "overseas",
+    "checkedAt": "2026-09-21",
+    "sources": [
+      {
+        "publisher": "Switzerland Tourism",
+        "url": "https://www.myswitzerland.com/en-us/destinations/iseltwald",
+        "title": "Iseltwald · Crash Landing on You"
+      },
+      {
+        "publisher": "Interlaken Tourism",
+        "url": "https://www.interlaken.ch/erlebnisse/tour/farnihubelweg",
+        "title": "Iseltwald · public transport access"
+      }
+    ],
+    "copy": {
+      "en": {
+        "claim": "Switzerland Tourism connects Iseltwald with Crash Landing on You. This is a Swiss extension, not a day trip within Korea.",
+        "visit": "Choose the pier if you are already near Interlaken and the lakeside setting matters; skip a major international detour for a single photograph.",
+        "travel": "Check bus 103 from Interlaken Ost and a same-day return in the current timetable. Boat service is seasonal; do not assume a boat replaces the final bus.",
+        "budget": "Separate pier access charges from bus or boat tickets, food and accommodation. The current gate price must be confirmed locally; village access and the photo platform are different.",
+        "weather": "In poor lake weather, stay on permitted shore paths and retain the bus return; do not add a waterfall boat trip without a confirmed return."
+      },
+      "ko": {
+        "claim": "스위스관광청이 이젤트발트와 사랑의 불시착의 연결을 안내합니다. 한국 내 당일 코스가 아닌 스위스 추가 여행입니다.",
+        "visit": "이미 인터라켄 근처에 있고 호숫가 장면이 중요할 때 선택하세요. 사진 하나만을 위해 큰 국제 이동을 추가하지 마세요.",
+        "travel": "현재 시간표에서 인터라켄 동역 출발 103번 버스와 당일 귀환을 확인하세요. 유람선은 계절 운항이므로 막차 대신 탈 수 있다고 가정하지 마세요.",
+        "budget": "부두 출입료·버스나 배·식사·숙박을 구분하세요. 현재 게이트 요금은 현지 확인이 필요하며 마을 방문과 촬영 플랫폼 출입은 별개입니다.",
+        "weather": "호수 날씨가 나쁘면 허용된 육지 산책로에 머물고 버스 귀환을 유지하세요. 귀환이 확인되지 않은 폭포 유람선을 추가하지 마세요."
+      },
+      "ja": {
+        "claim": "スイス政府観光局がイゼルトヴァルトと愛の不時着の関係を紹介しています。韓国内の日帰りではなくスイス旅行の追加です。",
+        "visit": "既にインターラーケン近くにいて湖の場面を見たい場合に選択。写真一枚のため大きな国際移動を追加しないでください。",
+        "travel": "最新時刻表でInterlaken Ostから103番バスと当日の帰路を確認。船は季節運航で最終バスの代わりとは限りません。",
+        "budget": "桟橋利用料、バス・船、食事、宿泊を分けます。現在のゲート料金は現地確認が必要で、村への訪問と撮影台への入場は別です。",
+        "weather": "悪天候では許可された岸辺に留まりバスの帰路を維持。帰り未確認の滝行き船を追加しないでください。"
+      },
+      "zh": {
+        "claim": "瑞士旅游局介绍了伊瑟尔特瓦尔德与《爱的迫降》的关联。这是瑞士延伸旅行，不是韩国境内一日游。",
+        "visit": "已经在因特拉肯附近且重视湖畔场景时适合选择，不建议为单张照片增加大幅跨国绕行。",
+        "travel": "查Interlaken Ost出发103路巴士及当天返程。游船季节性运营，不能默认替代末班巴士。",
+        "budget": "分别计算栈桥进入费、巴士或船、餐饮及住宿。当前闸口价格须现场确认；村庄访问与拍照平台进入不同。",
+        "weather": "湖上天气差时留在允许通行的岸边，保留巴士返程；没有确定回程不要加瀑布游船。"
+      },
+      "es": {
+        "claim": "Switzerland Tourism vincula Iseltwald con Crash Landing on You. Es una extensión suiza, no una excursión dentro de Corea.",
+        "visit": "Elige el muelle si ya estás cerca de Interlaken y valoras el lago; evita un gran desvío internacional por una foto.",
+        "travel": "Consulta bus 103 desde Interlaken Ost y regreso del mismo día. Los barcos son estacionales y no sustituyen automáticamente al último bus.",
+        "budget": "Separa acceso al muelle, bus o barco, comida y alojamiento. Confirma localmente el precio actual del torno; visitar el pueblo y entrar en la plataforma son cosas distintas.",
+        "weather": "Con mal tiempo, usa caminos permitidos de la orilla y conserva la vuelta en bus; no añadas un barco a las cascadas sin regreso confirmado."
+      },
+      "zh-hant": {
+        "claim": "瑞士旅遊局介紹了伊瑟爾特瓦爾德與《愛的迫降》的關聯。這是瑞士延伸旅行，不是韓國境內一日遊。",
+        "visit": "已經在因特拉肯附近且重視湖畔場景時適合選擇，不建議為單張照片增加大幅跨國繞行。",
+        "travel": "查Interlaken Ost出發103路巴士及當天返程。遊船季節性營運，不能預設替代末班巴士。",
+        "budget": "分別計算棧橋進入費、巴士或船、餐飲及住宿。當前閘口價格須現場確認；村莊訪問與拍照平臺進入不同。",
+        "weather": "湖上天氣差時留在允許通行的岸邊，保留巴士返程；沒有確定回程不要加瀑布遊船。"
+      }
+    }
+  },
+  "aqua-planet-ilsan": {
+    "status": "scene-unconfirmed",
+    "checkedAt": "2026-09-21",
+    "sources": [
+      {
+        "publisher": "Aqua Planet",
+        "url": "https://www.aquaplanet.co.kr/ilsan/eng/information/use_price.do",
+        "title": "Ilsan · operator hours and ticket categories"
+      },
+      {
+        "publisher": "Korea Tourism Organization",
+        "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=75515",
+        "title": "Aqua Planet Ilsan · visitor information"
+      }
+    ],
+    "copy": {
+      "en": {
+        "claim": "A public ticketed aquarium in Goyang. The former exact Queen of Tears proposal-tank claim is withheld until a reliable scene source identifies it.",
+        "visit": "Choose it for the aquarium itself and an indoor family visit, not solely for an unverified proposal frame. The operator lists 10:00–18:00 with last admission at 17:00.",
+        "travel": "Set the aquarium entrance as the destination, compare the final connection from Juyeop, and save the same route back before buying a timed ticket.",
+        "budget": "Published operator and tourism prices differ. Use the operator’s current checkout for your date and package, then add both transfers and meals; do not budget from the old fixed price.",
+        "weather": "A practical indoor alternative if you can reach Goyang without losing your main day; do not add it as a supposedly nearby central-Seoul stop."
+      },
+      "ko": {
+        "claim": "고양의 유료 일반 관람 수족관입니다. 이전의 눈물의 여왕 프러포즈 수조 특정 주장은 신뢰할 장면 근거가 확보될 때까지 보류합니다.",
+        "visit": "미확인 구도만이 아니라 수족관과 가족 실내 방문이 목적일 때 선택하세요. 운영사 안내는 10:00–18:00, 마지막 입장 17:00입니다.",
+        "travel": "수족관 입구를 목적지로 두고 주엽역 이후 이동을 비교한 뒤 시간제 티켓 구매 전에 같은 귀환 경로를 저장하세요.",
+        "budget": "운영사와 관광 안내의 게시 요금이 다릅니다. 방문일·패키지별 운영사 최종 결제액에 왕복 이동과 식비를 더하고 예전 고정 금액을 쓰지 마세요.",
+        "weather": "주요 일정을 잃지 않고 고양에 갈 수 있을 때 실내 대안으로 적합합니다. 서울 도심의 가까운 추가 방문처럼 넣지 마세요."
+      },
+      "ja": {
+        "claim": "高陽の有料公開水族館です。涙の女王のプロポーズ水槽という旧記述は、信頼できる場面資料の確認まで保留します。",
+        "visit": "未確認の構図だけでなく水族館と家族の屋内訪問が目的なら選択。運営案内は10:00–18:00、最終入場17:00です。",
+        "travel": "水族館入口を目的地にし、チュヨプ駅からの接続を比較。時間指定券購入前に同じ帰路を保存します。",
+        "budget": "運営元と観光案内の掲載価格に差があります。日付と商品に合う公式決済額へ往復交通・食費を加え、旧固定額を使わないでください。",
+        "weather": "主な旅程を失わず高陽へ行ける場合の屋内代案。ソウル中心部の近い追加スポットとして組まないでください。"
+      },
+      "zh": {
+        "claim": "这是高阳面向公众售票的水族馆。旧文所称《泪之女王》求婚水槽，待可靠镜头来源确认前保留未核实状态。",
+        "visit": "为水族馆本身和家庭室内活动选择，而非只为未证实镜头。运营方列出10:00–18:00，最晚入场17:00。",
+        "travel": "以水族馆入口为终点，比较周叶站后的接驳，购买时段票前保存同一路线返程。",
+        "budget": "运营方与旅游介绍的公布价不同。按日期、套餐采用运营方最终结算额，再加往返和餐饮，不使用旧固定价格。",
+        "weather": "不挤掉主要行程且能前往高阳时可作为室内备选，不应当作首尔市中心附近的随手加站。"
+      },
+      "es": {
+        "claim": "Acuario público de pago en Goyang. La antigua atribución al tanque de la propuesta de Queen of Tears queda pendiente de una fuente fiable de la escena.",
+        "visit": "Elígelo por el acuario y una visita familiar interior, no solo por un plano sin confirmar. El operador indica 10:00–18:00 y última entrada a las 17:00.",
+        "travel": "Usa la entrada como destino, compara el enlace desde Juyeop y guarda el regreso antes de comprar una franja horaria.",
+        "budget": "Los precios publicados por operador y turismo difieren. Usa el importe final oficial de tu fecha y paquete, más ida, vuelta y comida; no el antiguo precio fijo.",
+        "weather": "Alternativa interior si llegar a Goyang no elimina el día principal; no lo añadas como si estuviera junto al centro de Seúl."
+      },
+      "zh-hant": {
+        "claim": "這是高陽面向公眾售票的水族館。舊文所稱《淚之女王》求婚水槽，待可靠鏡頭來源確認前保留未核實狀態。",
+        "visit": "為水族館本身和家庭室內活動選擇，而非只為未證實鏡頭。營運方列出10:00–18:00，最晚入場17:00。",
+        "travel": "以水族館入口為終點，比較周葉站後的接駁，購買時段票前儲存同一路線返程。",
+        "budget": "營運方與旅遊介紹的公佈價不同。按日期、套餐採用營運方最終結算額，再加往返和餐飲，不使用舊固定價格。",
+        "weather": "不擠掉主要行程且能前往高陽時可作為室內備選，不應當作首爾市中心附近的隨手加站。"
+      }
+    }
+  },
+  "gwangnyeong-ri-village": {
+    "status": "scene-unconfirmed",
+    "checkedAt": "2026-09-21",
+    "sources": [
+      {
+        "publisher": "Jeju Tourism Organization",
+        "url": "https://www.visitjeju.net/en/",
+        "title": "Jeju visitor information · enquiry, not scene evidence"
+      }
+    ],
+    "copy": {
+      "en": {
+        "claim": "The former claim that Gwangnyeong-ri was Ae-sun’s hometown set in When Life Gives You Tangerines is not confirmed by the sources reviewed.",
+        "visit": "Do not make a special filming pilgrimage here. Choose an established Jeju visit with a confirmed public endpoint instead; village homes and orchards are not open sets.",
+        "travel": "No exact filming entrance or walking approach is established. Ask Jeju visitor information for a specific public destination before planning outward and return transport.",
+        "budget": "There is no verified scene-entry ticket. Do not include taxi or rental mileage for an unidentified set in your budget.",
+        "weather": "Switch to an established indoor Jeju attraction in bad weather; do not shelter in private courtyards."
+      },
+      "ko": {
+        "claim": "광령리가 폭싹 속았수다 애순의 고향 세트라는 이전 주장은 검토한 출처로 확정되지 않았습니다.",
+        "visit": "촬영 순례만을 위해 따로 방문하지 마세요. 공개 도착점이 확인된 제주 장소를 선택하세요. 마을 집과 과수원은 공개 세트가 아닙니다.",
+        "travel": "정확한 촬영 입구나 도보 접근점이 확인되지 않았습니다. 제주 관광 안내에 구체적인 공개 목적지를 확인한 뒤 왕복 교통을 계획하세요.",
+        "budget": "확인된 촬영지 입장권이 없습니다. 식별되지 않은 세트를 위해 택시비·렌터카 주행을 예산에 넣지 마세요.",
+        "weather": "악천후에는 운영이 확인된 제주 실내 장소로 바꾸고 사유 마당으로 피하지 마세요."
+      },
+      "ja": {
+        "claim": "クァンニョンリが「おつかれさま」のエスンの故郷セットだったという旧記述は、確認資料では確定できませんでした。",
+        "visit": "撮影地巡礼だけを目的に特別訪問しないでください。公開の到着点が確認できた済州の場所を選び、住宅や果樹園を公開セットと考えないでください。",
+        "travel": "正確な撮影入口や徒歩進入点は未確認。済州観光案内へ具体的な公共目的地を確認してから往復を計画します。",
+        "budget": "確認済みの撮影地入場券はありません。未特定のセットへタクシー代やレンタカー走行を計上しないでください。",
+        "weather": "悪天候なら営業確認済みの済州の屋内施設へ変更し、私有の庭へ避難しないでください。"
+      },
+      "zh": {
+        "claim": "旧文将光令里称作《苦尽柑来遇见你》爱纯故乡布景，但本次查阅来源未能确认。",
+        "visit": "不要专为取景朝圣另行前往。选有明确公共终点的济州地点；村民住宅和果园不是开放片场。",
+        "travel": "未核实准确拍摄入口或步行进入点。先向济州旅游咨询确认具体公共目的地，再计划往返。",
+        "budget": "没有已核实的片场门票，不要为未定位布景预算出租车或租车里程。",
+        "weather": "恶劣天气时改选已确认营业的济州室内景点，不进入私人院落避雨。"
+      },
+      "es": {
+        "claim": "La antigua afirmación de que Gwangnyeong-ri fue el pueblo de Ae-sun en When Life Gives You Tangerines no queda confirmada por las fuentes revisadas.",
+        "visit": "No hagas una peregrinación específica. Elige una visita de Jeju con destino público confirmado; casas y huertos no son decorados abiertos.",
+        "travel": "No se ha identificado entrada de rodaje ni acceso a pie. Consulta un destino público concreto con información turística de Jeju antes de planificar ida y vuelta.",
+        "budget": "No hay entrada de rodaje verificada. No presupuestes taxi o kilómetros para un set no identificado.",
+        "weather": "Con mal tiempo, cambia a una atracción interior operativa; no uses patios privados como refugio."
+      },
+      "zh-hant": {
+        "claim": "舊文將光令裡稱作《苦盡柑來遇見你》愛純故鄉佈景，但本次查閱來源未能確認。",
+        "visit": "不要專為取景朝聖另行前往。選有明確公共終點的濟州地點；村民住宅和果園不是開放片場。",
+        "travel": "未核實準確拍攝入口或步行進入點。先向濟州旅遊諮詢確認具體公共目的地，再計劃往返。",
+        "budget": "沒有已核實的片場門票，不要為未定位佈景預算計程車或租車裡程。",
+        "weather": "惡劣天氣時改選已確認營業的濟州室內景點，不進入私人院落避雨。"
+      }
+    }
+  },
+  "mangjangpo-port": {
+    "status": "scene-unconfirmed",
+    "checkedAt": "2026-09-21",
+    "sources": [
+      {
+        "publisher": "Jeju Tourism Organization",
+        "url": "https://www.visitjeju.net/en/detail/view?contentsid=CNTS_200000000007345",
+        "title": "Mangjangpo · port and Olle Route 5; scene mention is a user review"
+      }
+    ],
+    "copy": {
+      "en": {
+        "claim": "Visit Jeju confirms this working port on Olle Route 5. Its Welcome to Samdal-ri scene mention is a traveler review, not official filming verification.",
+        "visit": "Choose a short coastal stop while already near Harye-ri; skip a cross-island journey solely for the unconfirmed scene.",
+        "travel": "Use the named port in Harye-ri as the destination. Save your bus stop or agree taxi pickup and the return fare before walking away from transport.",
+        "budget": "Allow for both transfers and refreshments. A public shore walk does not include fishing, boat access or private facilities.",
+        "weather": "Keep to open shore paths. In strong wind or waves, leave the breakwater and substitute an inland stop; do not recreate a photo from wet rocks."
+      },
+      "ko": {
+        "claim": "비짓제주는 올레 5코스의 실제 작업 포구로 안내합니다. 같은 페이지의 웰컴투 삼달리 장면 언급은 여행자 후기이며 공식 촬영 검증이 아닙니다.",
+        "visit": "이미 하례리 근처라면 짧은 해안 방문으로 선택하고 미확인 장면만을 위해 섬을 가로질러 가지 마세요.",
+        "travel": "하례리의 해당 포구를 목적지로 저장하세요. 이동수단에서 멀어지기 전에 정류장 또는 택시 픽업과 귀환 요금을 정하세요.",
+        "budget": "왕복 이동과 간식 비용을 포함하세요. 공공 해안 산책이 낚시·선박·사유 시설 이용을 포함하지 않습니다.",
+        "weather": "개방된 해안길만 이용하세요. 강풍·파도에는 방파제를 떠나 내륙 대안으로 바꾸고 젖은 바위 위 구도를 재현하지 마세요."
+      },
+      "ja": {
+        "claim": "Visit Jejuはオルレ5コースの現役港として案内しています。同ページのサムダルリへようこその場面言及は旅行者レビューで、公式撮影確認ではありません。",
+        "visit": "既にハリェリ近くなら短い海岸訪問へ。未確認の場面だけのために島を横断しないでください。",
+        "travel": "ハリェリの港を目的地に保存。交通から離れる前に停留所かタクシー迎えと帰りの料金を決めます。",
+        "budget": "往復交通と飲食を計上。公共の海岸散歩に釣り・乗船・私有施設の利用は含まれません。",
+        "weather": "開放された海岸道だけを利用。強風や波なら防波堤を離れ内陸へ変更し、濡れた岩で写真を再現しないでください。"
+      },
+      "zh": {
+        "claim": "Visit Jeju确认这里是偶来5号路线上的作业港口。同页《欢迎回到三达里》镜头说法来自游客评论，不是官方拍摄确认。",
+        "visit": "已经在下礼里附近时适合短暂停靠，不为未证实镜头横穿全岛。",
+        "travel": "保存下礼里这座港口为目的地。离开交通接点前确定巴士站或出租车接车及返程费用。",
+        "budget": "算入往返和茶点。公共岸边散步不包含钓鱼、登船或私人设施使用。",
+        "weather": "只走开放岸边路线。强风或浪大时离开防波堤改去内陆，不在湿岩石上复刻照片。"
+      },
+      "es": {
+        "claim": "Visit Jeju confirma el puerto activo en Olle 5. La mención de Welcome to Samdal-ri es una reseña de viajero, no una verificación oficial del rodaje.",
+        "visit": "Elige una parada costera breve si ya estás cerca de Harye-ri; no cruces la isla solo por esa escena sin confirmar.",
+        "travel": "Guarda el puerto de Harye-ri como destino. Antes de alejarte, acuerda parada de bus o recogida de taxi y coste de vuelta.",
+        "budget": "Incluye ambos traslados y bebida/comida. Pasear por la orilla pública no incluye pesca, barcos ni instalaciones privadas.",
+        "weather": "Usa senderos abiertos. Con viento u oleaje, sal del espigón y elige interior; no reproduzcas fotos desde rocas mojadas."
+      },
+      "zh-hant": {
+        "claim": "Visit Jeju確認這裡是偶來5號路線上的作業港口。同頁《歡迎回到三達里》鏡頭說法來自遊客評論，不是官方拍攝確認。",
+        "visit": "已經在下禮裡附近時適合短暫停靠，不為未證實鏡頭橫穿全島。",
+        "travel": "儲存下禮裡這座港口為目的地。離開交通接點前確定巴士站或計程車接車及返程費用。",
+        "budget": "算入往返和茶點。公共岸邊散步不包含釣魚、登船或私人設施使用。",
+        "weather": "只走開放岸邊路線。強風或浪大時離開防波堤改去內陸，不在溼岩石上覆刻照片。"
+      }
+    }
+  },
+  "paradise-city-incheon": {
+    "status": "facility-specific",
+    "checkedAt": "2026-09-21",
+    "sources": [
+      {
+        "publisher": "Korea Tourism Organization",
+        "url": "https://english.visitkorea.or.kr/svc/sp/HallyuNew/contentsView.do?dataSetId=70&vcontsId=198495",
+        "title": "King the Land · resort setting"
+      },
+      {
+        "publisher": "Korea Tourism Organization",
+        "url": "https://english.visitkorea.or.kr/svc/sp/HallyuNew/contentsView.do?dataSetId=70&vcontsId=249239",
+        "title": "Single’s Inferno · resort setting"
+      },
+      {
+        "publisher": "Paradise City",
+        "url": "https://www.p-city.com/front/contents/pcity/location?language=EN",
+        "title": "Current terminal shuttles and return stops"
+      }
+    ],
+    "copy": {
+      "en": {
+        "claim": "KTO connects this resort with both Single’s Inferno and King the Land. Shared resort evidence does not mean the same room, pool or scene.",
+        "visit": "Choose a named restaurant, room or attraction with confirmed access; do not expect a public tour of every screen location.",
+        "travel": "Use the operator’s current shuttle page for your terminal and the return stop. Do not rely on an old fixed travel time or assume the maglev is your only connection.",
+        "budget": "Add the booked facility, food, airport or Seoul return, and any baggage service. A hotel booking does not automatically include every spa or pool.",
+        "weather": "Use the indoor facility you booked if outdoor plans fail. If fitting this before a flight, keep your terminal reporting time as the fixed limit."
+      },
+      "ko": {
+        "claim": "관광공사는 이 리조트를 솔로지옥과 킹더랜드 모두에 연결합니다. 같은 리조트라는 근거가 같은 객실·수영장·장면이라는 뜻은 아닙니다.",
+        "visit": "출입이 확인된 식당·객실·시설을 정해 선택하세요. 모든 촬영 공간을 공개 투어할 수 있다고 기대하지 마세요.",
+        "travel": "운영사의 현재 셔틀 안내에서 이용 터미널과 귀환 승차점을 확인하세요. 예전 고정 이동 시간이나 자기부상열차만을 기준으로 잡지 마세요.",
+        "budget": "예약 시설·식사·공항 또는 서울 귀환·짐 보관 비용을 합산하세요. 숙박이 모든 스파·수영장 이용을 자동 포함하지 않습니다.",
+        "weather": "야외 일정이 어려우면 예약한 실내 시설을 이용하세요. 비행 전 방문이면 터미널 도착 요구 시각을 절대 기준으로 두세요."
+      },
+      "ja": {
+        "claim": "観光公社はこのリゾートを脱出おひとり島とキング・ザ・ランドの両方に結び付けています。同じ施設でも同じ部屋・プール・場面とは限りません。",
+        "visit": "入場確認済みのレストラン・客室・施設を指定して選択。全撮影空間の公開ツアーは期待しないでください。",
+        "travel": "最新シャトル案内で利用ターミナルと帰りの乗場を確認。古い所要時間や磁気浮上鉄道だけに頼らないでください。",
+        "budget": "予約施設・食事・空港かソウルへの帰路・荷物サービスを合算。宿泊に全スパやプールが含まれるとは限りません。",
+        "weather": "屋外が無理なら予約済み屋内施設へ。飛行前ならターミナル到着期限を固定してください。"
+      },
+      "zh": {
+        "claim": "观光公社将该度假村同时与《单身即地狱》和《欢迎来到王之国》关联，但不代表相同客房、泳池或镜头。",
+        "visit": "选已确认准入的餐厅、客房或设施，不要期待所有拍摄空间都向游客开放。",
+        "travel": "在运营方当前班车页确认航站楼及返程上车点，不依赖旧固定用时或只考虑磁悬浮。",
+        "budget": "合计预约设施、餐饮、机场或首尔返程及行李服务。订房不自动包含所有水疗和泳池。",
+        "weather": "户外受阻就使用已预约的室内设施；飞行前访问必须以航站楼报到时限为硬界限。"
+      },
+      "es": {
+        "claim": "KTO vincula el resort con Single’s Inferno y King the Land. Compartir resort no significa compartir habitación, piscina o escena.",
+        "visit": "Elige restaurante, habitación o atracción con acceso confirmado; no esperes visitar todos los espacios del rodaje.",
+        "travel": "Consulta la página actual de lanzaderas para tu terminal y parada de regreso. No dependas de tiempos antiguos ni solo del maglev.",
+        "budget": "Suma instalación reservada, comida, regreso a aeropuerto o Seúl y equipaje. Alojarse no incluye automáticamente todo spa o piscina.",
+        "weather": "Si falla el exterior, usa lo que reservaste dentro. Antes de un vuelo, fija como límite la hora exigida en tu terminal."
+      },
+      "zh-hant": {
+        "claim": "觀光公社將該度假村同時與《單身即地獄》和《歡迎來到王之國》關聯，但不代表相同客房、泳池或鏡頭。",
+        "visit": "選已確認准入的餐廳、客房或設施，不要期待所有拍攝空間都向遊客開放。",
+        "travel": "在營運方當前班車頁確認航站樓及返程上車點，不依賴舊固定用時或只考慮磁懸浮。",
+        "budget": "合計預約設施、餐飲、機場或首爾返程及行李服務。訂房不自動包含所有水療和泳池。",
+        "weather": "戶外受阻就使用已預約的室內設施；飛行前訪問必須以航站樓報到時限為硬界限。"
+      }
+    }
+  },
+  "changwon-hackberry-tree": {
+    "status": "confirmed-context",
+    "checkedAt": "2026-09-21",
+    "sources": [
+      {
+        "publisher": "Korea Heritage Service",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363805730000",
+        "title": "Bukbu-ri hackberry · protected natural monument"
+      },
+      {
+        "publisher": "Korea Tourism Organization",
+        "url": "https://japanese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=187026",
+        "title": "Extraordinary Attorney Woo · Changwon tree"
+      }
+    ],
+    "copy": {
+      "en": {
+        "claim": "This protected tree in Changwon is associated with Extraordinary Attorney Woo. A drama viewpoint remains part of a lived-in village, not a set you may climb into.",
+        "visit": "Choose it within a Changwon-area day if the tree is a personal priority; skip a long Seoul round trip for a brief photo alone.",
+        "travel": "Choose your Changwon rail arrival, then price a return taxi or verified local-bus connection to Bukbu-ri. Do not assume a return taxi will be waiting.",
+        "budget": "Budget intercity return, both local transfers and food; free viewing does not make the journey free.",
+        "weather": "Avoid the exposed hill during storms or strong wind. Respect root protection and barriers, and remove the stop if the public approach is closed."
+      },
+      "ko": {
+        "claim": "창원의 보호수는 이상한 변호사 우영우와 연결됩니다. 드라마 전망점이어도 주민이 사는 마을이며 올라가거나 들어가도 되는 세트가 아닙니다.",
+        "visit": "창원권 하루에서 이 나무가 개인적으로 중요할 때 선택하세요. 짧은 사진만 위해 서울에서 긴 왕복을 추가하지 마세요.",
+        "travel": "창원 철도 도착역을 정한 뒤 북부리까지 왕복 택시 또는 확인한 시내버스를 계산하세요. 돌아갈 택시가 대기한다고 가정하지 마세요.",
+        "budget": "도시간 왕복·현지 왕복·식비를 포함하세요. 무료 관람이 무료 여행을 뜻하지 않습니다.",
+        "weather": "폭풍·강풍에는 노출된 언덕을 피하고 뿌리 보호 구역과 차단선을 지키세요. 공개 접근로가 닫히면 방문을 빼세요."
+      },
+      "ja": {
+        "claim": "昌原の保護樹はウ・ヨンウ弁護士は天才肌と関連します。住民の村であり、登ったり自由に入れるセットではありません。",
+        "visit": "昌原周辺の一日で木を見たい気持ちが強い場合に選択。短い写真だけでソウルから長距離往復を足さないでください。",
+        "travel": "昌原の到着駅を決め、北部里まで往復タクシーか確認済みバスを計画。帰りのタクシーが待つとは限りません。",
+        "budget": "都市間往復・現地往復・食費を計上。無料の見学でも旅全体は無料ではありません。",
+        "weather": "嵐や強風では丘を避け、根の保護区域と柵を守ります。公共アクセスが閉鎖なら外してください。"
+      },
+      "zh": {
+        "claim": "昌原受保护的朴树与《非常律师禹英禑》关联，但仍在居民村庄，不是能攀爬或随意进入的布景。",
+        "visit": "若已在昌原且特别想看这棵树可安排，不建议只为短暂拍照从首尔远程往返。",
+        "travel": "选定昌原到达车站，再核算到北部里的往返出租车或已查实公交；不要默认有出租车等你返程。",
+        "budget": "包含城际往返、本地往返和餐饮，免费观景不等于整趟免费。",
+        "weather": "暴风或强风避开山丘，遵守树根保护区和围栏。公共通路关闭就取消。"
+      },
+      "es": {
+        "claim": "El árbol protegido de Changwon se asocia con Extraordinary Attorney Woo. Sigue en una aldea habitada, no en un set para trepar o entrar libremente.",
+        "visit": "Elígelo en un día por Changwon si te importa especialmente; no añadas un largo viaje desde Seúl solo por una foto breve.",
+        "travel": "Decide estación de llegada y cotiza taxi de ida y vuelta o bus local verificado a Bukbu-ri. No supongas taxi esperando al regreso.",
+        "budget": "Incluye trayecto interurbano, ambos enlaces locales y comida. Ver gratis no equivale a viajar gratis.",
+        "weather": "Evita la colina con tormenta o viento fuerte, respeta raíces y barreras y omite la visita si cierra el acceso público."
+      },
+      "zh-hant": {
+        "claim": "昌原受保護的朴樹與《非常律師禹英禑》關聯，但仍在居民村莊，不是能攀爬或隨意進入的佈景。",
+        "visit": "若已在昌原且特別想看這棵樹可安排，不建議只為短暫拍照從首爾遠端往返。",
+        "travel": "選定昌原到達車站，再核算到北部裡的往返計程車或已查實公車；不要預設有計程車等你返程。",
+        "budget": "包含城際往返、本地往返和餐飲，免費觀景不等於整趟免費。",
+        "weather": "暴風或強風避開山丘，遵守樹根保護區和圍欄。公共通路關閉就取消。"
+      }
+    }
+  },
+  "coex-kpop-square": {
+    "status": "inspiration",
+    "checkedAt": "2026-09-21",
+    "sources": [
+      {
+        "publisher": "Seoul Tourism Organization",
+        "url": "https://english.visitseoul.net/mvp/GoldenTour-2Day-1Night/ENN7loklj",
+        "title": "K-POP Demon Hunters · suggested Seoul itinerary"
+      }
+    ],
+    "copy": {
+      "en": {
+        "claim": "Visit Seoul includes COEX in a K-POP Demon Hunters-inspired itinerary. Animation inspiration is not a live-action filming claim or an idol appearance schedule.",
+        "visit": "Choose the outdoor screen plus an indoor COEX visit if you are already in Gangnam. Skip a special detour for an unannounced artist advertisement.",
+        "travel": "Use Samseong Station on Line 2 and locate the outdoor plaza separately from the mall. Save the return station before entering the large complex.",
+        "budget": "Public plaza viewing is separate from paid exhibitions, aquarium tickets, shopping and food; add subway return to the selected activity cost.",
+        "weather": "If rain obscures the outdoor screen, use an open indoor mall or library area; ticketed attractions are optional extras."
+      },
+      "ko": {
+        "claim": "서울관광재단은 COEX를 케이팝 데몬 헌터스 테마 일정에 포함합니다. 애니메이션 영감 코스이지 실사 촬영 주장이나 아이돌 출연 시간표가 아닙니다.",
+        "visit": "이미 강남에 있다면 외부 전광판과 COEX 실내 방문을 묶으세요. 공지되지 않은 특정 가수 광고를 위해 따로 이동하지 마세요.",
+        "travel": "2호선 삼성역을 이용하고 몰과 외부 광장 위치를 구분하세요. 큰 단지에 들어가기 전에 귀환 역을 저장하세요.",
+        "budget": "공공 광장 관람과 유료 전시·수족관·쇼핑·식사는 별도입니다. 선택한 활동에 지하철 왕복을 더하세요.",
+        "weather": "비로 전광판 관람이 어려우면 개방된 몰·도서관 실내로 바꾸고 유료 시설은 선택 사항으로 두세요."
+      },
+      "ja": {
+        "claim": "ソウル観光財団はCOEXをK-POPガールズ！デーモン・ハンターズのテーマ旅程に含めています。アニメの着想コースであり実写撮影や出演予定ではありません。",
+        "visit": "既に江南にいるなら屋外画面とCOEX屋内を組み合わせます。未発表の特定歌手広告のために遠回りしないでください。",
+        "travel": "2号線三成駅から、モールと屋外広場を分けて確認。大きな施設に入る前に帰りの駅を保存します。",
+        "budget": "公共広場は有料展示・水族館・買物・食事と別。選ぶ活動に地下鉄往復を加えます。",
+        "weather": "雨で画面が見づらければ開放中のモールや図書館へ。有料施設は任意です。"
+      },
+      "zh": {
+        "claim": "首尔旅游机构将COEX列入《K-POP：猎魔女团》主题路线。这是动画灵感游览，不代表真人取景或偶像出场时间表。",
+        "visit": "已经在江南时可把户外屏幕与COEX室内游览合并，不为未公布的艺人广告专程绕行。",
+        "travel": "乘2号线三成站，区分商场与户外广场；进入大型综合体前保存返程车站。",
+        "budget": "公共广场观览与付费展览、水族馆、购物和餐饮分开，活动预算加地铁往返。",
+        "weather": "雨影响屏幕观看时，改逛开放中的商场或图书馆；付费设施仅作可选项。"
+      },
+      "es": {
+        "claim": "Visit Seoul incluye COEX en una ruta inspirada en K-POP Demon Hunters. La inspiración animada no prueba un rodaje real ni una aparición de artistas.",
+        "visit": "Combina pantalla exterior e interior de COEX si ya estás en Gangnam. No te desvíes por un anuncio de un artista que no esté programado.",
+        "travel": "Usa Samseong, línea 2, y distingue plaza exterior y centro comercial. Guarda estación de regreso antes de entrar al complejo.",
+        "budget": "Ver la plaza es distinto de exposiciones, acuario, compras y comida de pago. Suma metro de vuelta a la actividad elegida.",
+        "weather": "Si llueve, cambia a zonas abiertas del centro o biblioteca; las atracciones de pago son opcionales."
+      },
+      "zh-hant": {
+        "claim": "首爾旅遊機構將COEX列入《K-POP：獵魔女團》主題路線。這是動畫靈感遊覽，不代表真人取景或偶像出場時間表。",
+        "visit": "已經在江南時可把戶外螢幕與COEX室內遊覽合併，不為未公佈的藝人廣告專程繞行。",
+        "travel": "乘2號線三成站，區分商場與戶外廣場；進入大型綜合體前儲存返程車站。",
+        "budget": "公共廣場觀覽與付費展覽、水族館、購物和餐飲分開，活動預算加地鐵往返。",
+        "weather": "雨影響螢幕觀看時，改逛開放中的商場或圖書館；付費設施僅作可選項。"
+      }
+    }
+  },
+  "myeongdong-shopping-street": {
+    "status": "inspiration",
+    "checkedAt": "2026-09-21",
+    "sources": [
+      {
+        "publisher": "Seoul Tourism Organization",
+        "url": "https://english.visitseoul.net/mvp/GoldenTour-2Day-1Night/ENN7loklj",
+        "title": "K-POP Demon Hunters · Myeongdong itinerary"
+      }
+    ],
+    "copy": {
+      "en": {
+        "claim": "Myeongdong appears in Visit Seoul’s K-POP Demon Hunters-themed itinerary. Treat it as a real shopping district behind an animated city, not a live-action set.",
+        "visit": "Choose one shopping list or a food stop near your central-Seoul route; do not try to reproduce an animated street layout literally.",
+        "travel": "Use Myeongdong Station on Line 4 and save the hotel return before buying bulky items. Choose an exit for the actual shop, not a generic neighborhood pin.",
+        "budget": "The street does not require a sightseeing ticket, but purchases, food and both journeys add up. Compare the same product size and refund eligibility.",
+        "weather": "Swap street stalls for an open indoor store or restaurant during rain; individual shop and stall schedules vary."
+      },
+      "ko": {
+        "claim": "명동은 서울관광재단의 케이팝 데몬 헌터스 테마 일정에 포함됩니다. 애니메이션 속 도시를 연결하는 실제 상권이며 실사 세트가 아닙니다.",
+        "visit": "서울 도심 일정 근처에서 구매 목록이나 식사 하나를 정하세요. 애니메이션 거리 배치를 그대로 재현하려 하지 마세요.",
+        "travel": "4호선 명동역을 이용하고 큰 물건을 사기 전 숙소 귀환을 저장하세요. 동네 중심점이 아닌 실제 매장에 맞는 출구를 고르세요.",
+        "budget": "거리 관광 입장권은 없지만 구매·식사·왕복 교통비는 합산됩니다. 같은 용량의 상품과 환급 자격을 비교하세요.",
+        "weather": "비가 오면 노점 대신 영업 중 실내 매장·식당으로 바꾸세요. 개별 매장과 노점의 운영 시간은 다릅니다."
+      },
+      "ja": {
+        "claim": "明洞はソウル観光財団のK-POPガールズ！デーモン・ハンターズのテーマ旅程に含まれます。アニメの都市につながる実在の商圏で、実写セットではありません。",
+        "visit": "都心旅程近くで買物リストか食事一つを決め、アニメの街配置をそのまま再現しないでください。",
+        "travel": "4号線明洞駅を利用し、大きな買物前に宿への帰路を保存。地域中心のピンではなく店に合う出口を選びます。",
+        "budget": "通りの観光券は不要ですが、買物・食事・往復費を合算。同容量の商品と還付資格を比較します。",
+        "weather": "雨なら露店から営業中の屋内店へ。店舗や露店の時間は個別です。"
+      },
+      "zh": {
+        "claim": "明洞在首尔旅游机构的《K-POP：猎魔女团》主题路线中。它是联系动画城市的真实商圈，不是真人片场。",
+        "visit": "在市中心行程附近定一份购物清单或一餐，不要逐一复刻动画街道布局。",
+        "travel": "用4号线明洞站，买大件前保存回酒店路线；按真实店铺选出口，不只看商圈中心点。",
+        "budget": "街道不用观光票，但购物、餐饮和往返都要合计；按相同容量比较商品及退税资格。",
+        "weather": "下雨时从摊位改去仍营业的室内店或餐馆，具体营业时间各不相同。"
+      },
+      "es": {
+        "claim": "Myeongdong figura en la ruta de Visit Seoul inspirada en K-POP Demon Hunters. Es el comercio real detrás de una ciudad animada, no un set de acción real.",
+        "visit": "Elige una lista de compras o comida cerca de tu ruta central; no reproduzcas literalmente el trazado animado.",
+        "travel": "Usa Myeongdong, línea 4, y guarda regreso al hotel antes de comprar bultos. Elige salida por la tienda real, no un pin genérico.",
+        "budget": "La calle no exige entrada turística, pero suma compras, comida y ambos viajes. Compara tamaños iguales y elegibilidad de devolución.",
+        "weather": "Con lluvia cambia puestos por una tienda o restaurante abierto; los horarios son individuales."
+      },
+      "zh-hant": {
+        "claim": "明洞在首爾旅遊機構的《K-POP：獵魔女團》主題路線中。它是聯絡動畫城市的真實商圈，不是真人片場。",
+        "visit": "在市中心行程附近定一份購物清單或一餐，不要逐一復刻動畫街道佈局。",
+        "travel": "用4號線明洞站，買大件前儲存回酒店路線；按真實店鋪選出口，不只看商圈中心點。",
+        "budget": "街道不用觀光票，但購物、餐飲和往返都要合計；按相同容量比較商品及退稅資格。",
+        "weather": "下雨時從攤位改去仍營業的室內店或餐館，具體營業時間各不相同。"
+      }
+    }
+  },
+  "common-ground-seoul": {
+    "status": "scene-unconfirmed",
+    "checkedAt": "2026-09-21",
+    "sources": [
+      {
+        "publisher": "Korea Tourism Organization",
+        "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=70927",
+        "title": "Common Ground · shopping complex"
+      }
+    ],
+    "copy": {
+      "en": {
+        "claim": "Official tourism material supports Common Ground as a container shopping complex, not the former Vincenzo scene attribution.",
+        "visit": "Choose it for shops and container architecture while near Konkuk University; skip a special filming pilgrimage without scene evidence.",
+        "travel": "Start from Konkuk University Station on Lines 2/7, check the current walking entrance, and return to that station or a saved onward stop.",
+        "budget": "Allow for transport and only the food or shopping you choose. A shopping visit does not guarantee rooftop, event or photo-shoot access.",
+        "weather": "Individual tenants and terraces have different hours. In heavy rain, shorten the outdoor photo stop and use a shop that is open."
+      },
+      "ko": {
+        "claim": "공식 관광 자료는 커먼그라운드를 컨테이너 쇼핑 시설로 뒷받침하지만 이전 빈센조 장면 주장은 뒷받침하지 않습니다.",
+        "visit": "건대 근처에서 쇼핑과 컨테이너 건축이 목적일 때 선택하고 촬영 근거 없는 순례는 피하세요.",
+        "travel": "2·7호선 건대입구역에서 현재 보행 입구를 확인하고 같은 역 또는 저장한 다음 정류장으로 귀환하세요.",
+        "budget": "교통과 선택한 식사·쇼핑 비용을 계산하세요. 쇼핑 방문이 옥상·행사·촬영 공간 출입을 보장하지 않습니다.",
+        "weather": "점포와 테라스는 운영 시간이 다릅니다. 폭우에는 야외 촬영을 줄이고 영업 중 점포로 이동하세요."
+      },
+      "ja": {
+        "claim": "公式観光資料はコンテナ商業施設として紹介しており、旧ヴィンチェンツォ場面の根拠にはなりません。",
+        "visit": "建大近くで買物と建築が目的なら選び、場面未確認の巡礼は避けます。",
+        "travel": "2・7号線建大入口駅から現在の徒歩入口を確認し、同駅か保存した次の駅へ戻ります。",
+        "budget": "交通と選んだ食事・買物だけを計上。買物で屋上・催し・撮影場所への入場が保証されるわけではありません。",
+        "weather": "店とテラスの営業時間は別。大雨なら屋外写真を短くし営業中の店へ移動します。"
+      },
+      "zh": {
+        "claim": "官方旅游资料支持其为集装箱商业设施，未支持旧《黑道律师文森佐》镜头说法。",
+        "visit": "已在建大附近且想购物或看建筑时选择，不为未确认镜头专程朝圣。",
+        "travel": "从2、7号线建大入口站确认当前步行入口，回同站或已保存的下一站。",
+        "budget": "计算交通和自选餐饮购物。购物访问不保证屋顶、活动或拍摄空间开放。",
+        "weather": "店铺与露台各有营业时间，暴雨时缩短户外拍照并去营业中的店内。"
+      },
+      "es": {
+        "claim": "Las fuentes turísticas lo respaldan como complejo comercial de contenedores, no como la antigua escena atribuida a Vincenzo.",
+        "visit": "Elígelo por tiendas y arquitectura si ya estás cerca de Konkuk; evita una peregrinación sin prueba de rodaje.",
+        "travel": "Desde Konkuk University, líneas 2/7, comprueba entrada peatonal y vuelve a esa estación o a otra guardada.",
+        "budget": "Calcula transporte y compras o comida elegidas. Ir de compras no garantiza acceso a azoteas, eventos o sesiones fotográficas.",
+        "weather": "Tiendas y terrazas tienen horarios distintos. Con lluvia fuerte, acorta la foto exterior y entra solo en comercios abiertos."
+      },
+      "zh-hant": {
+        "claim": "官方旅遊資料支援其為集裝箱商業設施，未支援舊《黑道律師文森佐》鏡頭說法。",
+        "visit": "已在建大附近且想購物或看建築時選擇，不為未確認鏡頭專程朝聖。",
+        "travel": "從2、7號線建大入口站確認當前步行入口，回同站或已儲存的下一站。",
+        "budget": "計算交通和自選餐飲購物。購物訪問不保證屋頂、活動或拍攝空間開放。",
+        "weather": "店鋪與露臺各有營業時間，暴雨時縮短戶外拍照並去營業中的店內。"
+      }
+    }
+  },
+  "deoksugung-stonewall-path": {
+    "status": "confirmed-context",
+    "checkedAt": "2026-09-21",
+    "sources": [
+      {
+        "publisher": "Seoul Tourism Organization",
+        "url": "https://english.visitseoul.net/pyeongchang-recommend/finding-%E2%80%9Cgoblin%E2%80%9D_/22493",
+        "title": "Goblin · Deoksugung Doldam-gil"
+      },
+      {
+        "publisher": "Korea Heritage Service",
+        "url": "https://royal.khs.go.kr/",
+        "title": "Palace admission and current notices"
+      }
+    ],
+    "copy": {
+      "en": {
+        "claim": "Visit Seoul links Deoksugung Doldam-gil with Goblin. The public wall-side walk and the ticketed palace interior are different visits.",
+        "visit": "Choose a short central-Seoul walk if you are already near City Hall; add the palace only after checking its separate opening and admission.",
+        "travel": "Start at the wall beside Daehanmun near City Hall Station, Lines 1/2. Save the return station; do not assume the whole perimeter has identical access hours.",
+        "budget": "Budget city transport and optional palace or museum admission. Do not rely on the old observatory claim without confirming that facility separately.",
+        "weather": "With rain or icy paving, shorten the walk and choose an open museum or café nearby rather than forcing the full wall circuit."
+      },
+      "ko": {
+        "claim": "서울관광재단은 덕수궁 돌담길을 도깨비와 연결합니다. 공공 돌담길과 유료 궁궐 내부는 다른 방문입니다.",
+        "visit": "시청 근처에 있을 때 짧은 도심 산책으로 선택하고 궁궐은 별도 운영·입장 조건을 확인한 뒤 추가하세요.",
+        "travel": "1·2호선 시청역 인근 대한문 옆 돌담에서 시작하고 귀환 역을 저장하세요. 전체 외곽길의 출입 시간이 같다고 가정하지 마세요.",
+        "budget": "시내 교통과 선택한 궁궐·미술관 입장료를 계산하세요. 예전 전망대 안내는 해당 시설을 따로 확인하지 않고 사용하지 마세요.",
+        "weather": "비나 결빙에는 산책을 줄여 영업 중 인근 미술관·카페로 바꾸고 돌담 전체를 억지로 돌지 마세요."
+      },
+      "ja": {
+        "claim": "ソウル観光財団は徳寿宮の石垣道をトッケビと関連付けています。公共の道と有料の宮殿内部は別の訪問です。",
+        "visit": "市庁近くなら短い散歩へ。宮殿は別の開館・入場条件を確認して追加します。",
+        "travel": "1・2号線市庁駅近くの大漢門横から始め、帰りの駅を保存。外周全てが同じ時間に通れるとは限りません。",
+        "budget": "市内交通と任意の宮殿・美術館代を計上。旧展望台案内は個別確認なしで頼らないでください。",
+        "weather": "雨や凍結なら短くして近くの営業中の美術館やカフェへ。全周を無理に歩かないでください。"
+      },
+      "zh": {
+        "claim": "首尔旅游机构将德寿宫石墙路与《孤单又灿烂的神—鬼怪》关联。公共步道与付费宫内参观不同。",
+        "visit": "已经在市厅附近可选短途散步，宫内另查开放及入场条件再加入。",
+        "travel": "从1、2号线市厅站附近大汉门旁起步，保存返程站；不要假定整圈通行时间一致。",
+        "budget": "计算市内交通及自选宫殿、美术馆门票。旧观景台建议须先单独核实设施。",
+        "weather": "下雨或结冰就缩短步行，改去附近开放的美术馆或咖啡馆，不强行走完一圈。"
+      },
+      "es": {
+        "claim": "Visit Seoul relaciona el paseo de Deoksugung con Goblin. El camino público y el interior de pago del palacio son visitas diferentes.",
+        "visit": "Elige un paseo breve si ya estás cerca de City Hall; añade el palacio tras comprobar acceso y horario propios.",
+        "travel": "Empieza junto a Daehanmun cerca de City Hall, líneas 1/2, y guarda estación de vuelta. No todo el perímetro comparte horario.",
+        "budget": "Suma transporte y palacio o museo opcionales. No uses la antigua recomendación del observatorio sin verificarlo aparte.",
+        "weather": "Con lluvia o hielo, acorta y elige museo o café abierto, sin forzar la vuelta completa."
+      },
+      "zh-hant": {
+        "claim": "首爾旅遊機構將德壽宮石牆路與《孤單又燦爛的神—鬼怪》關聯。公共步道與付費宮內參觀不同。",
+        "visit": "已經在市廳附近可選短途散步，宮內另查開放及入場條件再加入。",
+        "travel": "從1、2號線市廳站附近大漢門旁起步，儲存返程站；不要假定整圈通行時間一致。",
+        "budget": "計算市內交通及自選宮殿、美術館門票。舊觀景臺建議須先單獨核實設施。",
+        "weather": "下雨或結冰就縮短步行，改去附近開放的美術館或咖啡館，不強行走完一圈。"
+      }
+    }
+  },
+  "hahoe-village": {
+    "status": "scene-unconfirmed",
+    "checkedAt": "2026-09-21",
+    "sources": [
+      {
+        "publisher": "Korea Tourism Organization",
+        "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=111087",
+        "title": "Hahoe · admission and seasonal hours"
+      },
+      {
+        "publisher": "Hahoe Village",
+        "url": "https://www.hahoe.or.kr/coding/sub6/sub1.asp?aseq=2622&bseq=2&cat=-1&mode=view&page=6&sk=&sv=",
+        "title": "2026 mask-dance notice · temporary venue restrictions"
+      }
+    ],
+    "copy": {
+      "en": {
+        "claim": "An inhabited heritage village in Andong. Its former Pachinko attribution remains unconfirmed; choose it for heritage, not a promised scene.",
+        "visit": "Give the village its own visit window. Resident homes, performances and overnight stays each require their own permission or booking.",
+        "travel": "Plan the Andong arrival, village transfer and return before buying intercity tickets. Do not assume a late village bus will connect with the last Seoul train.",
+        "budget": "Check the current village ticket plus local transfers, intercity return and food. Performances and accommodation are not automatically included.",
+        "weather": "Seasonal closing and performance notices matter: the 2026 temporary mask-dance venue notice lists access limits. In bad weather, shorten outdoor lanes and confirm any indoor substitute."
+      },
+      "ko": {
+        "claim": "안동의 주민 거주 유산 마을입니다. 이전 파친코 촬영 주장은 미확인으로 유지하며 장면 재현보다 유산 관람을 목적으로 선택하세요.",
+        "visit": "마을에 별도 방문 시간을 배정하세요. 주민 집·공연·숙박은 각기 허가나 예약이 필요합니다.",
+        "travel": "도시간 티켓 구매 전 안동 도착·마을 연결·귀환을 계획하세요. 늦은 마을 버스가 서울행 막차와 연결된다고 가정하지 마세요.",
+        "budget": "현재 마을 입장료·현지 이동·도시간 왕복·식비를 확인하세요. 공연과 숙박이 자동 포함되지는 않습니다.",
+        "weather": "계절별 폐장·공연 공지가 중요합니다. 2026 임시 탈놀이 공연장 공지에 접근 제한이 있습니다. 악천후에는 골목 걷기를 줄이고 실내 대안도 개방 여부를 확인하세요."
+      },
+      "ja": {
+        "claim": "安東の住民が暮らす歴史村です。旧パチンコ撮影の記述は未確認のままで、場面より文化遺産を目的に選びます。",
+        "visit": "村のための時間を設け、住居・公演・宿泊はそれぞれ許可や予約を確認します。",
+        "travel": "都市間券購入前に安東到着・村への移動・帰路を計画。遅い村のバスがソウル行き終列車へ接続するとは限りません。",
+        "budget": "現在の入村料・現地移動・都市間往復・食費を合算。公演や宿泊は自動で含まれません。",
+        "weather": "季節の閉場と公演案内が重要。2026年の仮設仮面劇会場案内にはアクセス制限があります。悪天候では路地歩きを短くし、屋内代案も開館確認してください。"
+      },
+      "zh": {
+        "claim": "这是安东仍有居民生活的遗产村。旧《柏青哥》取景说法仍未确认，应为文化遗产而非承诺镜头选择。",
+        "visit": "给村庄独立游览时段；居民住宅、演出和住宿各须相应许可或预约。",
+        "travel": "买城际票前安排安东到达、村庄接驳及返程，不默认晚班村巴能赶上回首尔末班列车。",
+        "budget": "核对当前村庄门票、本地接驳、城际往返及餐饮。演出和住宿不自动包含。",
+        "weather": "关注季节闭园和演出公告：2026临时假面戏场地公告列有通行限制。坏天气缩短户外巷道，室内备选也要确认开放。"
+      },
+      "es": {
+        "claim": "Aldea patrimonial habitada de Andong. La antigua atribución a Pachinko sigue sin confirmar; elígela por patrimonio, no por una escena prometida.",
+        "visit": "Reserva un bloque propio. Casas, espectáculos y alojamiento requieren permisos o reservas independientes.",
+        "travel": "Planifica llegada a Andong, enlace al pueblo y regreso antes del billete interurbano. El bus tardío no garantiza conexión con el último tren a Seúl.",
+        "budget": "Comprueba entrada actual, traslados locales, ida y vuelta interurbana y comida. Actuación y alojamiento no están incluidos automáticamente.",
+        "weather": "Importan cierres estacionales y avisos: el recinto temporal de máscaras de 2026 tiene restricciones de acceso. Con mal tiempo, reduce callejones y confirma el sustituto interior."
+      },
+      "zh-hant": {
+        "claim": "這是安東仍有居民生活的遺產村。舊《柏青哥》取景說法仍未確認，應為文化遺產而非承諾鏡頭選擇。",
+        "visit": "給村莊獨立遊覽時段；居民住宅、演出和住宿各須相應許可或預約。",
+        "travel": "買城際票前安排安東到達、村莊接駁及返程，不預設晚班村巴能趕上回首爾末班列車。",
+        "budget": "核對當前村莊門票、本地接駁、城際往返及餐飲。演出和住宿不自動包含。",
+        "weather": "關注季節閉園和演出公告：2026臨時假面戲場地公告列有通行限制。壞天氣縮短戶外巷道，室內備選也要確認開放。"
+      }
+    }
+  },
+  "hwaseomun-pedestrian-bridge": {
+    "status": "scene-correction",
+    "checkedAt": "2026-09-21",
+    "sources": [
+      {
+        "publisher": "Suwon City",
+        "url": "https://www.suwon.go.kr/web/board/BD_board.view.do?bbsCd=1043&seq=20260609114651202",
+        "title": "Lovely Runner · confession location at Hwahongmun"
+      }
+    ],
+    "copy": {
+      "en": {
+        "claim": "Suwon City places Lovely Runner’s confession at Hwahongmun. This Hwaseomun-area record must not be presented as that confirmed bridge.",
+        "visit": "Choose Hwaseomun for a fortress walk. If the confession scene is the purpose, change the destination to Hwahongmun before leaving.",
+        "travel": "From Suwon Station, compare the bus or taxi to the correct gate and save the return. Hwaseomun and Hwahongmun are different map searches.",
+        "budget": "Include Seoul–Suwon return and local transfers. Paid palace or sightseeing-train additions need separate tickets; a wall walk does not include them.",
+        "weather": "In rain, avoid slippery wall sections and switch to an open indoor stop in Haenggung-dong; do not rush between gates for a scene."
+      },
+      "ko": {
+        "claim": "수원시는 선재 업고 튀어 고백 장소를 화홍문으로 안내합니다. 이 화서문 주변 기록을 확인된 그 다리로 소개하면 안 됩니다.",
+        "visit": "화서문은 성곽 산책으로 선택하세요. 고백 장면이 목적이라면 출발 전 목적지를 화홍문으로 바꾸세요.",
+        "travel": "수원역에서 정확한 문까지 버스·택시를 비교하고 귀환을 저장하세요. 화서문과 화홍문은 다른 지도 검색입니다.",
+        "budget": "서울–수원 왕복과 현지 이동을 포함하세요. 궁궐·관광열차 추가는 별도 요금이며 성곽 산책에 포함되지 않습니다.",
+        "weather": "비에는 미끄러운 성곽을 피하고 행궁동의 열린 실내 장소로 바꾸세요. 장면을 위해 두 문 사이를 서두르지 마세요."
+      },
+      "ja": {
+        "claim": "水原市はソンジェ背負って走れの告白場所を華虹門と案内しています。この華西門周辺の記録をその確認済みの橋としないでください。",
+        "visit": "華西門は城郭散歩として選択。告白場面が目的なら出発前に目的地を華虹門へ変更します。",
+        "travel": "水原駅から正しい門までバス・タクシーを比較し帰路を保存。華西門と華虹門は別の検索です。",
+        "budget": "ソウル–水原往復と現地移動を計上。宮殿や観光列車は別券で、城壁散歩に含まれません。",
+        "weather": "雨なら滑りやすい城壁を避け、行宮洞の営業中の屋内へ。場面のため門の間を急がないでください。"
+      },
+      "zh": {
+        "claim": "水原市将《背着善宰跑》的告白地点列为华虹门。不能把本华西门周边记录当作那座已确认的桥。",
+        "visit": "华西门适合城墙散步；若为告白镜头而来，出发前把终点改为华虹门。",
+        "travel": "从水原站比较到正确城门的公交或出租车并保存返程。华西门与华虹门应分别搜索。",
+        "budget": "包括首尔–水原往返及当地交通，宫殿或观光列车另购票，不包含在城墙散步中。",
+        "weather": "下雨避开湿滑城墙，改去行宫洞开放室内场所，不为追镜头在两门之间赶路。"
+      },
+      "es": {
+        "claim": "Suwon sitúa la confesión de Lovely Runner en Hwahongmun. Este registro de Hwaseomun no debe presentarse como ese puente confirmado.",
+        "visit": "Elige Hwaseomun por la muralla. Si buscas la confesión, cambia el destino a Hwahongmun antes de salir.",
+        "travel": "Desde Suwon Station compara bus o taxi a la puerta correcta y guarda regreso. Hwaseomun y Hwahongmun son búsquedas distintas.",
+        "budget": "Incluye ida y vuelta Seúl–Suwon y enlaces locales. Palacio y tren turístico se pagan aparte; no vienen con el paseo.",
+        "weather": "Con lluvia evita tramos resbaladizos y cambia a un interior abierto en Haenggung-dong; no corras entre puertas por una escena."
+      },
+      "zh-hant": {
+        "claim": "水原市將《揹著善宰跑》的告白地點列為華虹門。不能把本華西門周邊記錄當作那座已確認的橋。",
+        "visit": "華西門適合城牆散步；若為告白鏡頭而來，出發前把終點改為華虹門。",
+        "travel": "從水原站比較到正確城門的公車或計程車並儲存返程。華西門與華虹門應分別搜尋。",
+        "budget": "包括首爾–水原往返及當地交通，宮殿或觀光列車另購票，不包含在城牆散步中。",
+        "weather": "下雨避開溼滑城牆，改去行宮洞開放室內場所，不為追鏡頭在兩門之間趕路。"
+      }
+    }
+  },
+  "igari-anchor-observatory": {
+    "status": "confirmed-context",
+    "checkedAt": "2026-09-21",
+    "sources": [
+      {
+        "publisher": "Korea Tourism Organization",
+        "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=32248",
+        "title": "Igari · Run On, hours and weather restrictions"
+      }
+    ],
+    "copy": {
+      "en": {
+        "claim": "KTO identifies Igari as a Run On location, not a confirmed Hometown Cha-Cha-Cha stop.",
+        "visit": "Choose it for a Pohang coastal day. KTO lists 09:00–18:00, extended to 20:00 in June–August, with weather restrictions.",
+        "travel": "Arrange onward and return transport before leaving central Pohang. Do not rely on the old fixed drive time from Cheongha Market.",
+        "budget": "Viewing is listed as free, but count the coastal return taxi or car cost and food; a short photo can still create a costly detour.",
+        "weather": "Cancel the deck stop during access restrictions or strong wind and keep an inland meal or market alternative; never cross barriers."
+      },
+      "ko": {
+        "claim": "관광공사는 이가리를 런온 촬영지로 안내하며 갯마을 차차차의 확정 장소로 안내하지 않습니다.",
+        "visit": "포항 해안 일정에서 선택하세요. 관광공사 안내는 09:00–18:00, 6–8월 20:00까지이며 기상 제한이 있습니다.",
+        "travel": "포항 도심을 떠나기 전에 다음 이동과 귀환을 확보하세요. 청하시장에서의 예전 고정 운전 시간을 믿지 마세요.",
+        "budget": "관람은 무료로 안내되지만 해안 왕복 택시·차량 비용과 식비를 포함하세요. 짧은 사진에도 큰 우회 비용이 생길 수 있습니다.",
+        "weather": "출입 제한·강풍이면 전망대 방문을 취소하고 내륙 식사·시장 대안을 유지하세요. 차단선을 넘지 마세요."
+      },
+      "ja": {
+        "claim": "観光公社はイガリをそれでも僕らは走り続けるの撮影地とし、海街チャチャチャの確定地点にはしていません。",
+        "visit": "浦項の海岸旅程で選択。案内は09:00–18:00、6–8月は20:00までで、天候による制限があります。",
+        "travel": "浦項中心部を離れる前に次の移動と帰路を確保。清河市場からの旧固定運転時間には頼らないでください。",
+        "budget": "観覧は無料とされていますが海岸への往復タクシー・車と食費を含めます。短い撮影でも遠回りは高くなります。",
+        "weather": "制限や強風時はデッキを外し内陸の食事・市場へ。柵を越えないでください。"
+      },
+      "zh": {
+        "claim": "观光公社将伊加里列为《Run On／奔向爱情》取景地，并非《海岸村恰恰恰》的已确认地点。",
+        "visit": "适合浦项海岸行程。公社列出09:00–18:00，6–8月延至20:00，并可能因天气限制。",
+        "travel": "离开浦项市区前落实后续及返程交通，不依赖旧文从清河市场出发的固定车程。",
+        "budget": "观览列为免费，但须算海岸往返出租车或车辆及餐饮；短暂拍照也可能产生高额绕行。",
+        "weather": "限制通行或强风时取消观景台，保留内陆用餐或市场备选，绝不越栏。"
+      },
+      "es": {
+        "claim": "KTO identifica Igari como localización de Run On, no como parada confirmada de Hometown Cha-Cha-Cha.",
+        "visit": "Elígelo en un día costero de Pohang. KTO publica 09:00–18:00, hasta 20:00 en junio–agosto, con restricciones meteorológicas.",
+        "travel": "Acuerda continuación y regreso antes de salir del centro. No dependas del antiguo tiempo fijo desde Cheongha Market.",
+        "budget": "La visita figura gratuita, pero suma taxi o coche de vuelta y comida; una foto breve puede causar un desvío caro.",
+        "weather": "Con restricciones o viento fuerte retira el mirador y conserva mercado o comida en interior; nunca cruces barreras."
+      },
+      "zh-hant": {
+        "claim": "觀光公社將伊加里列為《Run On／奔向愛情》取景地，並非《海岸村恰恰恰》的已確認地點。",
+        "visit": "適合浦項海岸行程。公社列出09:00–18:00，6–8月延至20:00，並可能因天氣限制。",
+        "travel": "離開浦項市區前落實後續及返程交通，不依賴舊文從清河市場出發的固定車程。",
+        "budget": "觀覽列為免費，但須算海岸往返計程車或車輛及餐飲；短暫拍照也可能產生高額繞行。",
+        "weather": "限制通行或強風時取消觀景臺，保留內陸用餐或市場備選，絕不越欄。"
+      }
+    }
+  },
+  "sewoon-sangga": {
+    "status": "scene-correction",
+    "checkedAt": "2026-09-21",
+    "sources": [
+      {
+        "publisher": "Seoul Tourism Organization",
+        "url": "https://english.visitseoul.net/PalaceArea/Sewoon-Cheonggye-Shopping-Center/ENP037890",
+        "title": "Vincenzo · separate Sewoon Cheonggye building"
+      }
+    ],
+    "copy": {
+      "en": {
+        "claim": "Sewoon Sangga at 159 Cheonggyecheon-ro is not the separate Sewoon Cheonggye building at 160 that Visit Seoul identifies as Vincenzo’s Geumga Plaza.",
+        "visit": "Choose this working commercial complex for urban context; open the Sewoon Cheonggye place card if the filming facade is your goal.",
+        "travel": "Jongno 3-ga serves the wider area. Set the specific building address for the walk and return; an exact public entrance is still awaiting on-site confirmation.",
+        "budget": "Allow city transport and optional food. No blanket rooftop or indoor-tour access is included in a street visit.",
+        "weather": "Covered passages are not guaranteed open public shortcuts. In rain use an open public route and keep shop entrances and deliveries clear."
+      },
+      "ko": {
+        "claim": "청계천로 159 세운상가는 서울관광재단이 빈센조 금가프라자로 안내하는 청계천로 160 세운청계상가와 다른 건물입니다.",
+        "visit": "이곳은 실제 영업하는 상가의 도시 맥락으로 선택하세요. 촬영 외관이 목적이면 별도 세운청계상가 카드로 이동하세요.",
+        "travel": "종로3가역에서 넓은 상가 지역으로 접근할 수 있습니다. 건물 주소별 도보·귀환을 정하고 정확한 공공 입구는 현장 확인 대기로 구분합니다.",
+        "budget": "시내 교통과 선택한 식비를 계산하세요. 거리 방문에 옥상·실내 투어가 일괄 포함되지 않습니다.",
+        "weather": "덮인 통로가 항상 공개 지름길은 아닙니다. 비에는 열린 공공 경로를 이용하고 가게 입구·배송을 방해하지 마세요."
+      },
+      "ja": {
+        "claim": "清渓川路159の世運商街は、ソウル観光財団がヴィンチェンツォのクムガプラザとする160の世運清渓商街とは別棟です。",
+        "visit": "営業中の商街を都市の背景として選びます。撮影外観が目的なら別の世運清渓商街カードへ進んでください。",
+        "travel": "鍾路3街駅から地域へアクセス可能。建物ごとの住所で徒歩と帰路を設定し、正確な公共入口は現地確認待ちとします。",
+        "budget": "市内交通と任意の食費を計上。街路訪問に屋上や屋内ツアーは一律含まれません。",
+        "weather": "屋根のある通路が常時公共の近道とは限りません。雨では開いた公道を使い、店の入口や配送を妨げないでください。"
+      },
+      "zh": {
+        "claim": "清溪川路159号世运商街不同于160号世运清溪商街；后者才是首尔旅游机构介绍的《文森佐》金加大厦。",
+        "visit": "这里适合了解营业中的商业街区。若目标是拍摄外观，请转到单独的世运清溪商街卡片。",
+        "travel": "钟路3街站可到周边区域，须按具体楼址设步行与返程；准确公共入口仍待现场确认。",
+        "budget": "计算市内交通及可选餐饮。街头访问不自动包含屋顶或室内参观。",
+        "weather": "有顶通道未必始终是公共捷径。雨天用开放公共路径，勿堵店门和配送。"
+      },
+      "es": {
+        "claim": "Sewoon Sangga, en 159 Cheonggyecheon-ro, no es Sewoon Cheonggye en el 160, identificado por Visit Seoul como Geumga Plaza de Vincenzo.",
+        "visit": "Elige este comercio activo por contexto urbano; abre la ficha de Sewoon Cheonggye para la fachada filmada.",
+        "travel": "Jongno 3-ga sirve al área. Usa la dirección del edificio para caminar y volver; la entrada pública exacta sigue pendiente de confirmación presencial.",
+        "budget": "Incluye transporte urbano y comida opcional. La visita desde la calle no concede acceso general a azoteas o interiores.",
+        "weather": "Los pasos cubiertos no son siempre atajos públicos. Con lluvia usa rutas públicas abiertas y deja libres entradas y entregas."
+      },
+      "zh-hant": {
+        "claim": "清溪川路159號世運商街不同於160號世運清溪商街；後者才是首爾旅遊機構介紹的《黑道律師文森佐》金加大廈。",
+        "visit": "這裡適合瞭解營業中的商業街區。若目標是拍攝外觀，請轉到單獨的世運清溪商街卡片。",
+        "travel": "鍾路3街站可到周邊區域，須按具體樓址設步行與返程；準確公共入口仍待現場確認。",
+        "budget": "計算市內交通及可選餐飲。街頭訪問不自動包含屋頂或室內參觀。",
+        "weather": "有頂通道未必始終是公共捷徑。雨天用開放公共路徑，勿堵店門和配送。"
+      }
+    }
+  },
+  "ssangmun-dong-neighborhood": {
+    "status": "neighborhood-context",
+    "checkedAt": "2026-09-21",
+    "sources": [
+      {
+        "publisher": "Seoul Tourism Organization",
+        "url": "https://english.visitseoul.net/hallyu/Squid-Game-Locations-in-Seoul/ENN039403",
+        "title": "Squid Game · Ssangmun district and individual locations"
+      },
+      {
+        "publisher": "Netflix Tudum",
+        "url": "https://cdn.nflxext.com/tudum/articles/squid-game-locations-guide",
+        "title": "Squid Game · real locations and sets"
+      }
+    ],
+    "copy": {
+      "en": {
+        "claim": "Official Seoul and Netflix material connects Ssangmun-dong with Squid Game. A neighborhood pin is not an exact house or proof that an old shop still operates.",
+        "visit": "Choose local streets and a currently open business if northern Seoul fits your day. Do not search private homes for a character’s doorway.",
+        "travel": "Start with Ssangmun Station on Line 4, then check the named business rather than treating the whole district as a walkable single point. Save the station return.",
+        "budget": "Budget the round-trip fare and a meal you actually want; there is no neighborhood-wide screen-tour admission ticket established here.",
+        "weather": "For rain, choose an open café or restaurant after checking its location. Do not use apartment lobbies as visitor shelters."
+      },
+      "ko": {
+        "claim": "서울 공식 관광 자료와 넷플릭스가 쌍문동을 오징어 게임과 연결합니다. 동네 좌표는 정확한 집이나 오래된 가게의 현재 영업을 증명하지 않습니다.",
+        "visit": "서울 북부가 하루 동선에 맞으면 공공 거리와 현재 영업 중인 상점을 선택하세요. 인물의 대문을 찾겠다며 사유 주택을 뒤지지 마세요.",
+        "travel": "4호선 쌍문역을 기준으로 실제 상호를 확인하고 넓은 동네 전체를 한 지점처럼 걷지 마세요. 역 귀환을 저장하세요.",
+        "budget": "왕복 운임과 실제 먹고 싶은 식사를 계산하세요. 확인된 동네 전체 촬영 투어 입장권은 없습니다.",
+        "weather": "비에는 위치와 영업을 확인한 카페·식당을 선택하고 아파트 로비를 방문객 대피소처럼 쓰지 마세요."
+      },
+      "ja": {
+        "claim": "ソウル公式観光資料とNetflixは双門洞をイカゲームに結び付けています。地域ピンは正確な家や昔の店の現在営業を証明しません。",
+        "visit": "ソウル北部が旅程に合えば公共の通りと営業中の店へ。登場人物の門を探して私有住宅を巡らないでください。",
+        "travel": "4号線双門駅を起点に実際の店名を確認し、広い地域を一地点と考えないでください。駅への帰路を保存します。",
+        "budget": "往復運賃と本当に食べたい食事を計上。地域全体の撮影地入場券は確認されていません。",
+        "weather": "雨なら位置と営業確認済みのカフェ・食堂へ。集合住宅ロビーを避難所にしないでください。"
+      },
+      "zh": {
+        "claim": "首尔官方旅游资料和Netflix将双门洞与《鱿鱼游戏》关联。区域坐标不证明某栋房屋或旧商店仍在营业。",
+        "visit": "若首尔北部符合当天路线，选公共街道及仍营业商店，不为找角色家门探访私人住宅。",
+        "travel": "以4号线双门站为起点，再查具体商号；别把整片街区当作一个步行点。保存回车站路线。",
+        "budget": "预算往返车费及真正想吃的一餐，未确认存在全街区片场通票。",
+        "weather": "雨天选核实位置与营业的咖啡馆或餐馆，不把公寓大厅当游客避雨处。"
+      },
+      "es": {
+        "claim": "Seúl y Netflix vinculan Ssangmun-dong con Squid Game. Un pin de barrio no confirma una casa exacta ni que siga abierto un negocio antiguo.",
+        "visit": "Elige calles públicas y un comercio abierto si el norte de Seúl encaja. No busques puertas de personajes en viviendas privadas.",
+        "travel": "Parte de Ssangmun, línea 4, y verifica el negocio concreto; todo el barrio no es un solo punto caminable. Guarda regreso a la estación.",
+        "budget": "Presupuesta ida y vuelta y una comida deseada; no hay entrada general de recorrido de rodaje verificada aquí.",
+        "weather": "Con lluvia, elige café o restaurante abierto tras ubicarlo; no uses vestíbulos residenciales como refugio turístico."
+      },
+      "zh-hant": {
+        "claim": "首爾官方旅遊資料和Netflix將雙門洞與《魷魚遊戲》關聯。區域座標不證明某棟房屋或舊商店仍在營業。",
+        "visit": "若首爾北部符合當天路線，選公共街道及仍營業商店，不為找角色家門探訪私人住宅。",
+        "travel": "以4號線雙門站為起點，再查具體商號；別把整片街區當作一個步行點。儲存回車站路線。",
+        "budget": "預算往返車費及真正想吃的一餐，未確認存在全街區片場通票。",
+        "weather": "雨天選核實位置與營業的咖啡館或餐館，不把公寓大廳當遊客避雨處。"
+      }
+    }
+  },
+  "taejongdae": {
+    "status": "scene-unconfirmed",
+    "checkedAt": "2026-09-21",
+    "sources": [
+      {
+        "publisher": "Busan Tourism Organization",
+        "url": "https://www.visitbusan.net/index.do?lang_cd=en&menuCd=DOM_000000201001001000&uc_seq=542",
+        "title": "Taejongdae · access and park visit"
+      },
+      {
+        "publisher": "Busan City",
+        "url": "https://www.busan.go.kr/geopark_en/taejongdae",
+        "title": "Taejongdae · coastal landscape and Danubi"
+      }
+    ],
+    "copy": {
+      "en": {
+        "claim": "Taejongdae is an established coastal park in Yeongdo, Busan. The former Pachinko scene attribution remains unconfirmed.",
+        "visit": "Choose it for coastline and walking capacity, not a promised drama frame. The park circuit and steps take more effort than a quick roadside photo.",
+        "travel": "Use the current bus route to Taejongdae from Nampo or Busan Station, then save the return before entering. Check Danubi operation separately from park access.",
+        "budget": "Separate the free park visit from a Danubi ticket, both local journeys and food. Leave a taxi contingency if your return bus connection is unsuitable.",
+        "weather": "Wind, rain or coastal closures can remove the viewpoint. Stay on signed paths and replace the visit with an open indoor Yeongdo stop when needed."
+      },
+      "ko": {
+        "claim": "태종대는 부산 영도의 해안 공원입니다. 이전 파친코 장면 주장은 미확인으로 유지합니다.",
+        "visit": "드라마 구도 보장보다 해안 풍경과 걷기 여건으로 선택하세요. 순환길과 계단은 차 옆에서 잠깐 사진 찍는 것보다 체력이 필요합니다.",
+        "travel": "남포·부산역에서 태종대까지 현재 버스 노선을 조회하고 입장 전 귀환을 저장하세요. 다누비 운행은 공원 출입과 별도 확인입니다.",
+        "budget": "무료 공원 관람과 다누비 티켓·현지 왕복·식비를 구분하세요. 귀환 버스가 맞지 않으면 택시 여유 예산을 두세요.",
+        "weather": "바람·비·해안 통제로 전망점 이용이 안 될 수 있습니다. 표지 길만 이용하고 필요하면 영도의 열린 실내 장소로 바꾸세요."
+      },
+      "ja": {
+        "claim": "太宗台は釜山・影島の海岸公園です。旧パチンコ場面の記述は未確認のままです。",
+        "visit": "ドラマの構図保証ではなく景色と歩行体力で選択。周回路や階段は路肩の短い写真より労力が必要です。",
+        "travel": "南浦・釜山駅から最新バスを検索し入園前に帰路を保存。ダヌビ運行は公園入場とは別に確認します。",
+        "budget": "無料公園とダヌビ券・現地往復・食費を区別。帰りのバスが合わなければタクシー予備費を設けます。",
+        "weather": "風雨や海岸規制で展望所を使えない場合があります。表示された道に留まり必要なら影島の開いた屋内施設へ変更します。"
+      },
+      "zh": {
+        "claim": "太宗台是釜山影岛的海岸公园，旧《柏青哥》镜头归属仍未确认。",
+        "visit": "按海景和步行体力选择，而非保证剧中画面。环线及台阶比路边短暂停拍更费力。",
+        "travel": "从南浦或釜山站查当前巴士，入园前保存返程。Danubi观光车运营与公园准入要分开确认。",
+        "budget": "免费公园与观光车票、本地往返、餐饮分开算，公交不合适时留出租车备金。",
+        "weather": "风雨或海岸封闭可能使观景点无法使用。只走指示路径，必要时换影岛开放的室内地点。"
+      },
+      "es": {
+        "claim": "Taejongdae es un parque costero de Yeongdo, Busan. La antigua atribución de una escena de Pachinko sigue sin confirmar.",
+        "visit": "Elígelo por paisaje y capacidad para caminar, no por un plano prometido. Circuito y escaleras exigen más que una foto desde la carretera.",
+        "travel": "Consulta bus actual desde Nampo o Busan Station y guarda vuelta antes de entrar. Verifica Danubi aparte del acceso al parque.",
+        "budget": "Distingue parque gratuito, billete Danubi, ambos trayectos locales y comida. Reserva taxi si el bus de regreso no encaja.",
+        "weather": "Viento, lluvia o cierres pueden impedir el mirador. Usa caminos señalizados y cambia a un interior abierto de Yeongdo si hace falta."
+      },
+      "zh-hant": {
+        "claim": "太宗臺是釜山影島的海岸公園，舊《柏青哥》鏡頭歸屬仍未確認。",
+        "visit": "按海景和步行體力選擇，而非保證劇中畫面。環線及臺階比路邊短暫停拍更費力。",
+        "travel": "從南浦或釜山站查當前巴士，入園前儲存返程。Danubi觀光車營運與公園准入要分開確認。",
+        "budget": "免費公園與觀光車票、本地往返、餐飲分開算，公車不合適時留計程車備金。",
+        "weather": "風雨或海岸封閉可能使觀景點無法使用。只走指示路徑，必要時換影島開放的室內地點。"
+      }
+    }
+  },
+  "yongnidan-gil": {
+    "status": "neighborhood-context",
+    "checkedAt": "2026-09-21",
+    "sources": [
+      {
+        "publisher": "Seoul Tourism Organization",
+        "url": "https://english.visitseoul.net/hallyu/movingseoul_/44795",
+        "title": "Moving · Wonhyo Apartment and recommended Yongsan neighborhoods"
+      }
+    ],
+    "copy": {
+      "en": {
+        "claim": "Visit Seoul recommends this Yongsan food neighborhood in its Moving feature. It is not the separate Wonhyo Apartment filming location.",
+        "visit": "Choose a meal that fits your route and reservation; skip a queue that would remove the actual screen-linked visit.",
+        "travel": "Sinyongsan serves Line 4; Samgakji serves Lines 4/6. Choose the station by your restaurant’s address and save the walk back after dinner.",
+        "budget": "Budget the menu, minimum order, deposit conditions and return transport. Neither the neighborhood nor a reservation app guarantees walk-in seating.",
+        "weather": "During rain, use the restaurant you have confirmed or another open indoor option; do not assume narrow alley queues are sheltered."
+      },
+      "ko": {
+        "claim": "서울관광재단은 무빙 소개에서 용산의 이 식사 동네를 추천합니다. 별도 촬영지인 원효아파트 자체는 아닙니다.",
+        "visit": "동선과 예약에 맞는 식사를 고르고 대기 때문에 실제 작품 연결 방문을 놓치면 제외하세요.",
+        "travel": "신용산은 4호선, 삼각지는 4·6호선입니다. 식당 주소에 맞는 역을 골라 식사 후 역까지 도보를 저장하세요.",
+        "budget": "메뉴·최소 주문·예약금 조건·귀환 교통을 계산하세요. 동네나 예약 앱이 현장 좌석을 보장하지 않습니다.",
+        "weather": "비에는 확인한 식당이나 다른 영업 중 실내 대안을 이용하세요. 좁은 골목 대기줄에 지붕이 있다고 가정하지 마세요."
+      },
+      "ja": {
+        "claim": "ソウル観光財団はムービング特集で龍山のこの飲食街を推薦しています。別の撮影地・元暁アパートそのものではありません。",
+        "visit": "経路と予約に合う食事を選び、行列で作品関連の訪問を失うなら外します。",
+        "travel": "新龍山は4号線、三角地は4・6号線。店の住所で駅を選び食後の徒歩帰路を保存します。",
+        "budget": "メニュー・最低注文・予約金条件・帰りの交通を計算。街や予約アプリが飛び込みの席を保証しません。",
+        "weather": "雨なら確認した店か営業中の屋内代案へ。細い路地の待機列に屋根があるとは限りません。"
+      },
+      "zh": {
+        "claim": "首尔旅游机构在《Moving／超异能族》专题推荐这一龙山餐饮街区。它不是另一个取景点元晓公寓本身。",
+        "visit": "按路线与预约选一餐；排队会错过真正作品关联游览时就放弃。",
+        "travel": "新龙山为4号线，三角地为4、6号线。按餐厅地址选站并保存餐后回站步行。",
+        "budget": "计算菜单、最低点单、订金条件和返程。街区或预约应用都不保证现场有座。",
+        "weather": "雨天用已确认餐厅或其他营业中室内备选，不假定狭窄巷道排队处有遮雨。"
+      },
+      "es": {
+        "claim": "Visit Seoul recomienda este barrio gastronómico de Yongsan en su reportaje de Moving. No es la localización separada de Wonhyo Apartment.",
+        "visit": "Elige una comida compatible con ruta y reserva; descarta una cola que elimine la visita vinculada a la obra.",
+        "travel": "Sinyongsan sirve línea 4 y Samgakji líneas 4/6. Elige estación por dirección del restaurante y guarda la vuelta a pie tras cenar.",
+        "budget": "Suma menú, pedido mínimo, depósito y transporte. Ni barrio ni aplicación garantizan mesa sin reserva.",
+        "weather": "Con lluvia usa el restaurante confirmado u otro interior abierto; las colas de callejones no están necesariamente cubiertas."
+      },
+      "zh-hant": {
+        "claim": "首爾旅遊機構在《Moving／超異能族》專題推薦這一龍山餐飲街區。它不是另一個取景點元曉公寓本身。",
+        "visit": "按路線與預約選一餐；排隊會錯過真正作品關聯遊覽時就放棄。",
+        "travel": "新龍山為4號線，三角地為4、6號線。按餐廳地址選站並儲存餐後回站步行。",
+        "budget": "計算選單、最低點單、訂金條件和返程。街區或預約應用都不保證現場有座。",
+        "weather": "雨天用已確認餐廳或其他營業中室內備選，不假定狹窄巷道排隊處有遮雨。"
+      }
+    }
+  },
+  "yongpyong-resort": {
+    "status": "confirmed-context",
+    "checkedAt": "2026-09-21",
+    "sources": [
+      {
+        "publisher": "MONA Yongpyong",
+        "url": "https://www.yongpyong.co.kr/eng/about/winterTour.do",
+        "title": "Winter Sonata · operator filming guide"
+      },
+      {
+        "publisher": "MONA Yongpyong",
+        "url": "https://www.yongpyong.co.kr/",
+        "title": "Current resort, gondola and shuttle notices"
+      },
+      {
+        "publisher": "KORAIL",
+        "url": "https://www.korail.com/ticket/main",
+        "title": "Jinbu · return train availability"
+      }
+    ],
+    "copy": {
+      "en": {
+        "claim": "The resort operator explicitly documents Winter Sonata locations. The old drama connection does not guarantee today’s snow, gondola operation or access to every photo point.",
+        "visit": "Choose it as a planned Gangwon day or overnight stay with a named activity; do not treat it as an effortless extra from central Seoul.",
+        "travel": "Compare rail to Jinbu and the current resort shuttle or taxi. Reserve a workable return train and local pickup before the mountain visit.",
+        "budget": "Add return rail, local transfers, the correct gondola or ski ticket, equipment if needed and food. Summer sightseeing and winter ski products are different.",
+        "weather": "Check the day’s lift and weather notices before departure; if suspended, use a confirmed resort alternative or cancel the mountain section."
+      },
+      "ko": {
+        "claim": "리조트 운영사가 겨울연가 촬영 장소를 직접 안내합니다. 오래된 작품 연결이 오늘의 눈·곤돌라 운행·모든 포토존 출입을 보장하지 않습니다.",
+        "visit": "활동을 정한 강원 하루 또는 숙박 일정으로 선택하고 서울 도심의 가벼운 추가 방문처럼 다루지 마세요.",
+        "travel": "진부행 철도와 현재 리조트 셔틀·택시를 비교하세요. 산 방문 전에 맞는 귀환 열차와 현지 픽업을 확보하세요.",
+        "budget": "왕복 열차·현지 이동·해당 곤돌라 또는 스키 티켓·필요 장비·식비를 더하세요. 여름 관광과 겨울 스키 상품은 다릅니다.",
+        "weather": "출발 전에 당일 리프트·기상 공지를 확인하세요. 중단되면 확인된 리조트 대안을 이용하거나 산 구간을 취소하세요."
+      },
+      "ja": {
+        "claim": "リゾート運営元が冬のソナタの撮影地を案内しています。昔の作品との関係は今日の積雪・ゴンドラ運行・全写真地点の公開を保証しません。",
+        "visit": "活動を決めた江原の日帰りか宿泊として選び、ソウル中心部の軽い追加訪問とは考えないでください。",
+        "travel": "珍富への鉄道と最新リゾートシャトル・タクシーを比較。山へ行く前に帰り列車と迎えを確保します。",
+        "budget": "往復鉄道・現地移動・対応するゴンドラかスキー券・必要用具・食費を加算。夏観光と冬スキーは別商品です。",
+        "weather": "出発前に当日のリフト・天候案内を確認。休止なら確認済みの別施設か山の区間取消へ変更します。"
+      },
+      "zh": {
+        "claim": "度假村运营方直接介绍《冬季恋歌》拍摄地点。旧作品关联不保证当天积雪、缆车运营或所有拍照点开放。",
+        "visit": "按确定活动安排江原一日或住宿，不当作首尔市中心轻松加站。",
+        "travel": "比较到珍富的铁路及当前度假村班车或出租车，上山前落实返程列车和本地接车。",
+        "budget": "合计往返铁路、本地交通、适用缆车或滑雪票、所需装备与餐饮。夏季观光和冬季滑雪是不同产品。",
+        "weather": "出发前查当日缆车及天气公告，停运则用已确认的度假村备选或取消山地段。"
+      },
+      "es": {
+        "claim": "El operador documenta localizaciones de Winter Sonata. El vínculo antiguo no garantiza nieve, telecabina operativo ni acceso actual a cada punto fotográfico.",
+        "visit": "Elígelo como día planificado en Gangwon o estancia con actividad concreta, no como añadido fácil desde el centro de Seúl.",
+        "travel": "Compara tren a Jinbu y lanzadera o taxi actuales. Asegura tren de regreso y recogida local antes de subir.",
+        "budget": "Suma trenes, enlaces locales, billete correcto de telecabina o esquí, equipo necesario y comida. Turismo de verano y esquí invernal son productos distintos.",
+        "weather": "Consulta avisos del día de remontes y tiempo. Si se suspenden, usa alternativa confirmada del resort o cancela el tramo de montaña."
+      },
+      "zh-hant": {
+        "claim": "度假村營運方直接介紹《冬季戀歌》拍攝地點。舊作品關聯不保證當天積雪、纜車營運或所有拍照點開放。",
+        "visit": "按確定活動安排江原一日或住宿，不當作首爾市中心輕鬆加站。",
+        "travel": "比較到珍富的鐵路及當前度假村班車或計程車，上山前落實返程列車和本地接車。",
+        "budget": "合計往返鐵路、本地交通、適用纜車或滑雪票、所需裝備與餐飲。夏季觀光和冬季滑雪是不同產品。",
+        "weather": "出發前查當日纜車及天氣公告，停運則用已確認的度假村備選或取消山地段。"
+      }
+    }
+  }
+}

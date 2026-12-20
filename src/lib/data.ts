@@ -1,3 +1,5 @@
+import { SCREEN_VISITS, screenConfig, screenShow, screenSpot } from "@/data/screen-visits";
+import { applyGuideDecision } from "@/data/guide-decisions";
 // ---------------------------------------------------------------------------
 // Data access layer — pages import ONLY from here (swap point for a future DB).
 // ---------------------------------------------------------------------------
@@ -15,6 +17,7 @@ import * as classics from "../data/shows-classics";
 import * as recent from "../data/shows-recent";
 import * as variety from "../data/shows-variety";
 import * as expansion from "../data/shows-expansion";
+import * as valueExpansion from "../data/shows-value-expansion";
 import { restaurants as restaurantData } from "../data/restaurants";
 import { routes as routeData } from "../data/routes";
 import { beautyGuides as beautyData } from "../data/beauty";
@@ -23,15 +26,18 @@ import { articles as cultureArticles } from "../data/articles-culture";
 import { articles as experienceArticles } from "../data/articles-experiences";
 import { IMAGES, type SpotImage } from "../data/images";
 import { GEO } from "../data/geo";
+import { reviewedShow, reviewedSpot, REVIEWED_NEW_SPOTS } from "../data/basic-guide-reviewed";
 
 // --- shows -------------------------------------------------------------------
 
 const allShowsRaw: Show[] = [
+  ...SCREEN_VISITS.map(slug => screenShow(slug, "en")),
   ...recent.shows,
+  ...valueExpansion.shows,
   ...expansion.shows,
   ...classics.shows,
   ...variety.shows,
-];
+].map(reviewedShow);
 
 export const allShows: Show[] = [...allShowsRaw].sort(
   (a, b) => b.popularity - a.popularity,
@@ -48,12 +54,15 @@ export const evergreenShows = allShows.filter((s) => s.status === "evergreen");
 
 const spotMap = new Map<string, Spot>();
 for (const spot of [
+  ...SCREEN_VISITS.flatMap(slug => screenConfig[slug].places.map((_, i) => screenSpot(slug, i, "en"))),
+  ...REVIEWED_NEW_SPOTS,
+  ...valueExpansion.spots,
   ...classics.spots,
   ...recent.spots,
   ...variety.spots,
   ...expansion.spots,
 ]) {
-  if (!spotMap.has(spot.slug)) spotMap.set(spot.slug, spot);
+  if (!spotMap.has(spot.slug)) spotMap.set(spot.slug, reviewedSpot(spot));
 }
 
 export const allSpots: Spot[] = [...spotMap.values()].sort((a, b) =>
@@ -90,6 +99,13 @@ export function showsAtSpot(spotSlug: string): { show: Show; sceneNote: string }
 
 export function imageOf(slug: string): SpotImage | undefined {
   return IMAGES[slug];
+}
+
+/** Prefer a licensed photo from any confirmed place before showing a field-note fallback. */
+export function imageSlugForShow(show: Show): string {
+  return show.filmingSpots.find(({ spotSlug }) => imageOf(spotSlug))?.spotSlug
+    ?? show.filmingSpots[0]?.spotSlug
+    ?? show.slug;
 }
 
 export function geoOf(slug: string): { lat: number; lng: number; approx?: boolean } | undefined {
@@ -132,7 +148,7 @@ export const allArticles: Article[] = [
   ...practicalArticles,
   ...cultureArticles,
   ...experienceArticles,
-].sort((a, b) => (a.updated < b.updated ? 1 : -1));
+].map(a => applyGuideDecision(a, "en")).sort((a, b) => (a.updated < b.updated ? 1 : -1));
 
 export function getArticle(slug: string): Article | undefined {
   return allArticles.find((a) => a.slug === slug);

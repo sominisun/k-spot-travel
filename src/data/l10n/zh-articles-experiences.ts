@@ -341,7 +341,7 @@ export const zhArticlesExperiences: Record<string, ArticleL10n> = {
   "seoul-after-dark": {
     title: "入夜的首尔：练歌房、夜市与凌晨两点的城市",
     excerpt:
-      "剧里那座“不夜城”的实测版：投币练歌房礼仪、凌晨三点的东大门、帐篷马车、四格照相馆 — 以及地铁停运后怎么回家。",
+      "用练歌房、市场和照相馆安排首尔的夜晚，并查看地铁停运后的返程方式。这是编辑指南，不是K-SPOT的实地探访记录。",
     sections: [
       {
         heading: "夜晚本身就是行程",

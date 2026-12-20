@@ -1,35 +1,21 @@
 "use client";
-
-import { useEffect, useSyncExternalStore } from "react";
+import { useEffect, useRef, useSyncExternalStore } from "react";
 import { usePathname } from "next/navigation";
 import { ADSENSE } from "@/lib/site";
-import { consentAccepted, subscribeToConsent } from "@/lib/consent";
+import { adConsentAllowed, adScriptReady, subscribeToAds } from "@/lib/ad-consent";
 import { contentPath } from "@/lib/monetization-policy";
 
-/** Renders nothing until NEXT_PUBLIC_ADSENSE_CLIENT + a slot id are configured. */
 export function AdSlot({ slot, className = "" }: { slot?: string; className?: string }) {
   const pathname = usePathname();
-  const hasConsent = useSyncExternalStore(subscribeToConsent, consentAccepted, () => false);
-  const active = Boolean(ADSENSE.client && slot && hasConsent && contentPath(pathname));
-
+  const node = useRef<HTMLModElement>(null);
+  const hasConsent = useSyncExternalStore(subscribeToAds, adConsentAllowed, () => false);
+  const loaded = useSyncExternalStore(subscribeToAds, adScriptReady, () => false);
+  const active = Boolean(ADSENSE.enabled && ADSENSE.client && ADSENSE.cmpPublished && /^\d+$/.test(slot ?? "") && hasConsent && contentPath(pathname));
   useEffect(() => {
-    if (!active) return;
-    try {
-      // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      ((window as any).adsbygoogle = (window as any).adsbygoogle || []).push({});
-    } catch {
-      /* ad blockers etc. */
-    }
-  }, [active]);
-
+    if (!active || !loaded || !node.current || node.current.dataset.requested) return;
+    node.current.dataset.requested = "true";
+    try { window.adsbygoogle?.push({}); } catch { /* Ad blockers must not affect the article. */ }
+  }, [active, loaded, pathname, slot]);
   if (!active) return null;
-  return (
-    <ins
-      className={`adsbygoogle block ${className}`}
-      data-ad-client={ADSENSE.client}
-      data-ad-slot={slot}
-      data-ad-format="auto"
-      data-full-width-responsive="true"
-    />
-  );
+  return <ins key={`${pathname}:${slot}`} ref={node} className={`adsbygoogle block ${className}`} data-ad-client={ADSENSE.client} data-ad-slot={slot} data-ad-format="auto" data-full-width-responsive="true" />;
 }

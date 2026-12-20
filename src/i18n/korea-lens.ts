@@ -1,3 +1,4 @@
+import { taiwanCopy } from "@/i18n/traditional";
 import type { Locale } from "@/i18n/config";
 
 export interface KoreaLensUiCopy {
@@ -99,7 +100,7 @@ const es: KoreaLensUiCopy = {
   koreaShown: "LA COREA QUE MOSTRÓ", selected: "SELECCIONADO", mapOpen: "Ver este Lens en el mapa", mapClose: "Cerrar el mapa de este Lens", mapRegion: "mapa de la ruta", place: "lugar", places: "lugares", mapHelp: "Úsalo para orientarte y confirma la navegación en tiempo real antes de salir.", realityCheck: "VERIFICACIÓN", draftState: "BORRADOR · FALTA REVISAR FUENTES", fieldChecked: "VISITA DE CAMPO COMPLETADA", noVisit: "SIN VISITA DE CAMPO", keepMoving: "SIGUE EXPLORANDO COREA", workingEvidence: "Fuentes en revisión", editorialEvidence: "Evidencia editorial", sources: "fuentes",
 };
 
-const COPY: Record<Locale, KoreaLensUiCopy> = { en, ko, ja, zh, es };
+const COPY: Record<Locale, KoreaLensUiCopy> = { en, ko, ja, zh, "zh-hant": taiwanCopy(zh), es };
 
 export function getKoreaLensUi(locale: Locale): KoreaLensUiCopy {
   return COPY[locale];

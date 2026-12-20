@@ -1,0 +1,282 @@
+{
+  "schedule": {
+    "en": "Suggested arrival times, not opening hours or booked departures. Check the linked place’s visiting conditions before setting out; skip a closed stop.",
+    "ko": "표시 시각은 도착 제안이며 영업시간·예약·교통 출발 시각이 아닙니다. 출발 전 연결된 장소의 방문 조건을 확인하고 휴무 장소는 제외하세요.",
+    "ja": "時刻は到着の目安で、営業時間・予約・交通の出発時刻ではありません。出発前にリンク先の訪問条件を確認し、休業の場所は外してください。",
+    "zh": "时间为建议到达时间，并非营业时间、预约或交通班次。出发前查看所链接地点的访问条件，休息日跳过该站。",
+    "es": "Las horas son llegadas orientativas, no horarios de apertura, reservas ni salidas de transporte. Consulta las condiciones de cada lugar y omite las paradas cerradas."
+  },
+  "mapNote": {
+    "en": "Numbered pins show the listed places in visit order, not verified entrances or a walkable route. Unnumbered meals and optional stops are not plotted. Check each transfer separately. Transfer links below also include named restaurant branches in itinerary order. Unspecified meal breaks have no fixed destination; choose one before checking that transfer.",
+    "ko": "번호 핀은 방문 순서상의 장소이며 확인된 출입문이나 도보 경로가 아닙니다. 번호 없는 식사·선택 일정은 지도에서 제외됩니다. 이동은 구간별로 조회하세요. 아래 구간 길찾기는 이름이 지정된 식당 지점도 일정 순서대로 포함합니다. 미정 식사 시간은 고정 목적지가 아니므로 식당을 고른 뒤 해당 이동을 다시 조회하세요.",
+    "ja": "番号ピンは訪問順の場所を示し、確認済みの入口や徒歩経路ではありません。番号のない食事・任意の予定は地図に含みません。移動は区間ごとに確認してください。 下の区間検索は店舗名が指定された食事も行程順に含みます。未定の食事休憩は目的地が決まっていないため、店を選んでから移動を確認してください。",
+    "zh": "编号标记表示地点与游览顺序，不代表已核实的入口或步行路线。无编号的用餐及可选安排未标注，请分段查询交通。 下方分段交通也按行程顺序包含已指定的餐馆分店。未指定餐馆的用餐休息没有固定目的地，请选店后重新查询该段交通。",
+    "es": "Los pines numerados indican lugares y orden, no accesos verificados ni un recorrido a pie. Las comidas y opciones sin número no están en el mapa. Consulta cada traslado por separado. Los enlaces inferiores incluyen las sucursales nombradas en orden. Las comidas sin local elegido no tienen destino fijo: elige uno antes de consultar ese traslado."
+  },
+  "directions": {
+    "en": "Public transport directions",
+    "ko": "대중교통 길찾기",
+    "ja": "公共交通の経路",
+    "zh": "公共交通路线",
+    "es": "Ruta en transporte público"
+  },
+  "search": {
+    "en": "Find on Naver Map",
+    "ko": "네이버 지도에서 장소 찾기",
+    "ja": "NAVERマップで検索",
+    "zh": "在NAVER地图中搜索",
+    "es": "Buscar en Naver Map"
+  },
+  "facts": {
+    "en": "Visiting conditions & sources",
+    "ko": "방문 조건·출처",
+    "ja": "訪問条件・出典",
+    "zh": "访问条件与来源",
+    "es": "Condiciones y fuentes"
+  },
+  "cost": {
+    "en": "Costs depend on your bookings",
+    "ko": "비용은 선택·예약에 따라 달라집니다",
+    "ja": "費用は選択・予約により異なります",
+    "zh": "费用取决于选择与预订",
+    "es": "Coste según tus reservas"
+  },
+  "costDetail": {
+    "en": "No verified whole-trip total is published. Add each place’s admission, meals and return transport; accommodation, flights and vehicle hire must be priced separately.",
+    "ko": "검증된 코스 총액은 아직 제공하지 않습니다. 각 장소의 입장료·식사·왕복 교통비를 합산하고 숙박·항공·차량 대여는 별도 계산하세요.",
+    "ja": "検証済みの旅程総額は掲載していません。各施設の入場料・食事・往復交通費を合計し、宿泊・航空券・車両レンタルは別途計算してください。",
+    "zh": "尚未提供经核实的全程总价。请合计各地点门票、餐饮及往返交通；住宿、机票和租车另算。",
+    "es": "No publicamos un total verificado del viaje. Suma entradas, comidas y transporte de ida y vuelta; calcula alojamiento, vuelos y alquiler de vehículo por separado."
+  },
+  "related": {
+    "en": "Screen connections & inspiration",
+    "ko": "연결된 작품·여행 영감",
+    "ja": "関連作品・旅のヒント",
+    "zh": "相关作品与旅行灵感",
+    "es": "Obras relacionadas e inspiración"
+  },
+  "updated": {
+    "en": "Itinerary edited",
+    "ko": "일정 편집일",
+    "ja": "旅程編集日",
+    "zh": "行程编辑日期",
+    "es": "Itinerario editado"
+  },
+  "meal": {
+    "en": "Meal break near your route",
+    "ko": "동선 주변 식사",
+    "ja": "ルート周辺で食事",
+    "zh": "路线附近用餐",
+    "es": "Comida cerca de la ruta"
+  },
+  "mealNote": {
+    "en": "Choose a restaurant near the preceding stop after checking today’s opening hours, menu and price. This is a flexible meal break, not a reserved table or filming-location claim.",
+    "ko": "직전 장소 주변에서 당일 영업시간·메뉴·가격을 확인해 선택하세요. 자유 식사 구간이며 예약된 식사나 촬영지 인증이 아닙니다.",
+    "ja": "直前の場所の周辺で当日の営業時間・メニュー・価格を確認して選びます。自由な食事枠であり、予約済みの席やロケ地の認定ではありません。",
+    "zh": "在上一站附近确认当天营业时间、菜单和价格后选择。这是弹性用餐安排，不代表已订座或确认拍摄地点。",
+    "es": "Elige cerca de la parada anterior tras comprobar horario, menú y precio del día. Es una pausa flexible, no una mesa reservada ni un lugar de rodaje confirmado."
+  },
+  "bookedMeal": {
+    "en": "Meal with a confirmed reservation",
+    "ko": "예약이 확정된 경우의 식사",
+    "ja": "予約確定時の食事",
+    "zh": "预约确认后用餐",
+    "es": "Comida con reserva confirmada"
+  },
+  "bookedMealNote": {
+    "en": "Use the time and branch on your actual reservation, then recheck both transfers. Without a booking, eat near the preceding stop; do not travel to a chef’s restaurant expecting a walk-in seat.",
+    "ko": "실제 예약의 지점·시간을 기준으로 앞뒤 이동을 다시 조회하세요. 예약이 없으면 직전 장소 주변에서 식사하고, 현장 입장을 기대하며 셰프 식당으로 이동하지 마세요.",
+    "ja": "実際の予約の店舗・時刻に合わせ、前後の移動を再確認。予約がなければ直前の場所の周辺で食事し、当日入店を期待してシェフの店へ移動しないでください。",
+    "zh": "以实际预约的分店和时间为准，重新查询前后交通。无预约就在上一站附近用餐，不要指望直接入座而专程前往主厨餐厅。",
+    "es": "Ajusta la visita a la sucursal y hora de tu reserva y revisa ambos traslados. Sin reserva, come cerca de la parada anterior; no viajes hasta un restaurante de chef suponiendo que habrá mesa."
+  },
+  "orchard": {
+    "en": "Optional orchard visit — operator confirmation required",
+    "ko": "선택 과수원 체험 — 업체 확인 필요",
+    "ja": "任意の果樹園体験・運営者への確認が必要",
+    "zh": "可选果园体验——须向经营者确认",
+    "es": "Huerto opcional: confirma con el operador"
+  },
+  "orchardNote": {
+    "en": "No orchard or harvest season is confirmed for this itinerary. Add one only after confirming its address, date, booking and access; otherwise return after the harbor.",
+    "ko": "이 일정에 확정한 과수원·수확 시기는 없습니다. 업체 주소·운영일·예약·접근을 확인한 경우에만 추가하고, 아니면 포구 방문 후 돌아가세요.",
+    "ja": "この旅程で特定の果樹園・収穫期は確認していません。住所・営業日・予約・アクセスが確認できた場合だけ追加し、それ以外は港から戻ります。",
+    "zh": "本行程尚未确认具体果园或采摘季节。确认地址、日期、预约和交通后才添加，否则港口参观后返程。",
+    "es": "No hay huerto ni temporada de cosecha confirmados para este itinerario. Añade uno solo tras confirmar dirección, fecha, reserva y acceso; si no, regresa tras el puerto."
+  },
+  "return": {
+    "en": "Return transfer buffer",
+    "ko": "귀환 이동 여유 시간",
+    "ja": "帰路の移動に余裕を",
+    "zh": "预留返程时间",
+    "es": "Margen para el regreso"
+  },
+  "returnNote": {
+    "en": "Keep this block for the return journey. Check the last ferry or train that applies to your trip and arrange the final transfer; do not add another attraction until the return is secured.",
+    "ko": "귀환을 위해 비워 둔 시간입니다. 해당 여정의 마지막 배·열차와 역까지 이동을 확인하고, 귀환이 확보되기 전에는 추가 관광지를 넣지 마세요.",
+    "ja": "帰路のために空けた時間です。利用する最終便・列車と駅までの移動を確認し、帰路が確保できるまで観光地を追加しないでください。",
+    "zh": "此时段留给返程。确认本次行程的末班船或列车及到站交通，在返程落实前不要再加景点。",
+    "es": "Reserva este bloque para volver. Comprueba el último ferry o tren que necesites y el traslado final; no añadas visitas hasta tener resuelto el regreso."
+  },
+  "shopping": {
+    "en": "Optional shopping before departure",
+    "ko": "출발 전 선택 쇼핑",
+    "ja": "出発前の任意の買い物",
+    "zh": "出发前可选购物",
+    "es": "Compras opcionales antes de salir"
+  },
+  "shoppingNote": {
+    "en": "Keep only if luggage storage and airport transfer allow it. Verify shop hours and tax-refund eligibility on the purchase; neither is guaranteed by this itinerary.",
+    "ko": "짐 보관·공항 이동에 여유가 있을 때만 이용하세요. 매장 시간과 구매 건의 환급 자격은 별도 확인하며 이 일정에서 보장하지 않습니다.",
+    "ja": "荷物保管と空港への移動に余裕がある場合だけ利用。営業時間と購入品の免税条件は個別に確認し、この旅程では保証しません。",
+    "zh": "仅在行李寄存与机场交通时间充裕时安排。店铺营业时间及购物退税资格须另行确认，本行程不保证。",
+    "es": "Solo si el equipaje y el traslado al aeropuerto lo permiten. Verifica horario y elegibilidad de devolución de impuestos para tu compra; no están garantizados."
+  },
+  "coast": {
+    "en": "Optional coastal break",
+    "ko": "선택 해안 휴식",
+    "ja": "任意の海辺休憩",
+    "zh": "可选海边休息",
+    "es": "Descanso costero opcional"
+  },
+  "coastNote": {
+    "en": "Anmok is an optional separate transfer, not a verified walk from Jumunjin. Check the live route and return transport before adding it; this unpinned stop is not included in the map.",
+    "ko": "안목은 주문진에서 별도 이동하는 선택 방문이며 도보 구간으로 확인한 것이 아닙니다. 실시간 경로·귀환 교통을 확인한 뒤 추가하세요. 핀이 없는 이 구간은 지도에 포함되지 않습니다.",
+    "ja": "安木は注文津から別途移動する任意の訪問先で、確認済みの徒歩区間ではありません。現在の経路・帰りの交通を確認して追加。ピンのないこの訪問先は地図に含みません。",
+    "zh": "安木是从注文津另行乘车的可选地点，并非已核实步行段。确认实时路线及返程交通后再添加；此无标记地点不包含在地图内。",
+    "es": "Anmok requiere un traslado opcional independiente: no es un paseo verificado desde Jumunjin. Consulta ruta y regreso antes de añadirlo; esta parada sin pin no figura en el mapa."
+  },
+  "classicTip": {
+    "en": "Visit Bukchon’s restricted red zone only 10:00–17:00; follow closure notices. If closed, omit it and begin with your next open stop. Museum visits and hillside walks still require separate transport checks.",
+    "ko": "북촌 특별관리구역 레드존은 10:00–17:00에만 방문하고 휴무 공지를 따르세요. 닫혀 있으면 제외하고 다음 개방 장소부터 시작하세요. 박물관·언덕 구간은 별도로 교통을 확인해야 합니다.",
+    "ja": "北村のレッドゾーンは10:00–17:00のみ訪問し、休業案内に従います。閉鎖時は外し、次の開いている場所から開始。博物館や坂道への移動も個別に確認します。",
+    "zh": "北村红区仅在10:00–17:00访问，并遵守休息日公告。关闭时跳过，从下一个开放地点开始；博物馆和坡道段须另查交通。",
+    "es": "Visita la zona roja de Bukchon solo de 10:00 a 17:00 y respeta cierres. Si está cerrada, empieza en la siguiente parada abierta. Comprueba por separado los traslados al museo y las cuestas."
+  },
+  "trendingTip": {
+    "en": "Seoul Forest, COEX and Yeouido are separate districts, not one walking route. In rain or when late, choose one indoor stop instead of crossing the city for every stop. Ssangmun remains a lived neighborhood.",
+    "ko": "서울숲·COEX·여의도는 서로 다른 권역이며 하나의 도보 코스가 아닙니다. 비가 오거나 늦으면 실내 한 곳을 선택해 횡단 이동을 줄이세요. 쌍문은 주민이 사는 동네입니다.",
+    "ja": "ソウルの森・COEX・汝矣島は別地区で、一続きの徒歩ルートではありません。雨や遅い出発では屋内の一か所を選んで横断移動を減らします。双門は生活の場です。",
+    "zh": "首尔森林、COEX和汝矣岛属不同片区，并非一条步行路线。下雨或晚出发时选一个室内地点，减少跨城移动；双门仍是居民生活区。",
+    "es": "Seoul Forest, COEX y Yeouido son distritos distintos, no un paseo continuo. Con lluvia o retraso, elige una visita interior y evita cruzar toda la ciudad. Ssangmun sigue siendo residencial."
+  },
+  "jejuTip": {
+    "en": "The east, west, inland and south days are separate driving/transfer plans. Confirm a vehicle or return transport for each day. In strong wind, omit the coast or summit rather than substituting an unverified trail. Gwangnyeong’s unverified village pin is excluded.",
+    "ko": "동·서·중산간·남쪽 일정은 각각 차량·이동 계획이 필요합니다. 매일 차량 또는 귀환 교통을 확보하세요. 강풍이면 미확인 길로 우회하지 말고 해안·정상 방문을 제외하세요. 근거가 불충분한 광령리 마을 핀은 제외했습니다.",
+    "ja": "東・西・内陸・南の各日は別の車両・移動計画が必要です。毎日の車両または帰路を確保。強風時は未確認の道に替えず海岸・山頂を外します。未確認の光令里のピンは除外しました。",
+    "zh": "东、西、内陆及南部各天须单独安排车辆与交通，并落实每天返程。强风时取消海岸或登顶，不改走未核实小径。已移除依据不足的光令里村标记。",
+    "es": "Los días del este, oeste, interior y sur necesitan traslados independientes. Asegura vehículo o regreso cada día. Con viento fuerte, omite costa o cima sin improvisar senderos. Se excluye el pin no verificado de Gwangnyeong."
+  },
+  "healingTip": {
+    "en": "Forest, temple and coast visits are separate transfers. Confirm forest access and the summit’s seasonal hours before departure. Treat sunset as a weather-dependent option, not the fixed time printed in the itinerary.",
+    "ko": "숲·사찰·해안은 별도 이동 구간입니다. 숲 접근과 성산 정상의 계절별 시간을 출발 전에 확인하세요. 일몰은 표시 시각에 보장되는 일정이 아니라 날씨에 따른 선택입니다.",
+    "ja": "森・寺・海岸は別途移動が必要。森へのアクセスと山頂の季節別時間を出発前に確認。夕日は記載時刻で保証されるものではなく、天候次第の選択肢です。",
+    "zh": "森林、寺庙与海岸之间须另行乘车。出发前确认森林入口及山顶季节开放时间；日落取决于天气，不保证与表中时刻一致。",
+    "es": "Bosque, templo y costa requieren traslados separados. Confirma acceso y horario estacional de la cima antes de salir. La puesta de sol depende del clima, no de la hora propuesta."
+  },
+  "foodTip": {
+    "en": "Markets provide culinary context, not proof that the competition filmed there. Build the chef day around one confirmed booking, its actual branch and menu price. Do not book two tasting menus just to fill this timeline.",
+    "ko": "시장은 음식 문화를 연결하는 장소이며 경연 촬영장으로 인증한 것이 아닙니다. 셰프 방문일은 실제 지점·메뉴 가격을 확인한 예약 한 건을 중심으로 재배치하세요. 시간표를 채우려고 코스 요리 두 끼를 예약할 필요는 없습니다.",
+    "ja": "市場は食文化の背景であり、番組の撮影証明ではありません。シェフの店の日は店舗・価格を確認した一件の予約を中心に調整。時間表を埋めるためにコース料理を二食予約する必要はありません。",
+    "zh": "市场提供饮食文化背景，并非节目在此拍摄的证明。主厨餐厅日以一项已确认分店、菜单价格的预约为核心；不必为填满时间表预订两顿套餐。",
+    "es": "Los mercados aportan contexto gastronómico, no prueba de rodaje del concurso. Organiza el día de chef alrededor de una reserva, su sucursal y precio real. No reserves dos menús degustación para llenar el horario."
+  },
+  "daytripTip": {
+    "en": "Suwon and Gapyeong are two separate return trips from Seoul. Check your actual train, local bus/taxi and ferry connections. Keep the afternoon after Nami for returning; extra gardens are not included as a verified bus loop.",
+    "ko": "수원과 가평은 서울에서 각각 왕복하는 별도 여행입니다. 실제 열차·현지 버스나 택시·배편을 확인하세요. 남이섬 이후 오후는 귀환에 남겨 두며 추가 정원은 검증된 순환버스 일정으로 포함하지 않습니다.",
+    "ja": "水原と加平はソウルから別々に往復する旅です。実際の列車・現地バスやタクシー・船を確認。南怡島後の午後は帰路に残し、庭園を確認済みの周遊バス日程として追加しません。",
+    "zh": "水原与加平为从首尔分别往返的两次旅行。核实列车、当地巴士或出租车及船班；南怡岛后下午留给返程，不将额外花园视为已核实环线巴士行程。",
+    "es": "Suwon y Gapyeong son dos excursiones independientes de ida y vuelta desde Seúl. Comprueba tren, autobús/taxi local y ferry. Deja la tarde tras Nami para volver; no incluimos jardines como circuito de autobús verificado."
+  },
+  "gangwonTip": {
+    "en": "Coast and mountain stops require regional transfers beyond the KTX. Arrange pickup and return before leaving the station. With high waves, ice or gondola suspension, omit the affected stop; do not enter a closed breakwater.",
+    "ko": "해안·산간은 KTX 이후에도 지역 이동이 필요합니다. 역을 떠나기 전에 픽업·귀환을 정하세요. 높은 파도·결빙·곤돌라 중단 시 해당 방문을 제외하고 통제된 방파제에는 들어가지 마세요.",
+    "ja": "海岸・山間部へはKTX到着後も地域内移動が必要。駅を離れる前に迎えと帰路を確保。高波・凍結・ゴンドラ運休時は該当先を外し、閉鎖防波堤に入らないでください。",
+    "zh": "海岸及山区在KTX到站后仍需当地交通。离站前安排接送与返程。大浪、结冰或缆车停运时取消对应地点，勿进入封闭防波堤。",
+    "es": "Costa y montaña requieren transporte regional después del KTX. Acuerda recogida y regreso antes de dejar la estación. Con oleaje, hielo o teleférico suspendido, omite esa visita y respeta cierres del espigón."
+  },
+  "firstTip": {
+    "en": "Keep the Suwon return fare separate; a Seoul pass does not automatically cover every leg. On flight day, remove COEX unless airport travel and check-in leave enough margin. Bukchon’s restricted zone starts at 10:00.",
+    "ko": "수원 왕복 운임은 별도 확인하세요. 서울 교통패스가 모든 구간을 자동 포함하지 않습니다. 항공 출발일에는 공항 이동·체크인 여유가 확보된 경우에만 COEX를 남기세요. 북촌 제한 구역 방문은 10:00부터입니다.",
+    "ja": "水原往復の運賃は別途確認。ソウルのパスが全区間を自動でカバーするわけではありません。搭乗日は空港移動とチェックインに余裕がある場合だけCOEXへ。北村の制限区域は10:00からです。",
+    "zh": "水原往返票价须另查，首尔交通通票不自动涵盖所有路段。航班出发日仅在机场交通及值机时间充裕时保留COEX；北村限制区10:00起可访问。",
+    "es": "Comprueba aparte la tarifa a Suwon: un pase de Seúl no cubre automáticamente cada tramo. El día del vuelo, omite COEX salvo que sobre margen para aeropuerto y facturación. La zona restringida de Bukchon abre a las 10:00."
+  },
+  "classicSummary": {
+    "en": "Three days linking palace walls, markets and hillside views. Each place separates screen evidence from cultural context.",
+    "ko": "궁궐 담장·시장·언덕 전망을 연결한 3일입니다. 장소별 촬영 근거와 문화적 맥락을 구분해 안내합니다.",
+    "ja": "宮殿の塀・市場・丘の眺めを結ぶ3日間。各地の撮影根拠と文化的な背景を区別します。",
+    "zh": "三天串联宫墙、市场与山坡景色，逐地点区分拍摄依据和文化背景。",
+    "es": "Tres días entre muros, mercados y miradores, distinguiendo evidencia de rodaje y contexto cultural en cada lugar."
+  },
+  "trendingSummary": {
+    "en": "Two days connecting Seoul Forest, modern Seoul and northern neighborhoods, with transport between districts.",
+    "ko": "서울숲·현대 서울·북부 동네를 권역 간 교통으로 연결하는 2일입니다.",
+    "ja": "ソウルの森・現代的なソウル・北部の街を地区間の交通で結ぶ2日間。",
+    "zh": "两天连接首尔森林、现代首尔与北部街区，片区之间须乘车。",
+    "es": "Dos días entre Seoul Forest, el Seúl moderno y los barrios del norte, con traslados entre distritos."
+  },
+  "jejuSummary": {
+    "en": "Four days pairing the confirmed Seongsan filming location with coastal and cultural visits. Not every stop is a Tangerines filming location.",
+    "ko": "촬영이 확인된 성산일출봉에 해안·문화 방문을 더한 4일입니다. 모든 장소가 폭싹 속았수다 촬영지는 아닙니다.",
+    "ja": "撮影地として確認された城山日出峰に海岸・文化の訪問を組み合わせる4日間。全てが「おつかれさま」のロケ地ではありません。",
+    "zh": "四天以已确认的城山日出峰拍摄地搭配海岸与文化体验，并非每站都是《苦尽甘来遇见你》拍摄地。",
+    "es": "Cuatro días combinando Seongsan, lugar de rodaje confirmado, con costa y cultura. No todas las paradas son escenarios de Tangerines."
+  },
+  "healingSummary": {
+    "en": "Three days through forest, temple and coast, following each place’s stated connection to the dramas and access conditions.",
+    "ko": "장소별 작품 연결 근거와 방문 조건을 따라 숲·사찰·해안을 만나는 3일입니다.",
+    "ja": "各地の作品との関係と訪問条件を確認しながら森・寺・海岸を巡る3日間。",
+    "zh": "三天游览森林、寺庙与海岸，依各地点注明的作品关系和访问条件安排行程。",
+    "es": "Tres días entre bosque, templo y costa, según la relación documentada con las series y las condiciones de visita."
+  },
+  "foodSummary": {
+    "en": "Market culture first; chef dining only with a confirmed booking. Use this three-day framework around the table you actually secure.",
+    "ko": "시장 문화를 먼저 만나고 예약이 확정된 경우에 셰프 식당을 더합니다. 실제 확보한 식사를 기준으로 조정하는 3일 구성입니다.",
+    "ja": "市場の食文化を先に楽しみ、予約確定時だけシェフの店へ。実際に取れた席を中心に調整する3日間の枠組みです。",
+    "zh": "先体验市场饮食文化，确认订位后再安排主厨餐厅。以实际订到的餐位调整三天框架。",
+    "es": "Primero la cultura del mercado; restaurantes de chef solo con reserva. Ajusta este esquema de tres días a la mesa que consigas."
+  },
+  "daytripSummary": {
+    "en": "Separate Seoul return trips for Suwon’s streets and Nami Island. Check local connections rather than treating both as one circuit.",
+    "ko": "수원 골목과 남이섬을 서울에서 각각 왕복합니다. 하나의 순환 코스로 보지 말고 현지 연결 교통을 확인하세요.",
+    "ja": "水原の街と南怡島をソウルから別々に往復。一つの周遊ルートと考えず、現地交通を確認します。",
+    "zh": "从首尔分别往返水原街区和南怡岛；请确认当地接驳，不将两者视为同一环线。",
+    "es": "Dos idas y vueltas desde Seúl: calles de Suwon e isla Nami. Comprueba los enlaces locales; no es un circuito único."
+  },
+  "gangwonSummary": {
+    "en": "A coastal day and a mountain day with regional transfers. Access depends on sea conditions, weather and facility operation.",
+    "ko": "지역 이동으로 연결하는 해안 하루·산간 하루입니다. 파도·날씨·시설 운영에 따라 방문 여부를 정하세요.",
+    "ja": "地域交通で結ぶ海岸の一日と山間の一日。波・天候・施設運営に応じて訪問を判断します。",
+    "zh": "一天海岸、一天山区，须安排当地接驳；根据海况、天气和设施运营决定是否前往。",
+    "es": "Un día de costa y otro de montaña con traslados regionales; la visita depende del mar, el clima y las instalaciones."
+  },
+  "firstSummary": {
+    "en": "Five flexible days mixing Seoul neighborhoods with a separate Suwon day trip. Arrival and flight-day plans depend on your actual transport.",
+    "ko": "서울 동네와 수원 당일치기를 묶은 유연한 5일입니다. 도착일·항공 출발일은 실제 교통편에 맞춰 조정하세요.",
+    "ja": "ソウルの街と水原日帰りを組み合わせる柔軟な5日間。到着日と搭乗日は実際の交通に合わせて調整します。",
+    "zh": "灵活的五天首尔街区与水原一日游；抵达日及航班出发日按实际交通调整。",
+    "es": "Cinco días flexibles entre barrios de Seúl y una excursión independiente a Suwon. Ajusta llegada y último día a tu transporte real."
+  },
+  "westTheme": {
+    "en": "West coast — an editorial pairing",
+    "ko": "서해안 — 편집자가 연결한 방문",
+    "ja": "西海岸・編集上の組み合わせ",
+    "zh": "西海岸——编辑搭配",
+    "es": "Costa oeste: selección editorial"
+  },
+  "foodDay2": {
+    "en": "One booked table, then a flexible afternoon",
+    "ko": "예약 식사 한 곳·유연한 오후",
+    "ja": "一件の予約と自由な午後",
+    "zh": "一项订位与弹性下午",
+    "es": "Una reserva y una tarde flexible"
+  },
+  "foodDay3": {
+    "en": "Yongsan — a flexible neighbourhood meal",
+    "ko": "용산 — 예약에 매이지 않는 동네 식사",
+    "ja": "龍山 — 柔軟な街の食事",
+    "zh": "龙山——灵活的街区用餐",
+    "es": "Yongsan — comida flexible en el barrio"
+  }
+}

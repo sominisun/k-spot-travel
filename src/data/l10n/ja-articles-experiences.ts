@@ -341,7 +341,7 @@ export const jaArticlesExperiences: Record<string, ArticleL10n> = {
   "seoul-after-dark": {
     title: "日が暮れたソウル：ノレバン、夜市、午前2時の街",
     excerpt:
-      "ドラマが「眠らない街」と呼ぶその街の実地検証版：コインカラオケのマナー、午前3時の東大門、ポジャンマチャ、フォトブース — そして地下鉄が終わった後の帰り方。",
+      "カラオケ・市場・フォトブースでソウルの夜を計画し、地下鉄終了後の帰り方も確認しましょう。K-SPOTの現地訪問記ではなく編集ガイドです。",
     sections: [
       {
         heading: "夜こそが旅程",

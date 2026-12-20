@@ -1,3 +1,6 @@
+import { JourneyNextSteps } from "@/components/JourneyNextSteps";
+import { pageMetadata } from "@/lib/page-metadata";
+import { localizeKoreaLens } from "@/lib/localize-korea-lens";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -8,6 +11,7 @@ import {
   allShows,
   geoOf,
   getShow,
+  imageSlugForShow,
   OTT_LABELS,
   restaurantsInRegion,
   routesForShow,
@@ -28,6 +32,7 @@ import {
   EditorialPolaroid,
 } from "@/components/EditorialDetail";
 import { getKoreaLens } from "@/data/korea-lens";
+import { VisitDecisionBrief } from "@/components/VisitDecisionBrief";
 
 export function generateStaticParams() {
   return LOCALES.flatMap((locale) =>
@@ -44,10 +49,11 @@ export async function generateMetadata({
   const { slug } = await params;
   const source = getShow(slug);
   if (!source) return {};
-  const koreaLens = getKoreaLens(slug);
+  const baseLens = getKoreaLens(slug);
+  const koreaLens = baseLens ? localizeKoreaLens(baseLens, locale) : undefined;
   if (koreaLens) {
     const show = lShow(source, locale);
-    return {
+    return pageMetadata(locale, `/shows/${slug}`, {
       title: `${show.title} — Korea Lens`,
       description: koreaLens.seo.description,
       keywords: koreaLens.seo.keywords,
@@ -55,13 +61,13 @@ export async function generateMetadata({
         canonical: `/${locale}/shows/${koreaLens.slug}`,
       },
       robots: koreaLens.status === "draft" ? { index: false, follow: true } : undefined,
-    };
+    });
   }
   const show = lShow(source, locale);
-  return {
+  return pageMetadata(locale, `/shows/${slug}`, {
     title: `${show.title} — ${dict.shows.filmingSpots}`,
     description: show.whyVisit,
-  };
+  });
 }
 
 export default async function ShowPage({
@@ -74,7 +80,8 @@ export default async function ShowPage({
   const source = getShow(slug);
   if (!source) notFound();
 
-  const koreaLens = getKoreaLens(slug);
+  const baseLens = getKoreaLens(slug);
+  const koreaLens = baseLens ? localizeKoreaLens(baseLens, locale) : undefined;
   const show = lShow(source, locale);
   if (koreaLens) {
     return (
@@ -85,6 +92,9 @@ export default async function ShowPage({
           displayTitle={show.title}
           alternateTitle={show.koreanTitle}
         />
+        <div className="mx-auto max-w-6xl px-5 pb-8">
+          <JourneyNextSteps locale={locale} routes={routesForShow(slug).map(route => route.slug)} guides={["how-to-plan-kdrama-trip", "best-time-to-visit-korea"]} />
+        </div>
         <JsonLd
           data={{
             "@context": "https://schema.org",
@@ -153,7 +163,7 @@ export default async function ShowPage({
             <Pill tone="celadon">{dict.common.evergreen}</Pill>
           )}
           {show.ott.map((o) => (
-            <Pill key={o}>{OTT_LABELS[o]}</Pill>
+            <Pill key={o}>{show.ottLabel ?? OTT_LABELS[o]}</Pill>
           ))}
           {show.genres.map((g) => (
             <Pill key={g}>{g}</Pill>
@@ -167,9 +177,11 @@ export default async function ShowPage({
         <p className="mt-4 text-lg leading-relaxed text-ink-soft">{show.synopsis}</p>
       </EditorialDetailHeader>
 
+      <VisitDecisionBrief slug={slug} locale={locale} />
+
       <EditorialPolaroid className="mt-7">
         <SourcedImage
-          slug={show.filmingSpots[0]?.spotSlug ?? show.slug}
+          slug={imageSlugForShow(show)}
           alt={`${show.title} filming location`}
           ratio="aspect-[2/1]"
           priority
@@ -289,6 +301,7 @@ export default async function ShowPage({
       </p>
       </div>
 
+      <JourneyNextSteps locale={locale} guides={["how-to-plan-kdrama-trip", "best-time-to-visit-korea"]} />
       <JsonLd
         data={{
           "@context": "https://schema.org",

@@ -1,3 +1,5 @@
+import screenExpansion from "./screen-travel-expansion.json";
+
 export type KoreaLensTheme =
   | "city"
   | "coast"
@@ -33,6 +35,7 @@ export type KoreaLensRegion =
   | "incheon"
   | "gyeonggi"
   | "gangwon"
+  | "chungcheong"
   | "jeolla"
   | "gyeongsang";
 
@@ -53,6 +56,13 @@ export interface KoreaLensProfile {
 export const KOREA_LENS_PROFILE_VERSION = 1;
 
 export const KOREA_LENS_PROFILES: KoreaLensProfile[] = [
+  { slug: "bts-arirang", imageSlug: "gwanghwamun-square", themes: ["music", "city", "heritage"], moods: ["energetic", "curious"], pace: "balanced", regions: ["seoul"], note: { en: "Gwanghwamun Square from street level and the museum roof.", ko: "광화문광장과 대한민국역사박물관 옥상에서 만나는 서울." } },
+  { slug: "perfect-crown", imageSlug: "awon-hanok", themes: ["romance", "heritage", "craft"], moods: ["romantic", "reflective"], pace: "slow", regions: ["jeolla"], note: { en: "Awon and Oseong Hanok Village from Jeonju.", ko: "전주에서 출발하는 아원고택과 오성한옥마을 산책." } },
+  { slug: "moving", imageSlug: "bulgwangcheon-stream", themes: ["family", "community", "city"], moods: ["reflective", "healing"], pace: "slow", regions: ["seoul"], note: { en: "Choose one everyday Seoul neighborhood, with its own station return and transparent budget.", ko: "일상 속 서울 한 동네를 고르고, 같은 역으로 돌아오는 길과 예산까지 확인하세요." } },
+  { slug: "pachinko", imageSlug: "sunshine-studio", themes: ["family", "heritage", "craft"], moods: ["reflective", "nostalgic"], pace: "balanced", regions: ["chungcheong"], note: { en: "A Nonsan period-set visit with a named Pachinko connection, return rail and local transfer budget.", ko: "파친코 양복점과 연결되는 논산 시대극 세트 방문. 왕복 열차와 현지 이동 예산을 먼저 준비합니다." } },
+  { slug: "vincenzo", imageSlug: "sewoon-sangga", themes: ["community", "city", "society"], moods: ["curious", "intense"], pace: "balanced", regions: ["seoul"], note: { en: "The confirmed Geumga exterior and an optional local market meal, with a shorter return.", ko: "실제 금가프라자 외관과 선택 가능한 시장 식사, 짧게 돌아오는 대안." } },
+  { slug: "winter-sonata", imageSlug: "nami-island", themes: ["romance", "nostalgia"], moods: ["romantic", "nostalgic"], pace: "slow", regions: ["gangwon"], note: { en: "Nami’s tree lanes, a meal and a planned return ferry; keep the island separate from Yongpyong.", ko: "남이섬 가로수길과 식사, 돌아오는 배까지. 용평은 별도의 여행으로 구분합니다." } },
+  ...screenExpansion.works.map((work) => ({ slug: work.slug, imageSlug: work.spotSlugs[0], themes: work.themes, moods: work.moods, pace: work.pace, regions: work.regions, note: { en: work.whyVisit, ko: work.noteKo } })) as KoreaLensProfile[],
   {
     slug: "when-life-gives-you-tangerines",
     imageSlug: "seongsan-ilchulbong",

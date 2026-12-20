@@ -1,3 +1,4 @@
+import { taiwanCopy } from "@/i18n/traditional";
 import type { Locale } from "@/i18n/config";
 
 // "Now in Seoul" — stable editor's picks (no fabricated dates), 5 languages.
@@ -94,7 +95,27 @@ const PICKS: Record<Locale, SeasonalPick[]> = {
       note: "K-美妆与时尚品牌最先在这里试水最新概念店 — 韩剧把这里选角为「创意首尔」。",
       href: "/guide/seoul-neighborhoods-for-fans",
     },
-  ],
+  ], "zh-hant": taiwanCopy([
+    {
+      title: "HiKR Ground — K-内容体验馆",
+      area: "钟路区（韩国观光公社）",
+      note: "观光公社运营的免费 K-文化体验空间：以韩剧为主题的媒体艺术与大型制作公司的轮换联名展。",
+      href: "https://chinese.visitkorea.or.kr/",
+      external: true,
+    },
+    {
+      title: "盘浦月光彩虹喷泉",
+      area: "盘浦汉江公园",
+      note: "无数韩剧中客串出镜的大桥喷泉秀 — 温暖季节的夜晚上演（出发前查好时间）。",
+      href: "/map",
+    },
+    {
+      title: "圣水旗舰店与快闪街区",
+      area: "圣水洞",
+      note: "K-美妆与时尚品牌最先在这里试水最新概念店 — 韩剧把这里选角为「创意首尔」。",
+      href: "/guide/seoul-neighborhoods-for-fans",
+    },
+  ]),
   es: [
     {
       title: "HiKR Ground — sala de experiencias K-content",

@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import { localeParams, resolveLocale } from "@/lib/page-utils";
 import { allArticles } from "@/lib/data";
@@ -14,8 +15,8 @@ export async function generateMetadata({
 }: {
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const { dict } = await resolveLocale(params);
-  return { title: dict.guide.title, description: dict.guide.sub };
+  const { locale, dict } = await resolveLocale(params);
+  return pageMetadata(locale, `/guide`, { title: dict.guide.title, description: dict.guide.sub });
 }
 
 export default async function GuidePage({
@@ -28,7 +29,7 @@ export default async function GuidePage({
 
   return (
     <div className="mx-auto max-w-4xl px-4 py-10">
-      <SectionHeading title={dict.guide.title} />
+      <SectionHeading as="h1" title={dict.guide.title} />
       <p className="mt-2 max-w-2xl text-ink-soft">{dict.guide.sub}</p>
 
       {categories.map((cat) => (

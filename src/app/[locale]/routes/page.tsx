@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import { localeParams, resolveLocale } from "@/lib/page-utils";
 import { allRoutes } from "@/lib/data";
@@ -14,8 +15,8 @@ export async function generateMetadata({
 }: {
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const { dict } = await resolveLocale(params);
-  return { title: dict.routes.title, description: dict.routes.sub };
+  const { locale, dict } = await resolveLocale(params);
+  return pageMetadata(locale, `/routes`, { title: dict.routes.title, description: dict.routes.sub });
 }
 
 export default async function RoutesPage({
@@ -27,7 +28,7 @@ export default async function RoutesPage({
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-10">
-      <SectionHeading title={dict.routes.title} />
+      <SectionHeading as="h1" title={dict.routes.title} />
       <p className="mt-2 max-w-2xl text-ink-soft">{dict.routes.sub}</p>
       <div className="mt-8 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
         {allRoutes.map((route) => (

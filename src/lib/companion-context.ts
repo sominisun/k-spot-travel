@@ -15,12 +15,12 @@ export function sanitizeCompanionContext(value: unknown): CompanionClientContext
   return {
     path: typeof input.path === "string" && input.path.startsWith("/") ? input.path.slice(0, 240) : "/",
     savedIds: Array.isArray(input.savedIds)
-      ? input.savedIds.filter((item): item is string => typeof item === "string").slice(0, 20)
+      ? input.savedIds.filter((item): item is string => typeof item === "string" && item.length <= 100).slice(0, 20)
       : [],
     myLens: lens
       ? {
           selected: Array.isArray(lens.selected)
-            ? lens.selected.filter((item): item is string => typeof item === "string").slice(0, 5)
+            ? lens.selected.filter((item): item is string => typeof item === "string" && item.length <= 100).slice(0, 5)
             : [],
           resultId: typeof lens.resultId === "string" ? lens.resultId.slice(0, 80) : undefined,
         }

@@ -1,0 +1,482 @@
+{
+  "checkedAt": "2026-09-18",
+  "sources": [
+    {
+      "id": "moving-seoul",
+      "publisher": "Visit Seoul",
+      "title": "Moving: real Seoul and recommended neighborhoods",
+      "url": "https://english.visitseoul.net/hallyu/movingseoul_/44795",
+      "sourceTier": "A",
+      "sourceType": "filming",
+      "supports": [
+        "Moving: real Seoul and recommended neighborhoods"
+      ],
+      "accessedAt": "2026-09-18",
+      "language": "en"
+    },
+    {
+      "id": "vincenzo-building",
+      "publisher": "Visit Seoul",
+      "title": "Sewoon Cheonggye Shopping Center — Geumga Plaza",
+      "url": "https://english.visitseoul.net/PalaceArea/Sewoon-Cheonggye-Shopping-Center/ENP037890",
+      "sourceTier": "A",
+      "sourceType": "filming",
+      "supports": [
+        "Sewoon Cheonggye Shopping Center — Geumga Plaza"
+      ],
+      "accessedAt": "2026-09-18",
+      "language": "en"
+    },
+    {
+      "id": "vincenzo-seoul",
+      "publisher": "Visit Seoul",
+      "title": "Vincenzo filming locations in Seoul",
+      "url": "https://english.visitseoul.net/hallyu/Vincenzo-Netflix-Filming-Locations/ENN037860",
+      "sourceTier": "A",
+      "sourceType": "filming",
+      "supports": [
+        "Vincenzo filming locations in Seoul"
+      ],
+      "accessedAt": "2026-09-18",
+      "language": "en"
+    },
+    {
+      "id": "pachinko-studio",
+      "publisher": "Korea Tourism Organization",
+      "title": "Sunshine Studio: public period set",
+      "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=215640",
+      "sourceTier": "A",
+      "sourceType": "filming",
+      "supports": [
+        "Sunshine Studio: public period set"
+      ],
+      "accessedAt": "2026-09-18",
+      "language": "en"
+    },
+    {
+      "id": "nami-visitor",
+      "publisher": "Korea Tourism Organization",
+      "title": "Nami Island visitor information",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=111127",
+      "sourceTier": "A",
+      "sourceType": "place-operations",
+      "supports": [
+        "Nami Island visitor information"
+      ],
+      "accessedAt": "2026-09-18",
+      "language": "en"
+    },
+    {
+      "id": "nami-operator",
+      "publisher": "Nami Island",
+      "title": "Official admission including return regular ferry",
+      "url": "https://www.namisum.com/276",
+      "sourceTier": "A",
+      "sourceType": "place-operations",
+      "supports": [
+        "Official admission and booking"
+      ],
+      "accessedAt": "2026-09-18",
+      "language": "ko"
+    },
+    {
+      "id": "nami-screen",
+      "publisher": "Korea Tourism Organization",
+      "title": "100 Must-Visit Tourist Spots 2023–2024: Nami Island",
+      "url": "https://english.visitkorea.or.kr/public/asis/contents/travel/must100_2023/23-24_100must-visit_guide-eng.pdf",
+      "sourceTier": "A",
+      "sourceType": "filming",
+      "supports": [
+        "100 Must-Visit Tourist Spots 2023–2024: Nami Island"
+      ],
+      "accessedAt": "2026-09-18",
+      "language": "en"
+    },
+    {
+      "id": "woo-tree",
+      "publisher": "Korea Tourism Organization",
+      "title": "Bukbu-ri hackberry tree in Extraordinary Attorney Woo",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=187027",
+      "sourceTier": "A",
+      "sourceType": "filming",
+      "supports": [
+        "Bukbu-ri hackberry tree in Extraordinary Attorney Woo"
+      ],
+      "accessedAt": "2026-09-18",
+      "language": "en"
+    },
+    {
+      "id": "king-hotels",
+      "publisher": "Korea Tourism Organization",
+      "title": "King the Land: hotels and settings",
+      "url": "https://english.visitkorea.or.kr/svc/sp/HallyuNew/contentsView.do?dataSetId=70&vcontsId=198495",
+      "sourceTier": "A",
+      "sourceType": "filming",
+      "supports": [
+        "King the Land: hotels and settings"
+      ],
+      "accessedAt": "2026-09-18",
+      "language": "en"
+    },
+    {
+      "id": "inferno-resort",
+      "publisher": "Korea Tourism Organization",
+      "title": "Dating reality shows and Paradise City",
+      "url": "https://english.visitkorea.or.kr/svc/sp/HallyuNew/contentsView.do?dataSetId=70&vcontsId=249239",
+      "sourceTier": "A",
+      "sourceType": "filming",
+      "supports": [
+        "Dating reality shows and Paradise City"
+      ],
+      "accessedAt": "2026-09-18",
+      "language": "en"
+    },
+    {
+      "id": "paradise-operator",
+      "publisher": "Paradise City",
+      "title": "Official resort facilities and reservations",
+      "url": "https://www.p-city.com",
+      "sourceTier": "A",
+      "sourceType": "place-operations",
+      "supports": [
+        "Official resort facilities and reservations"
+      ],
+      "accessedAt": "2026-09-18",
+      "language": "en"
+    },
+    {
+      "id": "cloy-korea-archive",
+      "publisher": "Korea Tourism Organization",
+      "title": "Archived Korea filming-location tour (2024)",
+      "url": "https://english.visitkorea.or.kr/svc/thingsToGo/tvExhibit/tourGdsPrView.do?gdsId=2000025",
+      "sourceTier": "A",
+      "sourceType": "filming",
+      "supports": [
+        "Archived Korea filming-location tour (2024)"
+      ],
+      "accessedAt": "2026-09-18",
+      "language": "en"
+    },
+    {
+      "id": "seoul-subway-fare",
+      "publisher": "Seoul Metropolitan Government",
+      "title": "Subway fares from 28 June 2025",
+      "url": "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/",
+      "sourceTier": "A",
+      "sourceType": "place-operations",
+      "supports": [
+        "Subway fares from 28 June 2025"
+      ],
+      "accessedAt": "2026-09-18",
+      "language": "en"
+    },
+    {
+      "id": "nami-access",
+      "publisher": "Nami Island",
+      "title": "Official transport to the mainland wharf",
+      "url": "https://www.namisum.com/277",
+      "sourceTier": "A",
+      "sourceType": "place-operations",
+      "supports": [
+        "Official transport to the mainland wharf"
+      ],
+      "accessedAt": "2026-09-18",
+      "language": "ko"
+    },
+    {
+      "id": "itx-fare",
+      "publisher": "KORAIL",
+      "title": "ITX-Cheongchun fare table (XLSX)",
+      "url": "https://www.korail.com/file/cubedata/COMMON/jfile/202504/18/2025041819647674665130.xlsx",
+      "sourceTier": "A",
+      "sourceType": "place-operations",
+      "supports": [
+        "ITX-Cheongchun fare table (XLSX)"
+      ],
+      "accessedAt": "2026-09-18",
+      "language": "ko"
+    },
+    {
+      "id": "sunshine-operator",
+      "publisher": "Sunshine Studio",
+      "title": "Operator: Pachinko tailor shop, exhibitions, hours and closure FAQ",
+      "url": "https://www.sunshinestudio.co.kr/",
+      "sourceTier": "A",
+      "sourceType": "filming",
+      "supports": [
+        "Pachinko tailor-shop filming connection and recreated exhibition",
+        "10:00–18:00, last entry 17:30; FAQ Wednesday conflicts with dated city notice"
+      ],
+      "accessedAt": "2026-09-18",
+      "language": "ko"
+    },
+    {
+      "id": "sunshine-city",
+      "publisher": "Nonsan City",
+      "title": "Sunshine Studio visitor information",
+      "url": "https://www.nonsan.go.kr/tour/html/sub02/020408.html",
+      "sourceTier": "A",
+      "sourceType": "place-operations",
+      "supports": [
+        "Adult admission KRW 10,000",
+        "Thursday closure from 2025-04-01; conflicts with operator FAQ"
+      ],
+      "accessedAt": "2026-09-18",
+      "language": "ko"
+    },
+    {
+      "id": "nonsan-itx-fare",
+      "publisher": "KORAIL",
+      "title": "ITX-Maeum / Saemaeul standard fares effective 2026-09-01",
+      "url": "https://www.korail.com/file/cubedata/COMMON/jfile/202608/19/202608191a018b939e5970.xlsx",
+      "sourceTier": "A",
+      "sourceType": "place-operations",
+      "supports": [
+        "Yongsan–Nonsan KRW 20,200 one way; workbook route 2 row 19"
+      ],
+      "accessedAt": "2026-09-18",
+      "language": "ko"
+    },
+    {
+      "id": "nonsan-rail-times",
+      "publisher": "KORAIL",
+      "title": "Conventional train timetable effective 2026-09-01",
+      "url": "https://www.korail.com/file/cubedata/COMMON/jfile/202608/25/202608251a036890aa0430.xlsx",
+      "sourceTier": "A",
+      "sourceType": "place-operations",
+      "supports": [
+        "Direct Yongsan–Nonsan services; choose actual travel date in booking"
+      ],
+      "accessedAt": "2026-09-18",
+      "language": "ko"
+    },
+    {
+      "id": "dongdaemun-visitor",
+      "publisher": "Korea Tourism Organization",
+      "title": "Dongdaemun Shopping Complex location and station approach",
+      "url": "https://english1.visitkorea.or.kr/enu/ATR/SI_EN_3_6.jsp?cid=2419333",
+      "sourceTier": "A",
+      "sourceType": "place-operations",
+      "supports": [
+        "266 Jong-ro; Dongdaemun Station Lines 1/4, Exit 9",
+        "Separate location evidence; not proof of a Moving scene"
+      ],
+      "accessedAt": "2026-09-18",
+      "language": "en"
+    },
+    {
+      "id": "bulgwangcheon-visitor",
+      "publisher": "Visit Seoul",
+      "title": "Bulgwangcheon Stream: visitor approach",
+      "url": "https://english.visitseoul.net/nature/Bulgwangcheon-Stream/ENP002257",
+      "sourceTier": "A",
+      "sourceType": "place-operations",
+      "supports": [
+        "Eungam Line 6 Exit 4, about 185 m; stream reference, not exact filming position"
+      ],
+      "accessedAt": "2026-09-18",
+      "language": "en"
+    }
+  ],
+  "reviews": [
+    {
+      "slug": "vincenzo",
+      "priority": 1,
+      "scope": "half-day",
+      "hook": "Meet the real Geumga Plaza, then eat in the working city around it.",
+      "time": "2–3 hours locally; hotel travel extra",
+      "journey": "Euljiro 4-ga → Sewoon Cheonggye → Gwangjang Market → Jongno 5-ga",
+      "cost": "Public exterior visit. Adult transit-card base fare KRW 1,550 × two journeys = from KRW 3,100 (each within 10 km). Distance surcharges, card purchase and meals extra. No interior tour ticket is included.",
+      "planB": "Late or tired: keep the plaza exterior and finish at Euljiro 4-ga. In heavy rain, omit the exposed walk.",
+      "limit": "The Geumga exterior is Sewoon Cheonggye, 160 Cheonggyecheon-ro. The wider Sewoon complex is not one interchangeable film set.",
+      "whyVisit": "A compact Seoul visit connects the confirmed Geumga Plaza exterior with an optional market meal. The market is our cultural pairing, not a Vincenzo filming claim.",
+      "filmingSpots": [
+        {
+          "spotSlug": "sewoon-cheonggye",
+          "sceneNote": "Confirmed venue: Visit Seoul identifies this building as Geumga Plaza. View from permitted public areas; interiors and rooftop access are not promised."
+        },
+        {
+          "spotSlug": "gwangjang-market",
+          "sceneNote": "Cultural pairing for a meal after the plaza; not presented as a Vincenzo filming location."
+        }
+      ],
+      "sourceIds": [
+        "vincenzo-building",
+        "vincenzo-seoul",
+        "seoul-subway-fare"
+      ]
+    },
+    {
+      "slug": "winter-sonata",
+      "priority": 1,
+      "scope": "island-day",
+      "hook": "Keep the tree-lined first-love memory. Give the island its own day.",
+      "time": "3–4 hours on the island; Seoul and wharf transfers extra",
+      "journey": "Cheongnyangni → Gapyeong → mainland wharf → Nami → wharf → Gapyeong → Cheongnyangni",
+      "cost": "Adult regular admission KRW 19,000 includes the return regular ferry. ITX Cheongnyangni↔Gapyeong: KRW 5,700 × 2; admission + return rail = KRW 30,400. From Yongsan: KRW 6,900 × 2, total KRW 32,800. Station↔wharf, accommodation↔Seoul departure station, meals and activities extra.",
+      "planB": "Short visit: tree lanes and a warm drink, then return ferry. Heavy rain or ferry suspension: postpone the island rather than adding a distant resort.",
+      "limit": "Yongpyong is a separate mountain trip. Neither a Nami ticket nor the local visit allowance includes transport from Seoul.",
+      "whyVisit": "One island, time for lunch, and a planned return ferry: a useful Winter Sonata outing without a rushed checklist of unrelated attractions.",
+      "filmingSpots": [
+        {
+          "spotSlug": "nami-island",
+          "sceneNote": "Confirmed screen destination: tree-lined paths associated with Winter Sonata. Follow the current island visitor map for photo points."
+        },
+        {
+          "spotSlug": "yongpyong-resort",
+          "sceneNote": "Separate regional option in Pyeongchang; not a second stop on the Nami Island day."
+        }
+      ],
+      "sourceIds": [
+        "nami-screen",
+        "nami-visitor",
+        "nami-operator",
+        "nami-access",
+        "itx-fare"
+      ]
+    },
+    {
+      "slug": "moving",
+      "priority": 1,
+      "scope": "separate-stops",
+      "hook": "The family feeling stays with you. Choose a working market or a quiet stream.",
+      "time": "Market 60–90 min / stream 45–60 min locally; accommodation journeys extra",
+      "journey": "Dongdaemun Station → Shopping Complex neighborhood → Dongdaemun Station",
+      "cost": "No admission for the public walk. Adult transit-card base fare KRW 1,550 each way, KRW 3,100 for two rides; distance supplements extra. With optional food/drink KRW 10,000–20,000, plan from KRW 13,100–23,100. Food is an allowance, not a menu quote; shopping and card purchase extra.",
+      "planB": "Rain or a stream closure: do not enter the lower path. Keep the market option only if shops are open; otherwise postpone or return to your station.",
+      "limit": "The official Moving article’s market name, address and website do not fully agree. This market route uses the independently verified Dongdaemun Shopping Complex as a neighborhood visit, not a confirmed stall. Yongnidan-gil and private apartments are not part of either route.",
+      "whyVisit": "Find the everyday Seoul behind the superpowers: a market district with people at work, or the stream Visit Seoul connects to Doo-sik’s flight. Each choice returns to its own station.",
+      "filmingSpots": [
+        {
+          "spotSlug": "dongdaemun-market",
+          "sceneNote": "Visit Seoul connects the wider Dongdaemun market with Jae-man. Its address and linked complex do not match; this pin is a neighborhood anchor, not a verified scene."
+        },
+        {
+          "spotSlug": "bulgwangcheon-stream",
+          "sceneNote": "Visit Seoul names Bulgwangcheon for Doo-sik’s flight. The exact scene position is not established here."
+        }
+      ],
+      "sourceIds": [
+        "moving-seoul",
+        "dongdaemun-visitor",
+        "bulgwangcheon-visitor",
+        "seoul-subway-fare"
+      ]
+    },
+    {
+      "slug": "pachinko",
+      "priority": 1,
+      "scope": "regional-stop",
+      "hook": "Follow the craft and memory of Pachinko into a real period set—and know how you will get back.",
+      "time": "1½–2 hours on site; plan 8–10 hours from/to Yongsan with transfers",
+      "journey": "Yongsan → Nonsan Station → pre-arranged taxi → Sunshine Studio → Nonsan → Yongsan",
+      "cost": "Adult admission KRW 10,000 (Nonsan City). Standard ITX-Maeum/Saemaeul Yongsan–Nonsan KRW 20,200 each way; admission + return rail KRW 50,400. Taxi and food are extra; see the full budget below. This is not a package price.",
+      "planB": "Closed or restricted on your date: reschedule before traveling. Arriving late: use the focused visit only if admission and your booked return still fit; it does not shorten the rail journey.",
+      "limit": "Opening: 10:00–18:00, last admission 17:30. Closure sources conflict: the operator FAQ says Wednesday; Nonsan City says Thursday from 1 April 2025. Confirm your date and exhibition access with the operator (+82-1811-7057) before buying transport. Filming can restrict access.",
+      "whyVisit": "Sunshine Studio’s operator identifies the Pachinko tailor shop and its recreated exhibition. Use that specific connection to explore a period streetscape; this is not Sunja’s Yeongdo village or an untouched historic town.",
+      "filmingSpots": [
+        {
+          "spotSlug": "sunshine-studio",
+          "sceneNote": "The operator lists the tailor shop as a Pachinko filming location and its recreated exhibition. Confirm what is open on the day."
+        }
+      ],
+      "sourceIds": [
+        "pachinko-studio",
+        "sunshine-operator",
+        "sunshine-city",
+        "nonsan-itx-fare",
+        "nonsan-rail-times"
+      ]
+    },
+    {
+      "slug": "extraordinary-attorney-woo",
+      "priority": 2,
+      "scope": "short-stop",
+      "hook": "Visit the tree that mattered to the story, without making the village a theme park.",
+      "time": "30–45 minutes locally; transport extra",
+      "journey": "Changwon base → Bukbu-ri tree → prearranged return",
+      "cost": "KTO lists free admission. Budget separately for the outlying journey.",
+      "planB": "Avoid exposed paths in heavy rain. If the return transfer is uncertain, leave this stop for another day.",
+      "limit": "A rural tree stop alone is not a full-day product. Keep outside protection barriers and leave residential approaches clear.",
+      "whyVisit": "The protected Bukbu-ri hackberry gives the Sodeok-dong story a real place. Add it only when a Changwon journey and return transport fit your trip.",
+      "filmingSpots": [
+        {
+          "spotSlug": "changwon-hackberry-tree",
+          "sceneNote": "KTO identifies the tree featured in episodes 7 and 8. Protect the roots and respect the inhabited village."
+        }
+      ],
+      "sourceIds": [
+        "woo-tree"
+      ]
+    },
+    {
+      "slug": "king-the-land",
+      "priority": 3,
+      "scope": "reservation-led",
+      "hook": "Choose a real resort experience you can book, not a fictional hotel you can freely enter.",
+      "time": "Allow time according to the facility reservation",
+      "journey": "Paradise City, Incheon → your confirmed return transfer",
+      "cost": "Facility-specific reservation or ticket; no free access to rooms, pools or event spaces is implied.",
+      "planB": "Choose an indoor facility only after checking availability. An event closure does not guarantee another hotel area is accessible.",
+      "limit": "KTO identifies Paradise City with the anniversary celebration. The King Hotel combines locations; the former Aston House link is not retained without evidence.",
+      "whyVisit": "Visit the resort linked to King Hotel’s 100th-anniversary celebration. Book a meal, spa or stay that fits your day; free access to the event space is not guaranteed.",
+      "filmingSpots": [
+        {
+          "spotSlug": "paradise-city-incheon",
+          "sceneNote": "KTO connects Paradise City with the 100th-anniversary celebration. Confirm access and booking for the specific facility you want."
+        }
+      ],
+      "sourceIds": [
+        "king-hotels",
+        "paradise-operator"
+      ]
+    },
+    {
+      "slug": "singles-inferno",
+      "priority": 3,
+      "scope": "reservation-led",
+      "hook": "A Paradise City experience can be booked. The private island is not an open attraction.",
+      "time": "Depends on the booked resort facility; airport buffers extra",
+      "journey": "Paradise City → your accommodation or airport with a time buffer",
+      "cost": "Use the operator’s live price for the chosen facility; room, spa and dining access are separate.",
+      "planB": "If a facility is full, change the date or activity. Do not turn an unconfirmed island landing into the alternative.",
+      "limit": "Different seasons use different settings. Private-island landing and every on-screen room are not included in a resort visit.",
+      "whyVisit": "Experience the “Paradise” resort through a stay, meal or spa. Each facility needs its own booking; visiting the private “Inferno” island is not included.",
+      "filmingSpots": [
+        {
+          "spotSlug": "paradise-city-incheon",
+          "sceneNote": "KTO identifies Paradise City as a setting associated with the dating show. This does not mean every season or room was filmed here."
+        }
+      ],
+      "sourceIds": [
+        "inferno-resort",
+        "paradise-operator"
+      ]
+    },
+    {
+      "slug": "crash-landing-on-you",
+      "priority": 4,
+      "scope": "overseas",
+      "hook": "These saved screen memories are in Switzerland, outside your Korea day.",
+      "time": "Plan separately as a Switzerland trip",
+      "journey": "Iseltwald / Grindelwald, Switzerland — not a Korean local route",
+      "cost": "Swiss transport and venue prices require their own trip budget.",
+      "planB": "Keep these places as inspiration if you are visiting Korea only.",
+      "limit": "KTO’s Korea tour reference ended in 2024. It is evidence of a past offer, not a current bookable product or verified Korea itinerary.",
+      "whyVisit": "The existing places belong to the Swiss part of Crash Landing on You. They remain clearly marked as overseas inspiration, not a Korean day recommendation.",
+      "filmingSpots": [
+        {
+          "spotSlug": "iseltwald-pier",
+          "sceneNote": "Overseas inspiration: the Swiss lakeside location. Not part of a Korea route."
+        },
+        {
+          "spotSlug": "first-cliff-walk-grindelwald",
+          "sceneNote": "Overseas inspiration: a separate Swiss mountain visit. Check local transport and access independently."
+        }
+      ],
+      "sourceIds": [
+        "cloy-korea-archive"
+      ]
+    }
+  ]
+}

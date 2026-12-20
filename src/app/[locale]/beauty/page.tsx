@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { l } from "@/i18n/config";
@@ -19,8 +20,8 @@ export async function generateMetadata({
 }: {
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const { dict } = await resolveLocale(params);
-  return { title: dict.beauty.title, description: dict.beauty.sub };
+  const { locale, dict } = await resolveLocale(params);
+  return pageMetadata(locale, `/beauty`, { title: dict.beauty.title, description: dict.beauty.sub });
 }
 
 export default async function BeautyPage({
@@ -41,7 +42,7 @@ export default async function BeautyPage({
     <div className="mx-auto max-w-6xl px-4 py-10">
       <div className="grid items-center gap-8 lg:grid-cols-[7fr_5fr]">
         <div>
-          <SectionHeading title={dict.beauty.title} />
+          <SectionHeading as="h1" title={dict.beauty.title} />
           <p className="mt-2 max-w-2xl text-ink-soft">{dict.beauty.sub}</p>
           <div className="mt-5 flex flex-wrap gap-2">
             {guides.map((g) => (

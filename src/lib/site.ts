@@ -1,3 +1,5 @@
+import { adsenseClient } from "./adsense-config";
+
 export const SITE = {
   name: "K-SPOT Travel",
   slogan: "Your K-content is your Korea travel map",
@@ -11,7 +13,9 @@ export const COMMUNITY = {
 } as const;
 
 export const ADSENSE = {
-  client: process.env.NEXT_PUBLIC_ADSENSE_CLIENT ?? "",
+  client: adsenseClient(process.env.NEXT_PUBLIC_ADSENSE_CLIENT),
+  enabled: process.env.NEXT_PUBLIC_ADSENSE_ENABLED === "true",
+  cmpPublished: process.env.NEXT_PUBLIC_GOOGLE_CMP_PUBLISHED === "true",
   slotArticle: process.env.NEXT_PUBLIC_ADSENSE_SLOT_ARTICLE ?? "",
   slotList: process.env.NEXT_PUBLIC_ADSENSE_SLOT_LIST ?? "",
 } as const;

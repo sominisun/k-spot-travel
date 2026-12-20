@@ -66,6 +66,7 @@ export interface SavedKoreaLens {
   version: 1;
   selected: string[];
   resultId: string;
+  time?: "open" | "short" | "full-day";
   savedAt: string;
 }
 

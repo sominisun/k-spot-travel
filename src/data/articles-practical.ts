@@ -464,7 +464,7 @@ export const articles: Article[] = [
     related: [
       { label: "Photo etiquette at filming spots", href: "/guide/filming-location-photo-etiquette" },
       { label: "Neighborhoods where the rules matter", href: "/guide/seoul-neighborhoods-for-fans" },
-      { label: "Korean phrases for travelers", href: "/guide/korean-phrases-for-travelers" },
+      { label: "Korean phrases for travelers", href: "/guide/korea-travel-etiquette" },
     ],
   },
 ];
