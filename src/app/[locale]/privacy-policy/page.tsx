@@ -30,7 +30,7 @@ export default async function PrivacyPage({
     <div className="mx-auto max-w-3xl px-4 py-10">
       <SectionHeading as="h1" title={dict.legal.privacyTitle} />
       <p className="mt-2 text-sm text-ink-faint">
-        {legal.effectiveLabel}: 2026-09-21 · {SITE.name} ({SITE.url})
+        {legal.effectiveLabel}: 2026-12-20 · {SITE.name} ({SITE.url})
       </p>
       <div className="mt-6 space-y-8">
         {legal.privacy.map((s) => (

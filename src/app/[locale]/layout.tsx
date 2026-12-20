@@ -11,6 +11,7 @@ import { Footer } from "@/components/Footer";
 import { ChatDock } from "@/components/ChatDock";
 import { CookieConsent } from "@/components/CookieConsent";
 import { AnalyticsBridge } from "@/components/AnalyticsBridge";
+import { VisitAnalytics } from "@/components/VisitAnalytics";
 import { GoogleCmpBridge } from "@/components/GoogleCmpBridge";
 import { AdSenseBridge } from "@/components/AdSenseBridge";
 import { SITE_CAPABILITIES } from "@/lib/capabilities";
@@ -98,6 +99,7 @@ export default async function LocaleLayout({
           feedbackEnabled={SITE_CAPABILITIES.chatFeedback}
         />
         <AnalyticsBridge />
+        <VisitAnalytics />
         <CookieConsent locale={locale} />
       </body>
     </html>
