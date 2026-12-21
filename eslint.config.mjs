@@ -11,6 +11,9 @@ const eslintConfig = defineConfig([
     ".next/**",
     "out/**",
     "build/**",
+    // Local, gitignored browser/PDF QA artifacts are not application source.
+    "tmp/**",
+    "**/._*",
     "next-env.d.ts",
   ]),
 ]);

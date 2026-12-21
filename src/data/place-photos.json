@@ -1,0 +1,215 @@
+{
+  "ahopsan-forest": {
+    "url": "/photos/catalog/ahopsan-forest.jpg",
+    "page": "https://www.nculture.org/cul/localCultureDetail.do?contentType=G&targetId=2385686",
+    "artist": "한국관광공사",
+    "provider": "VisitKorea",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+    "title": "아홉산숲",
+    "alt": "Stone steps and the signed entrance to Ahopsan Forest",
+    "objectPosition": "50% 50%",
+    "gallery": [
+      "ahopsan-forest-bamboo"
+    ]
+  },
+  "byukchoji-gardens": {
+    "url": "/photos/catalog/byukchoji-gardens.jpg",
+    "page": "https://www.nculture.org/cul/localCultureDetail.do?contentType=G&targetId=128626",
+    "artist": "한국관광공사",
+    "provider": "VisitKorea",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+    "title": "벽초지수목원",
+    "alt": "Landscaped garden and fountain at Byukchoji Gardens",
+    "objectPosition": "50% 50%"
+  },
+  "goseong-five-day-market": {
+    "url": "/photos/catalog/goseong-five-day-market.jpg",
+    "page": "https://www.nculture.org/cul/localCultureDetail.do?contentType=G&targetId=132159",
+    "artist": "한국관광공사",
+    "provider": "VisitKorea",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+    "title": "고성오일시장",
+    "alt": "Roofed aisle and empty stalls inside Goseong Five-Day Market",
+    "objectPosition": "50% 50%",
+    "photoNote": "Market hall between trading days; stalls vary by market day."
+  },
+  "handam-coastal-trail": {
+    "url": "/photos/catalog/handam-coastal-trail.jpg",
+    "page": "https://www.nculture.org/cul/localCultureDetail.do?contentType=G&targetId=2930935",
+    "artist": "한국관광공사",
+    "provider": "VisitKorea",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+    "title": "한담해안산책로",
+    "alt": "Sea and sunset viewed from the Handam coast",
+    "objectPosition": "50% 50%",
+    "photoNote": "Coastal scenery at Handam; not an entrance or walking-route diagram."
+  },
+  "hocheon-cultural-platform": {
+    "url": "/photos/catalog/hocheon-cultural-platform.jpg",
+    "page": "https://www.nculture.org/cul/localCultureDetail.do?contentType=G&targetId=3014434",
+    "artist": "한국관광공사",
+    "provider": "VisitKorea",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+    "title": "호천문화플랫폼",
+    "alt": "Shelters, steps and viewing deck at Hocheon Cultural Platform",
+    "objectPosition": "50% 50%",
+    "photoNote": "Public Hocheon Cultural Platform; not the private filming rooftop."
+  },
+  "igari-anchor-observatory": {
+    "url": "/photos/catalog/igari-anchor-observatory.jpg",
+    "page": "https://www.nculture.org/cul/localCultureDetail.do?contentType=G&targetId=2708154",
+    "artist": "한국관광공사",
+    "provider": "VisitKorea",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+    "title": "이가리 닻 전망대",
+    "alt": "Igari Anchor Observatory boardwalk projecting above the sea",
+    "objectPosition": "50% 50%"
+  },
+  "korean-stone-art-museum": {
+    "url": "/photos/catalog/korean-stone-art-museum.jpg",
+    "page": "https://www.nculture.org/cul/localCultureDetail.do?contentType=G&targetId=2372228",
+    "artist": "한국관광공사",
+    "provider": "VisitKorea",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+    "title": "우리옛돌박물관",
+    "alt": "Korean Stone Art Museum building and surrounding sculpture grounds",
+    "objectPosition": "50% 50%",
+    "photoNote": "Museum exterior and grounds; not a drama still."
+  },
+  "paradise-city-incheon": {
+    "url": "/photos/catalog/paradise-city-incheon.jpg",
+    "page": "https://www.nculture.org/cul/localCultureDetail.do?contentType=G&targetId=2932001",
+    "artist": "한국관광공사",
+    "provider": "VisitKorea",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+    "title": "파라다이스시티",
+    "alt": "Paradise City hotel buildings and outdoor pool complex",
+    "objectPosition": "50% 50%",
+    "photoNote": "Resort overview; access to pools and facilities is separate."
+  },
+  "sabang-memorial-park": {
+    "url": "/photos/catalog/sabang-memorial-park.jpg",
+    "page": "https://www.nculture.org/cul/localCultureDetail.do?contentType=G&targetId=2406101",
+    "artist": "한국관광공사",
+    "provider": "VisitKorea",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+    "title": "사방기념공원",
+    "alt": "Boat on the hill above the sea at Sabang Memorial Park",
+    "objectPosition": "50% 50%"
+  },
+  "sinchang-windmill-coastal-road": {
+    "url": "/photos/catalog/sinchang-windmill-coastal-road.jpg",
+    "page": "https://www.nculture.org/cul/localCultureDetail.do?contentType=G&targetId=2663250",
+    "artist": "한국관광공사",
+    "provider": "VisitKorea",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+    "title": "신창풍차해안도로",
+    "alt": "Wind turbines, coast and road at Sinchang",
+    "objectPosition": "50% 50%"
+  },
+  "sunshine-studio": {
+    "url": "/photos/catalog/sunshine-studio.jpg",
+    "page": "https://www.nculture.org/cul/localCultureDetail.do?contentType=G&targetId=2594478",
+    "artist": "한국관광공사",
+    "provider": "VisitKorea",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+    "title": "선샤인스튜디오",
+    "alt": "Historic-style street and set buildings inside Sunshine Studio",
+    "objectPosition": "50% 50%",
+    "photoNote": "Sunshine Studio streetscape; venue photo, not a Pachinko scene.",
+    "gallery": [
+      "sunshine-studio-overview"
+    ]
+  },
+  "the-hyundai-seoul": {
+    "url": "/photos/catalog/the-hyundai-seoul.png",
+    "page": "https://www.nculture.org/cul/localCultureDetail.do?contentType=G&targetId=2708109",
+    "artist": "한국관광공사",
+    "provider": "VisitKorea",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+    "title": "더현대 서울",
+    "alt": "Indoor garden and roof of The Hyundai Seoul",
+    "objectPosition": "50% 50%"
+  },
+  "hapcheon-film-park": {
+    "url": "/photos/catalog/hapcheon-film-park.jpg",
+    "page": "https://www.nculture.org/cul/localCultureDetail.do?contentType=G&targetId=2469441",
+    "artist": "한국관광공사",
+    "provider": "VisitKorea",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+    "title": "합천영상테마파크",
+    "alt": "Period station facade inside Hapcheon Film Theme Park",
+    "objectPosition": "50% 50%"
+  },
+  "jumunjin-breakwater": {
+    "url": "/photos/catalog/jumunjin-breakwater.jpg",
+    "page": "https://www.nculture.org/cul/localCultureDetail.do?contentType=G&targetId=131271",
+    "artist": "한국관광공사",
+    "provider": "VisitKorea",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+    "title": "주문진 방사제",
+    "alt": "Narrow stone breakwater extending into the sea at Jumunjin",
+    "objectPosition": "50% 50%",
+    "gallery": [
+      "jumunjin-breakwater-shore"
+    ]
+  },
+  "andol-oreum-secret-forest": {
+    "url": "/photos/catalog/andol-oreum-secret-forest.jpg",
+    "page": "https://www.nculture.org/cul/localCultureDetail.do?contentType=G&targetId=2779449",
+    "artist": "한국관광공사",
+    "provider": "VisitKorea",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+    "title": "안돌오름 비밀의숲",
+    "alt": "Tree-lined path and blue caravan in Secret Forest near Andol Oreum",
+    "objectPosition": "50% 50%"
+  },
+  "sunshine-studio-overview": {
+    "url": "/photos/catalog/sunshine-studio-overview.jpg",
+    "page": "https://www.nculture.org/cul/localCultureDetail.do?contentType=G&targetId=2594478",
+    "artist": "한국관광공사",
+    "provider": "VisitKorea",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+    "title": "선샤인스튜디오",
+    "alt": "Overview of the streets and set buildings at Sunshine Studio",
+    "objectPosition": "50% 50%"
+  },
+  "ahopsan-forest-bamboo": {
+    "url": "/photos/catalog/ahopsan-forest-bamboo.jpg",
+    "page": "https://www.nculture.org/cul/localCultureDetail.do?contentType=G&targetId=2385686",
+    "artist": "한국관광공사",
+    "provider": "VisitKorea",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+    "title": "아홉산숲",
+    "alt": "Looking upward into the bamboo canopy at Ahopsan Forest",
+    "objectPosition": "50% 50%"
+  },
+  "jumunjin-breakwater-shore": {
+    "url": "/photos/catalog/jumunjin-breakwater-shore.jpg",
+    "page": "https://www.nculture.org/cul/localCultureDetail.do?contentType=G&targetId=131271",
+    "artist": "한국관광공사",
+    "provider": "VisitKorea",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+    "title": "주문진 방사제",
+    "alt": "Shoreline showing several short breakwaters at Jumunjin",
+    "objectPosition": "50% 50%"
+  }
+}

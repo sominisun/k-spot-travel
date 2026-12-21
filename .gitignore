@@ -22,6 +22,7 @@
 
 # misc
 .DS_Store
+._*
 *.pem
 
 # debug
@@ -32,6 +33,7 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
 
 # vercel
 .vercel
@@ -39,3 +41,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# chatbot operator inbox log
+.chatlog/
+
+# local generated QA artifacts
+/tmp/
+/output/editorial-qa/
+
+# local conversation archive - never commit
+대화백업/
+/대화백업/

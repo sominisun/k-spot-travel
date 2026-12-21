@@ -1,0 +1,792 @@
+{
+  "product": {
+    "sku": "KSPOT-TE-01",
+    "name": "K-SPOT Trip Edition 01 - Old Seoul on Screen",
+    "shortName": "Old Seoul on Screen",
+    "subtitle": "Stories, Streets and a Korean Table",
+    "price": "$4.90",
+    "format": "10-page mobile PDF · all 6 language editions included",
+    "version": "1.3",
+    "verifiedOn": "2026-09-09",
+    "season": "Year-round; strongest in spring and autumn",
+    "startArea": "City Hall Station, Seoul",
+    "promise": "One coherent day in old Seoul, edited through the screen - with the context to understand it and the practical details to walk it.",
+    "creemDescription": "One purchase includes all six language editions of this 10-page Seoul PDF. Save the day map, alternatives, Korean place names and offline transfer notes. Based on published sources. Live directions require internet. Download after payment confirmation.",
+    "refund": "Full refund within 14 days of purchase if the PDF has not been downloaded or delivered. Contact hello@kspottravel.com with the order email.",
+    "delivery": "Download the selected PDF on the return page after payment confirmation. All six languages are included in one purchase. No account required. Keep the return page for another download; if you lose it, contact hello@kspottravel.com with your order email.",
+    "revisedOn": "2026-09-22",
+    "downloadFilename": "old-seoul-on-screen-trip-edition-v1.3-en.pdf",
+    "reviewNote": "Desk-checked sources; not a field-tested itinerary.",
+    "value": {
+      "free": "Use the free web guide for the day order, opening information, maps and Plan B choices.",
+      "paid": "Buy the PDF if you want those essentials saved together, with linked stop pages, Korean place names to show, three move summaries and offline Plan B maps.",
+      "limit": "A saved reference, not offline GPS: live directions, current departures and external links need internet. The route has not been field-tested."
+    }
+  },
+  "freePage": {
+    "kicker": "K-SPOT TRIP EDITION 01",
+    "headline": "Old Seoul is never only old.",
+    "deck": "Palace stone, hanok lanes, market steam and a concrete arcade reveal how screen stories keep placing different eras of Seoul in the same frame.",
+    "essayTitle": "Why the screen returns to these streets",
+    "essay": [
+      "Old Seoul works on screen because its history is not sealed behind one gate. At Deoksugung, Korean palace buildings sit beside the Western forms of the Korean Empire. In Bukchon, lived-in hanok lanes remain part of a modern neighborhood. Farther east, Gwangjang Market and Sewoon Cheonggye turn trade, food and postwar industry into a city texture that still moves.",
+      "This route uses three kinds of connection honestly. Bukchon's public streets are linked to True Beauty by an official tourism source. Gwangjang Market's food alley is connected to Netflix's Street Food. The Sewoon Cheonggye building at 160 Cheonggyecheon-ro is the selected Geumga Plaza filming destination. Deoksugung and Jeongdong open the day as an editorial pairing: the right historical prologue, without claiming one specific scene."
+    ],
+    "tripCutTitle": "One day, four acts",
+    "tripCut": [
+      "09:00 - Deoksugung and Jeongdong: old Seoul meeting the Korean Empire",
+      "10:50 - Bukchon: public streets used across True Beauty",
+      "13:00 - Gwangjang Market: the working table seen in Street Food",
+      "14:35 - Sewoon Cheonggye and Cheonggyecheon: Vincenzo's Geumga Plaza",
+      "16:05-17:00 - Optional Euljiro coffee, rest or a short public-street stroll"
+    ],
+    "safety": [
+      "Bukchon is residential. Use the public Yunboseon-gil approach, keep voices low and never photograph through doors or windows.",
+      "Do not enter Bukchon-ro 11-gil's red zone before 10:00 or after 17:00. Sunday is the neighborhood's designated rest day; use the Sunday version instead.",
+      "Market aisles and Sewoon Cheonggye workshops are working spaces. Keep bags close, ask before photographing people and yield to carts and deliveries.",
+      "Recheck operating information on the morning of travel. Temporary closures and special-event controls can override regular hours."
+    ]
+  },
+  "day": {
+    "recommendedDays": "Tuesday-Saturday",
+    "start": "09:00",
+    "finish": "17:00",
+    "distance": "About 5 km on foot, plus two subway legs",
+    "movingTime": "80 minutes planned between the four stops, plus a 30-minute lunch buffer",
+    "difficulty": "Moderate: uneven stone, slopes and stairs",
+    "indoorOutdoor": "Mostly outdoors; museum alternative near Anguk and covered market seating when available",
+    "budget": "KRW 22,000-45,000 excluding shopping",
+    "routeNote": "Times are editorial allowances, not live navigation estimates. Recheck the route in Naver Map before leaving each stop."
+  },
+  "legend": [
+    {
+      "label": "SCREEN CONFIRMED",
+      "meaning": "An official tourism source identifies the place or area on screen."
+    },
+    {
+      "label": "EDITOR'S PAIRING",
+      "meaning": "Chosen to make the day coherent; it is not presented as a confirmed filming site."
+    },
+    {
+      "label": "WORKING PLACE",
+      "meaning": "A real neighborhood, market or business where daily life comes first."
+    }
+  ],
+  "stops": [
+    {
+      "act": "ACT 1",
+      "actTitle": "Opening in old Seoul",
+      "name": "Deoksugung Palace and Stonewall Walkway",
+      "koreanName": "덕수궁 · 덕수궁 돌담길",
+      "connection": "EDITOR'S PAIRING",
+      "screenContext": "The Seoul Metropolitan Government describes the stonewall walkway as a location used by many television dramas. Here it serves as the day's historical prologue rather than a claim about one title.",
+      "arrival": "09:00",
+      "stay": "75 minutes",
+      "depart": "10:15",
+      "address": "99 Sejong-daero, Jung-gu, Seoul",
+      "koreanAddress": "서울특별시 중구 세종대로 99",
+      "entrance": "Daehanmun Gate, beside City Hall Station exits 1-2",
+      "hours": "09:00-21:00; last admission 20:00. Normally closed Monday; a Monday national holiday can move closure to the next business day.",
+      "price": "KRW 1,000 adult general admission; verify special admission rules",
+      "routeToNext": "City Hall Station Line 1 to Jongno 3-ga, transfer to Line 3 for Anguk. Allow 35 minutes including the transfer and exit walk.",
+      "etiquette": "Keep the palace visit focused: Daehanmun, Junghwajeon and the traditional-Western contrast. Do not let a long museum stop break the route.",
+      "planB": "If closed, use the public stonewall path and Jeongdong-gil. Leave for Anguk at 10:15 to keep the rest of the day aligned.",
+      "naverQuery": "덕수궁 대한문",
+      "googleQuery": "Deoksugung Palace Daehanmun Gate",
+      "displayName": "Deoksugung",
+      "photo": {
+        "file": "/photos/editorial/daehanmun-entrance.jpg",
+        "artist": "Lawinc82",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Deoksugung_Daehanmun.JPG",
+        "title": "Deoksugung Daehanmun.JPG",
+        "capturedAt": "2011",
+        "caption": "Daehanmun front entrance, photographed in 2011. Current barriers and ticket access may differ.",
+        "role": "entrance-reference",
+        "changes": "Resized; no crop. Image adaptations retain the original CC BY-SA license."
+      }
+    },
+    {
+      "act": "ACT 2",
+      "actTitle": "The city between eras",
+      "name": "Bukchon public street cluster",
+      "koreanName": "북촌 윤보선길 일대",
+      "connection": "SCREEN CONFIRMED · WORKING PLACE",
+      "screenContext": "VISITKOREA identifies the Bukchon area between Gyeongbokgung, Changdeokgung and Jongmyo as a major True Beauty filming area and recommends starting on Yunboseon-gil from Anguk Station Exit 1.",
+      "arrival": "10:50",
+      "stay": "70 minutes",
+      "depart": "12:00",
+      "address": "Yunboseon-gil area, Jongno-gu, Seoul",
+      "koreanAddress": "서울특별시 종로구 윤보선길 일대",
+      "entrance": "Anguk Station Line 3, Exit 1; remain on public commercial and cultural streets",
+      "hours": "Use 10:50-12:00 for this public-street route. Bukchon-ro 11-gil red zone: no tourist visits before 10:00 or after 17:00. Sunday: use the museum instead of residential lanes.",
+      "price": "Free for the public street route; shops and museums vary",
+      "routeToNext": "Walk back toward Anguk, then take Line 3 to Jongno 3-ga and Line 1 to Jongno 5-ga. Allow 30 minutes including transfers, exits and market entry.",
+      "etiquette": "No doorway portraits, drones, loud group calls or residence close-ups. Treat school gates and closed businesses as boundaries, not photo props.",
+      "planB": "Replace Bukchon with Seoul Museum of Craft Art, near Anguk Exit 1. Keep the 10:50-12:00 slot; check the museum calendar first.",
+      "naverQuery": "북촌 윤보선길",
+      "googleQuery": "Yunboseon-gil Bukchon Seoul",
+      "displayName": "Bukchon",
+      "photo": {
+        "file": "/photos/editorial/anguk-exit-1.jpg",
+        "artist": "LERK",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Seoul-metro-328-Anguk-station-entrance-1-20181126-081934.jpg",
+        "title": "Seoul-metro-328-Anguk-station-entrance-1-20181126-081934.jpg",
+        "capturedAt": "2018-11-26",
+        "caption": "Anguk Exit 1, photographed 26 Nov 2018. Recognition reference; current signs and access may differ.",
+        "role": "entrance-reference",
+        "changes": "Resized; no crop. Image adaptations retain the original CC BY-SA license."
+      }
+    },
+    {
+      "act": "ACT 3",
+      "actTitle": "A Korean table",
+      "name": "Gwangjang Market Food Street",
+      "koreanName": "광장시장 먹거리장터",
+      "connection": "SCREEN CONFIRMED · WORKING PLACE",
+      "screenContext": "Official tourism guides note that a noodle stall in Gwangjang Market appeared in Netflix's Street Food. The wider market remains a working place, not a studio set.",
+      "arrival": "13:00",
+      "stay": "80 minutes",
+      "depart": "14:20",
+      "address": "88 Changgyeonggung-ro, Jongno-gu, Seoul",
+      "koreanAddress": "서울특별시 종로구 창경궁로 88",
+      "entrance": "Line 1 · Jongno 5-ga Exit 8 → East Gate (광장시장동문). Naver: 62 m / 1 min (17 Sep 2026); current access not field-checked.",
+      "hours": "General market 09:00-18:00; food street 09:00-23:00. General market closes Sunday, while the food street is listed as open year-round.",
+      "price": "Plan KRW 12,000-25,000 per person for a shared tasting lunch; prices vary by stall",
+      "routeToNext": "Walk west toward Sewoon Cheonggye at 160 via public streets beside Cheonggyecheon. Allow 15 minutes and recheck the live route. Avoid the lowered stream path during heavy rain.",
+      "etiquette": "Choose one seated stall before adding snacks. Ask before filming vendors, keep narrow aisles moving and do not occupy a seat after finishing.",
+      "planB": "If the food alley is too crowded, use a seated restaurant on the market perimeter or move the meal to Euljiro; keep the market visit to one walkthrough.",
+      "naverQuery": "광장시장 먹거리장터",
+      "googleQuery": "Gwangjang Market Food Street",
+      "displayName": "Gwangjang Market",
+      "photo": {
+        "file": "/photos/editorial/gwangjang-market.jpg",
+        "artist": "Bgag",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=143476471",
+        "caption": "Market context photo, not an entrance reference.",
+        "role": "context-only",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "title": "Gwangjang Market",
+        "changes": "PDF viewport crop; image adaptations retain the source license."
+      }
+    },
+    {
+      "act": "ACT 4",
+      "actTitle": "The working life of Geumga Plaza",
+      "name": "Sewoon Cheonggye and Cheonggyecheon",
+      "koreanName": "세운청계상가 · 청계천",
+      "connection": "SCREEN CONFIRMED · WORKING PLACE",
+      "screenContext": "Official tourism sources identify the Sewoon Cheonggye building at 160 Cheonggyecheon-ro as the Geumga Plaza filming destination. Do not substitute the neighboring Sewoon Sangga building at 159.",
+      "arrival": "14:35",
+      "stay": "90 minutes",
+      "depart": "16:05",
+      "address": "160 Cheonggyecheon-ro, Jung-gu, Seoul",
+      "koreanAddress": "서울특별시 중구 청계천로 160",
+      "entrance": "Navigate to the Sewoon Cheonggye building pin (세운청계상가), not Sewoon Sangga at 159. The pin is an arrival reference, not a verified open door; begin at the public exterior and follow current signs.",
+      "hours": "Public exterior subject to current access. Individual shops, interiors and terraces keep their own hours.",
+      "price": "Free for public circulation; purchases optional",
+      "routeToNext": "Finish with a 15-25 minute Cheonggyecheon walk or an Euljiro cafe. Euljiro 3-ga and 4-ga stations provide several subway lines home.",
+      "etiquette": "Yield to workshop traffic, keep away from loading areas and do not assume every corridor is a visitor attraction.",
+      "planB": "If access is restricted, stay on public streets beside Cheonggyecheon or use an Euljiro cafe. Skip the lowered stream path in heavy rain.",
+      "naverQuery": "세운청계상가 서울 중구 청계천로 160",
+      "googleQuery": "Sewoon Cheonggye Shopping Center 160 Cheonggyecheon-ro Seoul",
+      "displayName": "Sewoon Cheonggye",
+      "photo": {
+        "file": "/photos/editorial/sewoon-sangga.jpg",
+        "artist": "MaRail",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=121452672",
+        "caption": "Context photo: neighboring Sewoon Sangga at 159, not the selected building at 160. Exact entrance unverified.",
+        "role": "context-only",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "title": "Sewoon Sangga",
+        "changes": "PDF viewport crop; image adaptations retain the source license."
+      },
+      "entryCandidateUrl": "https://map.naver.com/p/search/%EC%84%B8%EC%9A%B4%EC%B2%AD%EA%B3%84%EC%83%81%EA%B0%80%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EC%B2%AD%EA%B3%84%EC%B2%9C%EB%A1%9C%20160"
+    }
+  ],
+  "food": {
+    "title": "Build one meal, not a checklist",
+    "booking": "No reservation is required for this edition. Deoksugung tickets are sold onsite; market stalls are walk-in.",
+    "order": [
+      "Start with one anchor dish: bindaetteok, kalguksu or mandu.",
+      "Add one shared bite only after sitting down. A crowded aisle is a poor place to compare ten stalls.",
+      "Useful Korean: 'One serving, please' = 일 인분 주세요. 'Is this spicy?' = 이거 매워요?",
+      "For allergies, show a translated allergy card. Cross-contact is common at open stalls."
+    ],
+    "fallback": "If queues exceed 20 minutes, use a seated perimeter restaurant or save the main meal for Euljiro. The route does not depend on one celebrity stall."
+  },
+  "variants": {
+    "rain": "Replace Bukchon with Seoul Museum of Craft Art in the 10:50-12:00 slot. Keep a seated market lunch and the Sewoon Cheonggye exterior only if conditions allow. Skip the stream during heavy rain; the museum normally closes Monday.",
+    "lowEnergy": "Finish at Gwangjang at 14:20. Drop Sewoon Cheonggye and the final walk. The earlier palace and Bukchon sections still have uneven ground or steps; this is shorter, not a step-free route.",
+    "lateStart": "Start the public Bukchon route at 11:00, leave at 12:00, and rejoin the 13:00 market lunch and 14:35 Sewoon Cheonggye visit. Drop the palace. Use the museum on Sunday.",
+    "monday": "The palace normally closes Monday; check holiday exceptions. Walk the public stonewall path instead and keep the 10:15 departure. The museum also normally closes Monday, so do not use it as an automatic rain fallback.",
+    "sunday": "Use the museum instead of residential Bukchon lanes. Keep the 10:50-12:00 slot and 13:00 lunch. Gwangjang general shops close Sunday, but the food street has separate opening days; check the chosen stall."
+  },
+  "addressCards": [
+    {
+      "label": "Deoksugung",
+      "korean": "덕수궁 대한문",
+      "address": "서울특별시 중구 세종대로 99",
+      "question": "덕수궁 대한문 앞에 내려 주세요."
+    },
+    {
+      "label": "Bukchon start",
+      "korean": "북촌 윤보선길",
+      "address": "서울특별시 종로구 윤보선길 일대",
+      "question": "안국역 1번 출구로 가 주세요."
+    },
+    {
+      "label": "Gwangjang Market",
+      "korean": "광장시장 먹거리장터",
+      "address": "서울특별시 종로구 창경궁로 88",
+      "question": "광장시장 먹거리장터 근처에 내려 주세요."
+    },
+    {
+      "label": "Sewoon Cheonggye",
+      "korean": "세운청계상가",
+      "address": "서울특별시 중구 청계천로 160",
+      "question": "세운청계상가, 청계천로 160 앞에 내려 주세요."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Deoksugung Palace - VISITKOREA",
+      "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=110650",
+      "supports": "address, hours, Monday closure, admission",
+      "checkedAt": "2026-09-17"
+    },
+    {
+      "title": "A Walk Through Time - Seoul official guide",
+      "url": "https://world.seoul.go.kr/wp-content/uploads/2025/01/2025-Tourist-guidebookENG.pdf",
+      "supports": "stonewall walkway access and palace visitor details",
+      "checkedAt": "2026-09-09"
+    },
+    {
+      "title": "Captivated by Seoul - Seoul Metropolitan Government",
+      "url": "https://english.seoul.go.kr/wp-content/uploads/2023/05/Captivated_by_Seoul.pdf",
+      "supports": "stonewall walkway screen context",
+      "checkedAt": "2026-09-09"
+    },
+    {
+      "title": "Bukchon visitor restrictions - Seoul Metropolitan Government",
+      "url": "https://english.seoul.go.kr/notice-on-restrictions-for-tourist-visits-to-bukchon-special-management-area-effective-from-november-2024/",
+      "supports": "red-zone hours, enforcement, Sunday rest day",
+      "checkedAt": "2026-09-17"
+    },
+    {
+      "title": "True Beauty in Bukchon · Korea Tourism Organization via Stripes Korea",
+      "url": "https://korea.stripes.com/travel/bukchon-hanok-village%2C-seoul-and-namhae-behind-the-scenes-of-popular-korean-drama-%27true-beauty%27.html",
+      "supports": "Bukchon screen connection and Yunboseon-gil approach",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "title": "Gwangjang Market - VISITKOREA",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=106345",
+      "supports": "address, hours, Sunday operation and access",
+      "checkedAt": "2026-09-17"
+    },
+    {
+      "title": "Meet the Past and Present of Seoul - VISITKOREA",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=278&vcontsId=138010",
+      "supports": "Street Food connection and market food context",
+      "checkedAt": "2026-09-16"
+    },
+    {
+      "title": "K-Foods in K-Dramas - VISITKOREA",
+      "url": "https://english.visitkorea.or.kr/svc/thingsToDo/foodTrip/special_view.do?menuSn=536&vcontsId=187425",
+      "supports": "Vincenzo tteokbokki scene and walk from Gwangjang",
+      "checkedAt": "2026-09-09"
+    },
+    {
+      "title": "Vincenzo filming location - VISITKOREA Hallyu",
+      "url": "https://english.visitkorea.or.kr/svc/sp/HallyuNew/contentsView.do?dataSetId=72&menuSn=862&vcontsId=200861",
+      "supports": "Sewoon Cheonggye screen connection and 160 Cheonggyecheon-ro address",
+      "checkedAt": "2026-09-17"
+    },
+    {
+      "title": "Seoul Museum of Craft Art - visitor information",
+      "url": "https://craftmuseum.seoul.go.kr/preview/visit",
+      "supports": "museum replacement, regular hours, Monday and holiday exceptions, Anguk approach",
+      "checkedAt": "2026-09-17"
+    }
+  ],
+  "updatePolicy": "Sources and their check dates are listed below. This is a dated edition, not a live-updated guide. Recheck opening hours and access on the official links on the morning of travel. Corrections or download help: hello@kspottravel.com.",
+  "transfers": [
+    {
+      "label": "01 → 02",
+      "title": "Deoksugung to Bukchon",
+      "time": "10:15 → 10:50",
+      "allowance": "35 min planned",
+      "steps": "City Hall · Line 1 → Jongno 3-ga · change to Line 3 → Anguk · Exit 1.",
+      "arrival": "Walk to the public Yunboseon-gil approach. Keep residential doorways clear.",
+      "query": "북촌 윤보선길",
+      "korean": "북촌 윤보선길",
+      "note": "Includes the station walk, line change and exit walk. This is a planning route; live Naver results may suggest another transfer.",
+      "fromStop": 0,
+      "toStop": 1,
+      "plannedMinutes": 35,
+      "bufferMinutes": 0,
+      "timingBasis": "editorial-allowance",
+      "measuredMinutes": null,
+      "fieldCheckedAt": null
+    },
+    {
+      "label": "02 → 03",
+      "title": "Bukchon to Gwangjang",
+      "time": "12:00 → 12:30",
+      "allowance": "30 min + 30 min buffer",
+      "steps": "Anguk · Line 3 → Jongno 3-ga · change to Line 1 → Jongno 5-ga · Exit 8 (Jongno-gu guide).",
+      "arrival": "From Exit 8, use the mapped East Gate approach (62 m / 1 min Naver estimate). Find the food street; lunch starts at 13:00.",
+      "query": "광장시장 먹거리장터",
+      "korean": "광장시장 먹거리장터",
+      "note": "12:30–13:00 is spare time for queues, toilets or rest.",
+      "fromStop": 1,
+      "toStop": 2,
+      "plannedMinutes": 30,
+      "bufferMinutes": 30,
+      "timingBasis": "editorial-allowance",
+      "measuredMinutes": null,
+      "fieldCheckedAt": null,
+      "directionsUrl": "https://map.naver.com/p/directions/3zhVXs,2AMskM,%EC%95%88%EA%B5%AD%EC%97%AD%28%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%291%EB%B2%88%EC%B6%9C%EA%B5%AC,21405076,PLACE_POI/3ziEBB,2AMejF,%EC%A2%85%EB%A1%9C5%EA%B0%80%EC%97%AD%28%EC%82%BC%EC%96%91%EA%B7%B8%EB%A3%B9%298%EB%B2%88%EC%B6%9C%EA%B5%AC,21405834,PLACE_POI/-/transit"
+    },
+    {
+      "label": "03 → 04",
+      "title": "Gwangjang to Sewoon Cheonggye",
+      "time": "14:20 → 14:35",
+      "allowance": "15 min planned · walk",
+      "steps": "Leave by the mapped Gwangjang West Gate and open the walking route to Sewoon Cheonggye at 160 Cheonggyecheon-ro. Stay on public streets; the destination is a building pin, not a verified doorway.",
+      "arrival": "Start at the public exterior. Workshop levels and decks may be closed.",
+      "query": "세운청계상가 서울 중구 청계천로 160",
+      "korean": "세운청계상가",
+      "note": "Use the 15-minute editorial allowance to leave the stall and orient yourself at the correct building pin; recheck the live walk before departure. Café / stroll remains optional.",
+      "fromStop": 2,
+      "toStop": 3,
+      "plannedMinutes": 15,
+      "bufferMinutes": 0,
+      "timingBasis": "editorial-allowance",
+      "measuredMinutes": null,
+      "fieldCheckedAt": null,
+      "directionsUrl": "https://map.naver.com/p/directions/3zivpI,2AMcSm,%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5%EC%84%9C%EB%AC%B8,18673599,PLACE_POI/3ziooy,2AM6Fb,%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EC%B2%AD%EA%B3%84%EC%B2%9C%EB%A1%9C%20160,,ADDRESS_POI/-/walk"
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "rain",
+      "label": "RAIN / SUNDAY",
+      "title": "Keep the culture. Skip the lanes.",
+      "replace": "Replace Bukchon with Seoul Museum of Craft Art near Anguk Exit 1. First aim for 안내동 (Information pavilion), 1F information desk.",
+      "keep": "Keep the market lunch and Sewoon Cheonggye exterior, if conditions allow.",
+      "impact": "Use the same 10:50–12:00 slot. General museum admission is free; food and transport still vary.",
+      "guard": "Museum normally closes Monday; public-holiday exceptions apply. During heavy rain, skip the stream.",
+      "query": "서울공예박물관",
+      "source": "https://craftmuseum.seoul.go.kr/preview/visit",
+      "map": {
+        "keptStops": [
+          0,
+          2,
+          3
+        ],
+        "skippedStops": [
+          1
+        ],
+        "replacement": {
+          "label": "Craft museum",
+          "point": [
+            37.5766481740232,
+            126.983533363501
+          ],
+          "source": "https://english.visitseoul.net/attractions/Seoul-Museum-of-Craft/ENP038092",
+          "pointMeaning": "Official place marker, not a surveyed gate",
+          "query": "서울공예박물관"
+        },
+        "rejoinStop": 2,
+        "rejoinTime": "13:00",
+        "finishStop": 3,
+        "finishTime": "16:05"
+      },
+      "mapSummary": "01 → M (10:50-12:00) → 03 at 13:00 → 04",
+      "shortGuard": "Museum: 10:00-18:00; closed Monday (holiday exceptions) and Jan 1. Keep 04 only if weather allows. Avoid the lowered stream in heavy rain.",
+      "handoff": {
+        "skip": "02 · Bukchon lanes",
+        "startLabel": "Use instead",
+        "start": "M · Craft museum, 10:50-12:00",
+        "endLabel": "Rejoin",
+        "end": "03 · Market, 13:00",
+        "startPin": "M",
+        "startTime": "10:50",
+        "endPin": "03",
+        "endTime": "13:00",
+        "mapStartLabel": "USE M",
+        "mapEndLabel": "REJOIN 03"
+      }
+    },
+    {
+      "id": "late",
+      "label": "LATE START",
+      "title": "Start at Bukchon at 11:00.",
+      "replace": "Drop the palace. Keep one hour on public streets, then leave at 12:00.",
+      "keep": "Rejoin the 13:00 market lunch and 14:35 Sewoon Cheonggye visit.",
+      "impact": "Two hours less in the day; no palace ticket. Getting to Anguk is a separate journey.",
+      "guard": "On Sunday, choose RAIN / SUNDAY for the museum map. This 11:00 start is not a later-afternoon itinerary.",
+      "query": "안국역 1번출구",
+      "source": "https://english.seoul.go.kr/notice-on-restrictions-for-tourist-visits-to-bukchon-special-management-area-effective-from-november-2024/",
+      "map": {
+        "keptStops": [
+          1,
+          2,
+          3
+        ],
+        "skippedStops": [
+          0
+        ],
+        "replacement": null,
+        "rejoinStop": 2,
+        "rejoinTime": "13:00",
+        "finishStop": 3,
+        "finishTime": "16:05"
+      },
+      "mapSummary": "02 at 11:00 → 03 at 13:00 → 04 at 14:35",
+      "shortGuard": "Leave 02 at 12:00. On Sunday, use RAIN / SUNDAY instead. Travel to Anguk is separate.",
+      "handoff": {
+        "skip": "01 · Palace",
+        "startLabel": "Start",
+        "start": "02 · Anguk Exit 1, 11:00",
+        "endLabel": "Rejoin",
+        "end": "03 · Market, 13:00",
+        "startPin": "02",
+        "startTime": "11:00",
+        "endPin": "03",
+        "endTime": "13:00",
+        "mapStartLabel": "START 02",
+        "mapEndLabel": "REJOIN 03"
+      }
+    },
+    {
+      "id": "tired",
+      "label": "LOW ENERGY",
+      "title": "Make lunch your last stop.",
+      "replace": "Finish at Gwangjang at 14:20. Drop Sewoon Cheonggye and the optional stream walk.",
+      "keep": "Keep the palace, public Bukchon streets and a seated lunch.",
+      "impact": "Saves the 15-minute transfer and 90-minute Sewoon Cheonggye visit. The first two stops still have slopes or stairs.",
+      "guard": "This is a shorter day, not an accessible route. Check your journey home from Jongno 5-ga.",
+      "query": "종로5가역",
+      "source": "",
+      "map": {
+        "keptStops": [
+          0,
+          1,
+          2
+        ],
+        "skippedStops": [
+          3
+        ],
+        "replacement": null,
+        "rejoinStop": null,
+        "rejoinTime": null,
+        "finishStop": 2,
+        "finishTime": "14:20"
+      },
+      "mapSummary": "01 → 02 → 03 · Finish at 14:20",
+      "shortGuard": "Skip 04 and the final walk. Return via Jongno 5-ga. Shorter, not step-free.",
+      "handoff": {
+        "skip": "04 · Sewoon Cheonggye + final walk",
+        "startLabel": "Keep",
+        "start": "01 → 02 → 03, until lunch",
+        "endLabel": "Finish",
+        "end": "03 · Market, 14:20",
+        "startPin": null,
+        "startTime": null,
+        "endPin": "03",
+        "endTime": "14:20",
+        "mapStartLabel": null,
+        "mapEndLabel": "FINISH 03"
+      }
+    }
+  ],
+  "pageIndex": [
+    {
+      "page": 3,
+      "label": "Day map"
+    },
+    {
+      "page": 4,
+      "label": "Palace"
+    },
+    {
+      "page": 5,
+      "label": "Bukchon"
+    },
+    {
+      "page": 6,
+      "label": "Market"
+    },
+    {
+      "page": 7,
+      "label": "Sewoon Cheonggye"
+    },
+    {
+      "page": 8,
+      "label": "Transfers"
+    },
+    {
+      "page": 9,
+      "label": "Plan B"
+    },
+    {
+      "page": 10,
+      "label": "Sources"
+    }
+  ],
+  "navigation": {
+    "checkedAt": "2026-09-16",
+    "museum": {
+      "label": "Craft museum",
+      "point": [
+        37.5766481740232,
+        126.983533363501
+      ],
+      "source": "https://english.visitseoul.net/attractions/Seoul-Museum-of-Craft/ENP038092",
+      "pointMeaning": "Official place marker, not a surveyed gate",
+      "query": "서울공예박물관"
+    },
+    "angukExit1": {
+      "label": "Exit 1",
+      "point": [
+        37.5761305,
+        126.9843716
+      ],
+      "source": "https://www.openstreetmap.org/node/3403538918"
+    },
+    "jongno3Line3": {
+      "point": [
+        37.5714989,
+        126.9919062
+      ],
+      "source": "https://www.openstreetmap.org/node/9454775469"
+    },
+    "museumApproach": "From Anguk Exit 1, aim for 안내동 (Information pavilion), between Exhibition Buildings 1 and 3. Look for glass doors beside the 0 / 안내동 / INFORMATION BUILDING pillar. This landmark appears in a Seoul city article published 28 Nov 2025. The official 60 m / 1 min estimate ends at the museum site, not this door.",
+    "museumApproachSource": "https://craftmuseum.seoul.go.kr/preview/visit",
+    "transferNote": "Station-area map only. No indoor passage, stairs, lift or platform-door route has been verified or drawn.",
+    "museumBuildingSource": "https://craftmuseum.seoul.go.kr/preview/building_guide",
+    "museumFloorSource": "https://craftmuseum.seoul.go.kr/preview/floor_guide?#place1",
+    "museumPdfApproach": "E1 = Exit 1; M = site, not door. Find glass doors beside 0 / 안내동 / INFORMATION BUILDING. Photo published Nov 2025; current access unconfirmed. Bukchon: public Yunboseon-gil.",
+    "museumEntrancePhotoSource": "https://mediahub.seoul.go.kr/archives/2016281",
+    "museumHours": "Regular exhibitions 10:00-18:00; last entry 30 minutes before closing. Closed Monday (public-holiday exceptions) and Jan 1. Check the official calendar; evening openings vary by building."
+  },
+  "accessReview": {
+    "reviewedOn": "2026-09-17",
+    "fieldCheckedAt": null,
+    "summary": "A published photo identifies the craft museum’s Information pavilion doors and sign. Sewoon Cheonggye at 160 remains a building-level destination. Door-level route endpoints and current access are not yet confirmed.",
+    "timingNote": "The itinerary keeps 35 / 30 / 15-minute planning allowances and a separate 30-minute lunch buffer. Exit-to-exit estimates exclude the walks within Bukchon and the market. Car estimates exclude pickup and parking; traffic and transit departures change.",
+    "marketSource": "https://www.jongno.go.kr/English.do?menuId=6068&menuNo=6068",
+    "transferCaption": "Station areas only. Transfer signs, indoor passages and walking times have not been field-checked.",
+    "movesNote": "Planning allowances above are not measurements. Naver estimate checked 17 Sep 2026: Exit 8 → market East Gate, 62 m / 1 min. The final destination was corrected to Sewoon Cheonggye at 160; recheck that walk live. Gate conditions remain unchecked.",
+    "items": [
+      {
+        "id": "anguk",
+        "title": "Anguk Exit 1",
+        "basis": "Official guide",
+        "checkedAt": "2026-12-20",
+        "confirmed": "VISITKOREA lists Anguk Exit 1 for the walk to 65 Yunboseon-gil. This is a street approach, not a confirmed filming entrance.",
+        "pending": "Current exit signs, access restrictions and walking time. The reference photo dates from 2018.",
+        "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1589476",
+        "additionalSources": []
+      },
+      {
+        "id": "museum",
+        "title": "Craft museum · Information pavilion",
+        "basis": "Official plans + published entrance photograph",
+        "checkedAt": "2026-09-17",
+        "confirmed": "The official plan places 안내동 (Information pavilion) between Exhibition Buildings 1 and 3, with an information desk on 1F. A Seoul city article published 28 Nov 2025 shows glass doors beside a pillar marked 0 / 안내동 / INFORMATION BUILDING. Look for that sign. The official 60 m / 1 min approach estimate reaches the museum site only.",
+        "pending": "The photograph’s exact capture date, today’s open doorway, the door-level coordinate, continuous step-free approach and actual time to the desk. Map-listed exterior gates are not the Information pavilion door.",
+        "source": "https://craftmuseum.seoul.go.kr/preview/building_guide",
+        "additionalSources": [
+          {
+            "label": "Information pavilion · official 1F plan",
+            "url": "https://craftmuseum.seoul.go.kr/preview/floor_guide?#place1"
+          },
+          {
+            "label": "Official visitor approach and hours",
+            "url": "https://craftmuseum.seoul.go.kr/preview/visit"
+          },
+          {
+            "label": "Entrance photo in Seoul city article · published 28 Nov 2025",
+            "url": "https://mediahub.seoul.go.kr/archives/2016281"
+          }
+        ]
+      },
+      {
+        "id": "jongno3",
+        "title": "Jongno 3-ga transfer",
+        "basis": "Field check pending",
+        "checkedAt": null,
+        "confirmed": "The planned day changes between Lines 1 and 3 in both directions.",
+        "pending": "Current transfer signs, passage sequence, stairs and timed walks. No shortest-car or step-free claim.",
+        "source": "",
+        "additionalSources": []
+      },
+      {
+        "id": "market",
+        "title": "Gwangjang approach",
+        "basis": "Official guide",
+        "checkedAt": "2026-09-17",
+        "confirmed": "Jongno-gu recommends Line 1 Exit 8. Naver identifies Gwangjang East Gate and estimates a 62 m / 1-minute walk from that exit.",
+        "pending": "Current doorway condition, clear dated entrance photo, market-internal approach and step-free access.",
+        "source": "https://www.jongno.go.kr/English.do?menuId=6068&menuNo=6068",
+        "additionalSources": []
+      },
+      {
+        "id": "sewoon",
+        "title": "Sewoon Cheonggye · building pin",
+        "basis": "Official destination and map search",
+        "checkedAt": "2026-09-17",
+        "confirmed": "The selected Geumga Plaza destination is Sewoon Cheonggye, 160 Cheonggyecheon-ro, Jung-gu. The neighboring Sewoon Sangga at 159 is a separate building. The linked map search ends at the building, not a confirmed door.",
+        "pending": "Door appearance and level, current public access, step-free approach, live walking time from Gwangjang West Gate and a dated photograph of the selected building.",
+        "source": "https://english.visitkorea.or.kr/svc/sp/HallyuNew/contentsView.do?dataSetId=72&menuSn=862&vcontsId=200861",
+        "additionalSources": [
+          {
+            "label": "Open Sewoon Cheonggye at 160 · Naver",
+            "url": "https://map.naver.com/p/search/%EC%84%B8%EC%9A%B4%EC%B2%AD%EA%B3%84%EC%83%81%EA%B0%80%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EC%B2%AD%EA%B3%84%EC%B2%9C%EB%A1%9C%20160"
+          }
+        ]
+      }
+    ]
+  },
+  "mapReview": {
+    "provider": "Naver Map",
+    "checkedAt": "2026-09-17",
+    "queryWindow": "17 Sep 2026 morning KST; transit selector displayed 07:06 departure",
+    "summary": "Naver Map estimates for the exact endpoints below, checked 17 Sep 2026 in the morning. They are not field measurements or guaranteed travel-day times.",
+    "timingNote": "The itinerary keeps 35 / 30 / 15-minute planning allowances and a separate 30-minute lunch buffer. Exit-to-exit estimates exclude the walks within Bukchon and the market. Car estimates exclude pickup and parking; traffic and transit departures change.",
+    "imageNote": "Satellite and street-view tools were inspected. A clear, dated image of the selected market doorway was not established; no Naver imagery has been republished as an entrance photograph.",
+    "routes": [
+      {
+        "id": "palace-anguk",
+        "title": "Daehanmun → Anguk Exit 1",
+        "coverage": "Ends at the station exit, before the walk into Yunboseon-gil. The live transit result used Line 2 → Line 3 at Euljiro 3-ga; the edition’s Line 1 → Line 3 route is a planning option, not a fastest-route claim.",
+        "modes": [
+          {
+            "label": "Walk",
+            "minutes": 32,
+            "meters": 1900,
+            "url": "https://map.naver.com/p/directions/3zhBhM,2ALZbc,%EB%8D%95%EC%88%98%EA%B6%81%EB%8C%80%ED%95%9C%EB%AC%B8,18710133,PLACE_POI/3zhVXs,2AMskM,%EC%95%88%EA%B5%AD%EC%97%AD%28%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%291%EB%B2%88%EC%B6%9C%EA%B5%AC,21405076,PLACE_POI/-/walk",
+            "note": "Recommended route; stairs and an underpass are listed."
+          },
+          {
+            "label": "Transit",
+            "minutes": 17,
+            "meters": null,
+            "url": "https://map.naver.com/p/directions/3zhBhM,2ALZbc,%EB%8D%95%EC%88%98%EA%B6%81%EB%8C%80%ED%95%9C%EB%AC%B8,18710133,PLACE_POI/3zhVXs,2AMskM,%EC%95%88%EA%B5%AD%EC%97%AD%28%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%291%EB%B2%88%EC%B6%9C%EA%B5%AC,21405076,PLACE_POI/-/transit",
+            "note": "Displayed optimal route, Line 2 → Line 3. Morning search; total distance not recorded."
+          },
+          {
+            "label": "Car",
+            "minutes": 11,
+            "meters": 3200,
+            "url": "https://map.naver.com/p/directions/3zhBhM,2ALZbc,%EB%8D%95%EC%88%98%EA%B6%81%EB%8C%80%ED%95%9C%EB%AC%B8,18710133,PLACE_POI/3zhVXs,2AMskM,%EC%95%88%EA%B5%AD%EC%97%AD%28%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%291%EB%B2%88%EC%B6%9C%EA%B5%AC,21405076,PLACE_POI/-/car",
+            "note": "Displayed real-time recommendation."
+          }
+        ]
+      },
+      {
+        "id": "anguk-market-station",
+        "title": "Anguk Exit 1 → Jongno 5-ga Exit 8",
+        "coverage": "Station exit to station exit. Add the walk from your Bukchon stop and from Exit 8 to the market entrance.",
+        "modes": [
+          {
+            "label": "Walk",
+            "minutes": 34,
+            "meters": 2200,
+            "url": "https://map.naver.com/p/directions/3zhVXs,2AMskM,%EC%95%88%EA%B5%AD%EC%97%AD%28%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%291%EB%B2%88%EC%B6%9C%EA%B5%AC,21405076,PLACE_POI/3ziEBB,2AMejF,%EC%A2%85%EB%A1%9C5%EA%B0%80%EC%97%AD%28%EC%82%BC%EC%96%91%EA%B7%B8%EB%A3%B9%298%EB%B2%88%EC%B6%9C%EA%B5%AC,21405834,PLACE_POI/-/walk",
+            "note": "Recommended route; stairs and underpasses are listed."
+          },
+          {
+            "label": "Transit",
+            "minutes": 9,
+            "meters": null,
+            "url": "https://map.naver.com/p/directions/3zhVXs,2AMskM,%EC%95%88%EA%B5%AD%EC%97%AD%28%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%291%EB%B2%88%EC%B6%9C%EA%B5%AC,21405076,PLACE_POI/3ziEBB,2AMejF,%EC%A2%85%EB%A1%9C5%EA%B0%80%EC%97%AD%28%EC%82%BC%EC%96%91%EA%B7%B8%EB%A3%B9%298%EB%B2%88%EC%B6%9C%EA%B5%AC,21405834,PLACE_POI/-/transit",
+            "note": "Displayed optimal route: Line 3 → Line 1 at Jongno 3-ga. Morning search; total distance not recorded."
+          },
+          {
+            "label": "Car",
+            "minutes": 9,
+            "meters": 2800,
+            "url": "https://map.naver.com/p/directions/3zhVXs,2AMskM,%EC%95%88%EA%B5%AD%EC%97%AD%28%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%291%EB%B2%88%EC%B6%9C%EA%B5%AC,21405076,PLACE_POI/3ziEBB,2AMejF,%EC%A2%85%EB%A1%9C5%EA%B0%80%EC%97%AD%28%EC%82%BC%EC%96%91%EA%B7%B8%EB%A3%B9%298%EB%B2%88%EC%B6%9C%EA%B5%AC,21405834,PLACE_POI/-/car",
+            "note": "Displayed real-time recommendation."
+          }
+        ]
+      },
+      {
+        "id": "market-east-entry",
+        "title": "Jongno 5-ga Exit 8 → Gwangjang East Gate",
+        "coverage": "The named East Gate is a Naver map endpoint. This does not confirm its current opening condition or step-free access.",
+        "modes": [
+          {
+            "label": "Walk",
+            "minutes": 1,
+            "meters": 62,
+            "url": "https://map.naver.com/p/directions/3ziEBB,2AMejF,%EC%A2%85%EB%A1%9C5%EA%B0%80%EC%97%AD%28%EC%82%BC%EC%96%91%EA%B7%B8%EB%A3%B9%298%EB%B2%88%EC%B6%9C%EA%B5%AC,21405834,PLACE_POI/3ziEWa,2AMd9I,%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5%EB%8F%99%EB%AC%B8,18674835,PLACE_POI/-/walk",
+            "note": "The route lists stairs and an underpass; it is not verified step-free."
+          }
+        ]
+      },
+      {
+        "id": "market-sewoon",
+        "title": "Gwangjang West Gate → Sewoon Cheonggye",
+        "coverage": "Starts at the named West Gate and ends at Sewoon Cheonggye, 160 Cheonggyecheon-ro, not a photo-verified visitor door. Add time to leave your market stall and recheck the live route.",
+        "modes": [
+          {
+            "label": "Walk",
+            "minutes": 7,
+            "meters": 417,
+            "url": "https://map.naver.com/p/directions/3zivpI,2AMcSm,%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5%EC%84%9C%EB%AC%B8,18673599,PLACE_POI/3ziooy,2AM6Fb,%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EC%B2%AD%EA%B3%84%EC%B2%9C%EB%A1%9C%20160,,ADDRESS_POI/-/walk",
+            "note": "Naver snapshot 2026-09-20: two crossings; address pin, not a verified entrance."
+          },
+          {
+            "label": "Transit",
+            "minutes": 6,
+            "meters": null,
+            "url": "https://map.naver.com/p/directions/3zivpI,2AMcSm,%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5%EC%84%9C%EB%AC%B8,18673599,PLACE_POI/3ziooy,2AM6Fb,%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EC%B2%AD%EA%B3%84%EC%B2%9C%EB%A1%9C%20160,,ADDRESS_POI/-/transit",
+            "note": "Naver snapshot 2026-09-20: bus 100 to Euljiro 4-ga; waiting and live results vary. A route is now returned for the corrected address."
+          },
+          {
+            "label": "Car",
+            "minutes": 6,
+            "meters": 1400,
+            "url": "https://map.naver.com/p/directions/3zivpI,2AMcSm,%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5%EC%84%9C%EB%AC%B8,18673599,PLACE_POI/3ziooy,2AM6Fb,%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EC%B2%AD%EA%B3%84%EC%B2%9C%EB%A1%9C%20160,,ADDRESS_POI/-/car",
+            "note": "Naver snapshot 2026-09-20; traffic changes. Address pin does not confirm a drop-off bay or parking."
+          }
+        ],
+        "checkedAt": "2026-09-20",
+        "endpoint": "서울 중구 청계천로 160"
+      }
+    ]
+  },
+  "offlineGuide": {
+    "save": "Save this PDF to Files before leaving. Open the saved copy in airplane mode once. Maps, text and page links remain available; Naver links, QR destinations and current departures need internet.",
+    "moves": [
+      {
+        "label": "01 → 02 · Leave 10:15 / arrive 10:50",
+        "text": "City Hall 시청 · Line 1 → Jongno 3-ga 종로3가 · Line 3 → Anguk 안국 · Exit 1. Follow public Yunboseon-gil."
+      },
+      {
+        "label": "02 → 03 · Leave 12:00 / lunch 13:00",
+        "text": "Anguk 안국 · Line 3 → Jongno 3-ga 종로3가 · Line 1 → Jongno 5-ga 종로5가 · Exit 8. Use the East Gate. Keep 12:30-13:00 as buffer."
+      },
+      {
+        "label": "03 → 04 · Leave 14:20 / arrive 14:35",
+        "text": "Find 광장시장서문 (West Gate). Head toward 세운청계상가, 청계천로 160, on public streets beside the stream. Allow 15 min and recheck the live route; the mapped destination is a building, not a verified door."
+      }
+    ],
+    "museumName": "서울공예박물관",
+    "museumAddress": "서울특별시 종로구 율곡로3길 4",
+    "museumSource": "https://craftmuseum.seoul.go.kr/preview/visit",
+    "ask": "입구가 어디인가요? = Where is the entrance?",
+    "limit": "These maps show geographic context, not GPS positioning or indoor passages. Follow station signs; show the Korean name if unsure."
+  }
+}

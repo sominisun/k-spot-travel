@@ -1,0 +1,420 @@
+{
+  "toledo-pasta-bar": {
+    "en": {
+      "description": "Vesuvio Seoul is the restaurant of Kwon Seong-jun, the “Napoli Matfia” who won season 1 of Culinary Class Wars. CATCHTABLE lists it as the chef's new restaurant, in Sindang at 2F, 28 Dasan-ro 24-gil, Jung-gu, and describes it as a place with the air, music, flavours and wine of Naples. This page used to cover his earlier VIA TOLEDO Pasta Bar in Yongsan; we could not confirm that the Yongsan bar still operates, so plan around the Sindang address. Choose it when one long Italian course dinner is the centre of your evening.",
+      "bookingMethod": "Book on CATCHTABLE Global; the restaurant says it does not take reservation enquiries separately. Listed hours are Tuesday to Saturday, 18:30–22:30, with Sunday and Monday shown as closed. Preschool children, and young children who cannot manage a course menu, are not admitted. State allergies when booking and keep to the booked time and party size. The listing warns that the deposit is not refunded if a reservation is transferred or resold.",
+      "price": "The menu is a single Italian course at KRW 240,000 with no à la carte, and it changes with the season (listing last updated 7 August 2026). Each guest must also order at least one alcoholic drink, and on Fridays, Saturdays and public holidays wine must be ordered by the full bottle. Wine pairing is listed at KRW 150,000–280,000. Two courses come to KRW 480,000 before drinks. Non-alcoholic wine is offered to pregnant guests and drivers, by the bottle only.",
+      "alternative": "If no table opens, or the price and the alcohol requirement do not suit you, keep your evening around Sindang and choose a restaurant with a posted menu; Deepin in Sindang is also bookable on CATCHTABLE Global. Do not swap in another hard-to-book tasting menu at the last minute."
+    },
+    "ko": {
+      "description": "베수비오 서울은 흑백요리사 시즌 1 우승자 ‘나폴리 맛피아’ 권성준 셰프의 레스토랑입니다. 캐치테이블은 이곳을 셰프의 새 레스토랑으로 소개하며, 위치는 신당의 중구 다산로24길 28, 2층입니다. 소개 문구는 나폴리의 공기, 음악, 맛, 와인이 있는 곳입니다. 이 페이지는 예전에 용산의 비아 톨레도 파스타바를 다뤘습니다. 용산 매장이 지금도 영업하는지는 확인하지 못했으므로 신당 주소 기준으로 계획하세요. 긴 이탈리안 코스 디너 한 번을 저녁의 중심에 둘 때 고르세요.",
+      "bookingMethod": "캐치테이블 글로벌에서 예약하세요. 매장은 예약 문의를 따로 받지 않는다고 안내합니다. 안내된 영업시간은 화요일~토요일 18:30~22:30이고 일요일과 월요일은 휴무로 표시됩니다. 미취학 아동과 코스 식사가 어려운 어린이는 동반할 수 없습니다. 알레르기는 예약할 때 알리고, 예약한 시간과 인원을 지키세요. 예약을 양도하거나 되팔면 예약금을 돌려받지 못한다고 공지되어 있습니다.",
+      "price": "메뉴는 단품 없이 이탈리안 코스 한 가지이며 240,000원이고 계절에 따라 바뀝니다(매장 정보 최종 수정 2026년 8월 7일). 1인당 주류를 한 잔 이상 주문해야 하고, 금요일·토요일·공휴일에는 와인을 보틀로 주문해야 합니다. 와인 페어링은 150,000~280,000원으로 안내됩니다. 코스 두 개면 주류 전 480,000원입니다. 임산부와 운전자에게는 무알코올 와인이 제공되지만 보틀로만 주문할 수 있습니다.",
+      "alternative": "자리가 나지 않거나 가격과 주류 필수 조건이 맞지 않으면 저녁 일정은 신당 주변에 두고 가격표가 있는 식당을 고르세요. 신당의 디핀도 캐치테이블 글로벌에서 예약할 수 있습니다. 막판에 예약이 어려운 다른 코스 식당으로 바꾸지는 마세요."
+    },
+    "ja": {
+      "description": "ヴェスヴィオ・ソウルは、『白と黒のスプーン』シーズン1優勝者で「ナポリ・マフィア」として知られるクォン・ソンジュンシェフのレストランです。CATCHTABLEはここをシェフの新しいレストランと紹介しており、場所は新堂の中区茶山路24キル28、2階です。紹介文は、ナポリの空気、音楽、味、ワインがある店です。このページは以前、龍山のVIA TOLEDOパスタバーを扱っていました。龍山の店が今も営業しているかは確認できなかったので、新堂の住所を基準に計画してください。長いイタリアンのコースディナーを夜の中心に置きたいときに選びましょう。",
+      "bookingMethod": "CATCHTABLE Globalで予約します。店は予約の問い合わせを別途受け付けていないと案内しています。案内されている営業時間は火曜から土曜の18:30～22:30で、日曜と月曜は休みと表示されます。未就学児と、コース料理が難しい幼い子どもは同伴できません。アレルギーは予約時に伝え、予約した時間と人数を守りましょう。予約を譲渡または転売すると予約金は返金されないと告知されています。",
+      "price": "メニューはアラカルトなしのイタリアンコース1種類で240,000ウォン、季節によって変わります（店舗情報の最終更新は2026年8月7日）。1人につきアルコールを1杯以上注文する必要があり、金曜・土曜・祝日はワインをボトルで注文しなければなりません。ワインペアリングは150,000～280,000ウォンと案内されています。コース2名分で、飲み物の前に480,000ウォンです。妊娠中の方と運転する方にはノンアルコールワインがありますが、ボトルでの注文のみです。",
+      "alternative": "席が取れない場合や、料金とアルコール必須の条件が合わない場合は、夜の予定を新堂周辺に置いたまま、料金表のある店を選びましょう。新堂のディピンもCATCHTABLE Globalで予約できます。直前に、予約の難しい別のコース料理店へ切り替えるのは避けます。"
+    },
+    "zh": {
+      "description": "Vesuvio Seoul是《黑白厨师》第一季冠军、人称“那不勒斯黑手党”的权圣晙主厨的餐厅。CATCHTABLE介绍这里是主厨的新餐厅，位于新堂的中区茶山路24街28号2层，并形容它是一家有那不勒斯的空气、音乐、味道和葡萄酒的餐厅。本页原先介绍的是他在龙山的VIA TOLEDO意面吧；我们未能确认龙山那家店是否仍在营业，所以请按新堂的地址来安排。想把一顿较长的意大利套餐晚餐作为当晚重点时，可以选择这里。",
+      "bookingMethod": "请在CATCHTABLE Global预约；餐厅说明不另外接受预约咨询。标示的营业时间为周二至周六18:30–22:30，周日和周一显示为休息。学龄前儿童以及无法吃完套餐的幼童不能同行。请在预约时说明过敏情况，并遵守预约的时间和人数。页面提醒，如果转让或倒卖预约，订金不予退还。",
+      "price": "菜单只有一种意大利套餐，不提供单点，价格为240,000韩元，并随季节调整（页面信息最后更新于2026年8月7日）。每位客人还必须至少点一杯酒，周五、周六和公休日必须整瓶点葡萄酒。葡萄酒搭配标示为150,000–280,000韩元。两份套餐在酒水之前为480,000韩元。孕妇和驾驶者可点无酒精葡萄酒，但只能整瓶点。",
+      "alternative": "如果订不到位，或价格和必须点酒的条件不适合你，就把晚上的行程留在新堂一带，选一家明码标价的餐厅；新堂的Deepin也可以在CATCHTABLE Global预约。不要在最后一刻换成另一家难订的套餐餐厅。"
+    },
+    "es": {
+      "description": "Vesuvio Seoul es el restaurante de Kwon Seong-jun, el «Napoli Matfia» que ganó la primera temporada de Culinary Class Wars. CATCHTABLE lo presenta como el nuevo restaurante del chef, en Sindang, en 2F, 28 Dasan-ro 24-gil, Jung-gu, y lo describe como un lugar con el aire, la música, los sabores y el vino de Nápoles. Esta página trataba antes de su anterior VIA TOLEDO Pasta Bar en Yongsan; no pudimos confirmar que ese local siga abierto, así que planifica con la dirección de Sindang. Elígelo cuando una cena larga de menú italiano sea el centro de tu noche.",
+      "bookingMethod": "Reserva en CATCHTABLE Global; el restaurante indica que no atiende consultas de reserva por separado. El horario indicado es de martes a sábado, de 18:30 a 22:30, y domingo y lunes aparecen como cerrados. No se admiten niños en edad preescolar ni niños pequeños que no puedan seguir un menú por pases. Indica las alergias al reservar y respeta la hora y el número de comensales. La ficha advierte de que el depósito no se devuelve si la reserva se transfiere o se revende.",
+      "price": "La carta es un único menú italiano de 240,000 wones, sin platos sueltos, y cambia con la temporada (ficha actualizada por última vez el 7 de agosto de 2026). Cada comensal debe pedir además al menos una bebida alcohólica, y los viernes, sábados y festivos el vino debe pedirse por botella entera. El maridaje figura entre 150,000 y 280,000 wones. Dos menús suman 480,000 wones antes de las bebidas. Hay vino sin alcohol para embarazadas y conductores, solo por botella.",
+      "alternative": "Si no se libera mesa, o el precio y la obligación de pedir alcohol no te encajan, mantén la noche por Sindang y elige un restaurante con carta a la vista; Deepin, en Sindang, también se reserva en CATCHTABLE Global. No lo cambies a última hora por otro menú degustación difícil de reservar."
+    },
+    "zh-hant": {
+      "description": "Vesuvio Seoul是《黑白大廚》第一季冠軍、人稱“那不勒斯黑手黨”的權聖晙主廚的餐廳。CATCHTABLE介紹這裡是主廚的新餐廳，位於新堂的中區茶山路24街28號2層，並形容它是一家有那不勒斯的空氣、音樂、味道和葡萄酒的餐廳。本頁原先介紹的是他在龍山的VIA TOLEDO意麵吧；我們未能確認龍山那家店是否仍在營業，所以請按新堂的地址來安排。想把一頓較長的義大利套餐晚餐作為當晚重點時，可以選擇這裡。",
+      "bookingMethod": "請在CATCHTABLE Global預約；餐廳說明不另外接受訂位諮詢。標示的營業時間為週二至週六18:30–22:30，週日和週一顯示為休息。學齡前兒童以及無法吃完套餐的幼童不能同行。請在預約時說明過敏情況，並遵守預約的時間和人數。頁面提醒，如果轉讓或倒賣預約，訂金不予退還。",
+      "price": "選單隻有一種義大利套餐，不提供單點，價格為240,000韓元，並隨季節調整（頁面資訊最後更新於2026年8月7日）。每位客人還必須至少點一杯酒，週五、週六和公休日必須整瓶點葡萄酒。葡萄酒搭配標示為150,000–280,000韓元。兩份套餐在酒水之前為480,000韓元。孕婦和駕駛者可點無酒精葡萄酒，但只能整瓶點。",
+      "alternative": "如果訂不到位，或價格和必須點酒的條件不適合你，就把晚上的行程留在新堂一帶，選一家明碼標價的餐廳；新堂的Deepin也可以在CATCHTABLE Global預約。不要在最後一刻換成另一家難訂的套餐餐廳。"
+    }
+  },
+  "trid-seoul": {
+    "en": {
+      "description": "Choose Trid for a dedicated seasonal tasting meal by Kang Seung-won (Triple Star), rather than a quick stop between attractions. Compare lunch and dinner before fixing the Gangnam day.",
+      "bookingMethod": "Open the Trid CATCHTABLE Global page, select date, party size and seating, then read the deposit and cancellation screen. A full calendar is not a confirmed booking.",
+      "price": "Published menu: lunch KRW 150,000; dinner KRW 240,000 per person. Wine pairing KRW 90,000–170,000 separately. Two lunches without pairing: KRW 300,000 before any extras; confirm final charges at checkout.",
+      "alternative": "If the seating is unavailable, keep COEX or your other Gangnam stop and choose a meal nearby. Choi Dot is a comparison option only if it has a confirmed seat and fits your budget."
+    },
+    "ko": {
+      "description": "강승원(트리플스타) 셰프의 계절 코스를 충분히 즐길 식사로 선택하세요. 관광 사이에 빠르게 끼우기보다 점심·저녁 가격을 비교해 강남 일정을 잡는 편이 맞습니다.",
+      "bookingMethod": "CATCHTABLE Global의 Trid에서 날짜·인원·시간을 선택하고 예약금·취소 조건을 읽으세요. 달력에 날짜가 보이는 것만으로 예약이 확정되지는 않습니다.",
+      "price": "게시 메뉴: 1인 점심 150,000원·저녁 240,000원. 와인 페어링 90,000–170,000원 별도. 2인 점심은 추가 주문 전 300,000원이며 최종 결제 조건을 확인하세요.",
+      "alternative": "자리가 없으면 코엑스 등 강남 일정은 유지하고 가까운 식당으로 바꾸세요. 쵸이닷도 좌석 확정과 예산 확인을 거친 경우에만 비교 대안입니다."
+    },
+    "ja": {
+      "description": "カン・スンウォン（トリプルスター）の季節コースをゆっくり楽しむ店です。観光の合間の短い食事ではなく、昼夜の料金を比べて江南の予定を組みます。",
+      "bookingMethod": "CATCHTABLE GlobalのTridで日付・人数・時間を選び、予約金と取消条件を確認します。カレンダー表示だけでは予約成立ではありません。",
+      "price": "掲載メニューは1名あたり昼150,000ウォン・夜240,000ウォン。ワインペアリング90,000〜170,000ウォンは別。昼2名は追加注文前300,000ウォン。最終料金を確認してください。",
+      "alternative": "満席ならCOEXなど江南の予定は残し、近くで食事を選びます。チョイダットも席の確保と予算確認ができた場合だけの比較候補です。"
+    },
+    "zh": {
+      "description": "适合专程体验姜胜元（三星）主厨的季节套餐，不适合作为景点之间的快速用餐。先比较午晚餐价格，再安排江南行程。",
+      "bookingMethod": "在CATCHTABLE Global的Trid页面选择日期、人数、时段，再阅读订金与取消条件。日历显示日期不代表预约成功。",
+      "price": "公布菜单：午餐每人150,000韩元、晚餐240,000韩元；配酒另计90,000–170,000韩元。两人午餐加点前共300,000韩元，付款前确认最终费用。",
+      "alternative": "无位时保留COEX等江南行程，在附近用餐。Choi Dot也仅在确认有位且符合预算时才是备选。"
+    },
+    "es": {
+      "description": "Elige Trid para dedicar tiempo al menú estacional de Kang Seung-won (Triple Star), no para comer deprisa entre visitas. Compara almuerzo y cena antes de fijar el día en Gangnam.",
+      "bookingMethod": "En CATCHTABLE Global selecciona fecha, personas y turno; revisa depósito y cancelación. Que aparezca una fecha en el calendario no confirma la reserva.",
+      "price": "Carta publicada: almuerzo 150.000 KRW y cena 240.000 KRW por persona. Maridaje aparte: 90.000–170.000 KRW. Dos almuerzos sin extras suman 300.000 KRW; confirma el importe final.",
+      "alternative": "Si no hay mesa, conserva COEX u otra visita de Gangnam y come cerca. Choi Dot solo sirve de alternativa si tiene plaza confirmada y encaja en tu presupuesto."
+    },
+    "zh-hant": {
+      "description": "適合專程體驗姜勝元（三星）主廚的季節套餐，不適合作為景點之間的快速用餐。先比較午晚餐價格，再安排江南行程。",
+      "bookingMethod": "在CATCHTABLE Global的Trid頁面選擇日期、人數、時段，再閱讀訂金與取消條件。日曆顯示日期不代表預約成功。",
+      "price": "公佈選單：午餐每人150,000韓元、晚餐240,000韓元；配酒另計90,000–170,000韓元。兩人午餐加點前共300,000韓元，付款前確認最終費用。",
+      "alternative": "無位時保留COEX等江南行程，在附近用餐。Choi Dot也僅在確認有位且符合預算時才是備選。"
+    }
+  },
+  "choi-dot": {
+    "en": {
+      "description": "Choi Hyun-seok’s Italian-based tasting restaurant is on the third floor in Cheongdam. Choose it for the meal itself; leave time for a full course and do not expect a meeting with the chef.",
+      "bookingMethod": "Use Choidot on CATCHTABLE Global. Review the selected course, cancellation rules and dietary restrictions before paying. The venue lists no children or pets; contact it before booking a family meal.",
+      "price": "The booking page lists lunch KRW 118,000 and dinner KRW 198,000–218,000 per person. These are meal prices, not a promise of drinks included. Two lunches start at KRW 236,000 before extras; check the chosen date and course.",
+      "alternative": "If no seat fits, retain the Gangnam visit and eat locally. Fabri Kitchen in Dosan is an à-la-carte comparison, but also needs a reservation; neither is a guaranteed walk-in fallback."
+    },
+    "ko": {
+      "description": "최현석 셰프의 이탈리안 기반 코스 레스토랑으로 청담동 건물 3층에 있습니다. 식사 자체를 중심으로 선택하고 코스 시간을 확보하세요. 셰프와의 만남을 보장하지 않습니다.",
+      "bookingMethod": "CATCHTABLE Global의 Choidot을 이용하세요. 선택 코스·취소 규정·식이 제한을 결제 전에 확인하세요. 매장에 어린이·반려동물 불가로 안내되어 있으므로 가족 식사는 예약 전 문의하세요.",
+      "price": "예약 화면 기준 1인 점심 118,000원·저녁 198,000–218,000원입니다. 식사 가격이며 음료 포함을 뜻하지 않습니다. 2인 점심은 추가 주문 전 236,000원부터로 날짜·코스별 금액을 확인하세요.",
+      "alternative": "자리가 없으면 강남 방문을 유지하고 주변에서 식사하세요. 도산 파브리키친은 단품식 비교 후보지만 이곳도 예약제이며 어느 쪽도 현장 입장을 보장하지 않습니다."
+    },
+    "ja": {
+      "description": "チェ・ヒョンソクのイタリアンを基にしたコース店で、清潭の建物3階です。食事を目的に十分な時間を取りましょう。シェフとの対面は保証されません。",
+      "bookingMethod": "CATCHTABLE GlobalのChoidotを利用。コース・取消規定・食事制限を支払い前に確認します。子ども・ペット不可の案内があるため家族利用は先に問い合わせてください。",
+      "price": "予約画面では1名昼118,000ウォン・夜198,000〜218,000ウォン。飲み物込みとは限りません。昼2名は追加前236,000ウォンから。日付とコースの金額を確認してください。",
+      "alternative": "席が取れなければ江南観光を残して周辺で食事を。島山のFabri Kitchenは単品料理の比較候補ですが予約制で、飛び込み入店の保証はありません。"
+    },
+    "zh": {
+      "description": "崔贤锡主厨的意式套餐餐厅位于清潭洞三楼。适合以用餐为重点，留足套餐时间；不能保证见到主厨。",
+      "bookingMethod": "使用CATCHTABLE Global的Choidot页面。付款前确认套餐、取消规定和饮食限制。店方注明不接待儿童及宠物，家庭用餐请先咨询。",
+      "price": "预约页标示午餐每人118,000韩元、晚餐198,000–218,000韩元，不代表含饮品。两人午餐加点前236,000韩元起，按所选日期与套餐确认。",
+      "alternative": "没位时保留江南行程，在附近用餐。岛山的Fabri Kitchen可作为单点餐比较，但也需预约，不能保证现场入座。"
+    },
+    "es": {
+      "description": "El restaurante de Choi Hyun-seok sirve menús de base italiana en una tercera planta de Cheongdam. Reserva tiempo para el menú completo; conocer al chef no está garantizado.",
+      "bookingMethod": "Usa Choidot en CATCHTABLE Global. Revisa menú, cancelación y restricciones alimentarias antes de pagar. El local indica que no admite niños ni mascotas; consulta antes de planear una comida familiar.",
+      "price": "La página indica 118.000 KRW por persona al almuerzo y 198.000–218.000 KRW a la cena. No implica bebidas incluidas. Dos almuerzos parten de 236.000 KRW antes de extras; verifica fecha y menú.",
+      "alternative": "Si no hay plaza, conserva la visita a Gangnam y come por la zona. Fabri Kitchen en Dosan permite comparar una comida a la carta, pero también exige reserva; no garantiza entrada sin ella."
+    },
+    "zh-hant": {
+      "description": "崔賢錫主廚的意式套餐餐廳位於清潭洞三樓。適合以用餐為重點，留足套餐時間；不能保證見到主廚。",
+      "bookingMethod": "使用CATCHTABLE Global的Choidot頁面。付款前確認套餐、取消規定和飲食限制。店方註明不接待兒童及寵物，家庭用餐請先諮詢。",
+      "price": "預約頁標示午餐每人118,000韓元、晚餐198,000–218,000韓元，不代表含飲品。兩人午餐加點前236,000韓元起，按所選日期與套餐確認。",
+      "alternative": "沒位時保留江南行程，在附近用餐。島山的Fabri Kitchen可作為單點餐比較，但也需預約，不能保證現場入座。"
+    }
+  },
+  "tian-mi-mi": {
+    "en": {
+      "description": "This guide selects Jung Ji-sun’s Hongdae branch, on the fourth-floor lobby of Mercure Ambassador. Choose dim sum and individual dishes when a full tasting menu would take too much of your Hongdae day.",
+      "bookingMethod": "Use Tianmimi Hongdae on CATCHTABLE Global, not a different branch. The hotel lists lunch 11:00–15:00 and dinner 17:00–22:00, with last orders earlier. Confirm the actual seating; walk-in access is not guaranteed.",
+      "price": "Published ranges: dim sum KRW 8,000–15,000; meals KRW 15,000–20,000; sets KRW 40,000–100,000. A dim-sum price is not a complete meal. Check portions, minimum set orders, drinks and the current menu before budgeting.",
+      "alternative": "Stay in Hongdae if full: choose another open restaurant with a posted menu, then continue the same walk. Switching to another Tianmimi branch requires a new address and reservation check."
+    },
+    "ko": {
+      "description": "정지선 셰프의 티엔미미 중 머큐어 앰배서더 4층 로비에 있는 홍대점을 안내합니다. 홍대 일정에서 긴 코스 식사가 부담스러우면 딤섬·단품 중심으로 비교하세요.",
+      "bookingMethod": "CATCHTABLE Global에서 다른 지점이 아닌 Tianmimi Hongdae를 선택하세요. 호텔 안내는 점심 11–15시·저녁 17–22시이며 주문 마감은 더 빠릅니다. 예약 시간과 현장 접수 여부를 따로 확인하세요.",
+      "price": "게시 범위: 딤섬 8,000–15,000원·식사류 15,000–20,000원·세트 40,000–100,000원. 딤섬 한 접시 가격을 식사 총액으로 보지 마세요. 세트 최소 주문 인원·양·음료·현재 메뉴를 확인하세요.",
+      "alternative": "만석이면 홍대 안에서 메뉴가 게시된 다른 영업 중 식당으로 바꾸고 산책을 이어가세요. 티엔미미 다른 지점으로 바꾸려면 주소와 예약을 새로 확인해야 합니다."
+    },
+    "ja": {
+      "description": "メルキュール・アンバサダー4階ロビーの弘大店を案内します。弘大観光で長いコースが負担なら、チョン・ジソンの点心と単品料理を比較してください。",
+      "bookingMethod": "CATCHTABLE GlobalでTianmimi Hongdaeを選択。ホテル案内は昼11〜15時・夜17〜22時で、注文締切はそれより早めです。席と時間を確認し、当日入店は保証しません。",
+      "price": "掲載価格帯：点心8,000〜15,000ウォン、食事15,000〜20,000ウォン、セット40,000〜100,000ウォン。点心1皿は食事総額ではありません。セット最低人数・量・飲み物を確認。",
+      "alternative": "満席なら弘大でメニューが見える営業中の店を選び散策を続けます。他のティエンミミ店舗への変更は住所と予約を改めて確認してください。"
+    },
+    "zh": {
+      "description": "此页指定郑智善的弘大分店，位于美居大使酒店四楼大堂。若弘大行程不适合长套餐，可优先比较点心和单点菜。",
+      "bookingMethod": "在CATCHTABLE Global选择Tianmimi Hongdae，勿订其他分店。酒店公布午餐11–15时、晚餐17–22时，最后点餐更早；以实际预约时段为准，不能保证现场入座。",
+      "price": "公布范围：点心8,000–15,000韩元、主食15,000–20,000韩元、套餐40,000–100,000韩元。点心单价不是整餐总价；确认套餐最低人数、份量、饮品和现行菜单。",
+      "alternative": "满座时在弘大选择另一家有明码菜单的营业餐厅，继续原有步行路线。改去其他Tianmimi分店需重新确认地址和预约。"
+    },
+    "es": {
+      "description": "Esta guía selecciona la sucursal Hongdae de Jung Ji-sun, en el vestíbulo de la cuarta planta del Mercure Ambassador. Compara dim sum y platos sueltos si un menú largo ocupa demasiado de tu visita.",
+      "bookingMethod": "Selecciona Tianmimi Hongdae en CATCHTABLE Global, no otra sucursal. El hotel anuncia almuerzo 11–15 h y cena 17–22 h, con cierre de pedidos anterior. Confirma turno; entrar sin reserva no está garantizado.",
+      "price": "Rangos publicados: dim sum 8.000–15.000 KRW, platos de comida 15.000–20.000 y sets 40.000–100.000. Un plato de dim sum no equivale a una comida completa. Confirma raciones, mínimo de personas, bebidas y carta actual.",
+      "alternative": "Si está lleno, come en otro local abierto de Hongdae con carta visible y continúa el paseo. Otra sucursal Tianmimi exige comprobar de nuevo dirección y reserva."
+    },
+    "zh-hant": {
+      "description": "此頁指定鄭智善的弘大分店，位於美居大使酒店四樓大堂。若弘大行程不適合長套餐，可優先比較點心和單點菜。",
+      "bookingMethod": "在CATCHTABLE Global選擇Tianmimi Hongdae，勿訂其他分店。酒店公佈午餐11–15時、晚餐17–22時，最後點餐更早；以實際預約時段為準，不能保證現場入座。",
+      "price": "公佈範圍：點心8,000–15,000韓元、主食15,000–20,000韓元、套餐40,000–100,000韓元。點心單價不是整餐總價；確認套餐最低人數、份量、飲品和現行選單。",
+      "alternative": "滿座時在弘大選擇另一家有明碼選單的營業餐廳，繼續原有步行路線。改去其他Tianmimi分店需重新確認地址和預約。"
+    }
+  },
+  "fabri-kitchen": {
+    "en": {
+      "description": "Fabri Kitchen now operates in Dosan, Gangnam. The restaurant says this location is reservation-only with a 90-minute meal, unlike its former Yongsan operation. Choose it for à-la-carte Italian food on a Gangnam day.",
+      "bookingMethod": "The verified link is the Korean CATCHTABLE listing. An international booking flow was not verified. If registration or payment blocks you, ask the venue (+82-70-4165-8817) or your accommodation to confirm a reservation; do not rely on walking in.",
+      "price": "Listed dishes: vongole pasta KRW 25,000; pork tenderloin KRW 29,000; Aperol Spritz KRW 13,000. One pasta plus one pork dish totals KRW 54,000, food only—not a per-person course. Drinks and other orders add to this.",
+      "alternative": "If full, stay around Dosan/Apgujeong and choose an available à-la-carte meal. Do not send your group to the former Yongsan address; a same-day transfer from Itaewon adds another journey."
+    },
+    "ko": {
+      "description": "파브리키친은 현재 강남 도산에 있습니다. 매장 공지는 이전 용산점과 달리 현장 대기 없는 예약제·식사 90분으로 안내합니다. 강남 일정의 이탈리안 단품 식사로 선택하세요.",
+      "bookingMethod": "확인한 링크는 한국어 캐치테이블 매장 페이지이며 해외 예약 흐름은 미확인입니다. 가입·결제가 막히면 매장(+82-70-4165-8817) 또는 숙소에 예약 가능 여부 확인을 요청하세요. 현장 대기로 해결하려 하지 마세요.",
+      "price": "게시 메뉴: 봉골레 파스타 25,000원·돼지 안심 29,000원·아페롤 스프리츠 13,000원. 파스타 1개+안심 1개는 음식만 54,000원이며 1인 코스 가격이 아닙니다. 음료·추가 주문은 별도입니다.",
+      "alternative": "만석이면 도산·압구정 주변에서 가능한 단품 식사로 바꾸세요. 예전 용산 주소로 이동하지 마세요. 이태원 일정에 붙이면 별도 이동 구간이 생깁니다."
+    },
+    "ja": {
+      "description": "現在は江南・島山で営業。旧龍山店と異なり、店の案内は予約制・食事90分です。江南の日にイタリアンの単品料理を楽しむ候補です。",
+      "bookingMethod": "確認済みリンクは韓国語CATCHTABLEで、海外向け予約手順は未確認です。登録・決済ができなければ店（+82-70-4165-8817）や宿泊先に確認を依頼し、飛び込みを当てにしないでください。",
+      "price": "掲載例：ボンゴレ25,000ウォン、豚ヒレ29,000ウォン、アペロール13,000ウォン。パスタ1皿＋豚ヒレ1皿は料理のみ54,000ウォンで、1名のコース料金ではありません。飲み物等は別。",
+      "alternative": "満席なら島山・狎鴎亭で利用できる単品料理店に変更。旧龍山住所へ行かないでください。梨泰院の日に組み込むと別途移動が必要です。"
+    },
+    "zh": {
+      "description": "现店位于江南岛山。店方说明与原龙山店不同，现为预约制、不提供现场排队，用餐90分钟。适合作为江南行程中的意式单点餐。",
+      "bookingMethod": "已确认链接是韩文CATCHTABLE页面，海外预约流程未验证。若注册或付款受阻，请联系店方（+82-70-4165-8817）或请住宿方协助确认，不要依赖现场排队。",
+      "price": "公布菜品：蛤蜊意面25,000韩元、猪里脊29,000韩元、Aperol Spritz 13,000韩元。一份意面加一份猪肉共54,000韩元，仅为菜价，不是每人套餐；饮品及加点另计。",
+      "alternative": "无位时在岛山、狎鸥亭附近选择可用的单点餐厅。不要前往原龙山地址；与梨泰院行程组合会增加一次跨区移动。"
+    },
+    "es": {
+      "description": "Ahora está en Dosan, Gangnam. El local anuncia reserva obligatoria y comidas de 90 minutos, a diferencia de su antigua sede de Yongsan. Encaja como comida italiana a la carta en un día de Gangnam.",
+      "bookingMethod": "El enlace verificado es CATCHTABLE en coreano; no se ha validado una reserva internacional. Si no puedes registrarte o pagar, consulta al local (+82-70-4165-8817) o pide ayuda al alojamiento. No cuentes con entrar sin reserva.",
+      "price": "Carta: pasta vongole 25.000 KRW, solomillo de cerdo 29.000, Aperol Spritz 13.000. Una pasta y un plato de cerdo suman 54.000 KRW solo en comida, no un menú por persona. Bebidas y extras se añaden.",
+      "alternative": "Si está lleno, busca una comida a la carta por Dosan/Apgujeong. No vayas a la antigua dirección de Yongsan; combinarlo con Itaewon implica otro traslado."
+    },
+    "zh-hant": {
+      "description": "現店位於江南島山。店方說明與原龍山店不同，現為預約制、不提供現場排隊，用餐90分鐘。適合作為江南行程中的意式單點餐。",
+      "bookingMethod": "已確認連結是韓文CATCHTABLE頁面，海外預約流程未驗證。若註冊或付款受阻，請聯絡店方（+82-70-4165-8817）或請住宿方協助確認，不要依賴現場排隊。",
+      "price": "公佈菜品：蛤蜊意麵25,000韓元、豬裡脊29,000韓元、Aperol Spritz 13,000韓元。一份意麵加一份豬肉共54,000韓元，僅為菜價，不是每人套餐；飲品及加點另計。",
+      "alternative": "無位時在島山、狎鷗亭附近選擇可用的單點餐廳。不要前往原龍山地址；與梨泰院行程組合會增加一次跨區移動。"
+    }
+  },
+  "deepin": {
+    "en": {
+      "description": "This page is Deepin Dining & Wine in Sindang, not the Oksu pasta branch. Choose it for an adult evening meal with wine or a non-alcoholic drink; it is not a family lunch stop.",
+      "bookingMethod": "Book the Sindang listing on CATCHTABLE Global. The venue excludes minors and limits table use to 2½ hours. Check the selected evening seating and cancellation terms before confirming.",
+      "price": "Published dinner range KRW 10,000–50,000 is not a full bill. One drink per guest is required; non-alcoholic options are listed. A private room has a KRW 400,000 minimum. Add chosen dishes and drinks; confirm any room conditions separately.",
+      "alternative": "With children or without a seat, keep the Sindang/Dongdaemun part of the day and choose a family-suitable meal nearby. Gwangjang Market is another meal format, requiring its own transfer—not an equivalent chef experience."
+    },
+    "ko": {
+      "description": "이 페이지는 옥수 파스타 매장이 아닌 신당 디핀 Dining & Wine입니다. 와인 또는 무알코올 음료와 함께하는 성인 저녁 식사로 선택하세요. 어린이를 동반한 점심 식당으로는 맞지 않습니다.",
+      "bookingMethod": "CATCHTABLE Global의 신당 매장을 예약하세요. 매장은 미성년자 입장 불가·이용 2시간 30분으로 안내합니다. 선택한 저녁 시간과 취소 조건을 확정 전에 확인하세요.",
+      "price": "게시 저녁 가격대 10,000–50,000원은 식사 총액이 아닙니다. 1인 1음료 필수이며 무알코올 선택지가 안내되어 있습니다. 룸 최소 주문은 400,000원입니다. 음식·음료 합계와 룸 조건을 각각 확인하세요.",
+      "alternative": "어린이 동반이거나 자리가 없으면 신당·동대문 동선을 유지하고 가족 이용이 가능한 주변 식당을 고르세요. 광장시장은 별도 이동이 필요한 다른 식사 형식이며 같은 셰프 경험을 제공하는 대안은 아닙니다."
+    },
+    "ja": {
+      "description": "このページは玉水店ではなく新堂のDeepin Dining & Wineです。ワインまたはノンアルコールと楽しむ大人の夕食向けで、子連れランチの候補ではありません。",
+      "bookingMethod": "CATCHTABLE Globalの新堂店を予約。未成年入店不可、利用2時間30分の案内があります。夜の時間帯と取消条件を確認してください。",
+      "price": "掲載の夜10,000〜50,000ウォンは総額ではありません。1人1ドリンク必須でノンアルコールもあり。個室最低注文額400,000ウォン。料理と飲み物の合計、個室条件を確認。",
+      "alternative": "子連れや満席の場合は新堂・東大門の予定を残し、家族利用できる近隣店へ。広蔵市場は別途移動する別形式の食事で、同じシェフ体験ではありません。"
+    },
+    "zh": {
+      "description": "此页为新堂Deepin Dining & Wine，并非玉水意面分店。适合成人晚餐搭配葡萄酒或无酒精饮品，不适合作为亲子午餐点。",
+      "bookingMethod": "在CATCHTABLE Global预约新堂店。店方不接待未成年人，用餐限2小时30分。确认晚餐时段和取消规定后再提交。",
+      "price": "公布晚餐价格范围10,000–50,000韩元并非整餐总额。每人必须点一杯饮品，可选无酒精；包间最低消费400,000韩元。计算菜品与饮品总和，另查包间条件。",
+      "alternative": "携带儿童或无位时保留新堂、东大门路线，选择附近适合家庭的餐厅。广藏市场是需要另行移动的不同用餐形式，并非同等主厨体验。"
+    },
+    "es": {
+      "description": "Esta página corresponde a Deepin Dining & Wine en Sindang, no a la sucursal de pasta de Oksu. Es una cena para adultos con vino o bebida sin alcohol, no un almuerzo familiar.",
+      "bookingMethod": "Reserva la ficha Sindang en CATCHTABLE Global. No admite menores y limita la mesa a 2½ horas. Comprueba turno de noche y cancelación antes de confirmar.",
+      "price": "El rango publicado de cena, 10.000–50.000 KRW, no es la cuenta total. Exige una bebida por persona y ofrece opciones sin alcohol. Sala privada: mínimo 400.000 KRW. Suma platos y bebidas y revisa las condiciones de sala.",
+      "alternative": "Con niños o sin mesa, conserva Sindang/Dongdaemun y busca un restaurante familiar cercano. Gwangjang ofrece otro formato y requiere traslado; no equivale a la experiencia del chef."
+    },
+    "zh-hant": {
+      "description": "此頁為新堂Deepin Dining & Wine，並非玉水意麵分店。適合成人晚餐搭配葡萄酒或無酒精飲品，不適合作為親子午餐點。",
+      "bookingMethod": "在CATCHTABLE Global預約新堂店。店方不接待未成年人，用餐限2小時30分。確認晚餐時段和取消規定後再提交。",
+      "price": "公佈晚餐價格範圍10,000–50,000韓元並非整餐總額。每人必須點一杯飲品，可選無酒精；包間最低消費400,000韓元。計算菜品與飲品總和，另查包間條件。",
+      "alternative": "攜帶兒童或無位時保留新堂、東大門路線，選擇附近適合家庭的餐廳。廣藏市場是需要另行移動的不同用餐形式，並非同等主廚體驗。"
+    }
+  },
+  "mosu-seoul": {
+    "en": {
+      "description": "Mosu is now at 4 Hoenamu-ro 41-gil in Yongsan. The 2026 Michelin listing awards two stars; older three-star descriptions refer to an earlier period. Choose it only after securing the tasting-menu reservation.",
+      "bookingMethod": "The official website links CATCHTABLE Global. All seats require advance booking; telephone, email and social messages do not make a reservation. Review the cancellation deadline before paying.",
+      "price": "CATCHTABLE’s menu lists KRW 420,000 and corkage KRW 200,000, last updated November 2025; its main page also displays KRW 320,000. Do not treat these as a confirmed quote for your date. Check the selected course total, wine and extras before paying; a deposit is not the full meal price.",
+      "alternative": "If no seat is confirmed, keep your Yongsan visit and choose another meal within your budget. Trid or Choi Dot also need separate reservations and a Gangnam transfer; neither is a guaranteed backup."
+    },
+    "ko": {
+      "description": "모수의 현 주소는 용산구 회나무로41길 4입니다. 2026 미쉐린은 2스타이며 과거 3스타 설명과 구분합니다. 테이스팅 메뉴 예약을 확보한 뒤 일정에 넣으세요.",
+      "bookingMethod": "공식 홈페이지가 연결한 캐치테이블 글로벌로 예약하세요. 전석 사전 예약제이며 전화·이메일·SNS로는 예약할 수 없습니다. 결제 전 취소 기한을 확인하세요.",
+      "price": "캐치테이블 메뉴에는 420,000원·콜키지 200,000원(2025년 11월 갱신), 첫 화면에는 320,000원도 표시됩니다. 방문 날짜의 확정 견적으로 보지 마세요. 선택 코스 총액·와인·추가 비용을 결제 전 확인하고 예약금을 식사 총액으로 혼동하지 마세요.",
+      "alternative": "예약이 안 되면 용산 방문은 유지하고 예산에 맞는 다른 식사를 고르세요. 트리드·쵸이닷도 별도 예약과 강남 이동이 필요하므로 확정 대안이 아닙니다."
+    },
+    "ja": {
+      "description": "現在の住所は龍山区フェナム路41キル4。2026年ミシュランは二つ星で、以前の三つ星とは時期が異なります。コース予約確定後に予定へ。",
+      "bookingMethod": "公式サイト掲載のCATCHTABLE Globalで事前予約。全席予約制で電話・メール・SNSでは予約不可。支払前に取消期限を確認。",
+      "price": "CATCHTABLEメニューは420,000ウォン・持込料200,000ウォン（2025年11月更新）、トップには320,000ウォンも掲載。訪問日の確定料金ではありません。選択コースの総額・ワイン・追加料金を支払前に確認し、予約金と総額を混同しないでください。",
+      "alternative": "予約できなければ龍山の予定を残し予算内の別の食事へ。TridやChoi Dotにも別予約と江南への移動が必要で、確実な代案ではありません。"
+    },
+    "zh": {
+      "description": "现址为龙山区Hoenamu-ro 41-gil 4号。2026米其林为二星，旧三星介绍属于早期版本。仅在品鉴套餐预约成功后纳入行程。",
+      "bookingMethod": "通过官网提供的CATCHTABLE Global预约。所有座位须提前预订，不接受电话、邮件或社交私信预约。付款前查看取消期限。",
+      "price": "CATCHTABLE菜单列420,000韩元及开瓶费200,000韩元（2025年11月更新），首页也显示320,000韩元。不能视为所选日期的确定报价；付款前查套餐总额、酒水与附加费，订金不等于整餐价格。",
+      "alternative": "未订到座位时保留龙山行程，选择预算内的其他餐食。Trid和Choi Dot同样需要另行预约及前往江南，不能保证作为备选。"
+    },
+    "es": {
+      "description": "Mosu está en 4 Hoenamu-ro 41-gil, Yongsan. Michelin 2026 le concede dos estrellas; las tres estrellas corresponden a una etapa anterior. Organiza la visita tras confirmar la reserva.",
+      "bookingMethod": "Reserva en CATCHTABLE Global enlazado por la web oficial. Todas las mesas requieren reserva; no se reserva por teléfono, correo o redes. Revisa el plazo de cancelación antes de pagar.",
+      "price": "La carta de CATCHTABLE muestra 420.000 KRW y descorche de 200.000, actualizada en noviembre de 2025; la portada también indica 320.000. No es un presupuesto confirmado para tu fecha. Comprueba menú, vino y extras antes de pagar; el depósito no es el total de la comida.",
+      "alternative": "Sin mesa, conserva la visita a Yongsan y elige otra comida dentro del presupuesto. Trid y Choi Dot requieren otra reserva y traslado a Gangnam; no son alternativas garantizadas."
+    },
+    "zh-hant": {
+      "description": "現址為龍山區Hoenamu-ro 41-gil 4號。2026米其林為二星，舊三星介紹屬於早期版本。僅在品鑑套餐預約成功後納入行程。",
+      "bookingMethod": "透過官網提供的CATCHTABLE Global預約。所有座位須提前預訂，不接受電話、郵件或社交私信預約。付款前檢視取消期限。",
+      "price": "CATCHTABLE選單列420,000韓元及開瓶費200,000韓元（2025年11月更新），首頁也顯示320,000韓元。不能視為所選日期的確定報價；付款前查套餐總額、酒水與附加費，訂金不等於整餐價格。",
+      "alternative": "未訂到座位時保留龍山行程，選擇預算內的其他餐食。Trid和Choi Dot同樣需要另行預約及前往江南，不能保證作為備選。"
+    }
+  },
+  "myeongdong-kyoja": {
+    "en": {
+      "description": "According to the restaurant's own website, the main store is now at 129 Toegye-ro, straight ahead from Exit 8 of Myeongdong Station (Line 4), and a second branch is at 8 Myeongdong 10-gil. Older listings still show the former main-store address at 29 Myeongdong 10-gil. Choose it for a quick noodle meal inside a Myeongdong walking day.",
+      "bookingMethod": "We found no online booking link: walk in and join the queue. The restaurant lists opening hours of 10:30–21:00 with last orders at 20:30, and closes only on Seollal and Chuseok day. Main store +82-2-776-5348; branch +82-2-776-3424. Waiting time is not guaranteed.",
+      "price": "Prices posted by the restaurant: kalguksu KRW 12,000 and bibimguksu KRW 12,000 (from 1 December 2025), mandu KRW 13,000 and kongguksu KRW 13,000 (from 1 December 2024). Kongguksu is seasonal and its 2026 season has ended. Two bowls of kalguksu and one shared plate of mandu come to KRW 37,000. Read the menu board before ordering, because prices rose in both of the last two years.",
+      "alternative": "If the queue at the main store is long, try the branch at 8 Myeongdong 10-gil in the same neighbourhood. If both queues would use up your meal time, choose another nearby restaurant with a posted menu and continue the same walk."
+    },
+    "ko": {
+      "description": "식당 공식 홈페이지 기준으로 본점은 이제 퇴계로 129에 있으며 명동역(4호선) 8번 출구에서 직진하면 됩니다. 분점은 명동10길 8에 있습니다. 오래된 안내에는 예전 본점 주소인 명동10길 29가 아직 남아 있습니다. 명동 산책 중 빠르게 국수 한 끼를 먹고 싶을 때 고르세요.",
+      "bookingMethod": "온라인 예약 링크는 찾지 못했습니다. 방문해서 줄을 서세요. 식당 안내 기준 영업시간은 10:30~21:00, 주문 마감은 20:30이며 설날과 추석 당일에만 쉽니다. 본점 +82-2-776-5348, 분점 +82-2-776-3424. 대기 시간은 보장되지 않습니다.",
+      "price": "식당이 공지한 가격: 칼국수 12,000원과 비빔국수 12,000원(2025년 12월 1일부터), 만두 13,000원과 콩국수 13,000원(2024년 12월 1일부터). 콩국수는 계절 메뉴이며 2026년 판매는 끝났습니다. 칼국수 두 그릇과 만두 한 접시를 나눠 먹으면 37,000원입니다. 최근 두 해 연속 가격이 올랐으므로 주문 전에 메뉴판을 확인하세요.",
+      "alternative": "본점 줄이 길면 같은 동네의 분점(명동10길 8)으로 가 보세요. 두 곳 모두 대기가 식사 시간을 넘긴다면 가격표가 있는 근처 다른 식당을 골라 산책을 이어가세요."
+    },
+    "ja": {
+      "description": "店の公式サイトによると、本店は現在退渓路129にあり、明洞駅（4号線）8番出口から直進します。分店は明洞10キル8にあります。古い案内には、以前の本店住所である明洞10キル29がまだ残っています。明洞を歩く日に、手早く麺の食事をとりたいときに選びましょう。",
+      "bookingMethod": "オンライン予約のリンクは見つかりませんでした。直接行って列に並びます。店の案内では営業時間は10:30～21:00、ラストオーダーは20:30で、休みは旧正月と秋夕の当日だけです。本店 +82-2-776-5348、分店 +82-2-776-3424。待ち時間は保証されません。",
+      "price": "店が告知している料金：カルグクス12,000ウォンとビビンククス12,000ウォン（2025年12月1日から）、マンドゥ13,000ウォンとコングクス13,000ウォン（2024年12月1日から）。コングクスは季節メニューで、2026年の販売は終了しました。カルグクス2杯とマンドゥ1皿を分けると37,000ウォンです。直近の2年続けて値上げがあったので、注文前にメニュー表を確認しましょう。",
+      "alternative": "本店の列が長ければ、同じ地区にある分店（明洞10キル8）を試しましょう。どちらも待ち時間が食事の時間を超えるなら、料金表のある近くの別の店を選んで散策を続けます。"
+    },
+    "zh": {
+      "description": "根据餐厅官方网站，总店现位于退溪路129号，从明洞站（4号线）8号出口直行即到；分店位于明洞10街8号。较早的资料里仍保留着原总店地址明洞10街29号。想在逛明洞的一天里快速吃一顿面食时可以选择这里。",
+      "bookingMethod": "没有找到在线预约链接，请直接到店排队。餐厅标示营业时间为10:30–21:00，最后点餐20:30，仅在春节和中秋节当天休息。总店 +82-2-776-5348，分店 +82-2-776-3424。等位时间无法保证。",
+      "price": "餐厅公布的价格：刀削面12,000韩元和拌面12,000韩元（自2025年12月1日起），饺子13,000韩元和豆浆面13,000韩元（自2024年12月1日起）。豆浆面为季节菜品，2026年的供应已经结束。两碗刀削面加一份分着吃的饺子共37,000韩元。最近两年连续涨价，点餐前请看菜单牌。",
+      "alternative": "总店排队太长时，可以去同一区域的分店（明洞10街8号）。如果两家的等位时间都超过你的用餐时间，就选附近另一家有明码标价的餐厅，继续同一段步行。"
+    },
+    "es": {
+      "description": "Según la web del propio restaurante, el local principal está ahora en 129 Toegye-ro, todo recto desde la salida 8 de la estación Myeongdong (línea 4), y hay una segunda sucursal en 8 Myeongdong 10-gil. Los listados antiguos aún muestran la dirección anterior del local principal, 29 Myeongdong 10-gil. Elígelo para una comida rápida de fideos dentro de un día de paseo por Myeongdong.",
+      "bookingMethod": "No hemos encontrado enlace de reserva en línea: ve directamente y ponte a la cola. El restaurante indica un horario de 10:30 a 21:00, con últimos pedidos a las 20:30, y solo cierra el día de Seollal y el de Chuseok. Local principal +82-2-776-5348; sucursal +82-2-776-3424. El tiempo de espera no está garantizado.",
+      "price": "Precios publicados por el restaurante: kalguksu 12,000 wones y bibimguksu 12,000 wones (desde el 1 de diciembre de 2025), mandu 13,000 wones y kongguksu 13,000 wones (desde el 1 de diciembre de 2024). El kongguksu es de temporada y su temporada de 2026 ha terminado. Dos cuencos de kalguksu y un plato de mandu para compartir suman 37,000 wones. Lee la carta antes de pedir, porque los precios subieron en cada uno de los dos últimos años.",
+      "alternative": "Si la cola del local principal es larga, prueba la sucursal de 8 Myeongdong 10-gil, en el mismo barrio. Si ambas colas se comen tu tiempo de comida, elige otro restaurante cercano con carta a la vista y sigue el mismo paseo."
+    },
+    "zh-hant": {
+      "description": "根據餐廳官方網站，總店現位於退溪路129號，從明洞站（4號線）8號出口直行即到；分店位於明洞10街8號。較早的資料裡仍保留著原總店地址明洞10街29號。想在逛明洞的一天裡快速吃一頓麵食時可以選擇這裡。",
+      "bookingMethod": "沒有找到線上預約連結，請直接到店排隊。餐廳標示營業時間為10:30–21:00，最後點餐20:30，僅在春節和中秋節當天休息。總店 +82-2-776-5348，分店 +82-2-776-3424。等位時間無法保證。",
+      "price": "餐廳公佈的價格：刀削麵12,000韓元和拌麵12,000韓元（自2025年12月1日起），餃子13,000韓元和豆漿面13,000韓元（自2024年12月1日起）。豆漿面為季節菜品，2026年的供應已經結束。兩碗刀削麵加一份分著吃的餃子共37,000韓元。最近兩年連續漲價，點餐前請看選單牌。",
+      "alternative": "總店排隊太長時，可以去同一區域的分店（明洞10街8號）。如果兩家的等位時間都超過你的用餐時間，就選附近另一家有明碼標價的餐廳，繼續同一段步行。"
+    }
+  },
+  "tosokchon-samgyetang": {
+    "en": {
+      "description": "Tosokchon has a single location, at 5 Jahamun-ro 5-gil near Exit 2 of Gyeongbokgung Station, so it fits a palace or Seochon day. Choose it for a sit-down samgyetang meal; check ingredients with staff if your group has dietary restrictions.",
+      "bookingMethod": "Listed hours are 10:00–22:00 every day of the year, with last orders at 21:00. An online reservation route for overseas visitors was not verified: ask at the entrance about the wait, or call +82-2-737-7444 with group questions. Seoul Tourism lists English, Japanese and Chinese menus; that does not guarantee staff language support.",
+      "price": "Confirm the current posted price for regular or black-chicken samgyetang; they are different orders. Drinks and side orders can be extra. A current official price and complimentary liquor entitlement were not verified.",
+      "alternative": "If the queue threatens your palace admission time, eat elsewhere in Seochon first. Keep the palace visit; this restaurant is an optional meal, not a required filming stop."
+    },
+    "ko": {
+      "description": "토속촌은 자하문로5길 5의 한 곳뿐이며 경복궁역 2번 출구 근처라 궁궐·서촌 일정에 맞습니다. 앉아서 삼계탕을 먹고 싶을 때 고르고, 식이 제한이 있으면 재료를 직원에게 확인하세요.",
+      "bookingMethod": "안내된 영업시간은 연중무휴 매일 10:00~22:00, 주문 마감 21:00입니다. 해외 방문자용 온라인 예약 경로는 확인하지 못했습니다. 입구에서 대기를 문의하거나 단체 문의는 +82-2-737-7444로 전화하세요. 서울관광 안내에는 영어·일본어·중국어 메뉴가 있지만 직원의 해당 언어 응대까지 보장하지는 않습니다.",
+      "price": "일반 삼계탕과 오골계 삼계탕은 다른 메뉴이므로 현재 게시 금액을 각각 확인하세요. 음료·추가 메뉴는 별도일 수 있습니다. 최신 공식 금액과 무료 인삼주 제공은 확정하지 않았습니다.",
+      "alternative": "대기로 궁궐 입장 시간이 촉박해지면 서촌 다른 식당에서 먼저 식사하세요. 궁궐 일정은 유지하며 이 식당은 선택 식사이지 필수 촬영지 방문이 아닙니다."
+    },
+    "ja": {
+      "description": "土俗村は紫霞門路5キル5の一店舗だけで、景福宮駅2番出口の近くにあるため、宮殿や西村の一日に合います。座って参鶏湯を食べたいときに選び、食事制限がある場合は材料をスタッフに確認しましょう。",
+      "bookingMethod": "案内されている営業時間は年中無休で毎日10:00～22:00、ラストオーダー21:00です。海外からの訪問者向けのオンライン予約方法は確認できませんでした。入口で待ち時間を尋ねるか、団体の問い合わせは +82-2-737-7444 へ。ソウル観光の案内には英語・日本語・中国語のメニューがありますが、スタッフの言語対応まで保証するものではありません。",
+      "price": "通常と烏骨鶏の参鶏湯は別メニューなので現行価格を確認。飲み物・追加料理は別の場合があります。最新公式料金や無料酒の提供は未確認です。",
+      "alternative": "待機で宮殿の入場に間に合わない場合は西村の別の店へ。宮殿の予定を優先し、この店は任意の食事で必須ロケ地ではありません。"
+    },
+    "zh": {
+      "description": "土俗村只有一家店，位于紫霞门路5街5号，靠近景福宫站2号出口，适合安排在逛宫殿或西村的一天。想坐下来吃一顿参鸡汤时可以选择这里；如有饮食限制，请向店员确认食材。",
+      "bookingMethod": "标示的营业时间为全年无休、每天10:00–22:00，最后点餐21:00。面向海外游客的在线预约方式未能确认：请在门口询问等位情况，团体咨询可拨打 +82-2-737-7444。首尔旅游的资料列有英文、日文和中文菜单，但这并不保证店员能用这些语言接待。",
+      "price": "普通参鸡汤与乌骨鸡汤是不同菜品，需分别确认现行标价。饮品及加点可能另计；最新官方金额和赠送人参酒未确认。",
+      "alternative": "排队影响宫殿入场时，先在西村其他餐厅用餐。保留宫殿安排；此店是可选餐食而非必到拍摄地。"
+    },
+    "es": {
+      "description": "Tosokchon tiene un único local, en 5 Jahamun-ro 5-gil, cerca de la salida 2 de la estación Gyeongbokgung, así que encaja en un día de palacio o de Seochon. Elígelo para una comida sentada de samgyetang; consulta los ingredientes con el personal si tu grupo tiene restricciones alimentarias.",
+      "bookingMethod": "El horario indicado es de 10:00 a 22:00 todos los días del año, con últimos pedidos a las 21:00. No se verificó una vía de reserva en línea para visitantes extranjeros: pregunta en la entrada por la espera o llama al +82-2-737-7444 para consultas de grupo. Seoul Tourism indica cartas en inglés, japonés y chino; eso no garantiza atención del personal en esos idiomas.",
+      "price": "Comprueba el precio actual de la sopa normal o de pollo negro: son pedidos distintos. Bebidas y extras pueden cobrarse aparte. No se verificó precio oficial actual ni licor gratuito.",
+      "alternative": "Si la cola compromete la entrada al palacio, come en otro local de Seochon. Conserva la visita: esta comida es opcional, no una parada de rodaje obligatoria."
+    },
+    "zh-hant": {
+      "description": "土俗村只有一家店，位於紫霞門路5街5號，靠近景福宮站2號出口，適合安排在逛宮殿或西村的一天。想坐下來吃一頓參雞湯時可以選擇這裡；如有飲食限制，請向店員確認食材。",
+      "bookingMethod": "標示的營業時間為全年無休、每天10:00–22:00，最後點餐21:00。面向海外遊客的線上預約方式未能確認：請在門口詢問等位情況，團體諮詢可撥打 +82-2-737-7444。首爾旅遊的資料列有英文、日文和中文選單，但這並不保證店員能用這些語言接待。",
+      "price": "普通參雞湯與烏骨雞湯是不同菜品，需分別確認現行標價。飲品及加點可能另計；最新官方金額和贈送人參酒未確認。",
+      "alternative": "排隊影響宮殿入場時，先在西村其他餐廳用餐。保留宮殿安排；此店是可選餐食而非必到拍攝地。"
+    }
+  },
+  "haenyeo-kitchen": {
+    "en": {
+      "description": "This is the Jongdal branch in east Jeju, not Bukchon. It combines a performance, a talk with haenyeo and a buffet-style meal in a 140-minute programme; it is not a flexible lunch stop.",
+      "bookingMethod": "The official English site links the Jongdal CATCHTABLE Global page. Published regular sessions: Thu–Sun at 12:00 or 17:00; use the booking calendar for exceptions. Confirm performance language and dietary needs before paying. An English website does not guarantee an English performance.",
+      "price": "Official published price: KRW 59,000 per person, age 7+. The 140-minute performance/talk and buffet-style meal are the programme; transfers are separate. Two tickets total KRW 118,000 before transport. Check final booking conditions and additions.",
+      "alternative": "Without a confirmed session, replace it with an ordinary meal near Jongdal/Seongsan and keep the east-coast day. It does not reproduce the performance. For a noon booking, arrive before 12:00 and leave the next 140 minutes free; shorten the previous stop if transport requires it."
+    },
+    "ko": {
+      "description": "제주 동부 종달점 기준이며 북촌점과 다릅니다. 공연·해녀와의 대화·뷔페식 식사가 포함된 140분 프로그램으로 자유롭게 들르는 점심 식당이 아닙니다.",
+      "bookingMethod": "공식 영문 사이트가 연결한 종달점 캐치테이블 글로벌을 이용하세요. 정규 안내는 목–일 12:00·17:00이며 예외 일정은 예약 달력에서 확인합니다. 결제 전 공연 언어·식이 제한을 문의하세요. 영문 사이트가 영어 공연을 보장하지는 않습니다.",
+      "price": "공식 게시 금액은 7세 이상 1인 59,000원입니다. 140분 공연·대화·뷔페식 식사 프로그램이며 이동비는 별도입니다. 2인은 교통비 전 118,000원입니다. 최종 예약 조건·추가 항목을 확인하세요.",
+      "alternative": "회차 예약이 없으면 종달·성산 주변 일반 식사로 바꾸고 동부 일정을 유지하세요. 같은 공연 경험을 대신하지는 않습니다. 정오 회차는 12시 전에 도착하고 이후 140분을 비우세요. 이동이 빠듯하면 앞 방문지를 줄이세요."
+    },
+    "ja": {
+      "description": "済州東部の終達店で北村店とは異なります。公演・海女との対話・ビュッフェの140分プログラムで、自由な時刻に入るランチ店ではありません。",
+      "bookingMethod": "公式英語サイト掲載の終達店CATCHTABLE Globalへ。通常は木〜日12:00・17:00、例外は予約カレンダーで確認。支払前に公演言語と食事制限を相談。英語サイトは英語公演の保証ではありません。",
+      "price": "公式掲載料金は7歳以上1名59,000ウォン。140分の公演・対話・ビュッフェで交通費は別。2名118,000ウォン＋交通費。予約時の最終条件・追加項目を確認。",
+      "alternative": "予約がなければ終達・城山近くの通常の食事に替え東海岸の日程を維持。公演の代替ではありません。正午回は12時前着、以後140分を確保。移動が厳しければ前の訪問を短縮。"
+    },
+    "zh": {
+      "description": "本页为济州东部终达店，非北村店。140分钟项目包括演出、海女交流与自助餐，不是可随时到访的午餐点。",
+      "bookingMethod": "使用官方英文网站所连的终达店CATCHTABLE Global。常规场次周四至周日12:00或17:00，例外以预约日历为准。付款前确认演出语言与饮食需求；英文网站不保证英文演出。",
+      "price": "官方标价7岁以上每人59,000韩元，包含140分钟演出、交流与自助餐项目，交通另计。两人票价118,000韩元，未含交通。确认最终预订条件及加项。",
+      "alternative": "未订到场次则改为终达、城山附近普通餐食，保留东海岸行程，但无法替代演出体验。正午场须12点前到达并空出之后140分钟；交通紧张时缩短前一站。"
+    },
+    "es": {
+      "description": "Es la sede Jongdal, al este de Jeju, no Bukchon. El programa de 140 minutos reúne teatro, charla con haenyeo y buffet; no es una parada de almuerzo a cualquier hora.",
+      "bookingMethod": "Usa CATCHTABLE Global de Jongdal enlazado por la web oficial. Sesiones regulares: jueves a domingo, 12:00 o 17:00; consulta excepciones en el calendario. Confirma idioma y dieta antes de pagar: web en inglés no significa función en inglés.",
+      "price": "Precio oficial publicado: 59.000 KRW por persona desde 7 años. Programa de 140 minutos con teatro, charla y buffet; transporte aparte. Dos entradas suman 118.000 KRW antes del traslado. Revisa condiciones y extras finales.",
+      "alternative": "Sin sesión confirmada, come por Jongdal/Seongsan y conserva el día en la costa este; no sustituye al espectáculo. Para mediodía llega antes de las 12:00 y reserva 140 minutos después. Acorta la parada anterior si el traslado lo exige."
+    },
+    "zh-hant": {
+      "description": "本頁為濟州東部終達店，非北村店。140分鐘項目包括演出、海女交流與自助餐，不是可隨時到訪的午餐點。",
+      "bookingMethod": "使用官方英文網站所連的終達店CATCHTABLE Global。常規場次週四至週日12:00或17:00，例外以預約日曆為準。付款前確認演出語言與飲食需求；英文網站不保證英文演出。",
+      "price": "官方標價7歲以上每人59,000韓元，包含140分鐘演出、交流與自助餐項目，交通另計。兩人票價118,000韓元，未含交通。確認最終預訂條件及加購項目。",
+      "alternative": "未訂到場次則改為終達、城山附近普通餐食，保留東海岸行程，但無法替代演出體驗。正午場須12點前到達並空出之後140分鐘；交通緊張時縮短前一站。"
+    }
+  },
+  "gwangjang-bindaetteok-alley": {
+    "en": {
+      "description": "Gwangjang Food Alley is a group of independent stalls, not one reservable restaurant. Choose it for a flexible tasting meal; the market pin at 88 Changgyeonggung-ro does not identify a particular stall or filming counter.",
+      "bookingMethod": "The food alley is listed as open 09:00–23:00 all year; the general shops open 09:00–18:00 and close on Sundays. From Jongno 5-ga Station (Line 1), use Exit 8. Choose a stall, read its menu, then ask staff before sitting or joining a queue. There is no market-wide reservation link.",
+      "price": "Before ordering, confirm the price per plate or person, any minimum order and the total for your group. Seoul City and Jongno-gu report QR menus in 20 languages at 88 stalls and card payment at 77 stalls, and announced a real-name registration system for stalls from June 2026 together with price-display inspections. These measures do not cover every stall, so a posted price is still what to look for.",
+      "alternative": "If a stall has no clear price or too long a queue, choose another with a posted menu. Keep your own spending limit; a different stall is not necessarily the one shown on screen."
+    },
+    "ko": {
+      "description": "광장시장 먹자골목은 하나의 예약 식당이 아니라 여러 독립 점포입니다. 유연한 시장 식사로 선택하세요. 창경궁로 88의 시장 핀은 특정 점포나 촬영된 좌석을 가리키지 않습니다.",
+      "bookingMethod": "먹자골목은 연중 09:00~23:00, 일반 점포는 09:00~18:00에 열고 일요일에 쉬는 것으로 안내됩니다. 종로5가역(1호선)에서는 8번 출구를 이용하세요. 점포를 고르고 메뉴를 본 뒤, 앉거나 줄을 서기 전에 직원에게 물어보세요. 시장 전체 예약 링크는 없습니다.",
+      "price": "주문 전에 접시당·인당 가격, 최소 주문, 일행 총액을 확인하세요. 서울시와 종로구는 88개 점포의 20개 언어 QR 메뉴판과 77개 점포의 카드 결제 도입을 알렸고, 2026년 6월부터의 노점 실명제와 가격표시 점검을 발표했습니다. 이 조치가 모든 점포에 적용되는 것은 아니므로 게시된 가격표가 있는지를 먼저 보세요.",
+      "alternative": "가격이 불명확하거나 줄이 길면 가격표가 있는 다른 점포를 고르세요. 정한 예산 안에서 주문하고 다른 점포가 방송에 나온 점포와 같다고 생각하지 마세요."
+    },
+    "ja": {
+      "description": "広蔵市場の食べ物通りは一軒の予約店ではなく独立した屋台の集まりです。柔軟な食べ歩き向け。昌慶宮路88のピンは特定屋台や撮影席を示しません。",
+      "bookingMethod": "グルメ通りは年中09:00～23:00、一般の店舗は09:00～18:00の営業で日曜休みと案内されています。鍾路5街駅（1号線）からは8番出口を使います。店を選んでメニューを読み、座る前や列に並ぶ前にスタッフに尋ねましょう。市場全体の予約リンクはありません。",
+      "price": "注文前に、1皿または1人あたりの料金、最低注文、グループの合計を確認しましょう。ソウル市と鍾路区は、88店舗での20言語のQRメニューと77店舗でのカード決済導入を伝え、2026年6月からの屋台実名制と価格表示の点検を発表しました。これらの措置はすべての店に及ぶわけではないので、掲示された料金表があるかをまず見ましょう。",
+      "alternative": "価格が不明・行列が長い場合は価格表のある別屋台へ。予算内で注文し、別屋台を番組出演店と同一視しないでください。"
+    },
+    "zh": {
+      "description": "广藏市场美食巷由独立摊位组成，并非一家可预约餐厅。适合灵活品尝；昌庆宫路88号的市场定位不代表某一摊位或拍摄座席。",
+      "bookingMethod": "美食街标示全年09:00–23:00营业，一般店铺09:00–18:00营业、周日休息。从钟路5街站（1号线）请走8号出口。选好摊位、看过菜单后，在入座或排队前先问店员。没有覆盖整个市场的预约链接。",
+      "price": "点餐前请确认每盘或每人的价格、最低消费以及同行人的总额。首尔市和钟路区通报，已有88个摊位提供20种语言的二维码菜单、77个摊位支持刷卡，并宣布自2026年6月起实行摊位实名制和明码标价检查。这些措施并未覆盖所有摊位，所以仍要先看有没有张贴价格。",
+      "alternative": "价格不清或队伍过长时换有明码菜单的摊位，按自定预算点餐；其他摊位不一定是节目中的店。"
+    },
+    "es": {
+      "description": "El callejón de Gwangjang reúne puestos independientes, no un restaurante reservable. Sirve para una comida flexible; el pin de 88 Changgyeonggung-ro no identifica un puesto ni un mostrador de rodaje.",
+      "bookingMethod": "El callejón de comida figura abierto de 09:00 a 23:00 todo el año; las tiendas generales abren de 09:00 a 18:00 y cierran los domingos. Desde la estación Jongno 5-ga (línea 1), usa la salida 8. Elige un puesto, lee su carta y pregunta al personal antes de sentarte o ponerte a la cola. No hay un enlace de reserva para todo el mercado.",
+      "price": "Antes de pedir, confirma el precio por plato o por persona, el pedido mínimo y el total de tu grupo. El Ayuntamiento de Seúl y Jongno-gu informan de cartas QR en 20 idiomas en 88 puestos y pago con tarjeta en 77 puestos, y anunciaron un sistema de registro con nombre real para los puestos desde junio de 2026 junto con inspecciones de precios a la vista. Estas medidas no cubren todos los puestos, así que sigue buscando un precio publicado.",
+      "alternative": "Si no hay precios claros o la cola es larga, elige otro puesto con carta visible. Mantén tu presupuesto; otro puesto no es necesariamente el que viste en pantalla."
+    },
+    "zh-hant": {
+      "description": "廣藏市場美食巷由獨立攤位組成，並非一家可預約餐廳。適合靈活品嚐；昌慶宮路88號的市場定位不代表某一攤位或拍攝座席。",
+      "bookingMethod": "美食街標示全年09:00–23:00營業，一般店鋪09:00–18:00營業、週日休息。從鍾路5街站（1號線）請走8號出口。選好攤位、看過選單後，在入座或排隊前先問店員。沒有覆蓋整個市場的預約連結。",
+      "price": "點餐前請確認每盤或每人的價格、最低消費以及同行人的總額。首爾市和鍾路區通報，已有88個攤位提供20種語言的QR Code選單、77個攤位支援刷卡，並宣佈自2026年6月起實行攤位實名制和明碼標價檢查。這些措施並未覆蓋所有攤位，所以仍要先看有沒有張貼價格。",
+      "alternative": "價格不清或隊伍過長時換有明碼選單的攤位，按自定預算點餐；其他攤位不一定是節目中的店。"
+    }
+  }
+}

@@ -1,0 +1,91 @@
+"use client";
+
+// localStorage-backed client state: wishlist hearts, pilgrimage stamps and
+// My Korea Lens. No account is required.
+
+const WISH_KEY = "ks2-wishlist";
+const STAMP_KEY = "ks2-stamps";
+export const WISH_EVENT = "ks2:wish";
+export const STAMP_EVENT = "ks2:stamp";
+export const MY_LENS_EVENT = "ks2:my-lens";
+
+function read(key: string): string[] {
+  if (typeof window === "undefined") return [];
+  try {
+    return JSON.parse(localStorage.getItem(key) ?? "[]") as string[];
+  } catch {
+    return [];
+  }
+}
+
+function write(key: string, value: string[], event: string) {
+  localStorage.setItem(key, JSON.stringify(value));
+  window.dispatchEvent(new Event(event));
+}
+
+// --- wishlist ---------------------------------------------------------------
+
+export function wishList(): string[] {
+  return read(WISH_KEY);
+}
+export function wishCount(): number {
+  return read(WISH_KEY).length;
+}
+export function isWished(id: string): boolean {
+  return read(WISH_KEY).includes(id);
+}
+export function toggleWish(id: string): boolean {
+  const cur = read(WISH_KEY);
+  const next = cur.includes(id) ? cur.filter((x) => x !== id) : [...cur, id];
+  write(WISH_KEY, next, WISH_EVENT);
+  return next.includes(id);
+}
+
+// --- pilgrimage stamps --------------------------------------------------------
+
+export function stampList(): string[] {
+  return read(STAMP_KEY);
+}
+export function isStamped(spotSlug: string): boolean {
+  return read(STAMP_KEY).includes(spotSlug);
+}
+export function toggleStamp(spotSlug: string): boolean {
+  const cur = read(STAMP_KEY);
+  const next = cur.includes(spotSlug)
+    ? cur.filter((x) => x !== spotSlug)
+    : [...cur, spotSlug];
+  write(STAMP_KEY, next, STAMP_EVENT);
+  return next.includes(spotSlug);
+}
+
+// --- My Korea Lens -----------------------------------------------------------
+
+const MY_LENS_KEY = "ks2-my-korea-lens";
+
+export interface SavedKoreaLens {
+  version: 1;
+  selected: string[];
+  resultId: string;
+  time?: "open" | "short" | "full-day";
+  savedAt: string;
+}
+
+export function myLensSnapshot(): string {
+  if (typeof window === "undefined") return "";
+  return localStorage.getItem(MY_LENS_KEY) ?? "";
+}
+
+export function savedKoreaLens(snapshot = myLensSnapshot()): SavedKoreaLens | null {
+  try {
+    if (!snapshot) return null;
+    const value = JSON.parse(snapshot) as SavedKoreaLens;
+    return value.version === 1 && Array.isArray(value.selected) ? value : null;
+  } catch {
+    return null;
+  }
+}
+
+export function saveKoreaLens(value: SavedKoreaLens) {
+  localStorage.setItem(MY_LENS_KEY, JSON.stringify(value));
+  window.dispatchEvent(new Event(MY_LENS_EVENT));
+}

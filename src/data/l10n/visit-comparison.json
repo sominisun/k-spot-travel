@@ -1,0 +1,272 @@
+{
+  "en": {
+    "labels": {
+      "title": "From a favorite story to a visit that fits",
+      "intro": "Time, return travel and a realistic budget for the prepared visits in these results.",
+      "time": "Time to allow",
+      "budget": "Estimated budget · one adult",
+      "weather": "If it rains",
+      "details": "Travel & budget breakdown",
+      "open": "Visit & map",
+      "alternative": "Other choice",
+      "note": "Planning estimates, not live quotes. Food and local transport allowances are included. Starting points differ: expand the breakdown for accommodation connections, surcharges and other exclusions.",
+      "checked": "Sources checked",
+      "all": "All matching stories"
+    },
+    "visits": {
+      "vincenzo": {
+        "time": "2–3 h locally",
+        "basis": "Central Seoul · add accommodation travel both ways",
+        "weather": "Shorten to the plaza exterior only if conditions allow; postpone exposed walking in heavy rain.",
+        "alternative": "Plaza only · 45–60 min",
+        "notice": ""
+      },
+      "winter-sonata": {
+        "time": "6–8 h round trip",
+        "basis": "From Cheongnyangni · island visit 3–4 h",
+        "weather": "Check ferry service before leaving. Postpone in heavy rain or suspension; a shorter walk still needs the same transfers.",
+        "alternative": "Short island visit · 4½–6 h total",
+        "notice": ""
+      },
+      "moving": {
+        "time": "60–90 min locally",
+        "basis": "Dongdaemun · add accommodation travel both ways",
+        "weather": "Keep the market only if shops are open. Skip the stream’s lower path in rain or when closed.",
+        "alternative": "Stream & return · 45–60 min",
+        "notice": ""
+      },
+      "pachinko": {
+        "time": "8–10 h round trip",
+        "basis": "From Yongsan · studio visit 1½–2 h",
+        "weather": "Much of the set is outdoors. Confirm access and return transport; postpone if conditions do not suit the visit.",
+        "alternative": "Focused visit · 7–9 h total",
+        "notice": "Closure notices disagree (Wed/Thu). Confirm your date before booking."
+      }
+    }
+  },
+  "ko": {
+    "labels": {
+      "title": "좋아한 작품에서, 내 하루에 맞는 방문으로",
+      "intro": "현재 검색 결과 중 실용 정보를 정리한 방문 코스의 시간·귀환·예산을 비교하세요.",
+      "time": "필요한 시간",
+      "budget": "예상 예산 · 성인 1인",
+      "weather": "비가 온다면",
+      "details": "이동·예산 상세",
+      "open": "방문 코스·지도",
+      "alternative": "다른 선택",
+      "note": "실시간 견적이 아닌 계획 예산이며 식비·현지 이동 예산을 포함합니다. 출발 기준이 다르므로 숙소 접근·추가요금·구매 등 별도 비용은 상세에서 확인하세요.",
+      "checked": "출처 확인",
+      "all": "조건에 맞는 전체 작품"
+    },
+    "visits": {
+      "vincenzo": {
+        "time": "현지 2–3시간",
+        "basis": "서울 도심 · 숙소 왕복 이동 추가",
+        "weather": "날씨가 허락할 때만 광장 외관으로 단축하세요. 강한 비에는 야외 방문을 미룹니다.",
+        "alternative": "외관만 · 현지 45–60분",
+        "notice": ""
+      },
+      "winter-sonata": {
+        "time": "왕복 포함 6–8시간",
+        "basis": "청량리 출발 · 섬 체류 3–4시간",
+        "weather": "출발 전 배 운항을 확인하세요. 강한 비·운항 중단 시 연기하며, 짧은 산책도 환승 이동은 같습니다.",
+        "alternative": "짧은 섬 방문 · 총 4½–6시간",
+        "notice": ""
+      },
+      "moving": {
+        "time": "현지 60–90분",
+        "basis": "동대문 · 숙소 왕복 이동 추가",
+        "weather": "영업 중일 때만 시장을 선택하세요. 비가 오거나 통제되면 하천 하단 산책로는 제외합니다.",
+        "alternative": "불광천 왕복 · 현지 45–60분",
+        "notice": ""
+      },
+      "pachinko": {
+        "time": "왕복 포함 8–10시간",
+        "basis": "용산 출발 · 스튜디오 체류 1½–2시간",
+        "weather": "야외 세트 비중이 높습니다. 개방·귀환 교통을 확인하고 날씨가 맞지 않으면 방문을 미룹니다.",
+        "alternative": "핵심만 · 총 7–9시간",
+        "notice": "휴무 안내가 수·목요일로 다릅니다. 예매 전 방문일을 확인하세요."
+      }
+    }
+  },
+  "ja": {
+    "labels": {
+      "title": "好きな作品から、旅程に合う訪問へ",
+      "intro": "検索結果のうち、実用情報をまとめた訪問先の時間・帰路・予算を比較できます。",
+      "time": "必要な時間",
+      "budget": "概算予算 · 大人1人",
+      "weather": "雨の場合",
+      "details": "移動・予算の内訳",
+      "open": "訪問プラン・地図",
+      "alternative": "別の選択",
+      "note": "食費・現地移動を含む計画予算で、実際の見積もりではありません。起点が異なるため、宿泊先との接続・追加料金などの対象外費用は内訳で確認してください。",
+      "checked": "出典確認",
+      "all": "条件に合う全作品"
+    },
+    "visits": {
+      "vincenzo": {
+        "time": "現地で2–3時間",
+        "basis": "ソウル中心部 · 宿泊先との往復は追加",
+        "weather": "天候が許せば広場の外観だけに短縮。強い雨では屋外訪問を延期します。",
+        "alternative": "外観のみ · 現地45–60分",
+        "notice": ""
+      },
+      "winter-sonata": {
+        "time": "往復込み6–8時間",
+        "basis": "清凉里発 · 島内3–4時間",
+        "weather": "出発前に船の運航を確認。強い雨・運休なら延期し、短い散策でも乗り継ぎは同じです。",
+        "alternative": "短い島内訪問 · 合計4½–6時間",
+        "notice": ""
+      },
+      "moving": {
+        "time": "現地で60–90分",
+        "basis": "東大門 · 宿泊先との往復は追加",
+        "weather": "営業中の場合のみ市場へ。雨や通行止めの際は川沿いの下段遊歩道を避けます。",
+        "alternative": "仏光川を往復 · 現地45–60分",
+        "notice": ""
+      },
+      "pachinko": {
+        "time": "往復込み8–10時間",
+        "basis": "龍山発 · スタジオ1½–2時間",
+        "weather": "屋外セットが中心です。入場と帰りの交通を確認し、天候が合わなければ延期します。",
+        "alternative": "見どころ中心 · 合計7–9時間",
+        "notice": "休業案内が水曜・木曜で異なります。予約前に訪問日を確認してください。"
+      }
+    }
+  },
+  "zh": {
+    "labels": {
+      "title": "从喜爱的作品，找到适合你的行程",
+      "intro": "比较搜索结果中已整理实用信息的路线：时间、返程与预算。",
+      "time": "预留时间",
+      "budget": "预计预算 · 每位成人",
+      "weather": "下雨时",
+      "details": "交通与预算明细",
+      "open": "行程与地图",
+      "alternative": "另一选择",
+      "note": "这是包含餐饮与当地交通的规划预算，并非实时报价。出发基准不同，请展开明细查看住宿接驳、附加费及其他未含费用。",
+      "checked": "来源核查",
+      "all": "符合条件的全部作品"
+    },
+    "visits": {
+      "vincenzo": {
+        "time": "当地游览2–3小时",
+        "basis": "首尔市中心 · 另加住宿往返",
+        "weather": "天气允许时可缩短为只看广场外观。大雨时推迟户外游览。",
+        "alternative": "只看外观 · 当地45–60分钟",
+        "notice": ""
+      },
+      "winter-sonata": {
+        "time": "含往返6–8小时",
+        "basis": "清凉里出发 · 岛上3–4小时",
+        "weather": "出发前确认渡船。大雨或停航时推迟；缩短散步也仍需相同接驳。",
+        "alternative": "短程岛游 · 共4½–6小时",
+        "notice": ""
+      },
+      "moving": {
+        "time": "当地游览60–90分钟",
+        "basis": "东大门 · 另加住宿往返",
+        "weather": "市场仅在店铺营业时前往。下雨或封闭时不要走河道下层步道。",
+        "alternative": "佛光川往返 · 当地45–60分钟",
+        "notice": ""
+      },
+      "pachinko": {
+        "time": "含往返8–10小时",
+        "basis": "龙山出发 · 片场1½–2小时",
+        "weather": "场景多在户外。确认开放与返程交通，天气不适合时推迟。",
+        "alternative": "重点参观 · 共7–9小时",
+        "notice": "休息日公告存在周三／周四差异。购票前请确认日期。"
+      }
+    }
+  },
+  "es": {
+    "labels": {
+      "title": "De tu historia favorita a una visita a tu medida",
+      "intro": "Compara tiempo, regreso y presupuesto de las visitas con información práctica en estos resultados.",
+      "time": "Tiempo previsto",
+      "budget": "Presupuesto estimado · un adulto",
+      "weather": "Si llueve",
+      "details": "Transporte y desglose del presupuesto",
+      "open": "Visita y mapa",
+      "alternative": "Otra opción",
+      "note": "Son presupuestos de planificación con comida y transporte local, no cotizaciones en tiempo real. Los puntos de partida varían: consulta el desglose para conexiones con el alojamiento, recargos y otros gastos no incluidos.",
+      "checked": "Fuentes comprobadas",
+      "all": "Todas las historias que coinciden"
+    },
+    "visits": {
+      "vincenzo": {
+        "time": "2–3 h en la zona",
+        "basis": "Centro de Seúl · añade ida y vuelta al alojamiento",
+        "weather": "Reduce la visita al exterior de la plaza solo si el tiempo lo permite; aplaza el paseo con lluvia intensa.",
+        "alternative": "Solo exterior · 45–60 min",
+        "notice": ""
+      },
+      "winter-sonata": {
+        "time": "6–8 h con ida y vuelta",
+        "basis": "Desde Cheongnyangni · 3–4 h en la isla",
+        "weather": "Comprueba el ferry antes de salir. Aplaza con lluvia intensa o suspensión; acortar el paseo no elimina los traslados.",
+        "alternative": "Isla abreviada · 4½–6 h en total",
+        "notice": ""
+      },
+      "moving": {
+        "time": "60–90 min en la zona",
+        "basis": "Dongdaemun · añade ida y vuelta al alojamiento",
+        "weather": "Visita el mercado solo si las tiendas están abiertas. Evita el paseo inferior del arroyo con lluvia o cierre.",
+        "alternative": "Arroyo y regreso · 45–60 min",
+        "notice": ""
+      },
+      "pachinko": {
+        "time": "8–10 h con ida y vuelta",
+        "basis": "Desde Yongsan · 1½–2 h en el estudio",
+        "weather": "Gran parte del recinto es exterior. Confirma el acceso y el regreso; aplaza si el tiempo no acompaña.",
+        "alternative": "Visita breve · 7–9 h en total",
+        "notice": "Los avisos de cierre difieren (miércoles/jueves). Confirma la fecha antes de reservar."
+      }
+    }
+  },
+  "zh-hant": {
+    "labels": {
+      "title": "從喜愛的作品，找到適合你的行程",
+      "intro": "比較搜尋結果中已整理實用資訊的路線：時間、返程與預算。",
+      "time": "預留時間",
+      "budget": "預計預算 · 每位成人",
+      "weather": "下雨時",
+      "details": "交通與預算明細",
+      "open": "行程與地圖",
+      "alternative": "另一選擇",
+      "note": "這是包含餐飲與當地交通的規劃預算，並非實時報價。出發基準不同，請展開明細檢視住宿接駁、附加費及其他未含費用。",
+      "checked": "來源核查",
+      "all": "符合條件的全部作品"
+    },
+    "visits": {
+      "vincenzo": {
+        "time": "當地遊覽2–3小時",
+        "basis": "首爾市中心 · 另加住宿往返",
+        "weather": "天氣允許時可縮短為只看廣場外觀。大雨時推遲戶外遊覽。",
+        "alternative": "只看外觀 · 當地45–60分鐘",
+        "notice": ""
+      },
+      "winter-sonata": {
+        "time": "含往返6–8小時",
+        "basis": "清涼裡出發 · 島上3–4小時",
+        "weather": "出發前確認渡船。大雨或停航時推遲；縮短散步也仍需相同接駁。",
+        "alternative": "短程島遊 · 共4½–6小時",
+        "notice": ""
+      },
+      "moving": {
+        "time": "當地遊覽60–90分鐘",
+        "basis": "東大門 · 另加住宿往返",
+        "weather": "市場僅在店鋪營業時前往。下雨或封閉時不要走河道下層步道。",
+        "alternative": "佛光川往返 · 當地45–60分鐘",
+        "notice": ""
+      },
+      "pachinko": {
+        "time": "含往返8–10小時",
+        "basis": "龍山出發 · 片場1½–2小時",
+        "weather": "場景多在戶外。確認開放與返程交通，天氣不適合時推遲。",
+        "alternative": "重點參觀 · 共7–9小時",
+        "notice": "休息日公告存在週三／週四差異。購票前請確認日期。"
+      }
+    }
+  }
+}

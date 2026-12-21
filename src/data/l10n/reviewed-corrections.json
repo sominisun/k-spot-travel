@@ -1,0 +1,857 @@
+{
+  "ko": {
+    "spots": {
+      "sewoon-sangga": {
+        "description": "상점과 작업장이 운영되는 상업 단지입니다. 빈센조의 금가프라자는 별도 건물인 청계천로 160의 세운청계상가입니다. 촬영지 방문은 해당 장소 카드를 이용하세요.",
+        "howToGet": "1·3·5호선 종로3가역 12번 출구는 세운상가 일대의 접근 경로입니다. 방문하려는 정확한 건물을 목적지로 길찾기를 확인하세요.",
+        "tips": [
+          "상점 입구와 물류 동선을 막지 마세요.",
+          "옥상과 실내는 별도 출입 조건이 있으므로 현장 안내를 따르세요.",
+          "빈센조의 금가프라자는 별도의 세운청계상가 장소 카드를 여세요."
+        ],
+        "area": "서울 종로구"
+      },
+      "common-ground-seoul": {
+        "description": "광진구의 컨테이너 쇼핑 단지. 이전 'Vincenzo' 촬영 장면 관련 정보는 신뢰할 수 있는 증거가 확인될 때까지 보류됩니다.",
+        "howToGet": "지하철 2호선/7호선 건국대역 6번 출구 — 길 건너에 있습니다.",
+        "hours": "11:00–22:00",
+        "tips": [
+          "3층 테라스에서 모두가 원하는 깔끔한 컨테이너 격자 사진을 찍을 수 있습니다.",
+          "바로 옆 건국대 학생 식당 골목이 푸드트럭보다 가성비가 좋습니다."
+        ],
+        "area": "서울시 광진구"
+      },
+      "hahoe-village": {
+        "description": "안동에 있는 역사적인 사람이 거주하는 마을입니다. 이전 파친코 장면 관련 정보는 신뢰할 수 있는 증거가 있을 때까지 보류됩니다; 확인되지 않은 장면이 아니라 유산을 위해 방문하세요.",
+        "howToGet": "안동까지 KTX/버스로 이동한 후, 마을 입구 셔틀까지 버스 246번 또는 택시로 약 25분 이동.",
+        "hours": "09:00–18:00 (계절에 따라 다를 수 있음)",
+        "admission": "성인 ₩5,000 정도 — 최신 정보 확인 요망",
+        "tips": [
+          "한옥 게스트하우스에서 1박하면 오후 6시 이후에는 골목을 혼자 즐길 수 있습니다.",
+          "별신굿 탈춤 공연은 방문 시간을 맞출 가치가 있습니다.",
+          "마을이 강 굽이를 따라 펼쳐진 전경을 보려면 부용대 절벽으로 건너가세요."
+        ],
+        "area": "경상북도 안동"
+      },
+      "taejongdae": {
+        "description": "부산 영도의 해안 공원. 이전의 파친코 장면 관련 정보는 신뢰할 수 있는 장면 수준 증거가 확보될 때까지 보류됩니다.",
+        "howToGet": "부산역에서: 88번 또는 101번 버스를 타고 태종대 종점까지 (~40분); 다누비 열차는 입구에서 공원을 순환합니다.",
+        "hours": "공원 05:00–24:00; 다누비 열차 09:20부터 운행",
+        "admission": "공원 무료; 다누비 열차 유료",
+        "tips": [
+          "개방된 해안 탐방로와 안내 표지를 따르세요. 바위로 내려가기 위해 통제선을 넘지 마세요.",
+          "해안 공원 방문 코스이며 파친코의 특정 장면 촬영지로 확인된 곳은 아닙니다.",
+          "공원에 들어가기 전에 돌아오는 버스와 현재 다누비열차 운행을 확인하세요."
+        ],
+        "area": "부산 영도구"
+      },
+      "yongnidan-gil": {
+        "description": "Visit Seoul의 Moving 특집에서 추천한 음식 동네입니다. 용산의 맥락을 제공하며, 확인된 원효 아파트 촬영지는 아닙니다.",
+        "howToGet": "신용산역은 4호선을, 삼각지역은 4호선과 6호선을 이용할 수 있습니다. 출구를 선택하기 전에 방문할 사업장까지 도보 경로를 확인하세요.",
+        "tips": [
+          "평일 점심은 주말의 줄 서기를 한 시간 절약할 수 있습니다.",
+          "CatchTable을 통한 예약은 유명한 장소에 도움이 되며, 골목 속 발견은 현장 방문입니다.",
+          "Amazing Brewing과 우동 바는 전형적인 첫 방문을 대표합니다."
+        ],
+        "area": "서울 용산구"
+      },
+      "paradise-city-incheon": {
+        "description": "KTO와 연결된 리조트로, Single’s Inferno와 King the Land의 기념일 행사와 관련이 있습니다. 객실, 스파 및 이벤트 공간은 접근 규칙이 다르며, 화면 연결만으로는 입장이 허용되지 않습니다.",
+        "howToGet": "인천공항 자기부상열차 또는 1터미널 무료 셔틀(약 5~10분)",
+        "admission": "공용 구역은 자유롭게 돌아다닐 수 있으며, 데이 스파/수영장 이용권은 별도 판매",
+        "tips": [
+          "이른 비행 전에 완벽한 마지막 밤 사치.",
+          "예술 컬렉션(Kusama, Hirst)은 공공 홀에서 무료로 감상할 수 있습니다."
+        ],
+        "area": "인천 중구"
+      },
+      "mungyeongsaejae-open-set": {
+        "hours": "3~10월 09:00~18:00, 11~2월 09:00~17:00. 1월 1일·설날 당일·추석 당일과 보수·촬영 기간에는 휴장합니다.",
+        "description": "한국관광공사(KTO)가 킹덤 촬영지로 지정한 워크스루 기간. 이미 내륙 한국 여행을 계획 중인 여행자에게 최적; 빠른 서울 도보 코스는 아님.",
+        "howToGet": "문경새재 오픈세트장으로 가는 경로. 시외 여행을 예약하기 전에 최종 지역 환승 및 돌아오는 연결편을 확인하세요.",
+        "admission": "한국관광공사(KTO) 기준 성인 입장료 2,000원; 출발 전에 재확인하세요.",
+        "tips": [
+          "세트 거리는 시대 세계를 재현하며, 보존된 조선 거리는 아닙니다.",
+          "이 방문을 부산 숲과 한 도보 경로로 결합하지 마세요.",
+          "모든 환승을 제외하고 현장에서 2~3시간 정도를 편집 여유시간으로 계획하세요."
+        ],
+        "area": "문경"
+      },
+      "byukchoji-gardens": {
+        "hours": "월별로 운영시간이 달라집니다. 방문일의 개장·마지막 입장시간은 정원 공식 홈페이지에서 확인하세요. 9~10월 고정 시간표는 여기서 확정하지 않습니다.",
+        "description": "한국관광공사는 벽초지수목원을 폭군의 셰프 요리 경연 촬영지로 소개합니다. 정원을 방문하는 코스이며 왕실 식사나 쿠킹쇼는 포함되지 않습니다.",
+        "howToGet": "벽초지수목원을 검색하고 가는 길과 오는 길 모두 확인하세요. 파주 명소들은 넓게 퍼져 있으므로 하나의 산책으로만 여기지 마세요.",
+        "admission": "KTO는 성인 입장료를 10,500원으로 안내합니다; 계절별 요금은 재확인하세요.",
+        "tips": [
+          "정원 대부분이 야외이므로, 폭우가 오는 날은 다른 날로 선택하세요.",
+          "꽃 전시는 계절에 따라 달라집니다.",
+          "편집자 제안으로 현장에서 1~2시간 정도 여유를 두세요; 이동 시간은 별도입니다."
+        ],
+        "area": "파주"
+      },
+      "ahopsan-forest": {
+        "description": "공식 킹덤 촬영과 연결된 진짜 대나무 숲입니다. 부산에 머무를 때 이 지점을 선택하고 외곽 숲 방문에 시간을 기꺼이 할애하세요.",
+        "howToGet": "Visit Busan에서는 노포역과 마을버스 2-3번을 통해 미동마을까지 가는 정보를 제공합니다. 현재 버스 노선과 돌아오는 출발 시간을 지도 앱에서 확인하세요.",
+        "hours": "Visit Busan 정보 기준 09:00–18:00, 마지막 입장 17:00. 운영 시간은 특히 월요일과 악천후 시 재확인하세요.",
+        "admission": "Visit Busan에서는 성인 요금을 8,000원으로 표시합니다. 현재 요금을 재확인하세요.",
+        "tips": [
+          "비가 내린 후에는 길이 미끄러울 수 있습니다.",
+          "숲에 들어가기 전에 돌아가는 일정을 미리 정하세요.",
+          "공개 방문 경로를 이용하세요; 정확한 카메라 위치는 확인되지 않았습니다."
+        ],
+        "area": "기장, 부산"
+      },
+      "mokpo-modern-history-museum-1": {
+        "description": "호텔 델 루나에서 본 빨간 벽돌 외관은 목포 근대사에 관한 박물관의 건물입니다. 판타지 호텔 객실은 내부에서 관람 가능한 장소가 아닙니다.",
+        "howToGet": "목포근대역사관 1관을 검색하세요, 2관이 아닙니다. 목포역에서 박물관까지의 경로; 마지막 접근은 오르막과 계단이 포함됩니다.",
+        "hours": "09:00–17:30; 마지막 입장 17:00. 월요일 휴관, 공휴일 대체 휴일 적용.",
+        "admission": "KTO가 성인 입장료 2,000원 명시; 티켓 조건 재확인.",
+        "tips": [
+          "외부 화면용으로는 1관을 선택하세요.",
+          "박물관이 닫혀 있을 때 부지가 열린 상태라고 가정하지 마세요.",
+          "전시를 극장 세트가 아닌 역사 해석으로 취급하세요."
+        ],
+        "area": "옛 목포"
+      },
+      "hocheon-cultural-platform": {
+        "description": "호천 마을은 ‘최고의 이길 싸움(Fight for My Way)’과 부산의 산동네 풍경을 연결합니다. 개인 루프탑이나 집이 아닌, 공공 문화 플랫폼을 목적지로 사용하세요.",
+        "howToGet": "호천문화플랫폼을 검색하세요. Visit Busan에서는 언덕길 접근을 위해 마을버스나 택시를 추천하며, 출발지에서 현재 연결 상황을 확인하세요.",
+        "hours": "야외 동네 방문; 상점들은 각각 다른 영업 시간을 가집니다. 심야 출입은 보장되지 않습니다.",
+        "admission": "실내 상점이나 유료 활동은 별도로 확인하세요.",
+        "tips": [
+          "이곳은 주거 지역입니다. 목소리를 낮게 유지하세요.",
+          "신(scene)을 재현하기 위해 사유 계단이나 옥상에 들어가지 마세요.",
+          "계단 이용이나 어두운 후 귀환 정류장 찾기가 어렵다면 낮 시간대를 선택하세요."
+        ],
+        "area": "부산시 부산진구"
+      },
+      "hapcheon-film-park": {
+        "description": "한국관광공사가 폭군의 셰프를 비롯한 여러 작품의 제작 장소로 소개한 시대극 촬영 공원입니다. 파주 일정에 덧붙이기보다 남부 여행 중 세트 디자인을 둘러보는 별도 방문으로 선택하세요.",
+        "howToGet": "한국 주소를 사용해 '합천영상테마파크'를 검색하세요. 최종 현지 이동과 귀환을 준비하세요; 지도 핀은 장소를 나타내며, 점검된 입구를 나타내는 것은 아닙니다.",
+        "hours": "3월~10월 09:00~18:00; 11월~2월 09:00~17:00. 마지막 입장은 마감 1시간 전입니다. 매주 월요일 휴관; 공휴일 예외는 확인하세요.",
+        "admission": "유료 장소. 선택 사항인 모노레일 티켓과 별도로 현재 입장료를 확인하세요.",
+        "tips": [
+          "촬영 중인 경우 일부 구역은 폐쇄될 수 있습니다.",
+          "제작 크레딧이 특정 접근 가능한 장면을 보장하지 않습니다.",
+          "파주와 합천은 연속된 정류장이 아니라 별개의 지역 선택지입니다."
+        ],
+        "area": "합천"
+      }
+    },
+    "shows": {
+      "extraordinary-attorney-woo": {
+        "synopsis": "자폐 스펙트럼에 있는 뛰어난 신입 변호사가 서울의 최고 로펌에서 사건, 동료, 고래 사실을 다룹니다. 전 세계적인 입소문 현상.",
+        "whyVisit": "보호받는 북부리 느티나무가 소덕동 이야기에 실제 장소를 제공합니다. 창원 여행과 돌아오는 교통편이 맞을 때만 추가하세요.",
+        "scenes": {
+          "changwon-hackberry-tree": "KTO는 7, 8회에 등장한 나무를 확인합니다. 뿌리를 보호하고 마을 주민을 존중하세요."
+        }
+      },
+      "king-the-land": {
+        "synopsis": "한 호텔 경영자와 호텔 상속인이 계층과 직장 내 기대를 넘어 사랑을 찾습니다. 가상의 킹 호텔은 여러 실제 장소를 결합했으며, 각 장소마다 별도의 방문 조건이 있습니다.",
+        "whyVisit": "킹 호텔 100주년 행사와 연결된 리조트입니다. 식사·스파·숙박 중 내 일정에 맞는 시설을 예약하세요. 행사장 자유 입장은 보장되지 않습니다.",
+        "scenes": {
+          "paradise-city-incheon": "KTO는 파라다이스시티와 100주년 기념 행사를 연결합니다. 원하는 특정 시설의 접근 및 예약을 확인하세요."
+        }
+      },
+      "singles-inferno": {
+        "synopsis": "싱글 남녀가 섬에서 서로를 알아가고, 커플이 된 참가자는 고급 리조트인 ‘천국도’에서 데이트하는 넷플릭스 데이팅 리얼리티입니다. 시즌마다 촬영 장소가 다를 수 있습니다.",
+        "whyVisit": "‘천국도’의 리조트 분위기를 실제 숙박·식사·스파로 경험해보세요. 시설별 예약이 필요하며, 사유지인 지옥도 방문은 포함하지 않습니다.",
+        "scenes": {
+          "paradise-city-incheon": "한국관광공사(KTO)는 파라다이스 시티를 데이팅 쇼와 연관된 장소로 지정하고 있습니다. 이는 모든 시즌이나 객실이 여기에서 촬영되었다는 의미는 아닙니다."
+        }
+      },
+      "crash-landing-on-you": {
+        "synopsis": "한국의 한 상속녀가 패러글라이딩 사고로 북한에 불시착하고, 냉철한 군 장교에게 숨겨진다. 생존을 위한 약속으로 시작된 이야기는 결국 가장 사랑받는 국경을 넘는 러브스토리 중 하나가 된다.",
+        "whyVisit": "현재 언급된 장소들은 <크래시 랜딩 온 유>의 스위스 부분에 해당한다. 한국의 여행 코스 추천이 아닌 해외 영감을 받은 장소임이 명확히 표시되어 있다.",
+        "scenes": {
+          "iseltwald-pier": "해외 영감: 스위스 호수 옆 장소. 한국 여행 코스에는 포함되지 않음.",
+          "first-cliff-walk-grindelwald": "해외 영감: 별도의 스위스 산 방문. 현지 교통과 접근 방법은 독립적으로 확인 필요."
+        }
+      }
+    }
+  },
+  "ja": {
+    "spots": {
+      "sewoon-sangga": {
+        "description": "店舗や工房が営業する商業施設群です。ヴィンチェンツォのクムガプラザは、清渓川路160の別棟「世運清渓商街」です。撮影地への訪問にはそちらの場所カードを使ってください。",
+        "howToGet": "1・3・5号線の鍾路3街駅12番出口は世運商街一帯へのアクセスです。訪問する建物を目的地にして経路を確認してください。",
+        "tips": [
+          "店舗の入口や搬入経路をふさがないでください。",
+          "屋上と屋内には個別の入場条件があります。現地の表示に従ってください。",
+          "クムガプラザを訪ねる場合は、別の世運清渓商街の場所カードを開いてください。"
+        ],
+        "area": "ソウル特別市、鐘路区"
+      },
+      "common-ground-seoul": {
+        "description": "光津区のコンテナショッピング複合施設。以前の『ヴィンチェンツォ』の撮影シーンに関する情報は、信頼できる証拠が得られるまで保留されています。",
+        "howToGet": "地下鉄2号線・7号線 建国大学駅6番出口 — 路地の向かい側です。",
+        "hours": "11:00–22:00",
+        "tips": [
+          "3階のテラスでは、誰もが欲しい清潔なコンテナ格子の写真が撮れます。",
+          "建国大学の学生街の飲食店は、フードトラックよりもコスパが良いです。"
+        ],
+        "area": "ソウル、光津区"
+      },
+      "hahoe-village": {
+        "description": "安東にある歴史的な人が住む村。そのかつてのパチンコシーンの起源については、信頼できる証拠が得られるまで保留されています。確認されていないシーンではなく、遺産を見るために訪れてください。",
+        "howToGet": "KTXまたはバスで安東へ、そこからバス246番またはタクシーで村の入口のシャトルまで（約25分）。",
+        "hours": "09:00–18:00（季節により変動）",
+        "admission": "大人 ₩5,000前後 — 最新情報を確認してください。",
+        "tips": [
+          "夜6時以降に路地を独り占めするために、韓屋ゲストハウスに宿泊してください。",
+          "別神グットの仮面舞踏の公演は、訪問時期を合わせる価値があります。",
+          "村の川の曲がり角のパノラマを見るために、ブヨンデの崖まで渡る。"
+        ],
+        "area": "慶尚北道安東市"
+      },
+      "taejongdae": {
+        "description": "釜山のヨンドにある海岸公園。以前のパチンコのシーンの場所に関する情報は、信頼できる現場レベルの証拠が得られるまで保留されます。",
+        "howToGet": "釜山駅から：バス88または101でテジョンデ終点まで約40分；ダヌビ列車は公園の入口から循環。",
+        "hours": "公園 05:00–24:00；ダヌビ列車は09:20から",
+        "admission": "公園無料；ダヌビ列車は有料",
+        "tips": [
+          "開放中の海岸遊歩道と案内標識に従い、岩場へ降りるために立入規制を越えないでください。",
+          "海岸公園を楽しむ訪問先であり、パチンコの特定場面の撮影地とは確認されていません。",
+          "入園前に帰りのバスとダヌビ列車の運行状況を確認してください。"
+        ],
+        "area": "釜山広域市、影島区"
+      },
+      "yongnidan-gil": {
+        "description": "Visit Seoulの『Moving』特集でおすすめされているグルメ地区です。ヨンサンの背景を提供しますが、確定済みのウォンヒョアパート撮影地ではありません。",
+        "howToGet": "新龍山駅は4号線、三角地駅は4号線と6号線が利用可能です。出口を選ぶ前に、目的の店舗までの徒歩ルートを確認してください。",
+        "tips": [
+          "平日ランチは週末の行列より1時間分の時間を節約できます。",
+          "有名なスポットはCatchTableでの予約が便利；路地の発見はウォークインです。",
+          "驚くべきブルワリーやうどんバーが定番の初訪問の拠点です。"
+        ],
+        "area": "ソウル特別市 龍山区"
+      },
+      "paradise-city-incheon": {
+        "description": "KTOによって『シングルズ・インフェルノ』や『キング・ザ・ランド』の記念イベントとつながるリゾート。客室、スパ、イベントスペースには異なるアクセスルールがあります；画面接続では入場できません。",
+        "howToGet": "仁川空港のマグレブまたはターミナル1からの無料シャトル（約5–10分）。",
+        "admission": "公共エリアは自由に散策可能；デイスパ／プールのパスは別売り",
+        "tips": [
+          "早朝のフライト前にぴったりの最後の夜の贅沢。",
+          "美術コレクション（草間、ハースト）は公共ホールで無料で見学できます。"
+        ],
+        "area": "仁川中区"
+      },
+      "mungyeongsaejae-open-set": {
+        "hours": "3〜10月09:00〜18:00、11〜2月09:00〜17:00。1月1日・旧正月当日・秋夕当日および整備・撮影期間は休場。",
+        "description": "KTOが王国の撮影場所として特定したウォークスルー期間。すでに内陸韓国を計画している旅行者に最適です。これはソウルでの短時間の散策用停留所ではありません。",
+        "howToGet": "문경새재オープンセット場へのルート。都市間の移動を予約する前に、最終的な現地移動および帰りの接続を確認してください。",
+        "admission": "KTOでは大人の入場料は2,000KRWと記載されています；出発前に再確認してください。",
+        "tips": [
+          "セット街は時代の世界を再現しています；保存された朝鮮時代の街ではありません。",
+          "この訪問を釜山の森と同じ徒歩ルートに組み合わせないでください。",
+          "移動時間を除き、現地での滞在は2～3時間を編集上の目安として計画してください。"
+        ],
+        "area": "聞慶"
+      },
+      "byukchoji-gardens": {
+        "hours": "営業時間は月ごとに異なります。訪問日の開園・最終入場は庭園の公式サイトで確認してください。9〜10月の固定時間はここでは確定しません。",
+        "description": "KTOはこの庭を『ボナペティ、陛下』の料理コンペティションの設定として特定しています。庭の設定を訪れることはできますが、王室の食事や料理ショーは含まれません。",
+        "howToGet": "벽초지수목園を検索し、往路と復路の両方を確認してください。坡州の観光地は点在しているので、1回の散策ですべて見ようとしないでください。",
+        "admission": "KTOでは大人の入場料を10,500ウォンとしています；季節ごとの価格を再確認してください。",
+        "tips": [
+          "庭園はほとんど屋外です。大雨の日は別の日を選んでください。",
+          "花の展示は季節限定です。",
+          "現地滞在時間は編集上の目安として1～2時間を見込んでください。移動時間は別です。"
+        ],
+        "area": "坡州"
+      },
+      "ahopsan-forest": {
+        "description": "公式キングダムの撮影に関連する本物の竹林。釜山に滞在する際はこの訪問プランを選び、郊外の森への訪問に喜んで時間を割くことができます。",
+        "howToGet": "釜山観光案内では、野浦駅から村バス2-3番で美洞村へ行くルートが紹介されています。現在のバス路線や帰りの出発は地図アプリで確認してください。",
+        "hours": "Visit Busanでは09:00～18:00、最終入場17:00と記載されています。特に月曜日や悪天候時には運営者に再確認してください。",
+        "admission": "釜山観光では大人8,000ウォンを記載しています。現在の料金を再確認してください。",
+        "tips": [
+          "雨の後は道が滑りやすい場合があります。",
+          "森に入る前に帰りの手配をしてください。",
+          "公共の観光客用の通路に沿って行動してください。カメラの正確な位置は確認されていません。"
+        ],
+        "area": "機張、釜山"
+      },
+      "mokpo-modern-history-museum-1": {
+        "description": "ホテルデルルナで見られる赤レンガの外観は、木浦の近代史に関する博物館に属しています。幻想的なホテルの客室は館内の来館者向けの展示ではありません。",
+        "howToGet": "建物2ではなく、목포근대역사관1館を検索してください。목포駅から博物館へのルート；最後の接近には坂と階段があります。",
+        "hours": "09:00–17:30；最終入場 17:00。月曜日休館、祝日の場合は振替休日。",
+        "admission": "KTOは大人の入場料を2,000ウォンと記載しています。チケット条件を再確認してください。",
+        "tips": [
+          "スクリーンの外観には建物1を選択してください。",
+          "博物館が閉館しているときに敷地が開いているとは考えないでください。",
+          "展示は劇場のセットではなく歴史的解釈として扱ってください。"
+        ],
+        "area": "古い목포"
+      },
+      "hocheon-cultural-platform": {
+        "description": "ホチョン村は『Fight for My Way』を釜山の丘陵市街地とつなぎます。目的地として利用するのは、私有の屋上や家庭ではなく公共の文化プラットフォームです。",
+        "howToGet": "호천문화플랫폼 を検索してください。Visit Busan は、丘の上へのアクセスには村のバスまたはタクシーを推奨しています。出発地点からの現在の接続状況を確認してください。",
+        "hours": "屋外の近隣訪問；店舗はそれぞれ異なる営業時間です。深夜の入場は保証できません。",
+        "admission": "屋内の施設や有料アクティビティは別途確認してください。",
+        "tips": [
+          "これは住宅街です。声のボリュームを低く保ってください。",
+          "シーンを再現するために、私有の階段や屋上に入らないでください。",
+          "階段を使う場合や暗くなってから戻りのバス停を見つけるのが難しい場合は、昼間を選んでください。"
+        ],
+        "area": "釜山鎮区、釜山"
+      },
+      "hapcheon-film-park": {
+        "description": "KTOによって『ボナペティ』や『陛下』などの映像作品と結び付けられた大規模な時代劇撮影パーク。パジュの後のついで訪問ではなく、韓国南部を旅行する際のセットデザイン用に選びましょう。",
+        "howToGet": "韓国の住所で「합천영상테마파크」を検索してください。最終的な現地移動と帰路の手配を行いましょう。地図上のピンは会場を示しており、検査済みの入口ではありません。",
+        "hours": "3月〜10月 09:00〜18:00；11月〜2月 09:00〜17:00。最終入場は閉園の1時間前。月曜日休館；祝日の例外を確認してください。",
+        "admission": "有料の施設です。オプションのモノレールチケットとは別に、最新の入場料を確認してください。",
+        "tips": [
+          "撮影中の制作は一部区域を閉鎖する場合があります。",
+          "制作クレジットがあるからといって、特定のアクセス可能なシーンがあることを保証するものではありません。",
+          "坡州とハプチョンは連続した停留所ではなく、別々の地域オプションです。"
+        ],
+        "area": "ハプチョン"
+      }
+    },
+    "shows": {
+      "extraordinary-attorney-woo": {
+        "synopsis": "自閉症スペクトラムの優秀な新人弁護士が、ソウルのトップ法律事務所で事件や同僚、クジラの事実を巧みにこなす。世界的な口コミ現象。",
+        "whyVisit": "保護された北部里のシナハンノキが、ソドク洞の物語に実際の場所を与える。昌原への旅と帰りの交通手段が旅行に合う場合のみ追加。",
+        "scenes": {
+          "changwon-hackberry-tree": "KTOは第7話と第8話に登場する木を特定。根を保護し、居住する村を尊重。"
+        }
+      },
+      "king-the-land": {
+        "synopsis": "ホテル経営者とホテルの相続人が、階級や職場の期待を超えて愛を見つける。架空のキングホテルは複数の実際の場所を組み合わせたもので、それぞれの施設には個別の訪問条件がある。",
+        "whyVisit": "キングホテルの100周年記念行事ゆかりのリゾート。食事・スパ・宿泊から予定に合う施設を予約しましょう。会場への自由入場は保証されません。",
+        "scenes": {
+          "paradise-city-incheon": "KTOはパラダイスシティを100周年記念イベントと結びつけています。希望する特定の施設へのアクセスと予約を確認してください。"
+        }
+      },
+      "singles-inferno": {
+        "synopsis": "ゴージャスなシングルたちが、カップルになれた者だけが『パラダイス』—豪華ホテルの一夜—へ脱出できる質素な島に取り残される。Netflix初の韓国のデート大ヒット作。シーズンごとに撮影地が異なります。",
+        "whyVisit": "「天国島」のリゾートを宿泊・食事・スパで体験。施設ごとの予約が必要で、私有地の「地獄島」への訪問は含みません。",
+        "scenes": {
+          "paradise-city-incheon": "KTOはパラダイスシティをそのデートショーに関連する舞台として認識しています。これは、全てのシーズンや部屋がここで撮影されたことを意味するものではありません。"
+        }
+      },
+      "crash-landing-on-you": {
+        "synopsis": "韓国の女性財閥の相続人がパラグライディング事故で北朝鮮に不時着し、無口な軍人に匿われる。生き残りのための契約から始まった関係は、映画史上最も愛される国境を越えたラブストーリーの一つとなる。",
+        "whyVisit": "既存の場所は『愛の不時着』のスイス部分に属します。韓国の日帰り旅行の推奨地ではなく、海外のインスピレーションとして明確に示されています。",
+        "scenes": {
+          "iseltwald-pier": "海外のインスピレーション：スイスの湖畔の場所。韓国のルートには含まれません。",
+          "first-cliff-walk-grindelwald": "海外のインスピレーション：別のスイスの山訪問。現地の交通手段やアクセスは独自に確認してください。"
+        }
+      }
+    }
+  },
+  "zh": {
+    "spots": {
+      "sewoon-sangga": {
+        "description": "商铺和工坊仍在营业的商业建筑群。《文森佐》的金加大厦是另一栋建筑——清溪川路160号的世运清溪商街。若要参观拍摄地，请使用该地点卡片。",
+        "howToGet": "1、3、5号线钟路3街站12号出口可前往世运商街一带。请以实际要去的建筑为终点核对路线。",
+        "tips": [
+          "不要堵住店铺入口或送货通道。",
+          "屋顶和室内有各自的开放条件，请遵守现场指示。",
+          "要找《文森佐》的金加大厦，请打开单独的世运清溪商街地点卡片。"
+        ],
+        "area": "首尔钟路区"
+      },
+      "common-ground-seoul": {
+        "description": "广津区的一个集装箱购物综合体。其原《文森佐》场景归属暂未确定，需待可靠证据。",
+        "howToGet": "地铁2号线/7号线建国大学站6号出口 — 在街对面。",
+        "hours": "11:00–22:00",
+        "tips": [
+          "三楼露台提供每个人想要的整洁集装箱网格照片。",
+          "建国大学附近的学生美食街在性价比上胜过餐车。"
+        ],
+        "area": "首尔市广津区"
+      },
+      "hahoe-village": {
+        "description": "安东的一个历史悠久的有人居住的村庄。其过去的柏青哥场景归属待可靠证据确认；参观应以其文化遗产为目的，而非未经证实的场景。",
+        "howToGet": "乘KTX或公交到安东，然后乘246路公交或出租车（约25分钟）到村庄入口班车。",
+        "hours": "09:00–18:00（根据季节而定）",
+        "admission": "成人5,000韩元左右 — 请查看最新信息",
+        "tips": [
+          "在韩屋民宿过夜，晚上6点后可独享小巷。",
+          "别神谷面具舞表演值得安排你的访问时间。",
+          "穿过Buyongdae悬崖欣赏河湾村落全景。"
+        ],
+        "area": "庆尚北道安东市"
+      },
+      "taejongdae": {
+        "description": "釜山永岛的一个海滨公园。其以前的柏青哥场景归属因缺乏可靠的场景级证据而保留。",
+        "howToGet": "从釜山站出发：乘坐88或101路公交到太宗台终点站（约40分钟）；Danubi观光列车从公园入口环绕一周。",
+        "hours": "公园开放时间：05:00–24:00；Danubi观光列车从09:20开始",
+        "admission": "公园免费；Danubi列车需购票",
+        "tips": [
+          "仅走开放并设有指示的海岸步道，不要跨越围栏下到岩石上。",
+          "这是海岸公园游览，不是已确认的《柏青哥》特定场景拍摄地。",
+          "入园前请核对返程巴士和 Danubi 游园列车的当日运营情况。"
+        ],
+        "area": "釜山影岛区"
+      },
+      "yongnidan-gil": {
+        "description": "这是《首尔游记》中推荐的美食街区。它提供了龙山的背景信息，而非确定的元曉公寓拍摄地。",
+        "howToGet": "新龙山站服务于4号线；三角地站服务于4号线和6号线。在选择出口前，请检查到所选商家的步行路线。",
+        "tips": [
+          "平日午餐比周末排队节省一小时时间。",
+          "通过 CatchTable 预约可以帮助预订著名景点；小巷发现则需现场排队。",
+          "Amazing Brewing 和乌冬面酒吧是经典首次造访的亮点。"
+        ],
+        "area": "首尔龙山区"
+      },
+      "paradise-city-incheon": {
+        "description": "一家由 KTO 连接到《单身主义者的地狱》和《王国》的周年庆典的度假村。客房、水疗和活动空间有不同的访问规则；屏幕连接不等于可进入。",
+        "howToGet": "仁川机场磁悬浮列车或从1号航站楼免费班车（约5–10分钟）。",
+        "admission": "可自由漫步公共区域；日间水疗/泳池通行证需单独购买",
+        "tips": [
+          "在早班飞机前的完美夜晚挥霍。",
+          "公共大厅中可以免费欣赏艺术收藏（草间弥生、赫斯特）。"
+        ],
+        "area": "仁川中区"
+      },
+      "mungyeongsaejae-open-set": {
+        "hours": "3至10月09:00–18:00，11至2月09:00–17:00。1月1日、韩国农历新年当天、中秋当天及维护或拍摄期间关闭。",
+        "description": "韩国观光公社（KTO）认定的《王国》拍摄地点漫步路线。最适合已经计划内陆韩国行程的游客；这里不是首尔的快速步行停点。",
+        "howToGet": "前往문경새재开放拍摄场的路线。在预订城际旅行之前，请检查最终的当地交通和返程连接。",
+        "admission": "韩国旅游组织列成人票价为2,000韩元；出发前请再次确认。",
+        "tips": [
+          "街道布景再现了一个特定时期的世界；它们不是保存下来的朝鲜时代街道。",
+          "不要将此次访问与釜山森林安排在同一条步行路线中。",
+          "在现场计划2到3小时作为编辑允许时间，不包括所有转乘时间。"
+        ],
+        "area": "闻庆"
+      },
+      "byukchoji-gardens": {
+        "hours": "开放时间按月变化。请在庭园官网确认出行当天的开园及最后入场时间；此处不确定9至10月的固定时间表。",
+        "description": "韩国旅游组织（KTO）将该花园认定为《国王陛下，请享用》的烹饪比赛场景。可参观花园场景；不包括王室餐点或烹饪节目。",
+        "howToGet": "搜索壁草池水木园，并检查出发和返回的行程。坡州的景点分散，不要把它们当作一次行走。",
+        "admission": "KTO列出的成人票价为10,500韩元；请再次确认季节性价格。",
+        "tips": [
+          "花园主要在户外；大雨时请选择其他日子。",
+          "花卉展示是季节性的。",
+          "作为编辑建议，现场停留1–2小时；旅行时间额外计算。"
+        ],
+        "area": "坡州"
+      },
+      "ahopsan-forest": {
+        "description": "一个真正的竹林，与官方王国拍摄相关。选择这一分支时住在釜山，并乐意花时间参观偏远的森林。",
+        "howToGet": "访问釜山列出从儒浦站乘村巴2-3路到美东村。请在地图应用中检查当前的公交路线和返回发车时间。",
+        "hours": "Visit Busan网站列09:00–18:00，最后入场时间17:00。请重新确认运营情况，尤其是周一和恶劣天气时。",
+        "admission": "Visit Busan列出成人票价为8,000韩元；请重新确认当前收费。",
+        "tips": [
+          "下雨后小路可能会打滑。",
+          "进入森林前安排好返回行程。",
+          "请沿公共游客通道行走；摄像机的精确位置未经验证。"
+        ],
+        "area": "釜山机张区"
+      },
+      "mokpo-modern-history-museum-1": {
+        "description": "《德鲁纳酒店》中看到的红砖外墙属于一座关于木浦近现代历史的博物馆。幻想酒店房间并非游客参观景点。",
+        "howToGet": "搜索 목포근대역사관 1馆，而不是2号馆。从木浦站到博物馆的路线；最后接近部分包含上坡和台阶。",
+        "hours": "09:00–17:30；最晚入场时间17:00。周一关闭，节假日另行调整。",
+        "admission": "KTO 列出的成人入场费为 2,000 韩元；请重新确认票务条件。",
+        "tips": [
+          "选择1号馆作为屏幕外观。",
+          "博物馆关闭时，不要假设场地仍然开放。",
+          "将展品视为历史解释，而非戏剧布景。"
+        ],
+        "area": "旧木浦"
+      },
+      "hocheon-cultural-platform": {
+        "description": "虎川村将《为我而战》与釜山的山坡城市景观连接起来。将公共文化平台作为你的目的地，而非私人屋顶或住宅。",
+        "howToGet": "搜索 호천문화플랫폼。Visit Busan 建议乘坐村巴士或出租车上山；请检查从起点出发的当前连接情况。",
+        "hours": "户外社区参观；商家营业时间各不相同。不保证深夜入内。",
+        "admission": "请单独检查任何室内商家或付费活动。",
+        "tips": [
+          "这是一个居民区；请保持低声。",
+          "不要进入私人楼梯或屋顶重现场景。",
+          "如果下楼或天黑后找到回程站很困难，请选择白天前往。"
+        ],
+        "area": "釜山金海区, 釜山"
+      },
+      "hapcheon-film-park": {
+        "description": "一个大型的影视拍摄主题公园，由韩国旅游组织（KTO）与《Bon Appétit》、《Your Majesty》等银幕作品相关联。在韩国南部旅行时，可选择这里进行布景设计，而不是在坡州之后作为额外停留。",
+        "howToGet": "使用韩文地址搜索합천영상테마파크。安排最终当地交通和返回；地图标记标识的是场地，而非检查过的入口。",
+        "hours": "三月至十月09:00–18:00；十一月至二月09:00–17:00。最后入场时间为闭园前一小时。周一闭园；请确认节假日例外。",
+        "admission": "付费场地。请单独检查当前入场信息，选购单轨列车票另行购买。",
+        "tips": [
+          "拍摄活动可能会关闭部分区域。",
+          "影片制作入账并不确认特定的可进入场景。",
+          "坡州和陕川是不同的区域选项，而非连续的停靠站。"
+        ],
+        "area": "陕川"
+      }
+    },
+    "shows": {
+      "extraordinary-attorney-woo": {
+        "synopsis": "一位光谱自闭症天才新晋律师在首尔顶级律所处理案件、同事关系和鲸鱼事实。全球口碑现象。",
+        "whyVisit": "受保护的北阜里柿树为苏德洞故事赋予真实场景。仅在昌原行程及返程交通匹配时添加。",
+        "scenes": {
+          "changwon-hackberry-tree": "韩国观光公社确认了第7和第8集中的树木。保护树根并尊重居民村落。"
+        }
+      },
+      "king-the-land": {
+        "synopsis": "一位酒店经营者和一位酒店继承人在跨越阶级和工作场所期望中寻找爱情。虚构的金酒店结合了多个真实场景；每个场所都有不同的访客条件。",
+        "whyVisit": "与剧中王者酒店100周年庆典相关的度假村。按行程预约餐饮、水疗或住宿；庆典场地不保证可自由进入。",
+        "scenes": {
+          "paradise-city-incheon": "KTO将天堂城与百年庆典联系起来。请确认您想访问的特定设施的准入和预订情况。"
+        }
+      },
+      "singles-inferno": {
+        "synopsis": "华丽的单身男女被困在一个简朴的岛上，只有配对成功的情侣才能逃到“天堂”——一家奢华酒店的夜晚。Netflix 首部韩国约会热播剧。各季拍摄地不同。",
+        "whyVisit": "通过住宿、餐饮或水疗体验“天堂岛”的度假氛围。各设施需单独预约，不包含前往私人“地狱岛”。",
+        "scenes": {
+          "paradise-city-incheon": "韩国旅游公社（KTO）将Paradise City认定为与该约会节目相关的拍摄地。这并不意味着每一季或每个房间都是在这里拍摄的。"
+        }
+      },
+      "crash-landing-on-you": {
+        "synopsis": "一位韩国女继承人在滑翔伞事故后坠落到朝鲜，并被一位沉着的军官隐藏起来。原本的生存协议最终发展成了有史以来最受喜爱的跨境爱情故事之一。",
+        "whyVisit": "现有的地点属于《爱的迫降》的瑞士部分。它们依然清楚地标记为海外灵感来源，而非韩国的当日推荐。",
+        "scenes": {
+          "iseltwald-pier": "海外灵感：瑞士湖畔地点。不属于韩国路线。",
+          "first-cliff-walk-grindelwald": "海外灵感：单独的瑞士山地之旅。请自行查看当地交通和通行方式。"
+        }
+      }
+    }
+  },
+  "es": {
+    "spots": {
+      "sewoon-sangga": {
+        "description": "Un conjunto comercial con tiendas y talleres en funcionamiento. Geumga Plaza de Vincenzo corresponde al edificio separado Sewoon Cheonggye, en 160 Cheonggyecheon-ro; utiliza su ficha para visitar la localización de rodaje.",
+        "howToGet": "La salida 12 de Jongno 3-ga, líneas 1/3/5, da acceso al entorno de Sewoon. Consulta la ruta al edificio concreto que quieras visitar.",
+        "tips": [
+          "No bloquees entradas de comercios ni zonas de reparto.",
+          "Azoteas e interiores tienen condiciones de acceso propias; sigue la señalización actual.",
+          "Para Geumga Plaza de Vincenzo, abre la ficha específica de Sewoon Cheonggye."
+        ],
+        "area": "Jongno-gu, Seúl"
+      },
+      "common-ground-seoul": {
+        "description": "Un complejo de compras contenedor en Gwangjin-gu. Su anterior atribución a la escena de Vincenzo se mantiene en espera hasta obtener evidencia confiable.",
+        "howToGet": "Línea 2/7 del metro, estación Universidad Konkuk, salida 6 — está al otro lado de la calle.",
+        "hours": "11:00–22:00",
+        "tips": [
+          "La terraza en el tercer piso ofrece la foto limpia de la cuadrícula de contenedores que todos quieren.",
+          "Los callejones de comida para estudiantes de Konkuk al lado superan a los camiones de comida en relación calidad-precio."
+        ],
+        "area": "Gwangjin-gu, Seúl"
+      },
+      "hahoe-village": {
+        "description": "Un histórico pueblo habitado en Andong. Su antigua relación con la escena Pachinko se mantiene reservada hasta obtener pruebas fiables; visita por su patrimonio, no por una escena sin confirmar.",
+        "howToGet": "KTX/autobús a Andong, luego autobús 246 o taxi (~25 min) hasta el servicio de transporte de entrada al pueblo.",
+        "hours": "09:00–18:00 (dependiendo de la temporada)",
+        "admission": "Adulto ₩5,000 — verificar actualizado",
+        "tips": [
+          "Pasa la noche en una casa de huéspedes hanok para tener los callejones para ti después de las 18:00.",
+          "Las presentaciones de danza con máscaras Byeolsingut valen la pena programar tu visita alrededor de ellas.",
+          "Cruza hasta el acantilado Buyongdae para la panorámica del pueblo en la curva del río."
+        ],
+        "area": "Andong, Gyeongsangbuk-do"
+      },
+      "taejongdae": {
+        "description": "Un parque costero en Yeongdo, Busan. Su atribución anterior a la escena de Pachinko se mantiene en reserva hasta obtener evidencia confiable a nivel de escena.",
+        "howToGet": "Desde la estación de Busan: autobús 88 o 101 hasta la terminal de Taejongdae (~40 min); el tren Danubi da la vuelta por el parque desde la entrada.",
+        "hours": "Parque 05:00–24:00; tren Danubi desde 09:20",
+        "admission": "Entrada al parque gratuita; tren Danubi con boleto",
+        "tips": [
+          "Sigue solo los caminos costeros abiertos y señalizados; no cruces barreras para bajar a las rocas.",
+          "Esta visita es a un parque costero, no a una escena de Pachinko confirmada.",
+          "Comprueba el autobús de vuelta y el servicio actual del tren Danubi antes de entrar."
+        ],
+        "area": "Yeongdo-gu, Busan"
+      },
+      "yongnidan-gil": {
+        "description": "Un barrio gastronómico recomendado en la sección Moving de Visit Seoul. Proporciona contexto sobre Yongsan, no el lugar confirmado de filmación del Apartamento Wonhyo.",
+        "howToGet": "La estación Sinyongsan sirve la Línea 4; Samgakji sirve las Líneas 4 y 6. Consulta la ruta a pie hacia tu negocio elegido antes de seleccionar una salida.",
+        "tips": [
+          "El almuerzo entre semana evita las colas del fin de semana y te ahorra una hora de vida.",
+          "Las reservas a través de CatchTable ayudan para los lugares famosos; los descubrimientos en callejones son sin reserva.",
+          "Amazing Brewing y los bares de udon son el eje de la primera visita clásica."
+        ],
+        "area": "Yongsan-gu, Seúl"
+      },
+      "paradise-city-incheon": {
+        "description": "Un resort conectado por KTO al cumpleaños de Single’s Inferno y King the Land. Las habitaciones, spas y espacios para eventos tienen reglas de acceso diferentes; una conexión de pantalla no otorga entrada.",
+        "howToGet": "Maglev del aeropuerto de Incheon o traslado gratuito desde la Terminal 1 (aproximadamente 5–10 min).",
+        "admission": "Gratis para recorrer las zonas públicas; los pases para spa/piscina de día se venden por separado",
+        "tips": [
+          "Gasto perfecto en la última noche antes de un vuelo temprano.",
+          "La colección de arte (Kusama, Hirst) se puede ver gratis en los pasillos públicos."
+        ],
+        "area": "Jung-gu, Incheon"
+      },
+      "mungyeongsaejae-open-set": {
+        "hours": "Marzo–octubre 09:00–18:00; noviembre–febrero 09:00–17:00. Cierra el 1 de enero, el día de Seollal y el de Chuseok, y durante mantenimiento o rodajes.",
+        "description": "Un período de recorrido identificado por KTO como una locación de filmación de Kingdom. Mejor para viajeros que ya planifican visitar el interior de Corea; este no es un recorrido rápido por Seúl.",
+        "howToGet": "Ruta a 문경새재 오픈세트장. Verifique la conexión final de traslado local y la de regreso antes de reservar un viaje interurbano.",
+        "admission": "KTO indica la entrada para adultos KRW 2,000; reconfirme antes de salir.",
+        "tips": [
+          "Las calles del set recrean un mundo de época; no son calles preservadas de Joseon.",
+          "No combine esta visita con el bosque de Busan en una misma ruta a pie.",
+          "Planee de 2 a 3 horas en el lugar como margen editorial, sin incluir todos los traslados."
+        ],
+        "area": "Mungyeong"
+      },
+      "byukchoji-gardens": {
+        "hours": "El horario varía por mes. Confirma apertura y última entrada para tu fecha en la web oficial del jardín; aquí no se confirma un horario fijo para septiembre–octubre.",
+        "description": "KTO identifica el jardín como el escenario de la competencia de cocina en Bon Appétit, Su Majestad. Visite por la ambientación del jardín; no se incluye una comida real ni un programa de cocina.",
+        "howToGet": "Busca 벽초지수목원 y verifica tanto los viajes de ida como de vuelta. Las atracciones de Paju están dispersas; no las consideres como un solo paseo.",
+        "admission": "KTO indica que la entrada para adultos cuesta 10,500 KRW; reconfirme los precios estacionales.",
+        "tips": [
+          "El jardín está mayormente al aire libre; elige otro día si llueve mucho.",
+          "Las exhibiciones de flores son estacionales.",
+          "Se sugiere pasar 1–2 horas en el lugar como sugerencia editorial; el tiempo de viaje es adicional."
+        ],
+        "area": "Paju"
+      },
+      "ahopsan-forest": {
+        "description": "Un verdadero bosque de bambú con una conexión oficial de filmación de Kingdom. Elija esta rama al hospedarse en Busan y esté dispuesto a dedicar tiempo a una visita a un bosque periférico.",
+        "howToGet": "Visit Busan indica la estación Nopo y el autobús de la aldea 2-3 hasta la aldea Midong. Verifique la ruta de autobús actual y la salida de regreso en su aplicación de mapas.",
+        "hours": "Visit Busan indica 09:00–18:00, última entrada a las 17:00. Verifique de nuevo con el operador, especialmente los lunes y durante mal tiempo.",
+        "admission": "Visit Busan indica 8,000 KRW para adultos; reconfirme los cargos actuales.",
+        "tips": [
+          "Los caminos pueden resbalar después de la lluvia.",
+          "Organice su regreso antes de entrar al bosque.",
+          "Permanezca en los caminos públicos para visitantes; la posición exacta de la cámara no está verificada."
+        ],
+        "area": "Gijang, Busan"
+      },
+      "mokpo-modern-history-museum-1": {
+        "description": "El exterior de ladrillo rojo visto en Hotel del Luna pertenece a un museo sobre la historia moderna de Mokpo. Las habitaciones de hotel de fantasía no son una atracción para los visitantes en su interior.",
+        "howToGet": "Busca 목포근대역사관 1관, no el Edificio 2. Ruta desde la Estación Mokpo hasta el museo; el enfoque final incluye una subida y escaleras.",
+        "hours": "09:00–17:30; última entrada 17:00. Cerrado los lunes, con sustituciones en días festivos.",
+        "admission": "KTO indica entrada para adultos 2,000 KRW; reconfirme las condiciones del boleto.",
+        "tips": [
+          "Elige el Edificio 1 para el exterior de la pantalla.",
+          "No supongas que los terrenos permanecen abiertos cuando el museo esté cerrado.",
+          "Trata las exposiciones como interpretación histórica, no como escenografía dramática."
+        ],
+        "area": "Viejo Mokpo"
+      },
+      "hocheon-cultural-platform": {
+        "description": "La aldea Hocheon conecta Fight for My Way con el paisaje urbano en las colinas de Busan. Use la plataforma cultural pública como su destino, no azoteas privadas ni hogares.",
+        "howToGet": "Busque 호천문화플랫폼. Visit Busan recomienda un autobús del pueblo o taxi para el ascenso; verifique la conexión actual desde su punto de partida.",
+        "hours": "Visita al vecindario al aire libre; los negocios tienen horarios distintos. No se promete acceso nocturno.",
+        "admission": "Verifique cualquier negocio en interiores o actividad de pago por separado.",
+        "tips": [
+          "Este es un vecindario residencial; mantenga las voces bajas.",
+          "No ingrese a escaleras privadas ni azoteas para recrear una escena.",
+          "Elija la luz del día si los escalones o encontrar la parada de regreso después del anochecer sería difícil."
+        ],
+        "area": "Busanjin, Busan"
+      },
+      "hapcheon-film-park": {
+        "description": "Un gran parque de producción de época vinculado por KTO a Bon Appétit, Your Majesty y otras producciones cinematográficas. Elígelo para el diseño de escenarios mientras viajas por el sur de Corea, no como una parada adicional después de Paju.",
+        "howToGet": "Busca 합천영상테마파크 usando la dirección coreana. Organiza el traslado local final y el regreso; el pin del mapa identifica el lugar, no una entrada inspeccionada.",
+        "hours": "De marzo a octubre de 09:00 a 18:00; de noviembre a febrero de 09:00 a 17:00. Última entrada una hora antes del cierre. Cierre los lunes; confirme excepciones por días festivos.",
+        "admission": "Lugar de pago. Verifique la admisión actual por separado de los boletos opcionales del monorraíl.",
+        "tips": [
+          "La producción activa puede cerrar secciones.",
+          "Un crédito de producción no confirma una escena específica accesible.",
+          "Paju y Hapcheon son opciones regionales separadas, no paradas consecutivas."
+        ],
+        "area": "Hapcheon"
+      }
+    },
+    "shows": {
+      "extraordinary-attorney-woo": {
+        "synopsis": "Un brillante abogado novato en el espectro autista navega entre casos, colegas y datos sobre ballenas en un despacho de abogados de primer nivel en Seúl. Un fenómeno global de boca en boca.",
+        "whyVisit": "El almez protegido de Bukbu-ri da al relato de Sodeok-dong un lugar real. Agrégalo solo cuando un viaje a Changwon y el transporte de regreso encajen en tu itinerario.",
+        "scenes": {
+          "changwon-hackberry-tree": "KTO identifica el árbol que aparece en los episodios 7 y 8. Protege las raíces y respeta la aldea habitada."
+        }
+      },
+      "king-the-land": {
+        "synopsis": "Un hotelero y un heredero de hotel encuentran el amor más allá de las expectativas de clase y del lugar de trabajo. El ficticio King Hotel combina varios escenarios reales; cada lugar tiene condiciones de visita separadas.",
+        "whyVisit": "El resort vinculado al centenario del King Hotel. Reserva comida, spa o alojamiento según tu viaje; no se garantiza acceso libre al espacio del evento.",
+        "scenes": {
+          "paradise-city-incheon": "KTO conecta Paradise City con la celebración del centenario. Confirma el acceso y la reserva para la instalación específica que deseas."
+        }
+      },
+      "singles-inferno": {
+        "synopsis": "Solteros hermosos están varados en una isla espartana donde solo las parejas compatibles pueden escapar a 'Paraíso': una noche en un hotel de lujo. El primer megahit coreano de citas de Netflix. Cada temporada usa escenarios distintos.",
+        "whyVisit": "Vive el ambiente del «paraíso» con una estancia, una comida o un spa. Cada instalación requiere su propia reserva; no incluye visitar la isla privada del «infierno».",
+        "scenes": {
+          "paradise-city-incheon": "KTO identifica Paradise City como un escenario asociado al programa de citas. Esto no significa que todas las temporadas o habitaciones se filmaran aquí."
+        }
+      },
+      "crash-landing-on-you": {
+        "synopsis": "Una heredera surcoreana aterriza de emergencia en Corea del Norte tras un accidente de parapente y es escondida por un estoico capitán del ejército. Lo que comienza como un pacto de supervivencia se convierte en una de las historias de amor transfronterizas más queridas jamás filmadas.",
+        "whyVisit": "Los lugares existentes pertenecen a la parte suiza de \"Aterrizaje de Emergencia en Ti(tú)\". Permanecen claramente marcados como inspiración en el extranjero, no como una recomendación de día en Corea.",
+        "scenes": {
+          "iseltwald-pier": "Inspiración en el extranjero: la ubicación junto al lago en Suiza. No forma parte de una ruta en Corea.",
+          "first-cliff-walk-grindelwald": "Inspiración en el extranjero: una visita separada a la montaña suiza. Verifique el transporte local y el acceso de manera independiente."
+        }
+      }
+    }
+  },
+  "zh-hant": {
+    "spots": {
+      "sewoon-sangga": {
+        "description": "商鋪和工坊仍在營業的商業建築群。《黑道律師文森佐》的金加大廈是另一棟建築——清溪川路160號的世運清溪商街。若要參觀拍攝地，請使用該地點卡片。",
+        "howToGet": "1、3、5號線鍾路3街站12號出口可前往世運商街一帶。請以實際要去的建築為終點核對路線。",
+        "tips": [
+          "不要堵住店鋪入口或送貨通道。",
+          "屋頂和室內有各自的開放條件，請遵守現場指示。",
+          "要找《黑道律師文森佐》的金加大廈，請開啟單獨的世運清溪商街地點卡片。"
+        ],
+        "area": "首爾鍾路區"
+      },
+      "common-ground-seoul": {
+        "description": "廣津區的一個集裝箱購物綜合體。其原《黑道律師文森佐》場景歸屬暫未確定，需待可靠證據。",
+        "howToGet": "地鐵2號線/7號線建國大學站6號出口 — 在街對面。",
+        "hours": "11:00–22:00",
+        "tips": [
+          "三樓露臺提供每個人想要的整潔集裝箱網格照片。",
+          "建國大學附近的學生美食街在價效比上勝過餐車。"
+        ],
+        "area": "首爾市廣津區"
+      },
+      "hahoe-village": {
+        "description": "安東的一個歷史悠久的有人居住的村莊。其過去的柏青哥場景歸屬待可靠證據確認；參觀應以其文化遺產為目的，而非未經證實的場景。",
+        "howToGet": "乘KTX或公車到安東，然後乘246路公車或計程車（約25分鐘）到村莊入口班車。",
+        "hours": "09:00–18:00（根據季節而定）",
+        "admission": "成人5,000韓元左右 — 請檢視最新資訊",
+        "tips": [
+          "在韓屋民宿過夜，晚上6點後可獨享小巷。",
+          "別神谷面具舞表演值得安排你的訪問時間。",
+          "穿過Buyongdae懸崖欣賞河灣村落全景。"
+        ],
+        "area": "慶尚北道安東市"
+      },
+      "taejongdae": {
+        "description": "釜山永島的一個海濱公園。其以前的柏青哥場景歸屬因缺乏可靠的場景級證據而保留。",
+        "howToGet": "從釜山站出發：乘坐88或101路公車到太宗臺終點站（約40分鐘）；Danubi觀光列車從公園入口環繞一週。",
+        "hours": "公園開放時間：05:00–24:00；Danubi觀光列車從09:20開始",
+        "admission": "公園免費；Danubi列車需購票",
+        "tips": [
+          "僅走開放並設有指示的海岸步道，不要跨越圍欄下到岩石上。",
+          "這是海岸公園遊覽，不是已確認的《柏青哥》特定場景拍攝地。",
+          "入園前請核對返程巴士和 Danubi 遊園列車的當日營運情況。"
+        ],
+        "area": "釜山影島區"
+      },
+      "yongnidan-gil": {
+        "description": "這是《首爾遊記》中推薦的美食街區。它提供了龍山的背景資訊，而非確定的元曉公寓拍攝地。",
+        "howToGet": "新龍山站服務於4號線；三角地站服務於4號線和6號線。在選擇出口前，請檢查到所選商家的步行路線。",
+        "tips": [
+          "平日午餐比周末排隊節省一小時時間。",
+          "透過 CatchTable 預約可以幫助預訂著名景點；小巷發現則需現場排隊。",
+          "Amazing Brewing 和烏冬麵酒吧是經典首次造訪的亮點。"
+        ],
+        "area": "首爾龍山區"
+      },
+      "paradise-city-incheon": {
+        "description": "一家由 KTO 連線到《單身主義者的地獄》和《屍戰朝鮮》的週年慶典的度假村。客房、水療和活動空間有不同的訪問規則；螢幕連線不等於可進入。",
+        "howToGet": "仁川機場磁懸浮列車或從1號航站樓免費班車（約5–10分鐘）。",
+        "admission": "可自由漫步公共區域；日間水療/泳池通行證需單獨購買",
+        "tips": [
+          "在早班飛機前的完美夜晚揮霍。",
+          "公共大廳中可以免費欣賞藝術收藏（草間彌生、赫斯特）。"
+        ],
+        "area": "仁川中區"
+      },
+      "mungyeongsaejae-open-set": {
+        "hours": "3至10月09:00–18:00，11至2月09:00–17:00。1月1日、韓國農曆新年當天、中秋當天及維護或拍攝期間關閉。",
+        "description": "韓國觀光公社（KTO）認定的《屍戰朝鮮》拍攝地點漫步路線。最適合已經計劃內陸韓國行程的遊客；這裡不是首爾的快速步行停點。",
+        "howToGet": "前往문경새재開放拍攝場的路線。在預訂城際旅行之前，請檢查最終的當地交通和返程連線。",
+        "admission": "韓國旅遊組織列成人票價為2,000韓元；出發前請再次確認。",
+        "tips": [
+          "街道佈景再現了一個特定時期的世界；它們不是儲存下來的朝鮮時代街道。",
+          "不要將此次訪問與釜山森林安排在同一條步行路線中。",
+          "在現場計劃2到3小時作為編輯允許時間，不包括所有轉乘時間。"
+        ],
+        "area": "聞慶"
+      },
+      "byukchoji-gardens": {
+        "hours": "開放時間按月變化。請在庭園官網確認出行當天的開園及最後入場時間；此處不確定9至10月的固定時間表。",
+        "description": "韓國旅遊組織（KTO）將該花園認定為《國王陛下，請享用》的烹飪比賽場景。可參觀花園場景；不包括王室餐點或烹飪節目。",
+        "howToGet": "搜尋壁草池水木園，並檢查出發和返回的行程。坡州的景點分散，不要把它們當作一次行走。",
+        "admission": "KTO列出的成人票價為10,500韓元；請再次確認季節性價格。",
+        "tips": [
+          "花園主要在戶外；大雨時請選擇其他日子。",
+          "花卉展示是季節性的。",
+          "作為編輯建議，現場停留1–2小時；旅行時間額外計算。"
+        ],
+        "area": "坡州"
+      },
+      "ahopsan-forest": {
+        "description": "一個真正的竹林，與官方王國拍攝相關。選擇這一分支時住在釜山，並樂意花時間參觀偏遠的森林。",
+        "howToGet": "訪問釜山列出從儒浦站乘村巴2-3路到美東村。請在地圖應用中檢查當前的公車路線和返回發車時間。",
+        "hours": "Visit Busan網站列09:00–18:00，最後入場時間17:00。請重新確認營運情況，尤其是週一和惡劣天氣時。",
+        "admission": "Visit Busan列出成人票價為8,000韓元；請重新確認當前收費。",
+        "tips": [
+          "下雨後小路可能會打滑。",
+          "進入森林前安排好返回行程。",
+          "請沿公共遊客通道行走；攝像機的精確位置未經驗證。"
+        ],
+        "area": "釜山機張區"
+      },
+      "mokpo-modern-history-museum-1": {
+        "description": "《德魯納酒店》中看到的紅磚外牆屬於一座關於木浦近現代歷史的博物館。幻想酒店房間並非遊客參觀景點。",
+        "howToGet": "搜尋 목포근대역사관 1館，而不是2號館。從木浦站到博物館的路線；最後接近部分包含上坡和臺階。",
+        "hours": "09:00–17:30；最晚入場時間17:00。週一關閉，節假日另行調整。",
+        "admission": "KTO 列出的成人入場費為 2,000 韓元；請重新確認票務條件。",
+        "tips": [
+          "選擇1號館作為螢幕外觀。",
+          "博物館關閉時，不要假設場地仍然開放。",
+          "將展品視為歷史解釋，而非戲劇佈景。"
+        ],
+        "area": "舊木浦"
+      },
+      "hocheon-cultural-platform": {
+        "description": "虎川村將《為我而戰》與釜山的山坡城市景觀連線起來。將公共文化平臺作為你的目的地，而非私人屋頂或住宅。",
+        "howToGet": "搜尋 호천문화플랫폼。Visit Busan 建議乘坐村巴士或計程車上山；請檢查從起點出發的當前連線情況。",
+        "hours": "戶外社群參觀；商家營業時間各不相同。不保證深夜入內。",
+        "admission": "請單獨檢查任何室內商家或付費活動。",
+        "tips": [
+          "這是一個居民區；請保持低聲。",
+          "不要進入私人樓梯或屋頂重現場景。",
+          "如果下樓或天黑後找到回程站很困難，請選擇白天前往。"
+        ],
+        "area": "釜山金海區, 釜山"
+      },
+      "hapcheon-film-park": {
+        "description": "一個大型的影視拍攝主題公園，由韓國旅遊組織（KTO）與《Bon Appétit》、《Your Majesty》等銀幕作品相關聯。在韓國南部旅行時，可選擇這裡進行佈景設計，而不是在坡州之後作為額外停留。",
+        "howToGet": "使用韓文地址搜尋합천영상테마파크。安排最終當地交通和返回；地圖示記標識的是場地，而非檢查過的入口。",
+        "hours": "三月至十月09:00–18:00；十一月至二月09:00–17:00。最後入場時間為閉園前一小時。週一閉園；請確認節假日例外。",
+        "admission": "付費場地。請單獨檢查當前入場資訊，選購單軌列車票另行購買。",
+        "tips": [
+          "拍攝活動可能會關閉部分割槽域。",
+          "影片製作入賬並不確認特定的可進入場景。",
+          "坡州和陝川是不同的區域選項，而非連續的停靠站。"
+        ],
+        "area": "陝川"
+      }
+    },
+    "shows": {
+      "extraordinary-attorney-woo": {
+        "synopsis": "一位光譜自閉症天才新晉律師在首爾頂級律所處理案件、同事關係和鯨魚事實。全球口碑現象。",
+        "whyVisit": "受保護的北阜裡柿樹為蘇德洞故事賦予真實場景。僅在昌原行程及返程交通匹配時新增。",
+        "scenes": {
+          "changwon-hackberry-tree": "韓國觀光公社確認了第7和第8集中的樹木。保護樹根並尊重居民村落。"
+        }
+      },
+      "king-the-land": {
+        "synopsis": "一位酒店經營者和一位酒店繼承人在跨越階級和工作場所期望中尋找愛情。虛構的金酒店結合了多個真實場景；每個場所都有不同的訪客條件。",
+        "whyVisit": "與劇中王者酒店100週年慶典相關的度假村。按行程預約餐飲、水療或住宿；慶典場地不保證可自由進入。",
+        "scenes": {
+          "paradise-city-incheon": "KTO將天堂城與百年慶典聯絡起來。請確認您想訪問的特定設施的准入和預訂情況。"
+        }
+      },
+      "singles-inferno": {
+        "synopsis": "華麗的單身男女被困在一個簡樸的島上，只有配對成功的情侶才能逃到“天堂”——一家奢華酒店的夜晚。Netflix 首部韓國約會熱播劇。各季拍攝地不同。",
+        "whyVisit": "透過住宿、餐飲或水療體驗“天堂島”的度假氛圍。各設施需單獨預約，不包含前往私人“地獄島”。",
+        "scenes": {
+          "paradise-city-incheon": "韓國旅遊公社（KTO）將Paradise City認定為與該約會節目相關的拍攝地。這並不意味著每一季或每個房間都是在這裡拍攝的。"
+        }
+      },
+      "crash-landing-on-you": {
+        "synopsis": "一位韓國女繼承人在滑翔傘事故後墜落到朝鮮，並被一位沉著的軍官隱藏起來。原本的生存協議最終發展成了有史以來最受喜愛的跨境愛情故事之一。",
+        "whyVisit": "現有的地點屬於《愛的迫降》的瑞士部分。它們依然清楚地標記為海外靈感來源，而非韓國的當日推薦。",
+        "scenes": {
+          "iseltwald-pier": "海外靈感：瑞士湖畔地點。不屬於韓國路線。",
+          "first-cliff-walk-grindelwald": "海外靈感：單獨的瑞士山地之旅。請自行檢視當地交通和通行方式。"
+        }
+      }
+    }
+  }
+}

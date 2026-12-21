@@ -1,0 +1,51 @@
+{
+  "status": "Structure review - not the current paid download",
+  "reviewDate": "2026-09-16",
+  "operatingDataDate": "2026-09-09",
+  "transfers": [
+    {
+      "label": "01 → 02", "title": "Deoksugung to Bukchon", "time": "10:15 → 10:50", "allowance": "35 min planned",
+      "steps": "City Hall · Line 1 → Jongno 3-ga · change to Line 3 → Anguk · Exit 1.",
+      "arrival": "Walk to the public Yunboseon-gil approach. Keep residential doorways clear.",
+      "query": "북촌 윤보선길", "korean": "북촌 윤보선길", "note": "Includes the station walk, line change and exit walk."
+    },
+    {
+      "label": "02 → 03", "title": "Bukchon to Gwangjang", "time": "12:00 → 12:30", "allowance": "30 min + 30 min buffer",
+      "steps": "Anguk · Line 3 → Jongno 3-ga · change to Line 1 → Jongno 5-ga · Exit 7 or 8.",
+      "arrival": "Find the food street, check prices and choose a seat. Lunch starts at 13:00.",
+      "query": "광장시장 먹거리장터", "korean": "광장시장 먹거리장터", "note": "12:30–13:00 is spare time for queues, toilets or rest."
+    },
+    {
+      "label": "03 → 04", "title": "Gwangjang to Sewoon", "time": "14:20 → 14:35", "allowance": "15 min planned · walk",
+      "steps": "Head west beside Cheonggyecheon toward Sewoon Arcade. Use the public street-level approach.",
+      "arrival": "Start at the public exterior. Workshop levels and decks may be closed.",
+      "query": "세운상가", "korean": "세운상가", "note": "Finish the visit around 16:05; the final café or stroll is optional."
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "rain", "label": "RAIN / SUNDAY", "title": "Keep the culture. Skip the lanes.",
+      "replace": "Replace Bukchon with Seoul Museum of Craft Art, near Anguk Exit 1.",
+      "keep": "Keep the market lunch and Sewoon exterior, if conditions allow.",
+      "impact": "Use the same 10:50–12:00 slot. General museum admission is free; food and transport still vary.",
+      "guard": "Museum normally closes Monday; public-holiday exceptions apply. During heavy rain, skip the stream.",
+      "query": "서울공예박물관", "source": "https://craftmuseum.seoul.go.kr/preview/visit"
+    },
+    {
+      "id": "late", "label": "LATE START", "title": "Start at Bukchon at 11:00.",
+      "replace": "Drop the palace. Keep one hour on public streets, then leave at 12:00.",
+      "keep": "Rejoin the 13:00 market lunch and 14:35 Sewoon visit.",
+      "impact": "Two hours less in the day; no palace ticket. Getting to Anguk is a separate journey.",
+      "guard": "For a Sunday start, use the museum instead. Do not push the residential visit into the evening.",
+      "query": "안국역 1번출구", "source": "https://english.seoul.go.kr/notice-on-restrictions-for-tourist-visits-to-bukchon-special-management-area-effective-from-november-2024/"
+    },
+    {
+      "id": "tired", "label": "LOW ENERGY", "title": "Make lunch your last stop.",
+      "replace": "Finish at Gwangjang at 14:20. Drop Sewoon and the optional stream walk.",
+      "keep": "Keep the palace, public Bukchon streets and a seated lunch.",
+      "impact": "Saves the 15-minute transfer and 90-minute Sewoon visit. The first two stops still have slopes or stairs.",
+      "guard": "This is a shorter day, not an accessible route. Check your journey home from Jongno 5-ga.",
+      "query": "종로5가역", "source": ""
+    }
+  ]
+}

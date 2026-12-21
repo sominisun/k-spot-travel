@@ -1,0 +1,188 @@
+{
+  "en": {
+    "labels": {
+      "guide": "Open the guide",
+      "source": "Check the source",
+      "checked": "Sources reviewed",
+      "choose": "Choose a title or place",
+      "lens": "Free My Korea Lens",
+      "support": "Purchase help",
+      "saved": "Saved places",
+      "limits": "I can help with the published Korea guides; I cannot book, check live availability or access your order."
+    },
+    "clarify": "Which title or place do you mean? Name one, or open its page and ask again. I will separate the screen connection from access, budget and the way back.",
+    "noMatch": "I could not match that confidently to a published guide. Tell me one title, place or practical topic such as airport, transport or food. For an unresolved question, contact the editor; this is not live customer service.",
+    "product": "My Korea Lens and the web guides are free. Trip Edition 01 is a one-time $4.90 purchase of a fixed 10-page Old Seoul PDF available in six languages: offline day map, transfers, address cards and alternatives. It is not a reservation, subscription or custom itinerary. It fits this Seoul day, not a Jeju or Busan trip. Read the route and sample before deciding.",
+    "support": "You do not need to pay again. Return to the checkout success page or the purchase link you already received. If the download still fails, use Purchase help and describe the problem. I cannot inspect payments, issue refunds or guarantee approval. Do not paste card details, access tokens or your download link here.",
+    "saved": "These are the catalog items saved in this browser. Open one to compare its visit conditions; My Korea Lens compares selected titles. They are not bookings, and saved items are not automatically synced to another device.",
+    "savedEmpty": "No saved catalog items or selected titles were provided from this browser. Start with one title you loved, save a place with the heart button, or select 3–5 titles in My Korea Lens.",
+    "live": "I cannot check today’s opening, weather or availability live. Below is the published planning guidance. Confirm the date-specific details with the official source before leaving.",
+    "access": "A shorter route does not guarantee step-free access. Tell the venue about your wheelchair, stroller or walking needs and confirm lifts and accessible entrances directly. Our maps use building pins where entrance access has not been confirmed.",
+    "privacy": "Saved places stay in this browser. Sending a chat shares recent messages and page/saved context with our server and may be logged. Never send passport, card or medical details. Cookie settings controls optional analytics; advertising privacy choices are separate when available.",
+    "followups": [
+      "What is actually confirmed here?",
+      "What is the total budget?",
+      "What if it rains?"
+    ],
+    "starter": [
+      "I am visiting Korea for the first time",
+      "Free guides or paid PDF: what is different?",
+      "How do I get from the airport to Seoul?"
+    ]
+  },
+  "ko": {
+    "labels": {
+      "guide": "가이드 열기",
+      "source": "근거 확인",
+      "checked": "출처 검토일",
+      "choose": "작품이나 장소 선택",
+      "lens": "무료 My Korea Lens",
+      "support": "구매 문의",
+      "saved": "저장한 장소",
+      "limits": "공개된 한국 여행 가이드를 안내합니다. 예약 대행·실시간 영업 확인·주문 조회는 할 수 없어요."
+    },
+    "clarify": "어떤 작품이나 장소를 말하나요? 하나를 알려주거나 해당 페이지에서 다시 물어보세요. 작품 연결 근거와 방문 조건·예산·귀환을 나눠 안내할게요.",
+    "noMatch": "공개 가이드에서 확실히 일치하는 내용을 찾지 못했어요. 작품·장소 이름이나 공항·교통·음식처럼 주제를 하나 알려주세요. 해결되지 않는 질문은 에디터에게 문의할 수 있으며 실시간 상담은 아닙니다.",
+    "product": "My Korea Lens와 웹 가이드는 무료예요. Trip Edition 01은 정해진 서울 하루를 담은 6개 언어로 제공하는 10쪽 PDF이며 $4.90 일회 구매입니다. 오프라인 하루 지도·환승·주소 카드·대안을 담고, 예약·구독·맞춤 일정은 포함하지 않아요. 제주·부산 여행 상품은 아닙니다. 동선과 샘플이 내 여행에 맞는지 먼저 확인하세요.",
+    "support": "다시 결제하지 마세요. 결제 완료 페이지나 이미 받은 구매 링크로 돌아가 보세요. 다운로드가 계속 안 되면 구매 문의에서 상황을 알려주세요. 이 채팅은 결제 조회·환불 실행·승인 보장을 할 수 없습니다. 카드 정보·접근 토큰·다운로드 링크는 여기에 붙이지 마세요.",
+    "saved": "이 브라우저에 저장된 카탈로그 항목입니다. 하나를 열어 방문 조건을 비교하세요. My Korea Lens는 선택한 작품을 비교합니다. 저장은 예약이 아니며 다른 기기에 자동 동기화되지 않습니다.",
+    "savedEmpty": "이 브라우저에서 전달된 저장 장소나 선택 작품이 없어요. 좋아한 작품 하나에서 시작해 하트로 장소를 저장하거나 My Korea Lens에서 작품 3–5개를 골라보세요.",
+    "live": "오늘 영업·날씨·예약 가능 여부를 실시간 조회할 수는 없어요. 아래는 공개된 계획 정보입니다. 출발 전 공식 출처에서 방문일 기준으로 확인하세요.",
+    "access": "짧은 코스가 무장애 동선을 뜻하지는 않아요. 휠체어·유모차·보행 조건을 시설에 전달하고 엘리베이터와 접근 가능한 입구를 직접 확인하세요. 출입문 미확인 장소는 건물 핀으로 안내합니다.",
+    "privacy": "저장 장소는 이 브라우저에 남습니다. 채팅을 보내면 최근 대화와 페이지·저장 문맥이 서버에 전달되고 기록될 수 있어요. 여권·카드·의료 정보는 보내지 마세요. 쿠키 설정은 선택적 분석을 관리하고 광고 개인정보 선택은 제공될 때 별도로 관리합니다.",
+    "followups": [
+      "여기서 실제 확인된 것은?",
+      "총비용은 얼마나 잡아야 해?",
+      "비가 오면 어떻게 해?"
+    ],
+    "starter": [
+      "한국 여행이 처음이야",
+      "무료 가이드와 유료 PDF는 뭐가 달라?",
+      "공항에서 서울 숙소까지 어떻게 가?"
+    ]
+  },
+  "ja": {
+    "labels": {
+      "guide": "ガイドを開く",
+      "source": "出典を確認",
+      "checked": "出典確認日",
+      "choose": "作品か場所を選ぶ",
+      "lens": "無料のMy Korea Lens",
+      "support": "購入の相談",
+      "saved": "保存した場所",
+      "limits": "公開済みの韓国旅行ガイドをご案内します。予約代行・営業状況のリアルタイム確認・注文照会はできません。"
+    },
+    "clarify": "どの作品・場所ですか？一つ教えるか、そのページで質問してください。作品との関係、訪問条件、予算、帰路を分けて案内します。",
+    "noMatch": "公開ガイドで確かな一致が見つかりませんでした。作品・場所名、または空港・交通・食事など一つのテーマを教えてください。解決しない場合は編集部へ。リアルタイム窓口ではありません。",
+    "product": "My Korea Lensとウェブガイドは無料です。Trip Edition 01はソウルの固定一日ルートを収めた6言語で提供する10ページのPDFで、$4.90の買い切り。オフライン地図・乗換・住所カード・代案を収録します。予約、定期購入、個別行程ではなく、済州・釜山向けでもありません。ルートと見本で適合を確認してください。",
+    "support": "再購入は不要です。決済完了ページか受け取った購入リンクに戻ってください。ダウンロードできなければ購入の相談へ。ここでは支払い照会・返金実行・承認保証はできません。カード情報、アクセストークン、ダウンロードリンクは貼らないでください。",
+    "saved": "このブラウザの保存項目です。一つ開いて訪問条件を比較してください。My Korea Lensは選んだ作品を比較します。保存は予約ではなく、別の端末へ自動同期されません。",
+    "savedEmpty": "このブラウザから保存場所や選択作品が届いていません。好きな作品を一つ選び、ハートで場所を保存するか、My Korea Lensで3～5作品を選んでください。",
+    "live": "当日の営業・天候・空き状況はリアルタイム照会できません。以下は公開済みの計画情報です。出発前に公式情報で訪問日の条件を確認してください。",
+    "access": "短いルートでも段差がないとは限りません。車椅子・ベビーカー・歩行条件を施設へ伝え、エレベーターと利用可能な入口を確認してください。入口未確認の場合、地図は建物の位置です。",
+    "privacy": "保存場所はこのブラウザに残ります。質問送信時は最近の会話とページ・保存情報がサーバーに送られ、記録される場合があります。旅券・カード・医療情報は送らないでください。解析Cookieと広告の選択は別です。",
+    "followups": [
+      "実際に確認されたことは？",
+      "総予算は？",
+      "雨ならどうする？"
+    ],
+    "starter": [
+      "韓国旅行は初めてです",
+      "無料ガイドと有料PDFの違いは？",
+      "空港からソウルの宿へは？"
+    ]
+  },
+  "zh": {
+    "labels": {
+      "guide": "打开指南",
+      "source": "核查来源",
+      "checked": "来源核查日期",
+      "choose": "选择作品或地点",
+      "lens": "免费My Korea Lens",
+      "support": "购买帮助",
+      "saved": "收藏地点",
+      "limits": "提供已发布的韩国旅行指南，不能代订、实时确认营业情况或查询订单。"
+    },
+    "clarify": "您指哪部作品或哪个地点？请说出一个，或在对应页面提问。我会区分作品关联、访问条件、预算和返程。",
+    "noMatch": "未能在已发布指南中找到可靠匹配。请提供一个作品、地点或机场、交通、饮食等主题。未解决的问题可联系编辑，但不是实时客服。",
+    "product": "My Korea Lens和网页指南免费。Trip Edition 01是首尔固定一日路线的提供6种语言版本的10页PDF，$4.90一次购买，含离线地图、换乘、地址卡和备选方案。不是代订、订阅或定制行程，也不适用于济州或釜山。请先查看路线和样本再决定。",
+    "support": "请勿重复付款。返回付款成功页面或已收到的购买链接。仍无法下载时，请通过购买帮助说明问题。此聊天无法查询付款、执行退款或保证批准。不要粘贴银行卡信息、访问令牌或下载链接。",
+    "saved": "这些是此浏览器保存的目录项目。打开一个比较访问条件；My Korea Lens可比较所选作品。收藏并非预订，也不会自动同步到其他设备。",
+    "savedEmpty": "此浏览器未提供收藏地点或所选作品。先选一部喜爱的作品，用爱心保存地点，或在My Korea Lens选择3–5部作品。",
+    "live": "无法实时查询当天营业、天气或余位。以下为已发布的规划信息，出发前请通过官方来源确认到访日期的情况。",
+    "access": "短路线不代表无障碍。请向场馆说明轮椅、婴儿车或步行需求，确认电梯及可用入口。未确认具体入口时，地图标记仅表示建筑位置。",
+    "privacy": "收藏地点保存在此浏览器。发送聊天会将近期对话和页面、收藏背景发送至服务器，可能被记录。不要发送护照、银行卡或医疗信息。可选分析Cookie与可用时的广告隐私选择分别管理。",
+    "followups": [
+      "这里实际确认了什么？",
+      "总预算是多少？",
+      "下雨怎么办？"
+    ],
+    "starter": [
+      "第一次去韩国旅行",
+      "免费指南和付费PDF有什么区别？",
+      "机场到首尔酒店怎么走？"
+    ]
+  },
+  "es": {
+    "labels": {
+      "guide": "Abrir guía",
+      "source": "Consultar fuente",
+      "checked": "Fuentes revisadas",
+      "choose": "Elegir obra o lugar",
+      "lens": "My Korea Lens gratis",
+      "support": "Ayuda con la compra",
+      "saved": "Lugares guardados",
+      "limits": "Oriento con las guías publicadas de Corea; no puedo reservar, comprobar disponibilidad en directo ni consultar pedidos."
+    },
+    "clarify": "¿Qué obra o lugar tienes en mente? Indica uno o pregunta desde su página. Separaré la conexión con la obra del acceso, presupuesto y regreso.",
+    "noMatch": "No encontré una coincidencia fiable. Indica una obra, un lugar o un tema como aeropuerto, transporte o comida. Puedes contactar con edición si sigue sin resolverse; no es un chat de atención en directo.",
+    "product": "My Korea Lens y las guías web son gratis. Trip Edition 01 cuesta $4.90 una sola vez: PDF de 10 páginas en seis idiomas para un día fijo por el viejo Seúl, con mapas sin conexión, transbordos, direcciones y alternativas. No incluye reservas, suscripción ni itinerario personalizado; no es para Jeju o Busan. Revisa ruta y muestra antes de comprar.",
+    "support": "No pagues otra vez. Vuelve a la página de compra completada o al enlace que ya recibiste. Si falla la descarga, describe el problema en Ayuda con la compra. No puedo consultar pagos, ejecutar reembolsos ni garantizar su aprobación. No pegues datos de tarjeta, tokens ni enlaces de descarga aquí.",
+    "saved": "Son elementos guardados en este navegador. Abre uno para comparar condiciones; My Korea Lens compara las obras seleccionadas. Guardar no equivale a reservar ni sincroniza automáticamente con otro dispositivo.",
+    "savedEmpty": "Este navegador no aportó lugares guardados ni obras seleccionadas. Empieza con una obra, guarda un lugar con el corazón o elige 3–5 títulos en My Korea Lens.",
+    "live": "No puedo consultar en directo la apertura, el tiempo ni la disponibilidad de hoy. Lo siguiente es información publicada para planificar; confirma tu fecha en la fuente oficial antes de salir.",
+    "access": "Una ruta corta no garantiza accesibilidad sin escalones. Confirma con el lugar los ascensores y accesos adecuados para silla de ruedas, carrito o tus necesidades al caminar. Si no se verificó la entrada, el mapa marca el edificio.",
+    "privacy": "Los lugares se guardan en este navegador. Al enviar una pregunta compartes mensajes recientes y contexto de página/guardados con el servidor; pueden registrarse. No envíes datos de pasaporte, tarjeta o salud. Las opciones de analítica y publicidad se gestionan por separado.",
+    "followups": [
+      "¿Qué está confirmado aquí?",
+      "¿Cuál es el presupuesto total?",
+      "¿Y si llueve?"
+    ],
+    "starter": [
+      "Es mi primera visita a Corea",
+      "¿Qué diferencia hay entre gratis y PDF de pago?",
+      "¿Cómo voy del aeropuerto al hotel en Seúl?"
+    ]
+  },
+  "zh-hant": {
+    "labels": {
+      "guide": "開啟指南",
+      "source": "核查來源",
+      "checked": "來源核查日期",
+      "choose": "選擇作品或地點",
+      "lens": "免費My Korea Lens",
+      "support": "購買幫助",
+      "saved": "收藏地點",
+      "limits": "提供已釋出的韓國旅行指南，不能代訂、實時確認營業情況或查詢訂單。"
+    },
+    "clarify": "您指哪部作品或哪個地點？請說出一個，或在對應頁面提問。我會區分作品關聯、訪問條件、預算和返程。",
+    "noMatch": "未能在已釋出指南中找到可靠匹配。請提供一個作品、地點或機場、交通、飲食等主題。未解決的問題可聯絡編輯，但不是實時客服。",
+    "product": "My Korea Lens和網頁指南免費。Trip Edition 01是首爾固定一日路線的提供6種語言版本的10頁PDF，$4.90一次購買，含離線地圖、轉乘、地址卡和備選方案。不是代訂、訂閱或定製行程，也不適用於濟州或釜山。請先檢視路線和樣本再決定。",
+    "support": "請勿重複付款。返回付款成功頁面或已收到的購買連結。仍無法下載時，請透過購買幫助說明問題。此聊天無法查詢付款、執行退款或保證批准。不要貼上銀行卡資訊、訪問令牌或下載連結。",
+    "saved": "這些是此瀏覽器儲存的目錄專案。開啟一個比較訪問條件；My Korea Lens可比較所選作品。收藏並非預訂，也不會自動同步到其他裝置。",
+    "savedEmpty": "此瀏覽器未提供收藏地點或所選作品。先選一部喜愛的作品，用愛心儲存地點，或在My Korea Lens選擇3–5部作品。",
+    "live": "無法實時查詢當天營業、天氣或餘位。以下為已釋出的規劃資訊，出發前請透過官方來源確認到訪日期的情況。",
+    "access": "短路線不代表無障礙。請向場館說明輪椅、嬰兒車或步行需求，確認電梯及可用入口。未確認具體入口時，地圖示記僅表示建築位置。",
+    "privacy": "收藏地點儲存在此瀏覽器。傳送聊天會將近期對話和頁面、收藏背景傳送至伺服器，可能被記錄。不要傳送護照、銀行卡或醫療資訊。可選分析Cookie與可用時的廣告隱私選擇分別管理。",
+    "followups": [
+      "這裡實際確認了什麼？",
+      "總預算是多少？",
+      "下雨怎麼辦？"
+    ],
+    "starter": [
+      "第一次去韓國旅行",
+      "免費指南和付費PDF有什麼區別？",
+      "機場到首爾酒店怎麼走？"
+    ]
+  }
+}

@@ -1,76 +1,131 @@
-'use client';
+import Link from "next/link";
+import { l, type Locale } from "@/i18n/config";
+import type { Dict } from "@/i18n/dict";
+import { discoveryNavigation, DISCOVERY_LABELS } from "@/lib/navigation";
+import { PARTNERS, SITE } from "@/lib/site";
+import { NewsletterForm } from "@/components/NewsletterForm";
+import { ConsentPreferencesButton } from "@/components/ConsentPreferencesButton";
 
-import { Container, Group, Stack, Text, Box, Anchor } from '@mantine/core';
-import { IconBrandInstagram, IconBrandFacebook, IconBrandYoutube } from '@tabler/icons-react';
-import Link from 'next/link';
-import styles from './Footer.module.css';
+export function Footer({
+  locale,
+  dict,
+  newsletterEnabled,
+}: {
+  locale: Locale;
+  dict: Dict;
+  newsletterEnabled: boolean;
+}) {
+  const f = dict.footer;
+  const cols = [
+    {
+      title: f.explore,
+      links: discoveryNavigation(locale).map((item) => ({ ...item, href: l(locale, item.href) })),
+    },
+    {
+      title: f.plan,
+      links: [
+        { href: l(locale, "/planner"), label: dict.nav.planner },
+        { href: l(locale, "/pricing"), label: f.pricing },
+        { href: l(locale, "/routes"), label: DISCOVERY_LABELS[locale].freeRoutes },
+        { href: l(locale, "/map"), label: dict.nav.map },
+      ],
+    },
+    {
+      title: f.about,
+      links: [
+        { href: l(locale, "/about"), label: f.aboutUs },
+        { href: l(locale, "/contact"), label: f.contact },
+        { href: l(locale, "/privacy-policy"), label: f.privacy },
+        { href: l(locale, "/terms"), label: f.terms },
+      ],
+    },
+  ];
 
-export function Footer() {
-    return (
-        <footer className={styles.footer}>
-            <Container size="xl">
-                <div className={styles.grid}>
-                    {/* Brand */}
-                    <Stack gap="md">
-                        <Link href="/" className={styles.logo}>
-                            <Text component="span" fw={800} size="xl" c="white">
-                                K
-                            </Text>
-                            <Text component="span" fw={800} size="xl" c="white">
-                                -SPOT
-                            </Text>
-                            <Text component="span" size="xs" c="gray.5" ml={4}>
-                                Travel
-                            </Text>
-                        </Link>
-                        <Text size="sm" c="gray.5" maw={280}>
-                            한류 콘텐츠의 감동을 직접 체험하세요. 드라마, 영화, 예능 촬영지를 방문하는 특별한 여행.
-                        </Text>
-                        <Group gap="md">
-                            <Anchor href="#" c="gray.5" className={styles.socialLink}>
-                                <IconBrandInstagram size={20} />
-                            </Anchor>
-                            <Anchor href="#" c="gray.5" className={styles.socialLink}>
-                                <IconBrandFacebook size={20} />
-                            </Anchor>
-                            <Anchor href="#" c="gray.5" className={styles.socialLink}>
-                                <IconBrandYoutube size={20} />
-                            </Anchor>
-                        </Group>
-                    </Stack>
-
-                    {/* Links */}
-                    <Stack gap="sm">
-                        <Text fw={600} c="white" mb="xs">투어 패키지</Text>
-                        <Anchor href="/packages/singles-inferno-incheon" c="gray.5" size="sm">솔로지옥 투어</Anchor>
-                        <Anchor href="/packages/kdrama-seoul-classic" c="gray.5" size="sm">K-드라마 서울</Anchor>
-                        <Anchor href="/packages/culinary-class-wars-tour" c="gray.5" size="sm">흑백요리사 미식</Anchor>
-                        <Anchor href="/packages/squid-game-adventure" c="gray.5" size="sm">오징어게임 체험</Anchor>
-                    </Stack>
-
-                    <Stack gap="sm">
-                        <Text fw={600} c="white" mb="xs">고객 지원</Text>
-                        <Anchor href="/faq" c="gray.5" size="sm">자주 묻는 질문</Anchor>
-                        <Anchor href="/contact" c="gray.5" size="sm">문의하기</Anchor>
-                        <Anchor href="/refund" c="gray.5" size="sm">취소 및 환불</Anchor>
-                        <Anchor href="/terms" c="gray.5" size="sm">이용약관</Anchor>
-                    </Stack>
-
-                    <Stack gap="sm">
-                        <Text fw={600} c="white" mb="xs">회사 정보</Text>
-                        <Text size="sm" c="gray.5">(주) 케이스팟트래블</Text>
-                        <Text size="sm" c="gray.5">사업자등록번호: 123-45-67890</Text>
-                        <Text size="sm" c="gray.5">관광사업등록번호: 제2024-서울-0001호</Text>
-                        <Text size="sm" c="gray.5">대표: 홍길동</Text>
-                    </Stack>
-                </div>
-
-                <Box className={styles.bottom}>
-                    <Text size="xs" c="gray.6">
-                        © 2024 K-SPOT Travel. All rights reserved.
-                    </Text>
-                </Box>
-            </Container>
-        </footer>
-    );
+  return (
+    <footer className="mt-20 border-t border-line bg-band">
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 md:grid-cols-[2fr_1fr_1fr_1fr]">
+        <div>
+          <p className="flex items-end gap-1 font-display tracking-tight">
+            <span className="text-lg font-extrabold leading-none"><span className="text-[#f26a2e]">K</span><span className="text-[#2497c9]">SPOT</span></span>
+            <span className="pb-px text-[8px] font-bold leading-none tracking-[0.16em] text-ink-faint uppercase">
+              Korea Lens
+            </span>
+          </p>
+          <p className="mt-2 max-w-sm text-sm text-ink-soft">{f.tagline}</p>
+          {locale === "zh-hant" ? <details className="mt-4 max-w-sm text-sm leading-relaxed text-ink-soft">
+            <summary className="cursor-pointer font-semibold">繁體中文用語・台灣與香港</summary>
+            <p className="mt-2">以台灣常用詞彙為主：計程車（香港：的士）、公車（巴士）、飯店（酒店）。韓國地鐵統一稱「地鐵」。地圖及地址保留韓文，方便現場辨識。入境規定請依持有的護照確認。</p>
+          </details> : null}
+          {newsletterEnabled ? <div className="mt-4 max-w-sm">
+            <p className="text-[11px] font-bold tracking-[0.18em] text-ink-faint uppercase">
+              {dict.newsletter.title}
+            </p>
+            <p className="mt-1 text-xs text-ink-soft">{dict.newsletter.sub}</p>
+            <div className="mt-2">
+              <NewsletterForm locale={locale} dict={dict} compact />
+            </div>
+          </div> : null}
+          <p className="mt-4 text-sm">
+            <span className="text-[11px] font-bold tracking-[0.18em] text-ink-faint uppercase">
+              {f.support}
+            </span>
+            <br />
+            <a
+              href={`mailto:${SITE.contactEmail}`}
+              className="font-semibold text-indigo hover:underline"
+            >
+              {SITE.contactEmail}
+            </a>
+          </p>
+          <p className="mt-4 max-w-sm text-xs leading-relaxed text-ink-faint">
+            {f.disclaimer}
+          </p>
+          <p className="mt-2 max-w-sm text-xs leading-relaxed text-ink-faint">
+            {f.affiliate}
+          </p>
+          <p className="mt-4 text-xs text-ink-faint">
+            <a
+              href={PARTNERS.visitKorea}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline decoration-line underline-offset-2 hover:text-indigo"
+            >
+              VisitKorea (KTO)
+            </a>
+            {" · "}
+            <a
+              href={PARTNERS.visitSeoul}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline decoration-line underline-offset-2 hover:text-indigo"
+            >
+              Visit Seoul
+            </a>
+          </p>
+        </div>
+        {cols.map((col) => (
+          <div key={col.title}>
+            <p className="text-[11px] font-bold tracking-[0.18em] text-ink-faint uppercase">
+              {col.title}
+            </p>
+            <ul className="mt-3 space-y-2">
+              {col.links.map((link) => (
+                <li key={link.href}>
+                  {link.href.endsWith("/privacy-policy") || link.href.endsWith("/terms") ? <a href={link.href} className="text-sm text-ink-soft transition-colors hover:text-indigo">{link.label}</a> : <Link
+                    href={link.href}
+                    className="text-sm text-ink-soft transition-colors hover:text-indigo"
+                  >
+                    {link.label}
+                  </Link>}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+      <div className="border-t border-line pb-24 pt-5 text-center text-xs md:py-5 text-ink-faint">
+        © {new Date().getFullYear()} {SITE.name}. {f.madeWith} · <ConsentPreferencesButton locale={locale} />
+      </div>
+    </footer>
+  );
 }

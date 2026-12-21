@@ -1,0 +1,17 @@
+{
+  "source": "https://smss.seoulmetro.co.kr/traininfo/traininfoUserView.do",
+  "colorBasis": "Solid colors sampled from Seoul Metro official line-menu artwork; keep route strokes, arrows, station rings and legend swatches consistent.",
+  "checkedAt": "2026-09-16",
+  "lines": {
+    "1": {
+      "label": "Line 1",
+      "color": "#051D86",
+      "asset": "https://smss.seoulmetro.co.kr/images/train/user/menu_line_1_n.png"
+    },
+    "3": {
+      "label": "Line 3",
+      "color": "#FF6000",
+      "asset": "https://smss.seoulmetro.co.kr/images/train/user/menu_line_3_n.png"
+    }
+  }
+}

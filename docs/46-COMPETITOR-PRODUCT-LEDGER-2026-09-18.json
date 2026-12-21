@@ -1,0 +1,241 @@
+{
+  "checkedFrom": "2026-09-17",
+  "checkedThrough": "2026-09-18",
+  "method": "Bounded public product-page audit, not a platform census. A listed page is not a tested date-specific booking. Count title franchises once; deduplicate products by vendor/id. Screen-inspired animation and pre-OTT TV included; this is NOT an OTT-original count. Supplier claims establish their offer, not K-SPOT filming truth.",
+  "excluded": "News, hubs, AI search categories, coupons, expired events, music videos, related-product carousels, user-review-only titles. Context-only promotional titles separated.",
+  "products": [
+    {
+      "vendor": "Trazy",
+      "id": "only-in-korea-nonsan-from-seoul",
+      "title": "Nonsan period-set tour",
+      "url": "https://www.trazy.com/experience/detail/only-in-korea-nonsan-from-seoul",
+      "works": [
+        "Mr. Sunshine",
+        "Pachinko"
+      ],
+      "status": "listed",
+      "contextOnly": []
+    },
+    {
+      "vendor": "Trazy",
+      "id": "dae-jang-geum-park-half-day-tour",
+      "title": "Dae Jang Geum Park half-day",
+      "url": "https://www.trazy.com/experience/detail/dae-jang-geum-park-half-day-tour",
+      "works": [
+        "Yi San",
+        "Queen Seondeok",
+        "Moon Embracing the Sun"
+      ],
+      "status": "listed",
+      "contextOnly": []
+    },
+    {
+      "vendor": "Trazy",
+      "id": "nami-island-day-tour-garden-petite-france",
+      "title": "Nami Island and Garden of Morning Calm",
+      "url": "https://www.trazy.com/experience/detail/nami-island-day-tour-garden-petite-france",
+      "works": [
+        "Winter Sonata"
+      ],
+      "status": "listed",
+      "contextOnly": [
+        "My Love from the Star"
+      ]
+    },
+    {
+      "vendor": "Trazy",
+      "id": "k-drama-filming-location-1-day-tour-from-seoul",
+      "title": "Queen of Tears / Lovely Runner day tour",
+      "url": "https://www.trazy.com/experience/detail/k-drama-filming-location-1-day-tour-from-seoul",
+      "works": [
+        "Queen of Tears",
+        "Lovely Runner"
+      ],
+      "status": "listed",
+      "contextOnly": []
+    },
+    {
+      "vendor": "Trazy",
+      "id": "suwon-lovely-runner-filming-locations-tour-from-seoul",
+      "title": "Suwon Lovely Runner tour",
+      "url": "https://www.trazy.com/experience/detail/suwon-lovely-runner-filming-locations-tour-from-seoul",
+      "works": [
+        "Lovely Runner"
+      ],
+      "status": "listed",
+      "contextOnly": []
+    },
+    {
+      "vendor": "Trazy",
+      "id": "pohang-1-day-tour-top-5-attractions",
+      "title": "Pohang top-five tour",
+      "url": "https://www.trazy.com/experience/detail/pohang-1-day-tour-top-5-attractions",
+      "works": [
+        "When the Camellia Blooms"
+      ],
+      "status": "listed",
+      "contextOnly": [
+        "Hometown Cha-Cha-Cha",
+        "Destined with You"
+      ]
+    },
+    {
+      "vendor": "Trazy",
+      "id": "seoul-land-zoo-sky-lift-ticket-korea-theme-park",
+      "title": "Seoul Land ticket",
+      "url": "https://www.trazy.com/experience/detail/seoul-land-zoo-sky-lift-ticket-korea-theme-park",
+      "works": [
+        "Squid Game"
+      ],
+      "status": "listed",
+      "contextOnly": []
+    },
+    {
+      "vendor": "Klook",
+      "id": "71544-seoul-night-view-tour-naksan-park-mteungbong-yongyangbong-peak/",
+      "title": "Seoul city / night view tour",
+      "url": "https://www.klook.com/en-US/activity/71544-seoul-night-view-tour-naksan-park-mteungbong-yongyangbong-peak/",
+      "works": [
+        "KPop Demon Hunters"
+      ],
+      "status": "listed",
+      "contextOnly": []
+    },
+    {
+      "vendor": "Klook",
+      "id": "146591-daegwallyeong-sky-ranch-mountain-coaster-balwangsan-cable-car/",
+      "title": "Balwangsan and Gangwon tour",
+      "url": "https://www.klook.com/en-US/activity/146591-daegwallyeong-sky-ranch-mountain-coaster-balwangsan-cable-car/",
+      "works": [
+        "Winter Sonata",
+        "Goblin"
+      ],
+      "status": "listed",
+      "contextOnly": []
+    },
+    {
+      "vendor": "Klook",
+      "id": "122907-k-drama-filming-locations-tour-from-seoul-gyeonggi-do/",
+      "title": "Gyeonggi filming sites tour",
+      "url": "https://www.klook.com/en-US/activity/122907-k-drama-filming-locations-tour-from-seoul-gyeonggi-do/",
+      "works": [
+        "Queen of Tears",
+        "Twenty-Five Twenty-One",
+        "King the Land",
+        "My Demon"
+      ],
+      "status": "listed",
+      "contextOnly": []
+    },
+    {
+      "vendor": "Klook",
+      "id": "152956-chill-like-a-korean-suwon-day-tour-from-seoul/",
+      "title": "Suwon day tour",
+      "url": "https://www.klook.com/en-US/activity/152956-chill-like-a-korean-suwon-day-tour-from-seoul/",
+      "works": [
+        "Lovely Runner",
+        "Twenty-Five Twenty-One",
+        "Our Beloved Summer",
+        "Extreme Job"
+      ],
+      "status": "listed",
+      "contextOnly": [],
+      "note": "Supplier main itinerary and image captions explicitly connect these four titles. Film included in screen-work count."
+    },
+    {
+      "vendor": "KKday",
+      "id": "164626",
+      "title": "Jeju K-drama locations day tour",
+      "url": "https://www.kkday.com/en/product/164626",
+      "works": [
+        "Welcome to Samdal-ri",
+        "Extraordinary Attorney Woo",
+        "Running Man",
+        "All In",
+        "On the Way to the Airport"
+      ],
+      "status": "listed",
+      "contextOnly": []
+    },
+    {
+      "vendor": "Creatrip",
+      "id": "15160",
+      "title": "Yaniyan KPop Demon Hunters keychain workshop",
+      "url": "https://creatrip.com/en/spot/15160",
+      "works": [
+        "KPop Demon Hunters"
+      ],
+      "status": "listed",
+      "contextOnly": []
+    },
+    {
+      "vendor": "Creatrip",
+      "id": "12925",
+      "title": "Seoul night tour: weekend Coffee Prince cafe",
+      "url": "https://creatrip.com/en/spot/12925",
+      "works": [
+        "Coffee Prince"
+      ],
+      "status": "listed",
+      "contextOnly": []
+    },
+    {
+      "vendor": "Trazy",
+      "id": "incheon-k-drama-movie-shooting-spots-tour",
+      "title": "Incheon screen locations",
+      "url": "https://www.trazy.com/experience/detail/incheon-k-drama-movie-shooting-spots-tour",
+      "works": [
+        "Goblin",
+        "Crash Landing on You",
+        "Itaewon Class",
+        "Beauty Inside",
+        "Love Alarm",
+        "Chicago Typewriter"
+      ],
+      "status": "unavailable-notice",
+      "contextOnly": []
+    },
+    {
+      "vendor": "Trazy",
+      "id": "korean-drama-tour-gangwondo",
+      "title": "Winter Gangwon drama tour",
+      "url": "https://www.trazy.com/experience/detail/korean-drama-tour-gangwondo",
+      "works": [
+        "Goblin",
+        "The Legend of the Blue Sea",
+        "Signal"
+      ],
+      "status": "winter-season-unavailable-notice",
+      "contextOnly": []
+    },
+    {
+      "vendor": "KKday",
+      "id": "185772",
+      "title": "Daegu Queen of Tears tour",
+      "url": "https://www.kkday.com/en/product/185772",
+      "works": [
+        "Queen of Tears"
+      ],
+      "status": "sold-out",
+      "contextOnly": []
+    },
+    {
+      "vendor": "Creatrip",
+      "id": "12970",
+      "title": "MBC drama park and Suwon",
+      "url": "https://creatrip.com/en/spot/12970",
+      "works": [
+        "Jumong",
+        "Yi San",
+        "Dong Yi",
+        "Moon Embracing the Sun",
+        "Empress Ki",
+        "Our Beloved Summer",
+        "Extraordinary Attorney Woo",
+        "Twenty-Five Twenty-One"
+      ],
+      "status": "temporarily-unavailable",
+      "contextOnly": []
+    }
+  ]
+}
