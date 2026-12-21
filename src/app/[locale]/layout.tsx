@@ -2,7 +2,7 @@ import { taiwanCopy } from "@/i18n/traditional";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import "../globals.css";
-import { DEFAULT_LOCALE, isLocale, LOCALES, LANGUAGE_TAGS, type Locale } from "@/i18n/config";
+import { DEFAULT_LOCALE, isLocale, PUBLISHED_LOCALES, LANGUAGE_TAGS, type Locale } from "@/i18n/config";
 import { getDict } from "@/i18n/dict";
 import { FONT_VARS, localeClass } from "@/i18n/fonts";
 import { ADSENSE, SITE } from "@/lib/site";
@@ -31,7 +31,7 @@ window.gtag('consent', 'default', {
 });`;
 
 export function generateStaticParams() {
-  return LOCALES.map((locale) => ({ locale }));
+  return PUBLISHED_LOCALES.map((locale) => ({ locale }));
 }
 
 export async function generateMetadata({
@@ -52,7 +52,7 @@ export async function generateMetadata({
     description: dict.meta.siteDesc,
     alternates: {
       canonical: `/${locale}`,
-      languages: Object.fromEntries(LOCALES.map((loc) => [LANGUAGE_TAGS[loc], `/${loc}`])),
+      languages: { ...Object.fromEntries(PUBLISHED_LOCALES.map((loc) => [LANGUAGE_TAGS[loc], `/${loc}`])), "x-default": `/${DEFAULT_LOCALE}` },
     },
     openGraph: {
       siteName: SITE.name,
@@ -77,15 +77,23 @@ export default async function LocaleLayout({
 
   return (
     <html lang={LANGUAGE_TAGS[locale]} className={`${FONT_VARS} ${localeClass(locale)}`}>
-      {GA_MEASUREMENT_ID || (ADSENSE.client && ADSENSE.cmpPublished) ? (
-        <head>
+      <body>
+        {/* Scripts stay out of <head>: the AdSense tag inserts its own script there before hydration. */}
+        {GA_MEASUREMENT_ID || ADSENSE.client ? (
           <script
             id="ks2-google-consent-default"
             dangerouslySetInnerHTML={{ __html: GA_CONSENT_DEFAULT }}
           />
-        </head>
-      ) : null}
-      <body>
+        ) : null}
+        {ADSENSE.client ? (
+          // defer, not async: React hoists async scripts above the pause default.
+          <script
+            defer
+            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE.client}`}
+            crossOrigin="anonymous"
+            suppressHydrationWarning
+          />
+        ) : null}
         <a href="#main-content" className="skip-link">{{ en: "Skip to content", ko: "본문으로 바로가기", ja: "本文へスキップ", zh: "跳至正文", "zh-hant": taiwanCopy("跳至正文"), es: "Saltar al contenido" }[locale]}</a>
         <GoogleCmpBridge />
         <AdSenseBridge />

@@ -148,16 +148,16 @@ const ACCESS_NOTES = {
 
 export const PRACTICAL_COPY = {
   en: {
-    title: "Before you commit to this route", start: "Start", finish: "Finish → return", time: "Time boundary", budget: "Build your budget", weather: "Rain / changed plans", source: "Basis and limits", map: "Find the place", back: "Find the return hub", accommodation: "Your accommodation", go: "From your accommodation or the hub below, check the current route to the first place. A place pin is not a verified entrance.",
-    return: "From the final place, check the route back via this hub to your accommodation. Save the return before setting out; optional detours require their own return plan.",
-    local: "The selected duration covers the visit and editorial local movements, not a door-to-door trip. Add accommodation travel, waiting and optional detours separately.",
-    regional: "Add the final bus/taxi connection to the selected visit time, plus both intercity journeys if coming from another city. Check the last return, seats and pickup before buying admission; a short visit does not make the journey short.",
+    title: "Before you commit to this route", start: "Start", finish: "Finish → return", time: "Time boundary", budget: "Build your budget", weather: "Rain / changed plans", source: "Basis and limits", map: "Find the place", back: "Find the return hub", accommodation: "Your accommodation", go: "From your accommodation or the hub below, check the current route to the first place. The map pin shows the place, not its entrance.",
+    return: "Check the route back from the final place via this hub, and save it before you set out. A detour needs its own way back.",
+    local: "The time shown covers the visit and local moves only. Add travel from your accommodation and any waiting.",
+    regional: "Add the last bus or taxi leg, and both intercity journeys if you are coming from another city. Check the last return and seats before you buy admission.",
     jeju: "Start from your Jeju accommodation, not Seoul. Add the outbound and return drive/bus plus waiting. Decide between a rental car and a quoted taxi before leaving; do not combine east and west branches into one short visit.",
-    food: "Optional food/drink: KRW 15,000–25,000 per adult is an editorial allowance, not a checked menu price.",
-    cost: "Add the admissions below, both transport journeys, local transfers and any parking. Transport has no fixed quote here, so a total is not promised. Shopping and optional paid experiences are extra.",
+    food: "Optional food and drink: allow KRW 15,000–25,000 per adult (our estimate, not a menu price).",
+    cost: "Add admissions, transport both ways, local transfers and parking. We do not quote a total because transport varies.",
     booking: "Use the confirmed restaurant menu, deposit and cancellation terms instead of a generic meal allowance. No table is guaranteed. Add both transport journeys; do not count a deposit twice if it is credited to the bill.",
-    noAdmission: "No fixed admission total is established for this selection. Check the venue before paying; absence of a price is not a free-entry claim.",
-    basis: "Editorial connection between the listed places and transport hubs, not a measured journey or field-verified doorway. Place-specific source dates below remain unchanged. Current route, fare and access must be checked for your travel date.",
+    noAdmission: "We found no listed admission for this selection. That does not mean entry is free; check the venue before paying.",
+    basis: "The link between these places and hubs is our edit, not a measured or walked route. Check the route, fare and access for your travel date.",
     weatherCopy: {
       jejuMuseum: "If open, keep the Haenyeo Museum; omit the Seongsan summit and Seopjikoji in strong wind or heavy rain. Finish at the museum and arrange the return to your accommodation there. If the museum is closed, postpone this branch.",
       coast: "In strong wind, high waves or heavy rain, omit the exposed coast and finish before entering it. Return from the arrival area to your transport hub/accommodation; postpone if a safe pickup is unavailable. A café does not make the coastal path safe.",

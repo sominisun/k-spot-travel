@@ -2,7 +2,8 @@ import assert from "node:assert/strict";
 
 const origin = process.argv[2] ?? "http://localhost:3024";
 const canonicalOrigin = "https://www.kspottravel.com";
-const locales = ["en", "ja", "zh-hant", "zh", "ko", "es"];
+const locales = ["en"];
+const retiredLocales = ["ja", "zh-hant", "zh", "ko", "es"];
 const legacyPaths = [
   "/guide/korea-travel-etiquette", "/guide/money-cards-tax-refund",
   "/guide/booking-restaurants-catchtable", "/food/gwangjang-bindaetteok-alley",
@@ -26,7 +27,8 @@ async function page(path, expectedCanonical = path, noindex = false) {
 for (const [from, to] of [
   ["/", "/en"], ["/?utm_source=indexing-check", "/en?utm_source=indexing-check"],
   ...legacyPaths.map(path => [path, `/en${path}`]),
-  ["/zh/shows%E5%85%A8%E9%83%A8", "/zh/shows"],
+  ["/zh/shows%E5%85%A8%E9%83%A8", "/en/shows"],
+  ...retiredLocales.flatMap(locale => [[`/${locale}`, "/en"], [`/${locale}/shows/squid-game`, "/en/shows/squid-game"], [`/${locale}/spots?region=gyeonggi`, "/en/spots?region=gyeonggi"]]),
 ]) {
   const response = await get(from);
   assert.equal(response.status, 308, from);
@@ -41,7 +43,7 @@ for (const locale of locales) {
 for (const [url, canonical] of [
   ["/en/shows?ott=netflixNetflix", "/en/shows"],
   ["/en/shows?status=trendingTrending", "/en/shows"],
-  ["/ko/spots?region=gyeonggi", "/ko/spots"],
+  ["/en/spots?region=gyeonggi", "/en/spots"],
 ]) await page(url, canonical);
 assert.equal((await get("/en/guide/does-not-exist-indexing-check")).status, 404);
 const sitemapResponse = await get("/sitemap.xml");
@@ -60,9 +62,9 @@ for (const [index, url] of urls.entries()) {
   counts[locale]++;
   assert(!/\/(saved|stamps|community|success)(\/|$)/.test(parsed.pathname), url);
   const alternates = [...entries[index].matchAll(/<xhtml:link[^>]+href="([^"]+)"/g)].map(match => match[1]);
-  assert.equal(alternates.length, locales.length, url);
-  assert(alternates.includes(url), url);
-  for (const alternate of alternates) assert(urls.includes(alternate), alternate);
+  assert.equal(alternates.length, locales.length + 1, url);
+  assert(/hreflang="x-default"/.test(entries[index]), url);
+  for (const alternate of alternates) assert.equal(alternate, url, url);
 }
 assert.equal(new Set(Object.values(counts)).size, 1, "missing language entries");
 if (process.argv.includes("--all")) {

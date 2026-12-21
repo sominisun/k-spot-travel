@@ -98,6 +98,49 @@ export default async function BeautyPage({
         </div>
       </section>
 
+      {locale === "en" ? (
+        <>
+          <p className="mt-3 text-xs text-ink-faint">
+            Olive Young Global, StyleKorean and YesStyle links may be affiliate links: if you buy through them we may earn a commission at no extra cost to you.
+          </p>
+
+          <section className="mt-10 rounded-[8px] border border-line bg-band p-5">
+            <h2 className="font-display text-xl font-bold">How to read this page</h2>
+            <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-soft">
+              This is an editor’s shortlist for a first basket, grouped by what you came for. It is not a lab test or medical advice, and the products were not tested for this page. Prices are approximate US-dollar hints that move with promotions. If your skin reacts easily, read the ingredient list and patch-test before a full day out.
+            </p>
+          </section>
+
+          <section className="mt-10">
+            <h2 className="font-display text-2xl font-bold">Before you pay</h2>
+            <ol className="mt-4 grid gap-3 sm:grid-cols-2">
+              {[
+                { b: "Carry your passport.", t: "The instant tax refund is taken off at the register only when you show the passport itself. Each payment must be at least ₩15,000 and under ₩1,000,000, and the total for one trip under ₩5,000,000." },
+                { b: "Keep refunded items sealed.", t: "Tax-free goods are meant to leave Korea unopened. Buy a travel size if you want to use something during the trip." },
+                { b: "Plan for the liquids rule.", t: "In a carry-on, liquids and gels must be in containers of 100 ml or less inside one resealable 1-litre bag. Toners, essences and sunscreens above that go in checked luggage." },
+                { b: "Read the date on the box.", t: "Korean packaging prints either a made-on date (제조) or a use-by date (까지). Check which one you are looking at before stocking up." },
+              ].map((step, index) => (
+                <li key={step.b} className="rounded-[8px] border border-line bg-paper p-4">
+                  <span className="text-xs font-bold text-indigo">{String(index + 1).padStart(2, "0")}</span>
+                  <strong className="mt-1 block text-ink">{step.b}</strong>
+                  <span className="mt-1 block text-sm leading-relaxed text-ink-soft">{step.t}</span>
+                </li>
+              ))}
+            </ol>
+            <p className="mt-3 text-xs text-ink-faint">
+              Refund limits:{" "}
+              <a href="https://english.visitseoul.net/Tax-Refund/Tax-Refund" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-indigo">Visit Seoul, Tax Refund</a>
+              . Some stores set a higher minimum. Checked 2026-12-21.
+            </p>
+            <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-bold text-indigo">
+              <li><Link href={l(locale, "/guide/kbeauty-shopping-seoul")} className="hover:underline">Olive Young store playbook →</Link></li>
+              <li><Link href={l(locale, "/guide/money-cards-tax-refund")} className="hover:underline">Cards, cash and tax refunds →</Link></li>
+              <li><Link href={l(locale, "/guide/seoul-neighborhoods-for-fans")} className="hover:underline">Where to stay near the shops →</Link></li>
+            </ul>
+          </section>
+        </>
+      ) : null}
+
       <AdSlot slot={ADSENSE.slotList} className="mt-8" />
 
       {/* Guides */}

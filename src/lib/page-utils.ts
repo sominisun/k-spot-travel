@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { isLocale, LOCALES, type Locale } from "@/i18n/config";
+import { isLocale, PUBLISHED_LOCALES, type Locale } from "@/i18n/config";
 import { getDict, type Dict } from "@/i18n/dict";
 
 /** Await + validate the locale param; 404s on junk. */
@@ -12,5 +12,5 @@ export async function resolveLocale(
 }
 
 export function localeParams() {
-  return LOCALES.map((locale) => ({ locale }));
+  return PUBLISHED_LOCALES.map((locale) => ({ locale }));
 }

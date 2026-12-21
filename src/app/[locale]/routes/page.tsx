@@ -1,3 +1,5 @@
+import { JsonLd } from "@/components/JsonLd";
+import { collectionLd } from "@/lib/seo";
 import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import { localeParams, resolveLocale } from "@/lib/page-utils";
@@ -35,6 +37,7 @@ export default async function RoutesPage({
           <RouteCard key={route.slug} route={lRoute(route, locale)} locale={locale} dict={dict} />
         ))}
       </div>
+      <JsonLd data={collectionLd(locale, dict.nav.routes, "/routes", allRoutes.map((s) => [s.title, s.slug]))} />
     </div>
   );
 }

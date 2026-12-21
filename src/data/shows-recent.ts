@@ -200,7 +200,7 @@ export const spots: Spot[] = [
     area: "Seongdong-gu, Seoul",
     address: "Seoul Forest Station, Suin-Bundang Line, Seongdong-gu, Seoul",
     description:
-      "The working Suin-Bundang Line station that Netflix identifies for Squid Game's recruiter and ddakji scene. Nearby Seoul Forest gives the brief station visit a public-space continuation.",
+      "The working Suin-Bundang Line station that Netflix names for Squid Game's recruiter and ddakji scene. A Seoul city article names Yangjae Citizen's Forest Station on the Shinbundang Line instead. Nearby Seoul Forest gives the brief station visit a public-space continuation.",
     howToGet: "Suin-Bundang Line to Seoul Forest Station.",
     admission: "Standard subway fare",
     tips: [

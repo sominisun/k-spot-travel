@@ -76,7 +76,7 @@ export function makeScreenLens(slug: ScreenVisit, locale: Locale) {
       { label: c.checks[2], status: c.checks[3], state: "editorial" },
       { label: c.checks[4], status: c.checks[5], state: "not-confirmed" },
     ],
-    seo: { title: t.title, description: t.intro, keywords: [t.title, t.name, t.extra, t.area] },
+    seo: { title: t.title, description: locale === "en" ? `${t.title} in ${t.area}: ${t.intro}` : t.intro, keywords: [t.title, t.name, t.extra, t.area] },
   });
   if (locale !== "en") {
     const ui = translations[locale].common;

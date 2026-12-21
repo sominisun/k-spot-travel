@@ -1,6 +1,8 @@
 export const LOCALES = ["en", "ja", "zh-hant", "zh", "ko", "es"] as const;
 export type Locale = (typeof LOCALES)[number];
 export const DEFAULT_LOCALE: Locale = "en";
+/** Locales served and indexed. The rest stay in the code and redirect to English in next.config.ts. */
+export const PUBLISHED_LOCALES: readonly Locale[] = ["en"];
 
 export const LOCALE_LABELS: Record<Locale, string> = {
   en: "English",

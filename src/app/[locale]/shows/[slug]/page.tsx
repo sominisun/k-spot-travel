@@ -1,4 +1,5 @@
 import { JourneyNextSteps } from "@/components/JourneyNextSteps";
+import { PUBLISHER_LD, breadcrumbLd } from "@/lib/seo";
 import { pageMetadata } from "@/lib/page-metadata";
 import { localizeKoreaLens } from "@/lib/localize-korea-lens";
 import Link from "next/link";
@@ -6,18 +7,19 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { l } from "@/i18n/config";
 import { resolveLocale } from "@/lib/page-utils";
-import { LOCALES } from "@/i18n/config";
+import { PUBLISHED_LOCALES } from "@/i18n/config";
 import {
   allShows,
   geoOf,
   getShow,
+  imageOf,
   imageSlugForShow,
   OTT_LABELS,
   restaurantsInRegion,
   routesForShow,
 } from "@/lib/data";
 import { lRestaurant, lRoute, lShow, lSpotsOfShow } from "@/lib/localize";
-import { PARTNERS, SITE } from "@/lib/site";
+import { EDITOR, PARTNERS, SITE } from "@/lib/site";
 import { SourcedImage } from "@/components/SourcedImage";
 import { LeafletMap, type MapMarker } from "@/components/LeafletMap";
 import { RestaurantCard, RouteCard, ShowCard } from "@/components/cards";
@@ -35,7 +37,7 @@ import { getKoreaLens } from "@/data/korea-lens";
 import { VisitDecisionBrief } from "@/components/VisitDecisionBrief";
 
 export function generateStaticParams() {
-  return LOCALES.flatMap((locale) =>
+  return PUBLISHED_LOCALES.flatMap((locale) =>
     allShows.map((s) => ({ locale, slug: s.slug })),
   );
 }
@@ -54,9 +56,15 @@ export async function generateMetadata({
   if (koreaLens) {
     const show = lShow(source, locale);
     return pageMetadata(locale, `/shows/${slug}`, {
-      title: koreaLens.experiences.some((item) => item.connectionType === "exact")
-        ? `${show.title} — ${dict.shows.filmingSpots} · Korea Lens`
-        : `${show.title} — Korea Lens`,
+      title: locale === "en"
+        ? /Locations| Guide|Route/.test(koreaLens.seo.title) && koreaLens.seo.title.length <= 60
+          ? koreaLens.seo.title
+          : koreaLens.experiences.some((item) => item.connectionType === "exact")
+            ? `${show.title} Filming Locations in Korea`
+            : `${show.title}: Places to Visit in Korea`
+        : koreaLens.experiences.some((item) => item.connectionType === "exact")
+          ? `${show.title} — ${dict.shows.filmingSpots} · Korea Lens`
+          : `${show.title} — Korea Lens`,
       description: koreaLens.seo.description,
       keywords: koreaLens.seo.keywords,
       alternates: {
@@ -67,7 +75,7 @@ export async function generateMetadata({
   }
   const show = lShow(source, locale);
   return pageMetadata(locale, `/shows/${slug}`, {
-    title: `${show.title} — ${dict.shows.filmingSpots}`,
+    title: locale === "en" ? `${show.title} Filming Locations in Korea` : `${show.title} — ${dict.shows.filmingSpots}`,
     description: show.whyVisit,
   });
 }
@@ -104,6 +112,10 @@ export default async function ShowPage({
             headline: show.title,
             description: koreaLens.seo.description,
             dateModified: koreaLens.lastEditorialReview,
+            mainEntityOfPage: `${SITE.url}/${locale}/shows/${slug}`,
+            ...(imageOf(imageSlugForShow(source)) ? { image: `${SITE.url}${imageOf(imageSlugForShow(source))!.url}` } : {}),
+            author: { "@type": "Person", name: EDITOR.name, url: `${SITE.url}/en/about` },
+            publisher: PUBLISHER_LD,
             about: {
               "@type": "TVSeries",
               name: show.title,
@@ -111,6 +123,7 @@ export default async function ShowPage({
             },
           }}
         />
+        <JsonLd data={breadcrumbLd(locale, [[dict.nav.shows, "/shows"], [show.title, `/shows/${slug}`]])} />
       </>
     );
   }
@@ -314,6 +327,7 @@ export default async function ShowPage({
           about: "Filming locations travel guide",
         }}
       />
+      <JsonLd data={breadcrumbLd(locale, [[dict.nav.shows, "/shows"], [show.title, `/shows/${slug}`]])} />
     </EditorialDetailShell>
   );
 }

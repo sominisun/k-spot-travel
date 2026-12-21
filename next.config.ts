@@ -21,11 +21,12 @@ const nextConfig: NextConfig = {
         destination: `/en${path}`,
         permanent: true,
       })),
-      { source: "/zh/shows%E5%85%A8%E9%83%A8", destination: "/zh/shows", permanent: true },
-      { source: "/:locale(en|ko|ja|zh|zh-hant|es)/food/eulji-myeonok", destination: "/:locale/food", permanent: true },
+      { source: "/zh/shows%E5%85%A8%E9%83%A8", destination: "/en/shows", permanent: true },
+      { source: "/:locale(en|ko|ja|zh|zh-hant|es)/food/eulji-myeonok", destination: "/en/food", permanent: true },
       { source: "/food/eulji-myeonok", destination: "/en/food", permanent: true },
-      { source: "/:locale(en|ko|ja|zh|zh-hant|es)/spots/yangjae-citizens-forest-station", destination: "/:locale/spots/seoul-forest-station", permanent: true },
+      { source: "/:locale(en|ko|ja|zh|zh-hant|es)/spots/yangjae-citizens-forest-station", destination: "/en/spots/seoul-forest-station", permanent: true },
       { source: "/spots/yangjae-citizens-forest-station", destination: "/en/spots/seoul-forest-station", permanent: true },
+      { source: "/:locale(ko|ja|zh|zh-hant|es)/:path*", destination: "/en/:path*", permanent: true },
     ];
   },
   allowedDevOrigins: Object.values(networkInterfaces())

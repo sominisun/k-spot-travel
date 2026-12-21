@@ -4,7 +4,7 @@ import { taiwanCopy } from "@/i18n/traditional";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { LOCALES, LOCALE_LABELS, l, type Locale } from "@/i18n/config";
+import { PUBLISHED_LOCALES, LOCALE_LABELS, l, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/dict";
 import { Icon } from "./ui";
 import { discoveryNavigation } from "@/lib/navigation";
@@ -89,6 +89,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dict["nav"] }) 
             ) : null}
           </Link>
 
+          {PUBLISHED_LOCALES.length > 1 ? (
           <div className="relative">
             <button
               type="button"
@@ -105,7 +106,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dict["nav"] }) 
             </button>
             {langOpen ? (
               <div id="language-navigation" className="absolute right-0 mt-1 w-36 rounded-[8px] border border-line bg-paper py-1 shadow-lg">
-                {LOCALES.map((loc) => (
+                {PUBLISHED_LOCALES.map((loc) => (
                   <Link
                     key={loc}
                     href={`/${loc}${rest === "/" ? "" : rest}`}
@@ -123,6 +124,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dict["nav"] }) 
               </div>
             ) : null}
           </div>
+          ) : null}
 
           <Link
             href={l(locale, "/planner")}

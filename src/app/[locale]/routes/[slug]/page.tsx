@@ -1,4 +1,5 @@
-import { naverMapUrl } from "@/lib/site";
+import { SITE, naverMapUrl } from "@/lib/site";
+import { breadcrumbLd, firstFit } from "@/lib/seo";
 import { JourneyNextSteps } from "@/components/JourneyNextSteps";
 import { routeNavigationStops } from "@/lib/journey-navigation";
 import { getLensRouteCopy } from "@/i18n/lens-route";
@@ -8,7 +9,7 @@ import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { l, LOCALES } from "@/i18n/config";
+import { l, PUBLISHED_LOCALES } from "@/i18n/config";
 import { resolveLocale } from "@/lib/page-utils";
 import { allRoutes, geoOf, getRoute, getShow, getSpot } from "@/lib/data";
 import { lRoute, lShow, lSpot } from "@/lib/localize";
@@ -23,7 +24,7 @@ import {
 } from "@/components/EditorialDetail";
 
 export function generateStaticParams() {
-  return LOCALES.flatMap((locale) =>
+  return PUBLISHED_LOCALES.flatMap((locale) =>
     allRoutes.map((r) => ({ locale, slug: r.slug })),
   );
 }
@@ -38,7 +39,7 @@ export async function generateMetadata({
   const source = getRoute(slug);
   if (!source) return {};
   const route = lRoute(source, locale);
-  return pageMetadata(locale, `/routes/${slug}`, { title: route.title, description: route.tagline });
+  return pageMetadata(locale, `/routes/${slug}`, { title: locale === "en" ? firstFit(`${route.title} — ${route.days}-Day Korea Itinerary`, `${route.title} — ${route.days}-Day Route`) : route.title, description: route.tagline });
 }
 
 export default async function RoutePage({
@@ -280,6 +281,7 @@ export default async function RoutePage({
           "@context": "https://schema.org",
           "@type": "Trip",
           name: route.title,
+          url: `${SITE.url}/${locale}/routes/${route.slug}`,
           description: route.tagline,
           itinerary: route.dayPlans.map((d) => ({
             "@type": "ItemList",
@@ -287,6 +289,7 @@ export default async function RoutePage({
           })),
         }}
       />
+      <JsonLd data={breadcrumbLd(locale, [[dict.nav.routes, "/routes"], [route.title, `/routes/${route.slug}`]])} />
     </EditorialDetailShell>
   );
 }

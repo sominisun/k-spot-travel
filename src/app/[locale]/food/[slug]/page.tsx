@@ -6,18 +6,21 @@ import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { l, LOCALES } from "@/i18n/config";
+import { l, PUBLISHED_LOCALES } from "@/i18n/config";
 import { resolveLocale } from "@/lib/page-utils";
-import { allRestaurants, getRestaurant, getSpot } from "@/lib/data";
+import { allRestaurants, getRestaurant, getSpot, imageOf } from "@/lib/data";
+import { SourcedImage } from "@/components/SourcedImage";
+import { breadcrumbLd } from "@/lib/seo";
+import { SITE } from "@/lib/site";
 import { lRestaurant, lShowsAtSpot, lSpot, regionLabel } from "@/lib/localize";
 import { googleMapsUrl, naverMapUrl } from "@/lib/site";
 import { FactRow, Icon, Pill, Rule } from "@/components/ui";
 import { WishHeart } from "@/components/WishHeart";
 import { JsonLd } from "@/components/JsonLd";
-import { EditorialDetailHeader, EditorialDetailShell } from "@/components/EditorialDetail";
+import { EditorialDetailHeader, EditorialDetailShell, EditorialPolaroid } from "@/components/EditorialDetail";
 
 export function generateStaticParams() {
-  return LOCALES.flatMap((locale) =>
+  return PUBLISHED_LOCALES.flatMap((locale) =>
     allRestaurants.map((r) => ({ locale, slug: r.slug })),
   );
 }
@@ -32,7 +35,7 @@ export async function generateMetadata({
   const source = getRestaurant(slug);
   if (!source) return {};
   const r = lRestaurant(source, locale);
-  return pageMetadata(locale, `/food/${slug}`, { title: `${r.name} — ${dict.food.booking}`, description: r.description });
+  return pageMetadata(locale, `/food/${slug}`, { title: locale === "en" ? `${r.name}: Booking, Prices and Location` : `${r.name} — ${dict.food.booking}`, description: r.description });
 }
 
 export default async function RestaurantPage({
@@ -81,6 +84,12 @@ export default async function RestaurantPage({
         </div>
         <WishHeart id={`food:${r.slug}`} size={18} />
       </EditorialDetailHeader>
+
+      {imageOf(`food-${r.slug}`) ? (
+        <EditorialPolaroid className="mt-6">
+          <SourcedImage slug={`food-${r.slug}`} alt={r.name} ratio="aspect-[16/9]" sizes="(min-width: 768px) 720px, 100vw" priority />
+        </EditorialPolaroid>
+      ) : null}
 
       <p className="mt-5 text-lg leading-relaxed text-ink-soft">{r.description}</p>
 
@@ -179,11 +188,14 @@ export default async function RestaurantPage({
           "@context": "https://schema.org",
           "@type": slug === "gwangjang-bindaetteok-alley" || review.mode === "hold" ? "Place" : "Restaurant",
           name: r.name,
+          url: `${SITE.url}/${locale}/food/${r.slug}`,
+          ...(imageOf(`food-${r.slug}`) ? { image: `${SITE.url}${imageOf(`food-${r.slug}`)!.url}` } : {}),
           servesCuisine: r.cuisine,
           address: r.address,
           description: r.description,
         }}
       />
+      <JsonLd data={breadcrumbLd(locale, [[dict.nav.food, "/food"], [r.name, `/food/${r.slug}`]])} />
     </EditorialDetailShell>
   );
 }

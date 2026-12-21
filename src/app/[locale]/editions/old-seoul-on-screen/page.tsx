@@ -7,7 +7,7 @@ import { EDITION_ROUTE_COPY } from "@/data/edition-route-copy";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { LOCALES, l } from "@/i18n/config";
+import { PUBLISHED_LOCALES, l } from "@/i18n/config";
 import { oldSeoulEdition as edition } from "@/data/old-seoul-edition";
 import { resolveLocale } from "@/lib/page-utils";
 import { EditionCheckoutButton } from "@/components/EditionCheckoutButton";
@@ -18,7 +18,7 @@ import { editionMapDrawing } from "@/lib/edition-map-drawing";
 import styles from "./OldSeoulEdition.module.css";
 
 export function generateStaticParams() {
-  return LOCALES.map((locale) => ({ locale }));
+  return PUBLISHED_LOCALES.map((locale) => ({ locale }));
 }
 
 export async function generateMetadata({

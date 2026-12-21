@@ -1,6 +1,5 @@
 "use client";
 import { usePathname } from "next/navigation";
-import { contentPath } from "@/lib/monetization-policy";
 import { useEffect } from "react";
 import { ADSENSE } from "@/lib/site";
 import { permitsAds, setAdConsent, setCmpReady } from "@/lib/ad-consent";
@@ -8,7 +7,7 @@ import { permitsAds, setAdConsent, setCmpReady } from "@/lib/ad-consent";
 export function GoogleCmpBridge() {
   const pathname = usePathname();
   useEffect(() => {
-    if (!ADSENSE.client || !ADSENSE.cmpPublished || !contentPath(pathname)) return;
+    if (!ADSENSE.client) return;
     let disposed = false;
     let attached = false;
     let listenerId: number | undefined;

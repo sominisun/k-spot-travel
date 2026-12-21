@@ -69,7 +69,7 @@ if(process.argv.includes('--http')) {
   const groups={shows:allShows,spots:allSpots,routes:allRoutes,food:allRestaurants,guide:allArticles.filter(a=>CORE_GUIDE_SLUGS.includes(a.slug))};
   const known=new Set(Object.entries({...groups,guide:allArticles}).flatMap(([kind,items])=>items.map(x=>`/${kind}/${x.slug}`)));
   const check=(test,message)=>{if(!test)failures.push(message);};
-  for(const locale of locales) for(const [kind,items] of Object.entries(groups)) for(const item of items) {
+  for(const locale of ['en']) for(const [kind,items] of Object.entries(groups)) for(const item of items) {
     const pathname=`/${locale}/${kind}/${item.slug}`;
     const response=await fetch(base+pathname);const html=await response.text();pages++;
     check(response.status===200,`${pathname}: HTTP ${response.status}`);

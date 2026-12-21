@@ -12,7 +12,7 @@ import { lensVisitHref } from "@/lib/lens-links";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { l, LOCALES } from "@/i18n/config";
+import { l, PUBLISHED_LOCALES } from "@/i18n/config";
 import { resolveLocale } from "@/lib/page-utils";
 import {
   allSpots,
@@ -34,6 +34,7 @@ import { googleMapsUrl, naverMapUrl, SITE } from "@/lib/site";
 import { sceneGuide } from "@/data/scene-guides";
 import { spotDeepDive } from "@/data/spot-deep-dives";
 import { SourcedImage } from "@/components/SourcedImage";
+import { breadcrumbLd, firstFit } from "@/lib/seo";
 import { LeafletMap } from "@/components/LeafletMap";
 import { StampButton } from "@/components/StampButton";
 import { WishHeart } from "@/components/WishHeart";
@@ -46,7 +47,7 @@ import {
 } from "@/components/EditorialDetail";
 
 export function generateStaticParams() {
-  return LOCALES.flatMap((locale) =>
+  return PUBLISHED_LOCALES.flatMap((locale) =>
     allSpots.map((s) => ({ locale, slug: s.slug })),
   );
 }
@@ -62,7 +63,7 @@ export async function generateMetadata({
   if (!source) return {};
   const spot = lSpot(source, locale);
   const deepDive = spotDeepDive(slug, locale);
-  return pageMetadata(locale, `/spots/${slug}`, { title: deepDive?.metaTitle ?? `${spot.name} — ${dict.nav.spots}`, description: deepDive?.metaDescription ?? spot.description });
+  return pageMetadata(locale, `/spots/${slug}`, { title: deepDive?.metaTitle ?? (locale === "en" ? firstFit(`${spot.name}: How to Visit and Its Screen Connection`, `${spot.name}: How to Visit`, spot.name) : `${spot.name} — ${dict.nav.spots}`), description: deepDive?.metaDescription ?? spot.description.replace(/^Official tourism sources identify this venue or neighborhood\. Individual doors and camera positions are not surveyed\.\s*/, "") });
 }
 
 export default async function SpotPage({
@@ -102,6 +103,27 @@ export default async function SpotPage({
   const g = geoOf(spot.slug);
   const photo = imageOf(spot.slug);
   const hasPhoto = Boolean(photo);
+  const firstSentence = (text?: string) => text?.match(/^.*?[.!?](?=\s|$)/)?.[0] ?? text;
+  const screenLinks = shows.map(({ show }) => {
+    const lensSource = getKoreaLens(show.slug);
+    const experience = lensSource?.experiences.find((item) => item.placeSlug === spot.slug);
+    if (!experience) return show.title;
+    const status = experience.contextLabel.startsWith("Sources disagree")
+      ? "sources disagree on this location"
+      : experience.connectionType === "exact"
+        ? "filming location named by the linked sources"
+        : experience.connectionType === "cultural-context"
+          ? "cultural context, not a confirmed filming location"
+          : "our route pairing, not a confirmed filming location";
+    return `${show.title}: ${status}`;
+  });
+  const quickAnswer = ([
+    ["Where", spot.area],
+    ["Getting there", firstSentence(spot.howToGet)],
+    ["Cost", firstSentence(spot.admission)],
+    ["Screen connection", screenLinks.join("; ")],
+    ["Sources checked", spot.checkedAt],
+  ] as [string, string | undefined][]).filter((row): row is [string, string] => Boolean(row[1]));
   const morePhotosLabel = { en: "More views of this place", ko: "이 장소의 다른 모습", ja: "この場所の別の写真", zh: "查看此地更多照片", "zh-hant": taiwanCopy("查看此地更多照片"), es: "Más vistas de este lugar" };
 
   return (
@@ -163,6 +185,20 @@ export default async function SpotPage({
             ))}
           </div>
         </details>
+      ) : null}
+
+      {locale === "en" ? (
+        <section className="mt-6 rounded-[8px] border border-line bg-band px-4 py-3" aria-labelledby="quick-answer">
+          <h2 id="quick-answer" className="text-[11px] font-bold tracking-[0.18em] text-ink-faint uppercase">Quick answer</h2>
+          <dl className="mt-2 divide-y divide-line text-sm">
+            {quickAnswer.map(([label, value]) => (
+              <div key={label} className="grid gap-x-4 gap-y-0.5 py-2 sm:grid-cols-[9rem_1fr]">
+                <dt className="font-bold text-ink">{label}</dt>
+                <dd className="leading-relaxed text-ink-soft">{value}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
       ) : null}
 
       <p className="mt-6 text-lg leading-relaxed text-ink-soft">{spot.description}</p>
@@ -317,7 +353,7 @@ export default async function SpotPage({
       {nearby.length > 0 ? (
         <section className="mt-8">
           <h2 className="font-display text-xl font-bold">{{ en: "Food elsewhere in this region", ko: "같은 지역의 식사 선택지", ja: "同じ地域の食事の選択肢", zh: "同一区域的餐饮选择", "zh-hant": taiwanCopy("同一区域的餐饮选择"), es: "Comida en la misma región" }[locale]}</h2>
-          <p className="mt-2 text-sm text-ink-soft">{{ en: "These are regional suggestions, not confirmed walkable stops. Check the transfer before adding one to this visit.", ko: "도보로 가깝다는 뜻은 아닙니다. 현재 코스에 추가하기 전에 실제 이동 경로를 확인하세요.", ja: "徒歩圏内とは限りません。この訪問に加える前に移動経路を確認してください。", zh: "不代表步行可达。加入此次行程前请确认实际交通路线。", "zh-hant": taiwanCopy("不代表步行可达。加入此次行程前请确认实际交通路线。"), es: "No se garantiza que estén a pie. Comprueba el traslado antes de añadirlos a esta visita." }[locale]}</p>
+          <p className="mt-2 text-sm text-ink-soft">{{ en: "These are suggestions in the same region, not within walking distance. Check the transfer before adding one.", ko: "도보로 가깝다는 뜻은 아닙니다. 현재 코스에 추가하기 전에 실제 이동 경로를 확인하세요.", ja: "徒歩圏内とは限りません。この訪問に加える前に移動経路を確認してください。", zh: "不代表步行可达。加入此次行程前请确认实际交通路线。", "zh-hant": taiwanCopy("不代表步行可达。加入此次行程前请确认实际交通路线。"), es: "No se garantiza que estén a pie. Comprueba el traslado antes de añadirlos a esta visita." }[locale]}</p>
           <div className="mt-3 grid gap-4 sm:grid-cols-2">
             {nearby.map((r) => (
               <Link
@@ -378,11 +414,14 @@ export default async function SpotPage({
           "@context": "https://schema.org",
           "@type": directionsAvailable ? "TouristAttraction" : "Place",
           name: spot.name,
+          url: `${SITE.url}/${locale}/spots/${spot.slug}`,
           description: spot.description,
           address: spot.address,
+          ...(photo ? { image: `${SITE.url}${photo.url}` } : {}),
           ...(g && directionsAvailable ? { geo: { "@type": "GeoCoordinates", latitude: g.lat, longitude: g.lng } } : {}),
         }}
       />
+      <JsonLd data={breadcrumbLd(locale, [[dict.nav.spots, "/spots"], [spot.name, `/spots/${spot.slug}`]])} />
     </EditorialDetailShell>
   );
 }

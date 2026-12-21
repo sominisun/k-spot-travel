@@ -833,7 +833,7 @@ export const squidGameLens: KoreaLensRecord = {
       spoilerLabel: "Premise only",
       context: "A familiar public-transit space becomes the entry point to an impossible private game.",
       whyItStays: "The contrast works because the platform still feels like everyday Seoul.",
-      reality: "Seoul Forest Station is confirmed, but it remains active infrastructure rather than a reenactment set.",
+      reality: "Netflix names Seoul Forest Station and a Seoul city article names Yangjae Citizen's Forest Station. Both are active infrastructure rather than reenactment sets.",
     },
     {
       title: "The neighborhood outside the game",
@@ -859,7 +859,7 @@ export const squidGameLens: KoreaLensRecord = {
     editionLabel: "KOREA THROUGH THE SCREEN · SEOUL 03",
     placeLabel: "Seoul",
     proposition: "Stay with the city outside the game.",
-    heroIntro: "One exact station, one broader neighborhood and one public landscape reveal different kinds of screen truth.",
+    heroIntro: "One exact station, one broader neighborhood and one public landscape are three different kinds of screen connection.",
     heroAlt: "Seoul Forest Station platform in Seoul",
     secondaryAlt: "Namsan in central Seoul",
     fieldNote: "THE SEOUL FIELD NOTE",
@@ -929,10 +929,10 @@ export const squidGameLens: KoreaLensRecord = {
       id: "seoul-forest-station",
       placeSlug: "seoul-forest-station",
       connectionType: "exact",
-      evidenceIds: ["netflix-squid-locations"],
+      evidenceIds: ["netflix-squid-locations", "seoul-mediahub-squid"],
       badge: "Exact place",
-      contextLabel: "Officially confirmed · Active transit",
-      whyHere: "Netflix Tudum identifies Seoul Forest Station as the location where the recruiter challenges Gi-hun to ddakji.",
+      contextLabel: "Sources disagree · Active transit",
+      whyHere: "Netflix Tudum names Seoul Forest Station for the scene where the recruiter challenges Gi-hun to ddakji. A Seoul Metropolitan Government article names Yangjae Citizen's Forest Station instead. Both are working stations, and we could not settle which one is right.",
       screenContext: "The exact connection is also a working platform. Passenger movement and station instructions always take priority.",
       travelerDecision: "Look briefly, keep moving with passenger flow and continue above ground rather than waiting for an empty frame.",
       visitDecisions: [
@@ -1032,13 +1032,14 @@ export const squidGameLens: KoreaLensRecord = {
   evidence: [
     { id: "netflix-squid-title", publisher: "Netflix", title: "Squid Game", url: "https://www.netflix.com/title/81040344", sourceTier: "A", sourceType: "official-title", supports: ["official title"], accessedAt: "2026-09-08", language: "en" },
     { id: "netflix-squid-locations", publisher: "Netflix Tudum", title: "Squid Game filming locations guide", url: "https://www.netflix.com/tudum/articles/squid-game-locations-guide", sourceTier: "A", sourceType: "filming", supports: ["Seoul Forest Station", "Ssangmun-dong", "Namsan Park", "dismantled sets", "private island"], accessedAt: "2026-09-08", language: "en" },
+    { id: "seoul-mediahub-squid", publisher: "Seoul Metropolitan Government (Seoul Sarang)", title: "Squid Game filming locations found in Seoul", url: "https://mediahub.seoul.go.kr/archives/2003156", sourceTier: "A", sourceType: "filming", supports: ["Yangjae Citizen's Forest Station named for the ddakji scene"], accessedAt: "2026-12-21", language: "ko" },
     { id: "visitseoul-ssangnidan", publisher: "Seoul Tourism Organization", title: "Ssangnidan-gil", url: "https://english.visitseoul.net/shopping/Ssangnidangil/ENP041787", sourceTier: "A", sourceType: "place-operations", supports: ["public commercial anchor", "transit"], accessedAt: "2026-09-08", language: "en" },
     { id: "visitseoul-forest", publisher: "Seoul Tourism Organization", title: "Seoul Forest", url: "https://english.visitseoul.net/attractions/Seoul-Forest/ENP001838", sourceTier: "A", sourceType: "place-operations", supports: ["public park continuation"], accessedAt: "2026-09-08", language: "en" },
     { id: "visitseoul-namsan", publisher: "Seoul Tourism Organization", title: "Namsan Park", url: "https://english.visitseoul.net/nature/NamsanPark/ENP003631", sourceTier: "A", sourceType: "place-operations", supports: ["public access", "general admission"], accessedAt: "2026-12-20", language: "en" },
   ],
   tripCuts: {
     "transit-seoul": [
-      { timeLabel: "Opening", title: "Seoul Forest Station", note: "See the confirmed connection briefly." },
+      { timeLabel: "Opening", title: "Seoul Forest Station", note: "See the station Netflix names, briefly." },
       { timeLabel: "Middle", title: "Seoul Forest", note: "Move from transit into public space." },
       { timeLabel: "Ending", title: "Seongsu", note: "Finish with one street, café or workshop area." },
     ],
@@ -1054,7 +1055,7 @@ export const squidGameLens: KoreaLensRecord = {
     { title: "Sets are temporary", context: "Production spaces can be dismantled while online lists continue to circulate.", action: "Check visitability separately from filming evidence." },
   ],
   realityChecks: [
-    { label: "Seoul Forest Station recruiter scene", status: "Confirmed by Netflix official guide", state: "confirmed" },
+    { label: "Recruiter scene station", status: "Netflix names Seoul Forest Station; Seoul city names Yangjae Citizen's Forest Station", state: "editorial" },
     { label: "Ssangmun-dong as a filming district", status: "Confirmed; exact homes are not published", state: "confirmed" },
     { label: "Namsan Park as a filming location", status: "Confirmed · exact scene not identified", state: "confirmed" },
     { label: "Daejeon game sets", status: "Dismantled · do not route", state: "not-confirmed" },
@@ -1062,7 +1063,7 @@ export const squidGameLens: KoreaLensRecord = {
     { label: "Jeju filming", status: "None according to the official guide", state: "not-confirmed" },
     { label: "K-SPOT on-site visit", status: "Not yet conducted", state: "not-confirmed" },
   ],
-  sources: ["netflix-squid-title", "netflix-squid-locations", "visitseoul-ssangnidan", "visitseoul-forest", "visitseoul-namsan"],
+  sources: ["netflix-squid-title", "netflix-squid-locations", "seoul-mediahub-squid", "visitseoul-ssangnidan", "visitseoul-forest", "visitseoul-namsan"],
   seo: {
     title: "Squid Game Seoul Locations: A Responsible Public-Space Guide",
     description: "Choose a Seoul Forest or Ssangmun experience through Squid Game, with clear filming evidence, access labels and a practical free Trip Cut.",

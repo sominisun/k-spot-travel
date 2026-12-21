@@ -8,6 +8,8 @@ export const SITE = {
   lastVerified: "2026-07",
 } as const;
 
+export const EDITOR = { name: "Min Seo", note: "pen name" } as const;
+
 export const COMMUNITY = {
   discordInvite: process.env.NEXT_PUBLIC_DISCORD_INVITE ?? "",
 } as const;
@@ -15,7 +17,6 @@ export const COMMUNITY = {
 export const ADSENSE = {
   client: adsenseClient(process.env.NEXT_PUBLIC_ADSENSE_CLIENT),
   enabled: process.env.NEXT_PUBLIC_ADSENSE_ENABLED === "true",
-  cmpPublished: process.env.NEXT_PUBLIC_GOOGLE_CMP_PUBLISHED === "true",
   slotArticle: process.env.NEXT_PUBLIC_ADSENSE_SLOT_ARTICLE ?? "",
   slotList: process.env.NEXT_PUBLIC_ADSENSE_SLOT_LIST ?? "",
 } as const;

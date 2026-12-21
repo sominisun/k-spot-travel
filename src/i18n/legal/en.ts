@@ -8,7 +8,11 @@ export interface LegalL10n {
     policyTitle: string;
     bullets: { b: string; t: string }[];
     contactLead: string;
+    editor?: { name: string; note: string; bio: string; updatedLabel: string; updated: string };
+    method?: { title: string; steps: { b: string; t: string }[] };
   };
+  /** Search-result descriptions for the trust pages; other locales fall back to the site description. */
+  descriptions?: { about: string; contact: string; privacy: string; terms: string };
   contact: {
     rows: { title: string; body?: string; note: string }[];
     outro1: string;
@@ -25,7 +29,7 @@ export interface LegalL10n {
 export const en: LegalL10n = {
   about: {
     p1: "K-SPOT Travel is an independent guide for people whose interest in Korea began with a drama, film or show. Explore {shows} titles and {spots} places, then compare a visit by time, budget, transport and weather. A place in our catalog is not automatically a confirmed filming location.",
-    p2: "One editor runs the site. My Korea Lens helps you choose and save a trip for free. Trip Edition is a separate, one-time PDF purchase for offline reference; it is not a booking or a custom itinerary. Paid products and affiliate links can support this work.",
+    p2: "My Korea Lens helps you choose and save a trip for free. Trip Edition is a separate, one-time PDF purchase for offline reference; it is not a booking or a custom itinerary. Paid products and affiliate links can support this work.",
     policyTitle: "Our verification policy",
     bullets: [
       { b: "Locations:", t: "Korea Lens separates source-supported filming locations, places connected to a story and editorial route pairings. Check each guide’s evidence and access notes. Online source checks do not mean we visited the site; entrance positions, walking times and access remain unconfirmed where marked." },
@@ -34,6 +38,28 @@ export const en: LegalL10n = {
       { b: "Independence:", t: "we are not affiliated with any streaming platform or production company. Affiliate links never change what we recommend — picks are editorial first, monetized second." },
     ],
     contactLead: "Questions, corrections, partnerships:",
+    editor: {
+      name: "Min Seo",
+      note: "pen name",
+      bio: "Min Seo is the pen name of the editor who runs K-SPOT Travel alone. Every location is checked against official sources before it is published, and places not yet visited in person are marked as such.",
+      updatedLabel: "Last updated",
+      updated: "2026-12-21",
+    },
+    method: {
+      title: "How we make this guide",
+      steps: [
+        { b: "Start from a source.", t: "A place enters the catalog only with a source we can link: the production or platform’s own material, Korea Tourism Organization, Visit Seoul, a city or county office, or the venue operator. Each page lists what it relied on and when it was checked." },
+        { b: "Say when sources disagree.", t: "Official sources sometimes name different places for the same scene. When that happens we show both and say that we could not settle it." },
+        { b: "Credit every photo.", t: "Photos come from Wikimedia Commons and Korea Tourism Organization collections under stated licences, with the author and licence beside each one. We do not use drama stills or posters." },
+        { b: "Use AI as a tool, not a source.", t: "AI tools help draft, edit and translate the text. The editor decides what is published, and addresses, fares, hours and filming evidence are checked against the linked sources." },
+      ],
+    },
+  },
+  descriptions: {
+    about: "Who makes K-SPOT Travel, how filming locations are checked against official sources, how photos are credited and how the site is funded.",
+    contact: "Contact the K-SPOT Travel editor: send a correction with the page URL, get help with a Trip Edition purchase, or ask about partnerships.",
+    privacy: "How K-SPOT Travel handles analytics consent, guide-search messages, Trip Edition payments and advertising cookies.",
+    terms: "Terms for using K-SPOT Travel: what the guides do and do not promise, Trip Edition purchases and refunds, affiliate links and photo licences.",
   },
   contact: {
     rows: [
@@ -61,7 +87,7 @@ export const en: LegalL10n = {
     {
       h: "Cookies and advertising",
       ps: [
-        "Analytics cookies load only after your choice in Cookie settings. Advertising uses a separate Google consent message when configured; use Advertising privacy in the footer to review or withdraw that choice. If advertising consent cannot be confirmed, this site does not request ads.",
+        "Analytics cookies load only after your choice in Cookie settings. Advertising uses a separate Google consent message when configured; use Advertising privacy in the footer to review or withdraw that choice. Google’s advertising script loads on every page so that its consent message can run, and ad requests stay paused until the conditions here are met. Where consent is required and cannot be confirmed, this site does not request ads.",
         "Once the site is approved for Google AdSense, Google and its partners may use advertising cookies on eligible editorial pages. Ads stay off the home hero, My Korea Lens, Trip Edition, checkout, purchase delivery and safety-critical information. You can also manage personalized advertising at adssettings.google.com.",
       ],
     },

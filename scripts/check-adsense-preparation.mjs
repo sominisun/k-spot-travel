@@ -21,7 +21,7 @@ const reviews = load('../src/data/l10n/place-decision-review.json');
 const { placeDirectionsAvailable } = load('../src/data/place-decision-review.ts');
 const { adsenseClient, adsTxt } = load('../src/lib/adsense-config.ts');
 const { permitsAds, setAdConsent, adConsentAllowed } = load('../src/lib/ad-consent.ts');
-const { contentPath } = load('../src/lib/monetization-policy.ts');
+const { adEligiblePath } = load('../src/lib/monetization-policy.ts');
 const locales = ['en','ko','ja','zh','es'];
 assert.equal(Object.keys(reviews).length, 21);
 for (const [slug, review] of Object.entries(reviews)) {
@@ -67,11 +67,14 @@ assert.equal(permitsAds(consent,false),false);
 assert.equal(adConsentAllowed(),false);
 setAdConsent(true); assert.equal(adConsentAllowed(),true);
 setAdConsent(false); assert.equal(adConsentAllowed(),false);
+assert.equal(permitsAds({cmpStatus:'loaded',eventStatus:'tcloaded',gdprApplies:false},true),true);
+assert.equal(permitsAds({cmpStatus:'loaded',eventStatus:'cmpuishown',gdprApplies:false},true),false);
+assert.equal(permitsAds({...consent,gdprApplies:true,vendor:{consents:{755:false}}},true),false);
 for(const locale of locales) {
- assert.equal(contentPath(`/${locale}/guide/airport-to-seoul`),true);
- for(const p of ['guide/unknown','guide','shows/goblin','spots/aston-house-walkerhill','planner','saved','privacy-policy','terms','editions/old-seoul-on-screen','editions/old-seoul-on-screen/success','contact','']) assert.equal(contentPath(`/${locale}/${p}`),false,p);
+ for(const p of ['','guide','guide/airport-to-seoul','shows','shows/goblin','spots/aston-house-walkerhill','routes/seoul-kdrama-classics','food/tosokchon-samgyetang']) assert.equal(adEligiblePath(`/${locale}${p&&'/'+p}`),true,p);
+ for(const p of ['planner','saved','quiz','map','beauty','about','pricing','privacy-policy','terms','editions','editions/old-seoul-on-screen','editions/old-seoul-on-screen/success','contact']) assert.equal(adEligiblePath(`/${locale}/${p}`),false,p);
 }
-assert.equal(contentPath('/xx/guide/airport-to-seoul'),false);
+assert.equal(adEligiblePath('/xx/guide/airport-to-seoul'),false);
 const { GET } = load('../src/app/ads.txt/route.ts');
 const previous = process.env.NEXT_PUBLIC_ADSENSE_CLIENT;
 try {

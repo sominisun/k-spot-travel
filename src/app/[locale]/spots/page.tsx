@@ -1,3 +1,5 @@
+import { JsonLd } from "@/components/JsonLd";
+import { collectionLd } from "@/lib/seo";
 import { pageMetadata } from "@/lib/page-metadata";
 import Link from 'next/link';
 import type { Metadata } from 'next';
@@ -43,5 +45,6 @@ export default async function SpotsPage({ params, searchParams }: { params: Prom
       {spots.length ? <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">{spots.map((spot)=><SpotCard key={spot.slug} spot={lSpot(spot,locale)} locale={locale} dict={dict} showCount={showsAtSpot(spot.slug).length} />)}</div>
         : <div className="my-10 rounded-[8px] border border-line p-6"><h2 className="font-display text-xl font-bold">{copy.empty}</h2><p className="mt-2">{copy.retry}</p><Link href={base} className="mt-3 inline-flex min-h-11 items-center font-bold text-indigo underline">{copy.clear} →</Link></div>}
     </div>
+    <JsonLd data={collectionLd(locale, dict.nav.spots, "/spots", allSpots.map((s) => [s.name, s.slug]))} />
   </div>;
 }

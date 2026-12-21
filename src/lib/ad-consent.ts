@@ -2,14 +2,15 @@ export type TcfData = {
   eventStatus?: string;
   cmpStatus?: string;
   listenerId?: number;
+  gdprApplies?: boolean;
   purpose?: { consents?: Record<number, boolean> };
   vendor?: { consents?: Record<number, boolean> };
 };
 export function permitsAds(data: TcfData | undefined, success: boolean) {
-  // Deliberately require affirmative purpose/vendor consent, including outside the EEA.
-  return Boolean(success && data?.cmpStatus === "loaded" &&
-    ["tcloaded", "useractioncomplete"].includes(data.eventStatus ?? "") &&
-    [1, 3, 4].every(id => data.purpose?.consents?.[id] === true) && data.vendor?.consents?.[755] === true);
+  if (!success || data?.cmpStatus !== "loaded" || !["tcloaded", "useractioncomplete"].includes(data.eventStatus ?? "")) return false;
+  // Google's CMP reports gdprApplies false where no consent message is required.
+  if (data.gdprApplies === false) return true;
+  return [1, 3, 4].every(id => data.purpose?.consents?.[id] === true) && data.vendor?.consents?.[755] === true;
 }
 let allowed = false;
 let ready = false;
@@ -28,6 +29,6 @@ declare global {
   interface Window {
     __tcfapi?: (command: string, version: number, callback: (data: TcfData, success: boolean) => void, parameter?: number) => void;
     googlefc?: { callbackQueue: Array<Record<string, () => void>>; showRevocationMessage?: () => void };
-    adsbygoogle?: { push: (entry: object) => unknown; pauseAdRequests?: number };
+    adsbygoogle?: { push: (entry: object) => unknown; pauseAdRequests?: number; loaded?: boolean };
   }
 }

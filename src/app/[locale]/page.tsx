@@ -1,4 +1,7 @@
 import { taiwanCopy } from "@/i18n/traditional";
+import { JsonLd } from "@/components/JsonLd";
+import { PUBLISHER_LD } from "@/lib/seo";
+import { SITE } from "@/lib/site";
 import { lensVisitHref } from "@/lib/lens-links";
 import { oldSeoulEdition } from "@/data/old-seoul-edition";
 import { HOME_INTRO_COPY } from "@/data/home-intro-copy";
@@ -278,6 +281,15 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       </section>
 
       <section className={styles.finalCta}><div><h2>{copy.finalTitle}</h2><p>{copy.finalText}</p></div><Link href={localPath("/planner")}>{copy.finalCta}</Link></section>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@graph": [
+            { "@type": "WebSite", "@id": `${SITE.url}/#website`, name: SITE.name, url: `${SITE.url}/${locale}`, inLanguage: locale, publisher: { "@id": `${SITE.url}/#organization` } },
+            { ...PUBLISHER_LD, "@id": `${SITE.url}/#organization`, contactPoint: { "@type": "ContactPoint", contactType: "editorial", email: SITE.contactEmail } },
+          ],
+        }}
+      />
     </div>
   );
 }

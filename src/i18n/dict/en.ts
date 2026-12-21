@@ -132,7 +132,7 @@ export const en = {
   },
   beauty: {
     title: "K-Beauty shopping, decoded",
-    sub: "What foreign shoppers actually rebuy at Olive Young — plus how to order from home when your suitcase gives up.",
+    sub: "An editor’s shortlist for a first Olive Young basket, with the tax-refund and carry-on rules, plus how to order from home when your suitcase gives up.",
     buyInKorea: "Buy it in Korea",
     buyFromHome: "Order from home",
     taxTip: "Tax-refund tip",

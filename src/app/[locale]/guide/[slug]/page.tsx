@@ -3,19 +3,21 @@ import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { isLocale, l, LOCALES } from "@/i18n/config";
+import { isLocale, l, PUBLISHED_LOCALES } from "@/i18n/config";
 import { resolveLocale } from "@/lib/page-utils";
-import { allArticles, getArticle } from "@/lib/data";
+import { allArticles, getArticle, imageOf } from "@/lib/data";
+import { SourcedImage } from "@/components/SourcedImage";
+import { GUIDE_SEO_TITLES, PUBLISHER_LD, breadcrumbLd } from "@/lib/seo";
 import { categoryLabel, hasArticleL10n, lArticle } from "@/lib/localize";
-import { ADSENSE, PARTNERS } from "@/lib/site";
+import { ADSENSE, EDITOR, PARTNERS, SITE } from "@/lib/site";
 import { AdSlot } from "@/components/AdSlot";
 import { AffiliateCta } from "@/components/AffiliateCta";
 import { Icon, Pill, Rule, TipBox } from "@/components/ui";
 import { JsonLd } from "@/components/JsonLd";
-import { EditorialDetailHeader, EditorialDetailShell } from "@/components/EditorialDetail";
+import { EditorialDetailHeader, EditorialDetailShell, EditorialPolaroid } from "@/components/EditorialDetail";
 
 export function generateStaticParams() {
-  return LOCALES.flatMap((locale) =>
+  return PUBLISHED_LOCALES.flatMap((locale) =>
     allArticles.map((a) => ({ locale, slug: a.slug })),
   );
 }
@@ -29,7 +31,7 @@ export async function generateMetadata({
   const source = getArticle(slug);
   if (!source) return {};
   const a = isLocale(locale) ? lArticle(source, locale) : source;
-  return pageMetadata(locale, `/guide/${slug}`, { title: a.title, description: a.excerpt });
+  return pageMetadata(locale, `/guide/${slug}`, { title: (locale === "en" && GUIDE_SEO_TITLES[slug]) || a.title, description: a.excerpt });
 }
 
 export default async function ArticlePage({
@@ -70,6 +72,7 @@ export default async function ArticlePage({
           <span className="text-xs font-semibold text-ink-faint">
             {article.readMinutes} {dict.common.minRead} · {dict.common.lastVerified}:{" "}
             {article.updated}
+            {locale === "en" ? <> · Edited by <Link href={l(locale, "/about")} className="underline underline-offset-2 hover:text-indigo">{EDITOR.name}</Link></> : null}
           </span>
         </div>
         <h1 className="mt-3 font-display text-3xl leading-tight font-bold sm:text-4xl">
@@ -82,6 +85,12 @@ export default async function ArticlePage({
           </p>
         ) : null}
       </EditorialDetailHeader>
+
+      {imageOf(`guide-${slug}`) ? (
+        <EditorialPolaroid className="mt-6">
+          <SourcedImage slug={`guide-${slug}`} alt={article.title} ratio="aspect-[16/9]" sizes="(min-width: 768px) 720px, 100vw" priority />
+        </EditorialPolaroid>
+      ) : null}
 
       {decision && <nav className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-indigo" aria-label={decision.labels.steps}>
         {(CORE_GUIDE_SLUGS.includes(slug) || decision.copy.headings ? [0, 3, 5] : [2, 3, 4]).map(index => <a key={index} href={`#guide-section-${index}`} className="py-2 underline underline-offset-4">{article.sections[index].heading} ↓</a>)}
@@ -215,9 +224,13 @@ export default async function ArticlePage({
           headline: article.title,
           description: article.excerpt,
           dateModified: article.updated,
-          author: { "@type": "Organization", name: "K-SPOT Travel" },
+          mainEntityOfPage: `${SITE.url}/${locale}/guide/${slug}`,
+          ...(imageOf(`guide-${slug}`) ? { image: `${SITE.url}${imageOf(`guide-${slug}`)!.url}` } : {}),
+          author: { "@type": "Person", name: EDITOR.name, url: `${SITE.url}/en/about` },
+          publisher: PUBLISHER_LD,
         }}
       />
+      <JsonLd data={breadcrumbLd(locale, [[dict.nav.guide, "/guide"], [article.title, `/guide/${slug}`]])} />
       {article.faq?.length ? (
         <JsonLd
           data={{

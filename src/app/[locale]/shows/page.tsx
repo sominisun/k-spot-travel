@@ -1,3 +1,6 @@
+import { JsonLd } from "@/components/JsonLd";
+import { collectionLd } from "@/lib/seo";
+import { allShows } from "@/lib/data";
 import { pageMetadata } from "@/lib/page-metadata";
 import Link from 'next/link';
 import type { Metadata } from 'next';
@@ -51,5 +54,6 @@ export default async function ShowsPage({ params, searchParams }: { params: Prom
         </div>)}
       </div> : <div className="my-10 rounded-[8px] border border-line p-6"><h2 className="font-display text-xl font-bold">{copy.empty}</h2><p className="mt-2">{copy.retry}</p><Link href={base} className="mt-3 inline-flex min-h-11 items-center font-bold text-indigo underline">{copy.clear} →</Link></div>}
     </div>
+    <JsonLd data={collectionLd(locale, dict.nav.shows, "/shows", allShows.map((s) => [s.title, s.slug]))} />
   </div>;
 }

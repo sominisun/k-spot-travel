@@ -1,4 +1,5 @@
 import placePhotos from "./place-photos.json";
+import guidePhotos from "./guide-photos.json";
 
 // Curated reusable destination photos; visible attribution is rendered by SourcedImage.
 export interface SpotImage {
@@ -12,6 +13,7 @@ export interface SpotImage {
 }
 export const IMAGES: Record<string, SpotImage> = {
   ...placePhotos,
+  ...guidePhotos,
   "gwanghwamun-square": { url: "/photos/catalog/gwanghwamun-square.webp", page: "https://commons.wikimedia.org/wiki/File:Nightview_of_the_Gwanghwamun_Square_2024.jpg", artist: "서울관광아카이브", provider: "Seoul Tourism Organization", license: "KOGL Type 1", licenseUrl: "https://www.kogl.or.kr/info/license.do", title: "Gwanghwamun Square, 2024", objectPosition: "50% 47%" },
   "much-seoul": { url: "/photos/catalog/much-seoul.webp", page: "https://commons.wikimedia.org/wiki/File:Buildings_National_Museum_of_Korean_Contemporary_History.jpg", artist: "kallerna", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/", title: "Buildings from the museum · resized WebP" },
   "awon-hanok": { url: "/photos/catalog/awon-hanok.webp", page: "https://tong.visitkorea.or.kr/cms/resource/89/4114489_image2_1.jpg", artist: "ⓒ한국관광공사", provider: "TourAPI #4114489", license: "KOGL Type 1", licenseUrl: "https://www.kogl.or.kr/info/licenseType1.do", title: "전북_완주_아원_외부_8.jpg" },

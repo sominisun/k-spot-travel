@@ -1,3 +1,5 @@
+import { JsonLd } from "@/components/JsonLd";
+import { collectionLd } from "@/lib/seo";
 import { restaurantLabel } from "@/data/restaurant-review";
 import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
@@ -78,6 +80,7 @@ export default async function FoodPage({
           <RestaurantCard key={r.slug} r={r} locale={locale} dict={dict} />
         ))}
       </div>
+      <JsonLd data={collectionLd(locale, dict.nav.food, "/food", allRestaurants.map((s) => [s.name, s.slug]))} />
     </div>
   );
 }

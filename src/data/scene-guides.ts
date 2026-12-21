@@ -42,7 +42,7 @@ export const SCENE_GUIDES: Record<string, SceneGuide> = {
   "squid-game:seoul-forest-station": {
     episode: "Episode 1",
     shotTip:
-      "Netflix identifies Seoul Forest Station for the ddakji recruitment scene. Observe the working platform briefly rather than staging the game or occupying a bench for a shoot.",
+      "Netflix names Seoul Forest Station for the ddakji recruitment scene; a Seoul city article names Yangjae Citizen's Forest Station. Observe the working platform briefly rather than staging the game or occupying a bench for a shoot.",
     nowNote:
       "A working commuter station on the Suin-Bundang Line: keep clear of doors and platform edges, respect staff directions, and let passenger flow take priority.",
   },

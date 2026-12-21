@@ -15,7 +15,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale, dict } = await resolveLocale(params);
-  return pageMetadata(locale, `/terms`, { title: dict.legal.termsTitle });
+  return pageMetadata(locale, `/terms`, { title: dict.legal.termsTitle, description: getLegal(locale).descriptions?.terms });
 }
 
 export default async function TermsPage({
