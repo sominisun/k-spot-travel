@@ -10,7 +10,7 @@ import { l, PUBLISHED_LOCALES } from "@/i18n/config";
 import { resolveLocale } from "@/lib/page-utils";
 import { allRestaurants, getRestaurant, getSpot, imageOf } from "@/lib/data";
 import { SourcedImage } from "@/components/SourcedImage";
-import { breadcrumbLd } from "@/lib/seo";
+import { breadcrumbLd, firstFit } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 import { lRestaurant, lShowsAtSpot, lSpot, regionLabel } from "@/lib/localize";
 import { googleMapsUrl, naverMapUrl } from "@/lib/site";
@@ -35,7 +35,7 @@ export async function generateMetadata({
   const source = getRestaurant(slug);
   if (!source) return {};
   const r = lRestaurant(source, locale);
-  return pageMetadata(locale, `/food/${slug}`, { title: locale === "en" ? `${r.name}: Booking, Prices and Location` : `${r.name} — ${dict.food.booking}`, description: r.description });
+  return pageMetadata(locale, `/food/${slug}`, { title: locale === "en" ? firstFit(restaurantReview(slug, "en").mode === "onsite" ? `${r.name}: Walk-In Visit and Location` : `${r.name}: Booking, Prices and Location`, r.name) : `${r.name} — ${dict.food.booking}`, description: r.description });
 }
 
 export default async function RestaurantPage({
@@ -71,7 +71,7 @@ export default async function RestaurantPage({
             <Pill>{restaurantLabel(review.mode, locale)}</Pill>
           </div>
           <h1 className="mt-2 font-display text-3xl leading-tight font-bold">
-            {r.name}
+            {r.name}{" "}
             {r.koreanName ? (
               <span className="ml-2 text-lg font-semibold text-ink-faint">
                 {r.koreanName}

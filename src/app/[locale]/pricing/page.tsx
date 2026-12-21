@@ -1,3 +1,5 @@
+import { JsonLd } from "@/components/JsonLd";
+import { webPageLd } from "@/lib/seo";
 import { taiwanCopy } from "@/i18n/traditional";
 import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
@@ -98,6 +100,7 @@ export default async function PricingPage({
   const copy = COPY[locale];
   return (
     <div className="mx-auto max-w-5xl px-4 py-10">
+      <JsonLd data={webPageLd(locale, "Pricing", "/pricing")} />
       <div className="text-center">
         <Kicker>{p.kicker}</Kicker>
         <h1 className="mt-1 font-display text-3xl font-bold sm:text-4xl">{copy.title}</h1>

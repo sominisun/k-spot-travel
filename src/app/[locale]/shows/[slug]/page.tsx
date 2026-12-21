@@ -59,6 +59,8 @@ export async function generateMetadata({
       title: locale === "en"
         ? /Locations| Guide|Route/.test(koreaLens.seo.title) && koreaLens.seo.title.length <= 60
           ? koreaLens.seo.title
+          : source.category === "animation"
+            ? `${show.title}: Real-Life Locations in Korea`
           : koreaLens.experiences.some((item) => item.connectionType === "exact")
             ? `${show.title} Filming Locations in Korea`
             : `${show.title}: Places to Visit in Korea`
@@ -75,7 +77,7 @@ export async function generateMetadata({
   }
   const show = lShow(source, locale);
   return pageMetadata(locale, `/shows/${slug}`, {
-    title: locale === "en" ? `${show.title} Filming Locations in Korea` : `${show.title} — ${dict.shows.filmingSpots}`,
+    title: locale === "en" ? (source.category === "animation" ? `${show.title}: Real-Life Locations in Korea` : `${show.title} Filming Locations in Korea`) : `${show.title} — ${dict.shows.filmingSpots}`,
     description: show.whyVisit,
   });
 }

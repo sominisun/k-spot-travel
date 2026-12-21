@@ -1,3 +1,5 @@
+import { JsonLd } from "@/components/JsonLd";
+import { webPageLd } from "@/lib/seo";
 import { EDITION_PDF_COPY } from "@/data/edition-pdf-copy";
 import { EDITION_WEB_LABELS } from "@/data/edition-web-labels";
 import { pageMetadata } from "@/lib/page-metadata";
@@ -53,6 +55,7 @@ export default async function OldSeoulEditionPage({
 
   return (
     <div className={styles.page}>
+      <JsonLd data={webPageLd(locale, "Old Seoul on Screen Trip Edition", "/editions/old-seoul-on-screen")} />
       <EditionAnalytics editionSlug="old-seoul-on-screen" />
       <header className={styles.hero}>
         <div className={styles.heroInner}>

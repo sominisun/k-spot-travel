@@ -1,3 +1,5 @@
+import { JsonLd } from "@/components/JsonLd";
+import { webPageLd } from "@/lib/seo";
 import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -54,6 +56,7 @@ export default async function ContactPage({
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
+      <JsonLd data={webPageLd(locale, "Contact", "/contact")} />
       <SectionHeading as="h1" title={dict.legal.contactTitle} />
       {SITE_CAPABILITIES.contactForm ? <div className="mt-6 rounded-[8px] border-2 border-indigo/25 p-5">
         <h2 className="font-display text-lg font-bold">{dict.contactForm.title}</h2>
