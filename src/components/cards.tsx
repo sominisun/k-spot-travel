@@ -11,6 +11,7 @@ import { SourcedImage } from "./SourcedImage";
 import { Icon, Pill } from "./ui";
 import { WishHeart } from "./WishHeart";
 import { resortCardContext } from "@/data/resort-card-context";
+import { GUIDE_SEO_TITLES } from "@/lib/seo";
 
 export function ShowCard({
   show,
@@ -203,7 +204,7 @@ export function ArticleCard({
           </span>
         </div>
         <h3 className="mt-1.5 font-display text-lg leading-snug font-bold group-hover:text-indigo">
-          {article.title}
+          {(locale === "en" && GUIDE_SEO_TITLES[article.slug]) || article.title}
         </h3>
         <p className="mt-1.5 line-clamp-2 text-sm text-ink-soft">{article.excerpt}</p>
       </Link>

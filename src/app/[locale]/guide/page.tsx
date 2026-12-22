@@ -1,5 +1,5 @@
 import { JsonLd } from "@/components/JsonLd";
-import { collectionLd } from "@/lib/seo";
+import { GUIDE_SEO_TITLES, collectionLd } from "@/lib/seo";
 import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import { localeParams, resolveLocale } from "@/lib/page-utils";
@@ -53,7 +53,7 @@ export default async function GuidePage({
           </div>
         </section>
       ))}
-      <JsonLd data={collectionLd(locale, dict.nav.guide, "/guide", allArticles.map((s) => [s.title, s.slug]))} />
+      <JsonLd data={collectionLd(locale, dict.nav.guide, "/guide", allArticles.map((s) => [(locale === "en" && GUIDE_SEO_TITLES[s.slug]) || s.title, s.slug]))} />
     </div>
   );
 }
