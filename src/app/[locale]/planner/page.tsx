@@ -1,3 +1,5 @@
+import { JsonLd } from "@/components/JsonLd";
+import { webPageLd } from "@/lib/seo";
 import { taiwanCopy } from "@/i18n/traditional";
 import { pageMetadata } from "@/lib/page-metadata";
 import { KOREA_LENSES } from "@/data/korea-lens";
@@ -101,5 +103,10 @@ export default async function PlannerPage({
     }];
   });
 
-  return <MyLensClient locale={locale} shows={shows} initialShows={initialShows} initialTime={sp.time === "short" || sp.time === "full-day" ? sp.time : "open"} />;
+  return (
+    <>
+      <JsonLd data={webPageLd(locale, "My Korea Lens", "/planner")} />
+      <MyLensClient locale={locale} shows={shows} initialShows={initialShows} initialTime={sp.time === "short" || sp.time === "full-day" ? sp.time : "open"} />
+    </>
+  );
 }

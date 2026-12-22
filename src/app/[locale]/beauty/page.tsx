@@ -1,3 +1,5 @@
+import { JsonLd } from "@/components/JsonLd";
+import { webPageLd } from "@/lib/seo";
 import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -40,6 +42,7 @@ export default async function BeautyPage({
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-10">
+      <JsonLd data={webPageLd(locale, "K-Beauty Shortlist", "/beauty")} />
       <div className="grid items-center gap-8 lg:grid-cols-[7fr_5fr]">
         <div>
           <SectionHeading as="h1" title={dict.beauty.title} />

@@ -72,8 +72,8 @@ type HomeCopy = {
 
 const EN: HomeCopy = {
   kicker: "KOREA THROUGH WHAT YOU WATCHED",
-  title: "You watched the story. Now choose the Korea it opens.",
-  intro: "Follow When Life Gives You Tangerines along Jeju’s east coast. See the stops, travel time and map for a free day trip.",
+  title: "Real K-Drama Filming Locations in Korea",
+  intro: "Exact spots, transit routes and source-checked notes for the scenes you remember. Start with When Life Gives You Tangerines on Jeju’s east coast: a free day route with stops, travel time and a map.",
   primary: "See the free Jeju route",
   searchPlaceholder: "Search a title, feeling, or city",
   searchLabel: "Search titles and regions",

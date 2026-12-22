@@ -1,8 +1,8 @@
 export const en = {
   meta: {
-    siteTitle: "K-SPOT Travel — Your K-content is your Korea travel map",
+    siteTitle: "K-Drama Filming Locations in Korea: Routes, Maps and Guides",
     siteDesc:
-      "An editorial K-content travel guide with verified Korea Lens stories, a free My Korea Lens taste matcher and a fixed paid Trip Edition.",
+      "K-drama and K-film locations in Korea you can visit: what the sources confirm, how to get there, day routes and travel basics. By K-SPOT Travel.",
   },
   nav: {
     shows: "Shows",

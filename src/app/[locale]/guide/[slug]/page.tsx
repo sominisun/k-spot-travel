@@ -44,6 +44,7 @@ export default async function ArticlePage({
   const source = getArticle(slug);
   if (!source) notFound();
   const article = lArticle(source, locale);
+  const heading = (locale === "en" && GUIDE_SEO_TITLES[slug]) || article.title;
   const decision = getGuideDecision(slug, locale);
   const translated = locale === "en" || hasArticleL10n(slug, locale);
 
@@ -63,7 +64,7 @@ export default async function ArticlePage({
         <Link href={l(locale, "/guide")} className="hover:text-indigo">
           {dict.nav.guide}
         </Link>{" "}
-        / {article.title}
+        / {heading}
       </nav>
 
       <EditorialDetailHeader>
@@ -76,7 +77,7 @@ export default async function ArticlePage({
           </span>
         </div>
         <h1 className="mt-3 font-display text-3xl leading-tight font-bold sm:text-4xl">
-          {article.title}
+          {heading}
         </h1>
         <p className="mt-4 text-lg leading-relaxed text-ink-soft">{article.excerpt}</p>
         {!translated ? (
@@ -88,7 +89,7 @@ export default async function ArticlePage({
 
       {imageOf(`guide-${slug}`) ? (
         <EditorialPolaroid className="mt-6">
-          <SourcedImage slug={`guide-${slug}`} alt={article.title} ratio="aspect-[16/9]" sizes="(min-width: 768px) 720px, 100vw" priority />
+          <SourcedImage slug={`guide-${slug}`} alt={heading} ratio="aspect-[16/9]" sizes="(min-width: 768px) 720px, 100vw" priority />
         </EditorialPolaroid>
       ) : null}
 
@@ -221,7 +222,7 @@ export default async function ArticlePage({
         data={{
           "@context": "https://schema.org",
           "@type": "Article",
-          headline: article.title,
+          headline: heading,
           description: article.excerpt,
           dateModified: article.updated,
           mainEntityOfPage: `${SITE.url}/${locale}/guide/${slug}`,
@@ -230,7 +231,7 @@ export default async function ArticlePage({
           publisher: PUBLISHER_LD,
         }}
       />
-      <JsonLd data={breadcrumbLd(locale, [[dict.nav.guide, "/guide"], [article.title, `/guide/${slug}`]])} />
+      <JsonLd data={breadcrumbLd(locale, [[dict.nav.guide, "/guide"], [heading, `/guide/${slug}`]])} />
       {article.faq?.length ? (
         <JsonLd
           data={{

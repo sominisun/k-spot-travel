@@ -1,3 +1,5 @@
+import { JsonLd } from "@/components/JsonLd";
+import { webPageLd } from "@/lib/seo";
 import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import { getLegal } from "@/i18n/legal";
@@ -28,6 +30,7 @@ export default async function TermsPage({
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
+      <JsonLd data={webPageLd(locale, "Terms of Use", "/terms")} />
       <SectionHeading as="h1" title={dict.legal.termsTitle} />
       <p className="mt-2 text-sm text-ink-faint">
         {legal.effectiveLabel}: 2026-09-21 · {SITE.name}

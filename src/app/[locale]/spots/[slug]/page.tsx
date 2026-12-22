@@ -34,7 +34,7 @@ import { googleMapsUrl, naverMapUrl, SITE } from "@/lib/site";
 import { sceneGuide } from "@/data/scene-guides";
 import { spotDeepDive } from "@/data/spot-deep-dives";
 import { SourcedImage } from "@/components/SourcedImage";
-import { breadcrumbLd, firstFit } from "@/lib/seo";
+import { breadcrumbLd, firstFit, fitDescription } from "@/lib/seo";
 import { LeafletMap } from "@/components/LeafletMap";
 import { StampButton } from "@/components/StampButton";
 import { WishHeart } from "@/components/WishHeart";
@@ -63,7 +63,25 @@ export async function generateMetadata({
   if (!source) return {};
   const spot = lSpot(source, locale);
   const deepDive = spotDeepDive(slug, locale);
-  return pageMetadata(locale, `/spots/${slug}`, { title: deepDive?.metaTitle ?? (locale === "en" ? firstFit(`${spot.name}: How to Visit and Its Screen Connection`, `${spot.name}: How to Visit`, spot.name) : `${spot.name} — ${dict.nav.spots}`), description: deepDive?.metaDescription ?? spot.description.replace(/^Official tourism sources identify this venue or neighborhood\. Individual doors and camera positions are not surveyed\.\s*/, "") });
+  const filmedFor = locale === "en"
+    ? lShowsAtSpot(spot.slug, locale).find(({ show }) => {
+        const experience = getKoreaLens(show.slug)?.experiences.find((item) => item.placeSlug === spot.slug);
+        return experience?.connectionType === "exact" && !experience.contextLabel.startsWith("Sources disagree");
+      })?.show
+    : undefined;
+  const connection = filmedFor?.category === "animation" ? "Real-Life Location" : "Filming Location";
+  const enTitle = firstFit(
+    ...(filmedFor ? [`${spot.name}: ${filmedFor.title} ${connection} — How to Visit`, `${spot.name}: ${filmedFor.title} ${connection}`, `${spot.name}: ${connection} and How to Visit`] : []),
+    `${spot.name}: How to Visit and Its Screen Connection`,
+    `${spot.name}: How to Visit`,
+    spot.name,
+  );
+  const baseDescription = fitDescription(spot.description.replace(/^Official tourism sources identify this venue or neighborhood\. Individual doors and camera positions are not surveyed\.\s*/, ""));
+  const access = spot.howToGet?.match(/^.*?[.!?](?=\s|$)/)?.[0];
+  const enDescription = baseDescription.length < 120
+    ? [...(access ? [`${baseDescription} Getting there: ${access}`] : []), `${baseDescription} Location: ${spot.area}.`].find((text) => text.length <= 155) ?? baseDescription
+    : baseDescription;
+  return pageMetadata(locale, `/spots/${slug}`, { title: deepDive?.metaTitle ?? (locale === "en" ? enTitle : `${spot.name} — ${dict.nav.spots}`), description: deepDive?.metaDescription ?? (locale === "en" ? enDescription : baseDescription) });
 }
 
 export default async function SpotPage({
@@ -142,7 +160,7 @@ export default async function SpotPage({
             <Pill>{typeLabel(spot.type, locale)}</Pill>
           </div>
           <h1 className="mt-2 font-display text-3xl leading-tight font-bold sm:text-4xl">
-            {spot.name}
+            {spot.name}{" "}
             {spot.koreanName && spot.koreanName !== spot.name ? (
               <span className="ml-2 text-xl font-semibold text-ink-faint">
                 {spot.koreanName}

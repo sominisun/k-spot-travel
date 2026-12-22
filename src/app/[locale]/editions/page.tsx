@@ -1,3 +1,5 @@
+import { JsonLd } from "@/components/JsonLd";
+import { webPageLd } from "@/lib/seo";
 import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import Image from "next/image";
@@ -22,6 +24,7 @@ export default async function EditionsPage({ params }: { params: Promise<{ local
   const href = l(locale, "/editions/old-seoul-on-screen");
   return (
     <div className="editorial-index-page">
+      <JsonLd data={webPageLd(locale, "Trip Editions", "/editions")} />
       <header className="editorial-index-hero">
         <p className="editorial-index-kicker">TRIP EDITIONS</p>
         <h1 className="font-display text-4xl font-bold text-indigo sm:text-5xl">{copy.title}</h1>

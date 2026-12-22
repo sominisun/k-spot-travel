@@ -1,3 +1,5 @@
+import { JsonLd } from "@/components/JsonLd";
+import { webPageLd } from "@/lib/seo";
 import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import { localeParams, resolveLocale } from "@/lib/page-utils";
@@ -55,6 +57,7 @@ export default async function MapPage({
 
   return (
     <div className="editorial-index-page">
+      <JsonLd data={webPageLd(locale, "Map of K-Drama Filming Locations in Korea", "/map")} />
       <header className="editorial-index-hero">
         <p className="editorial-index-kicker">FIELD MAP · VERIFIED CONNECTIONS</p>
         <SectionHeading title={dict.map.title} as="h1" />

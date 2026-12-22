@@ -39,6 +39,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...allArticles.map((a): [string, string | undefined] => [`/guide/${a.slug}`, a.updated]),
   ]);
 
+  // A list page changes when one of its detail pages does; the home page when anything does.
+  const latest = (prefix: string) => [...reviewed].filter(([path, date]) => path.startsWith(prefix) && /^\d{4}-\d{2}-\d{2}$/.test(date ?? "")).map(([, date]) => date as string).sort().at(-1);
+  for (const section of ["/shows", "/spots", "/routes", "/food", "/guide"]) reviewed.set(section, latest(`${section}/`));
+  reviewed.set("", latest("/"));
+
   const dynamicPaths = [
     ...allShows.map((s) => `/shows/${s.slug}`),
     ...allSpots.map((s) => `/spots/${s.slug}`),
